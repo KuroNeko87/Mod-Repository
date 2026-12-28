@@ -1,0 +1,55 @@
+schema: 2
+id: millenaire
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-31.'
+  B1:
+    title: Static inspection of millenaire3.0.0r3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 52197d5d293372874a4c0d7849677ecd6c423e0b871ab06a94a923ecff08a549
+    notes: Uses ModLoader and Forge.
+  rpg:
+    title: 'Minecraft Forum: list of RPG, magic, war and survival mods'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mods-discussion/1400512-minecraft-list-of-rpg-magic-war-and-survival-mods
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  fr:
+    title: 'Full Retro 1.2.5 modpack: mod and author list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.curseforge.com/minecraft/modpacks/full-retro
+    notes: Compiled years later by the pack maker, Rsge.
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the download archive of millenaire.org from the Wayback Machine.

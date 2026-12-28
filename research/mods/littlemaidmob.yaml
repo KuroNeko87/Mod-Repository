@@ -1,0 +1,127 @@
+schema: 2
+id: littlemaidmob
+status: complete
+sources:
+  F1:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: File name says 5c; newest entry 2012-06-29.
+  B1:
+    title: Static inspection of littleMaidMob-1_2_5-5c.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 1b35d0ff7fb08ddf5ae567ec4dedad613cbe20cb52317d82f9ca31b52304f1ed
+    notes: Reports version "1.2.5-5x". Uses ModLoader only. Asks ModLoader for a free entity ID, so no fixed ID.
+  R1:
+    title: Little Maid Mob 1.2.5 Rev5 readme (Japanese)
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 02d6ec10dc20b9efbdb67bf16e22a3a91460e05cb18a8606b95065f743ef569b
+    path: research/private/bundled/1b35d0ff7fb08ddf/readme.txt
+    notes: Bundled in littleMaidMob-1_2_5-5c.zip
+  R2:
+    title: English readme, written for 1.1.0 Rev2
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 54a91793c4cca02ba8ab7b4430ecde19dc3eabfe40c7d138433933d5e534ee7c
+    path: research/private/bundled/1b35d0ff7fb08ddf/readme_en.txt
+    notes: Bundled in littleMaidMob-1_2_5-5c.zip
+  R3:
+    title: FAQ (Japanese)
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 702439111954cb225452727dc7b39e45c99c41cca55322dea8a7459031f0f201
+    path: research/private/bundled/1b35d0ff7fb08ddf/readme-faq.txt
+    notes: Bundled in littleMaidMob-1_2_5-5c.zip
+  R4:
+    title: Sound setup (Japanese)
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: c0a1ee7f1a42845014d9b136164a4c76d4e6d6a2e7a704b2e20ff1d60938a76e
+    path: research/private/bundled/1b35d0ff7fb08ddf/readme-sound.txt
+    notes: Bundled in littleMaidMob-1_2_5-5c.zip
+  R5:
+    title: Texture guide (Japanese)
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 20fc339cfb65381aa77da8103aa9ea460a7e25a740a9154f0b335f8b12c5fe75
+    path: research/private/bundled/1b35d0ff7fb08ddf/readme-texture.txt
+    notes: Bundled in littleMaidMob-1_2_5-5c.zip
+  T1:
+    title: 'Minecraft Japan Wiki: littleMaidMob up to 1.2.5'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://minecraftjapan.miraheze.org/wiki/MOD%E8%A7%A3%E8%AA%AC/littleMaidMob/1.2.5%E3%81%BE%E3%81%A7%E3%81%AE%E5%86%85%E5%AE%B9
+    notes: Names MMM as main author and ModLoader as the requirement.
+  T2:
+    title: 'Firis'' Patch: copy of MMM''s licence'
+    reliability: curated
+    type: repository-file
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://github.com/firis-games/LittleMaidReengagedFirisPatch/blob/master/original/MMM_LICENSE.md
+    notes: Copied from the closed Japanese forum, thread 176. Same terms as the bundled readme.
+  T3:
+    title: MMM666/littleMaidMob on GitHub
+    reliability: primary
+    type: repository
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://github.com/MMM666/littleMaidMob/tree/master/old
+    notes: Later source and readmes.
+  fc:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: Web search
+  query: littleMaidMob 1.2.5 MMM リトルメイドMob 利用条件 再配布
+  date: '2026-12-27'
+  result: found
+  language: ja
+- where: Minecraft Japan Wiki
+  query: littleMaidMob 1.2.5
+  date: '2026-12-27'
+  result: unavailable
+  note: Search extract read; page fetch failed.
+  language: ja
+- where: MCArchive
+  query: Full mod list
+  date: '2026-12-27'
+  result: found
+  language: en
+questions:
+- Which suffix did the author use publicly?
+next: Search Wayback captures of forum.minecraftuser.jp thread 176 for the 1.2.5-5 posts.

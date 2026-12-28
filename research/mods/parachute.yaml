@@ -1,0 +1,56 @@
+schema: 2
+id: parachute
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-01.'
+  B1:
+    title: Static inspection of parachute-1.2.5-20120601.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 3fe091924fa6c2df8cf04e94893e90e1f30507a08378e2b315150cb4f28981b5
+    notes: 'Version text: 1.2.5 . Uses ModLoader.'
+  D1:
+    title: readme.txt, from parachute-1.2.5-20120601.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: ac2f6e8643a6f94ad6888df066aeace9ce1fefb4ea5bdcc84742bd3be0128b80
+    path: research/private/bundled/3fe091924fa6c2df/parachute/alternate parachute item icons/readme.txt
+  pa:
+    title: Parachute Mod, Reptile Mod, CrackedZombies
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1276594-parachute-mod-reptile-mod-crackedzombies
+    published: '2011-08-29'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

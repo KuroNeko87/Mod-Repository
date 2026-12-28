@@ -1,0 +1,180 @@
+schema: 2
+id: iron-chests
+record_level: full
+name:
+  value: Iron Chests
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Adds larger chests made of iron, gold, diamond and other metals.
+people:
+- person: cpw
+  role: author
+  claim:
+    value: cpw
+    confidence: confirmed
+    direct:
+    - D2
+- person: lishid
+  role: original idea
+  claim:
+    value: Lishid
+    confidence: confirmed
+    direct:
+    - D2
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 3.4.2.28
+  version:
+    value: 3.4.2.28
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2012-06-03
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7c838ad6dd762020858ff42f13a71d41117731b0ebbbd32733ecd81bace118cf
+    original_names:
+    - mod_ironchests-client-3.4.2.28.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 3.8.0.40
+  version:
+    value: 3.8.0.40
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D3
+  released:
+    value: about 2012-07-12
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 413826f2fcd81f973d160de4e3c6eaca52bb8140599d3fa1f649101495c19c7d
+    original_names:
+    - mod_ironchests-client-3.8.0.40.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Storage
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/981855-
+  state: not-opened

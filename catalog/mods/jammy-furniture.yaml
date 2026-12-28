@@ -1,0 +1,104 @@
+schema: 2
+id: jammy-furniture
+record_level: full
+name:
+  value: Jammy Furniture Mod
+  confidence: confirmed
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Adds chairs, tables, lamps, kitchen and bathroom furniture.
+people:
+- person: jammy780
+  role: author
+  claim:
+    value: Jammy780
+    confidence: confirmed
+    direct:
+    - B1
+    note: The code is in the JAMMY780 package.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '3.6'
+  version:
+    value: '3.6'
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-05-31
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 4ffebf807c32c0bda2c9ae6592b612b8ad6e4e307edce66dbde6cd240a08586f
+    original_names:
+    - 1.2.5_Jammy_Furniture_Mod_Client_V3.6.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Building
+wanted:
+- Server file

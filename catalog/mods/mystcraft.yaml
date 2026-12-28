@@ -1,0 +1,188 @@
+schema: 2
+id: mystcraft
+record_level: full
+name:
+  value: Mystcraft
+  confidence: confirmed
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Write books that link to new worlds with rules you choose.
+people:
+- person: xcompwiz
+  role: author
+  claim:
+    value: XCompWiz
+    confidence: confirmed
+    direct:
+    - B1
+    note: The code is in the xcompwiz package.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: mystcraft
+    url: https://mcarchive.net/mods/mystcraft
+releases:
+- id: 0.8.6b-forge-3.3.7.135
+  version:
+    value: 0.8.6b for Forge 3.3.7.135
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-06-25
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: f275e154990496c8e9723c69295babf2db87b8aad43d1f64785f8b073aed1d71
+    original_names:
+    - mystcraft-client-1.2.5-0.8.6b-Forge-3.3.7.135.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/mystcraft?gvsn=1.2.5
+      checked: '2026-12-27'
+      note: Some of its entries were hidden and could not be checked.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 0.8.6b-other-build
+  version:
+    value: 0.8.6b, another build
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: 231 of 238 files are identical to the Forge 3.3.7.135 build; seven classes differ. It was probably made
+      for a different Forge build. The file name is only an ID given by a launcher.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-06-25
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 523e82b31123405551a718859819bb97305ada1df6d8d5cc9343a4f6310375c0
+    original_names:
+    - 76815f28-704d-40b2-be6b-136c085d6ade.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/mystcraft?gvsn=1.2.5
+      checked: '2026-12-27'
+      note: Some of its entries were hidden and could not be checked.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Which Forge build it was made for
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Magic
+- World generation
+wanted:
+- 0.8.5 and 0.9.x builds (on MCArchive)

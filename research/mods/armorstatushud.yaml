@@ -1,0 +1,38 @@
+schema: 2
+id: armorstatushud
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-10-05.'
+  B1:
+    title: Static inspection of [1.2.5]ArmorStatusHUDv1.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 3f402c34cd85576a93cacd41e674de217295d79944817a9945d73d78f4621ef0
+    notes: 'Version text: v1.2(1.2.5). Uses ModLoader.'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

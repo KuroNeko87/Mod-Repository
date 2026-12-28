@@ -1,0 +1,114 @@
+schema: 2
+id: huge-trees-are-huge
+record_level: full
+name:
+  value: Huge Trees are Huge
+  confidence: probable
+  direct:
+  - T1
+  - V1
+  indirect:
+  - B1
+  - F1
+  note: Identified from initials, version, date, forest generation and customizable tree preferences. No source
+    names this exact file.
+kind: mod
+summary: Grows very large trees with hollow trunks and roots, adds huge-tree forests, and lets players grow trees
+  from other blocks.
+people:
+- person: wrsford
+  role: author
+  claim:
+    value: Wrsford
+    confidence: probable
+    direct:
+    - T1
+licensing:
+  class: missing
+  claim:
+    value: No terms on the thread.
+    confidence: probable
+    direct:
+    - T1
+  applies_to: project
+relations: []
+external_ids: {}
+aliases:
+- HT
+- HTH
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277438-1-4-7-huge-trees-are-huge-v2-3-2
+  state: read
+categories:
+- World generation
+wanted:
+- 1.2.5 server build
+- Versions 1.0 to 2.0 and 2.3.2
+releases:
+- id: '2.1'
+  version:
+    value: '2.1'
+    confidence: probable
+    direct:
+    - V1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - V1
+    - T1
+    indirect:
+    - F1
+  released:
+    value: about 2012-04-05
+    confidence: probable
+    indirect:
+    - F1
+  loader:
+    value: none detected
+    confidence: confirmed
+    direct:
+    - B1
+    note: It works by replacing Minecraft classes. A reviewer also linked ModLoader.
+  side:
+    value: client; a separate server download existed
+    confidence: probable
+    direct:
+    - T1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    note: Replaced Minecraft classes normally only take effect inside the jar.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No release-specific statement recovered. Terms found for other releases are recorded on the mod, not
+        assumed here.
+  files:
+  - sha256: 5d8b1b5ba87e93ab0c43c7950b89e889b3ba1c7e7de586a4930a7df6de57ce25
+    original_names:
+    - HTv2.1.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in the full mod list (222 mods by count) read on this date. Entries hidden behind "more" links were
+        not visible.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: needs-review
+    gaps:
+    - A page or capture naming HTv2.1.zip
+    - v2.1 changelog

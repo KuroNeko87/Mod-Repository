@@ -1,0 +1,122 @@
+schema: 2
+id: tropicraft
+record_level: full
+name:
+  value: Tropicraft
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: A tropical island dimension with beaches, volcanoes and fish.
+people:
+- person: cojomax99
+  role: author
+  claim:
+    value: Cojomax99
+    confidence: probable
+    direct:
+    - mc
+- person: okushama
+  role: author
+  claim:
+    value: Mr_okushama
+    confidence: probable
+    direct:
+    - mc
+- person: corosus
+  role: developer
+  claim:
+    value: Corosus
+    confidence: probable
+    direct:
+    - mc
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: tropicraft
+    url: https://mcarchive.net/mods/tropicraft
+releases:
+- id: 3.0.5
+  version:
+    value: 3.0.5
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+  released:
+    value: about 2012-05-16
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7c96a2de033d96e2bfc48ba72b25b4f6957b69fd9fdeb029a718680d47d00cb6
+    original_names:
+    - Tropicraft v3.0.5.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/tropicraft?gvsn=1.2.5
+      hash: sha256:7c96a2de033d96e2bfc48ba72b25b4f6957b69fd9fdeb029a718680d47d00cb6
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- World generation
+wanted:
+- 3.0 and 3.0.2 (on MCArchive)

@@ -1,0 +1,56 @@
+schema: 2
+id: somnia
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-15.'
+  B1:
+    title: Static inspection of [1.2.5] Somnia v24.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: a7ce69929ff69a9385365720d2d574bed7edd259b4cb96e2c0e4d64f0e106511
+    notes: 'Version text: v24 [1.2.5]. Uses ModLoader and Forge. Contains Minecraft classes pm.'
+  D1:
+    title: mod_Somnia_README.txt, from [1.2.5] Somnia v24.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: fbfd3ebeebd6df91c60ec7aa9fefeecbc33405b2dc6a8c9d9ad75c09f9090ac5
+    path: research/private/bundled/a7ce69929ff69a93/mod_Somnia_README.txt
+  mc:
+    title: 'MCArchive: somnia, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/somnia?gvsn=1.2.5
+    group: mcarchive
+  fr:
+    title: 'Full Retro 1.2.5 modpack: mod and author list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.curseforge.com/minecraft/modpacks/full-retro
+    notes: Compiled years later by the pack maker, Rsge.
+searches:
+- where: MCArchive
+  query: somnia, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

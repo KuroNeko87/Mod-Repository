@@ -1,0 +1,109 @@
+schema: 2
+id: yfm-addons
+record_level: full
+name:
+  value: YFM Addons
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: addon
+summary: Adds bees and blocks that connect Forestry and Thaumcraft 2.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '0.4'
+  version:
+    value: '0.4'
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-24
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: forestry
+    claim:
+      value: Required
+      confidence: probable
+      direct:
+      - B1
+      note: It carries a copy of the Forestry interfaces.
+  - mod: thaumcraft
+    claim:
+      value: Required
+      confidence: probable
+      direct:
+      - B1
+      note: It carries a copy of the Thaumcraft interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 3c3e26a98fe07b12e202c205e47b1f52698628aeac5a45a2f98998f10e9249ec
+    original_names:
+    - yfmAddons_0.4.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Farming
+- Magic

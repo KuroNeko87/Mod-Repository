@@ -1,0 +1,55 @@
+schema: 2
+id: skinpatch-2014
+status: needs-review
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2014-11-22.'
+  B1:
+    title: Static inspection of skinpatch.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: a4f1dd08daf700a2eea826e2208ef6995f845d768a90acc50c34a45929c4ad23
+    notes: Contains Minecraft classes rv, vq.
+  lsp:
+    title: 'CurseForge: Lumy Skin Patch'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.curseforge.com/minecraft/mc-mods/lumy-skin-patch/files/2997948
+    notes: The first 1.2.5 build is 213 KB and dated 2020-07-06. This file is 8 KB and dated 2014, so it is a different
+      patch.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: Web search
+  query: Minecraft 1.2.5 skin patch
+  date: '2026-12-27'
+  result: partial
+  language: en
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- It still contains the old skins.minecraft.net address, which has closed. Did it ever work, or did it need something
+  else?
+next: Search Reddit and forum posts from November 2014 about skins in old versions.

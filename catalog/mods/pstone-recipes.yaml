@@ -1,0 +1,124 @@
+schema: 2
+id: pstone-recipes
+record_level: full
+name:
+  value: immibis' PStone Recipes
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: addon
+summary: Adds automatic-crafting support for Equivalent Exchange Philosopher's Stone recipes.
+people:
+- person: immibis
+  role: author
+  claim:
+    value: immibis
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: open-source
+  claim:
+    value: MIT-style licence, included in the file.
+    confidence: confirmed
+    direct:
+    - D1
+  applies_to: this-release
+relations: []
+external_ids: {}
+releases:
+- id: 49.0.0
+  version:
+    value: 49.0.0
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-05-21
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  - mod: immibis-core
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The mod class extends one of its classes.
+  - mod: equivalent-exchange-2
+    claim:
+      value: Supported
+      confidence: probable
+      direct:
+      - B1
+      note: From the name and purpose.
+  licensing:
+    class: open-source
+    claim:
+      value: MIT-style licence, included in the file.
+      confidence: confirmed
+      direct:
+      - D1
+    applies_to: this-release
+  files:
+  - sha256: eeb2a2c1e08a015f6c21f711b8c5ac0a0ba064f234718a5863608a4c1770fce4
+    original_names:
+    - pstone-recipes_49.0.0_for_1.2.5-client.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+categories:
+- Crafting
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/1001131-
+  state: not-opened

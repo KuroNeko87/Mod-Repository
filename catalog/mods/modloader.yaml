@@ -1,0 +1,39 @@
+schema: 2
+id: modloader
+record_level: stub
+name:
+  value: Risugami's ModLoader
+  confidence: probable
+  direct:
+  - mc
+kind: loader
+summary: The original single-player mod loader, needed by many early mods. Forge for 1.2.5 includes a replacement.
+people:
+- person: risugami
+  role: author
+  claim:
+    value: Risugami
+    confidence: confirmed
+    direct:
+    - rs
+    - rs2
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: modloader
+    url: https://mcarchive.net/mods/modloader
+releases: []
+categories:
+- Loader
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/75440-v123-risugamis-mods-everything-updated/
+  state: not-opened
+wanted:
+- ModLoader 1.2.5 (on MCArchive)

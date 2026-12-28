@@ -1,0 +1,39 @@
+schema: 2
+id: weaponmod
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-18.'
+  B1:
+    title: Static inspection of WeaponMod.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: ddcf25b004a0f0d61cc9feca5521a0adfa02819b4a967c69a82f861341661d62
+    notes: 'Version text: 1.2.5 v8.6.0. Uses ModLoader and Forge.'
+  mc:
+    title: 'MCArchive: balkon-weaponmod, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/balkon-weaponmod?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: balkon-weaponmod, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions:
+- Is this copy repackaged, or an earlier upload of 8.6.0?
+next: Download the MCArchive copy on the PC and compare contents.

@@ -1,0 +1,217 @@
+schema: 2
+id: logistics-pipes
+record_level: full
+name:
+  value: Logistics Pipes
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: addon
+summary: Turns BuildCraft pipes into a network that stores, requests and crafts items.
+people:
+- person: krapht
+  role: original author
+  claim:
+    value: Krapht
+    confidence: confirmed
+    direct:
+    - lpg
+- person: davboecki
+  role: developer
+  claim:
+    value: davboecki
+    confidence: confirmed
+    direct:
+    - lpg
+- person: thezorro266
+  role: developer
+  claim:
+    value: theZorro266
+    confidence: confirmed
+    direct:
+    - lpg
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: buildcraft
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - B1
+external_ids:
+  mcarchive:
+    slug: logipipes
+    url: https://mcarchive.net/mods/logipipes
+releases:
+- id: bc3-0.2.5b
+  version:
+    value: 0.2.5B for BuildCraft 3
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+  released:
+    value: about 2012-05-07
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: buildcraft
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The code uses its interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: f61fc5e2ad079a8821d74754a1479b9123092e7ec88b3ad5aa929fea010b7777
+    original_names:
+    - LogisticsPipes-BC3-0.2.5B.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/logipipes?gvsn=1.2.5
+      hash: sha256:f61fc5e2ad079a8821d74754a1479b9123092e7ec88b3ad5aa929fea010b7777
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 0.5.0.8
+  version:
+    value: 0.5.0.8
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-08-31
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: buildcraft
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+      note: The code uses its interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a536f48fe64057185cf177ac3cc51df8f1b1b948a752ee1197dd5de11a85fd8c
+    original_names:
+    - LogisticsPipes-client-0.5.0.8.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/logipipes?gvsn=1.2.5
+      checked: '2026-12-27'
+      note: Some of its entries were hidden and could not be checked.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Technology
+links:
+- type: source-code
+  url: https://github.com/RS485/LogisticsPipes
+  state: search-extract
+wanted:
+- 0.5.0.101 and the 0.4 series (on MCArchive)

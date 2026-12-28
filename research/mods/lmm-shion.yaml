@@ -1,0 +1,56 @@
+schema: 2
+id: lmm-shion
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-21.'
+  B1:
+    title: Static inspection of littleMaidMob-Shion_V1.2.5-1a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 0dc23551329a331560b3f241273b9f92e12e28b1fb5fae750599aa93df15f8e4
+    notes: Class files only; no version text found.
+  D1:
+    title: readme.txt, from littleMaidMob-Shion_V1.2.5-1a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 8b36147466785231c099081f5e7436f55b8ddc9cc651dce29040a217a3eb6356
+    path: research/private/bundled/0dc23551329a3315/readme.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  w16:
+    title: 'littleMaidMob wiki: maid models'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://w.atwiki.jp/littlemaidmob/pages/16.html
+    group: lmwiki
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

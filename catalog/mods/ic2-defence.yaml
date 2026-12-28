@@ -1,0 +1,123 @@
+schema: 2
+id: ic2-defence
+record_level: full
+name:
+  value: IC2 Defence
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: addon
+summary: Adds electric fences, code doors and other defences to IndustrialCraft 2.
+people:
+- person: f4113nb34st
+  role: author
+  claim:
+    value: F4113nb34st
+    confidence: probable
+    direct:
+    - fp
+    note: Posts as the maker of the Defence and generator add-ons.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: ic2
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - B1
+external_ids: {}
+releases:
+- id: '1.10'
+  version:
+    value: '1.10'
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+  released:
+    value: about 2012-08-24
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The code uses its interfaces.
+  - mod: f4113nc0r3
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The mod class extends it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 59ad469c4db94c0bcd1f3c61a31cb6d09c0999d0c6fe20552363ac7ec0bcdb3b
+    original_names:
+    - add_IC2_09_Defence-v1.10.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Technology
+- Combat

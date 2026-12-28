@@ -1,0 +1,15 @@
+schema: 2
+id: minecolonies
+status: queued
+sources:
+  F0:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: Referred to by pilot mods.
+searches: []
+questions: []
+next: Full research in the main campaign.

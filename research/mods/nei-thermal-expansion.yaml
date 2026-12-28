@@ -1,0 +1,38 @@
+schema: 2
+id: nei-thermal-expansion
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-08-17.'
+  B1:
+    title: Static inspection of NEI_thermalexpansion_1.0.1.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 586bc817e2d5352fa0f545eee611051c44d44244b0f8c5dddb20221a36d2052d
+    notes: Refers to NotEnoughItems.
+  mc:
+    title: 'MCArchive: nei-thermal-expansion, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/nei-thermal-expansion?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: nei-thermal-expansion, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

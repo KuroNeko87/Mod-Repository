@@ -1,0 +1,54 @@
+schema: 2
+id: better-dungeons
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-29.'
+  B1:
+    title: Static inspection of BetterDungeons.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 80b1953b6da8dd76a9a695a835c55b6b0c6a93d1c5553a05e986085a67ebabdf
+    notes: 'Version text: 0.94. Uses ModLoader.'
+  hx:
+    title: 'Hexxit wiki: Better Dungeons'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://hexxit.fandom.com/wiki/Better_Dungeons
+  cq:
+    title: 'Modrinth: Chocolate Quest Repoured'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://modrinth.com/mod/chocolate-quest-repoured
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture serpientedefuego.eshost.es from the Wayback Machine; the address is written in the config file.

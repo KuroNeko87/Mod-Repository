@@ -1,0 +1,120 @@
+schema: 2
+id: ingameinfo
+record_level: full
+name:
+  value: InGameInfo
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Prints configurable game information, such as position and time, on screen.
+people:
+- person: daftpvf
+  role: author
+  claim:
+    value: DaftPVF
+    confidence: confirmed
+    direct:
+    - D3
+- person: bspkrs
+  role: author
+  claim:
+    value: bspkrs
+    confidence: confirmed
+    direct:
+    - D3
+- person: lunatrius
+  role: author
+  claim:
+    value: Lunatrius
+    confidence: confirmed
+    direct:
+    - D3
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 2.0.0.1
+  version:
+    value: 2.0.0.1
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D2
+  released:
+    value: about 2012-08-12
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7f756f8d91610c1c401462a5516e0b83cbbd2e205bebbac1d1ce298d35e01c3a
+    original_names:
+    - InGameInfo-1.2.5-2.0.0.1-client.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Interface
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/1296949-
+  state: not-opened

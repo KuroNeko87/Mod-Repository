@@ -1,0 +1,47 @@
+schema: 2
+id: statuseffecthud
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-04.'
+  B1:
+    title: Static inspection of zz_05_StatusEffectHUDv1.12(1.2.5).zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 05c7732d4aac53e535da38c196f3b890356fc96c72f0a3cfd1c4b60645d44eb3
+    notes: 'Version text: v1.12 (1.2.5). Uses ModLoader.'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  fr:
+    title: 'Full Retro 1.2.5 modpack: mod and author list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.curseforge.com/minecraft/modpacks/full-retro
+    notes: Compiled years later by the pack maker, Rsge.
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

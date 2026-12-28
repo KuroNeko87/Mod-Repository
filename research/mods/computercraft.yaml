@@ -1,0 +1,119 @@
+schema: 2
+id: computercraft
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-27, 2012-07-29.'
+  B1:
+    title: Static inspection of ComputerCraft1.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 90dfc5fbbd90f3547358a7d57019c5648ef1f39c15b2f6518eb82ab34c4429c3
+    notes: Uses ModLoader and Forge. Refers to RedPower Core.
+  D1:
+    title: license_luabit.txt, from ComputerCraft1.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 0393bb6b9552617bdee377b8320c7150e97d846ce4d48d709896e7de4e764471
+    path: research/private/bundled/90dfc5fbbd90f354/licenses/license_luabit.txt
+  D2:
+    title: license_luaj.txt, from ComputerCraft1.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 8806e68f2f5433f2d6b63e832bab0b67dc60100c19192240c7bb277750855714
+    path: research/private/bundled/90dfc5fbbd90f354/licenses/license_luaj.txt
+  D3:
+    title: credits, from ComputerCraft1.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: fc50271e59bf38c5138e66df678163f10f4aafbceb65465f6d72b54d2823cf6c
+    path: research/private/bundled/90dfc5fbbd90f354/lua/rom/help/credits
+  D4:
+    title: mcmod.info, from ComputerCraft1.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: b782a42932a9fd407090fa1de4c2cb30abb677e0734f3bc530c007931a30a438
+    path: research/private/bundled/90dfc5fbbd90f354/mcmod.info
+  B2:
+    title: Static inspection of ComputerCraft1.41.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 3064290af16f8a63ad755183b3d018abcf08ad8ddebd36cfe78dc931ba53bbcc
+    notes: Uses ModLoader and Forge. Refers to RedPower Core.
+  D5:
+    title: license_luabit.txt, from ComputerCraft1.41.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 0393bb6b9552617bdee377b8320c7150e97d846ce4d48d709896e7de4e764471
+    path: research/private/bundled/3064290af16f8a63/licenses/license_luabit.txt
+  D6:
+    title: license_luaj.txt, from ComputerCraft1.41.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 8806e68f2f5433f2d6b63e832bab0b67dc60100c19192240c7bb277750855714
+    path: research/private/bundled/3064290af16f8a63/licenses/license_luaj.txt
+  D7:
+    title: credits, from ComputerCraft1.41.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: fc50271e59bf38c5138e66df678163f10f4aafbceb65465f6d72b54d2823cf6c
+    path: research/private/bundled/3064290af16f8a63/lua/rom/help/credits
+  D8:
+    title: mcmod.info, from ComputerCraft1.41.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 780a08b0c3706a4de9561e4e1e1f016179e08e2e6cd8319e46486fc4452bfe07
+    path: research/private/bundled/3064290af16f8a63/mcmod.info
+  mc:
+    title: 'MCArchive: computer-craft, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/computer-craft?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: computer-craft, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

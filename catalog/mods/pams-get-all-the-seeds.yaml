@@ -1,0 +1,121 @@
+schema: 2
+id: pams-get-all-the-seeds
+record_level: full
+name:
+  value: Pam's Get all the Seeds!
+  confidence: confirmed
+  direct:
+  - T1
+  - T2
+kind: mod
+summary: Makes tall grass drop melon and pumpkin seeds as well as wheat seeds.
+people:
+- person: pamharvestcraft
+  role: author
+  claim:
+    value: MatrexsVigil (Pam)
+    confidence: confirmed
+    direct:
+    - T1
+licensing:
+  class: restrictive
+  claim:
+    value: Later releases are marked All Rights Reserved. Noncommercial packs were allowed for Minecraft 1.4.6 or
+      higher.
+    confidence: probable
+    direct:
+    - T1
+    - T2
+  applies_to: other-releases
+relations: []
+external_ids:
+  curseforge:
+    project: 221914
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1274678-1-6-x-1-5-2-others-pams-mods-feb-9th-im-back?cookieTest=1
+  state: read
+categories:
+- Farming
+wanted:
+- Other 2012 releases
+releases:
+- id: '1.2'
+  version:
+    value: '1.2'
+    confidence: probable
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.4
+    confidence: conflicting
+    direct:
+    - B1
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.2.4
+      from: file name
+    - value: 1.2.3
+      from: version text in the code
+    note: The class date is a few days after 1.2.4 came out. The code text was probably left over.
+  released:
+    value: about 2012-03-27
+    confidence: probable
+    indirect:
+    - F1
+  loader:
+    value: ModLoader with Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: null
+    confidence: unknown
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - T1
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: missing
+    claim:
+      value: No statement found for this release.
+      confidence: probable
+      direct:
+      - B1
+      note: The later terms do not cover it.
+    applies_to: this-release
+  files:
+  - sha256: 91e46e138fbb907b1455cb2ab6de30ef53db0bd7372f6d5fd5500af0ec7791e3
+    original_names:
+    - Pam's Get all the Seeds 1.2 (MC 1.2.4).rar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in the full mod list (222 mods by count) read on this date. Entries hidden behind "more" links were
+        not visible.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - 2012 thread state
+    - Whether it was reused unchanged on 1.2.5

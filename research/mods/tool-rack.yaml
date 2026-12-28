@@ -1,0 +1,47 @@
+schema: 2
+id: tool-rack
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-08-30.'
+  B1:
+    title: Static inspection of [1.2.5] ToolRack.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 2979a9dbba88a6ebd66676d26eb604b1aa51b56581b375fe8fb50d17f75c4092
+    notes: 'Version text: 1.2.0. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from [1.2.5] ToolRack.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: cf0ef6d76a3bf09d4eb55dac5f8d0eccbfd1dc39ff3fe5c56210aa0d64245542
+    path: research/private/bundled/2979a9dbba88a6eb/mcmod.info
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

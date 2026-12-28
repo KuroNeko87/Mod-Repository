@@ -1,0 +1,107 @@
+schema: 2
+id: lamp-posts
+record_level: full
+name:
+  value: Lamp Posts
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Adds iron and nether brick lamp posts.
+people:
+- person: quintinity
+  role: author
+  claim:
+    value: Quintinity
+    confidence: probable
+    direct:
+    - lp
+    note: Same name and purpose; the thread shows version 1.1 for Minecraft 1.1.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: v1
+  version:
+    value: V1
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+  released:
+    value: about 2012-04-23
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: e88e1044e396ec2a59c2536319519b02d062bf515e521425e757e7c8c2a413c2
+    original_names:
+    - LampPosts V1 - 1.2.5.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Building
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1280846-1-1-lamp-posts-v1-1
+  state: search-extract

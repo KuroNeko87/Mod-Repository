@@ -1,0 +1,65 @@
+schema: 2
+id: ingameinfo
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-08-12.'
+  B1:
+    title: Static inspection of InGameInfo-1.2.5-2.0.0.1-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 7f756f8d91610c1c401462a5516e0b83cbbd2e205bebbac1d1ce298d35e01c3a
+    notes: 'Version text: 2.0.0.1. Uses ModLoader.'
+  D1:
+    title: LICENSE, from InGameInfo-1.2.5-2.0.0.1-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f655ad55c3d09b723534b13721efbec6302bbbd841613d2fdb5ede751c832b5a
+    path: research/private/bundled/7f756f8d91610c1c/LICENSE
+  D2:
+    title: CHANGELOG, from InGameInfo-1.2.5-2.0.0.1-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 8443adc789a724635cbbd92856968be04a7f1809da45d6f038bb810237b77389
+    path: research/private/bundled/7f756f8d91610c1c/CHANGELOG
+  D3:
+    title: mod_InGameInfo.info, from InGameInfo-1.2.5-2.0.0.1-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 58540e5ca5002b446daac15eccddfde989db551c8e63af635eda6fb990ff8b3c
+    path: research/private/bundled/7f756f8d91610c1c/mod_InGameInfo.info
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

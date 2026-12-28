@@ -1,0 +1,47 @@
+schema: 2
+id: pams-melon-spawn
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-09.'
+  B1:
+    title: Static inspection of Pam's Melon Spawn 1.0 (MC 1.2.5).zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: a381a0ed8be6e2103540be747a1a63441e8f5b0d0681182eb243b66ef7bb980d
+    notes: 'Version text: 1.2.5. Uses ModLoader.'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  pam:
+    title: Pam's mods thread
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1274678-pams-mods
+    notes: Later state of the thread.
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

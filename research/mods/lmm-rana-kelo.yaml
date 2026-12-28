@@ -1,0 +1,56 @@
+schema: 2
+id: lmm-rana-kelo
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-21.'
+  B1:
+    title: Static inspection of littleMaidMob-RanaKelo_V1.2.5-1a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: ab03f3437b66868346ddb4aeaa82757e9f071dc0eacd4ecd55858b5607a4829d
+    notes: Class files only; no version text found.
+  D1:
+    title: readme.txt, from littleMaidMob-RanaKelo_V1.2.5-1a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 33e30476428b8a5890abe9ba5592315311d4ad170e4eb16c60b5a57292ba230e
+    path: research/private/bundled/ab03f3437b668683/readme.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  w16:
+    title: 'littleMaidMob wiki: maid models'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://w.atwiki.jp/littlemaidmob/pages/16.html
+    group: lmwiki
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

@@ -1,0 +1,39 @@
+schema: 2
+id: advanced-backpacks
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-24.'
+  B1:
+    title: Static inspection of Backpack_v2.3.5_FML_Client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 38c5a4953f03f0f8a43b7567cb3529cdc7ed039478b84880ba57f37bf1d2af6a
+    notes: 'Version text: 1.2.5_v2.5 FML. Uses ModLoader and Forge.'
+  mc:
+    title: 'MCArchive: mightypork-backpacks, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/mightypork-backpacks?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: mightypork-backpacks, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions:
+- Was a finished version of the port released?
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

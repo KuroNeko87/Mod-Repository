@@ -1,0 +1,195 @@
+schema: 2
+id: additional-buildcraft-objects
+record_level: full
+name:
+  value: Additional Buildcraft Objects
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: addon
+summary: Adds valves, compactor, insertion and round-robin pipes to BuildCraft.
+people:
+- person: flow86
+  role: author
+  claim:
+    value: Flow86
+    confidence: probable
+    direct:
+    - fr
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: buildcraft
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - B1
+external_ids: {}
+releases:
+- id: build-100
+  version:
+    value: f301@75bc315-100
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-05-24
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: buildcraft
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The code uses its interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: d929ecbf7b49140f1d4b41e7c6356924c2ba35783d7a8755659d935a4901bbfd
+    original_names:
+    - buildcraft-C-additionalbuildcraftobjects-f301@75bc315-100.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: latest
+  version:
+    value: labelled "latest"
+    confidence: probable
+    indirect:
+    - F1
+    note: 'An older build than number 100: it has three classes fewer. The real build number is not stated.'
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-05-24
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: buildcraft
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+      note: The code uses its interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 682d0b2284de1739ef1b9cf420c068212ad1d30e8e93f91349aacd2b62c105b9
+    original_names:
+    - buildcraft-C-additionalbuildcraftobjects-latest.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Real build number
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Technology
+wanted:
+- 0.9.1-97

@@ -1,0 +1,7 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"Research ledger","type":"object","additionalProperties":false,"required":["schema","id","status","sources","searches","questions","next"],
+"properties":{"schema":{"const":2},"id":{"type":"string"},"status":{"enum":["queued","active","needs-review","complete","exhausted"]},
+"sources":{"type":"object","additionalProperties":{"type":"object","additionalProperties":false,"required":["title","reliability","type","retrieved","capture"],"properties":{
+ "title":{"type":"string"},"url":{"type":"string"},"reliability":{"enum":["primary","archived-primary","contemporary","curated","repost","collection"]},"type":{"type":"string"},"published":{"type":"string"},"retrieved":{"type":"string"},
+ "capture":{"enum":["original-file","notes-only","search-extract","none"]},"sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},"path":{"type":"string"},"group":{"type":"string"},"rights":{"enum":["private-research","cleared"]},"notes":{"type":"string"}}}},
+"searches":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["where","query","date","result"],"properties":{"where":{"type":"string"},"query":{"type":"string"},"language":{"type":"string"},"date":{"type":"string"},"result":{"enum":["found","partial","nothing","unavailable"]},"note":{"type":"string"}}}},
+"questions":{"type":"array","items":{"type":"string"}},"next":{"type":"string"}}}

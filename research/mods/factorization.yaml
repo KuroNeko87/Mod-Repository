@@ -1,0 +1,56 @@
+schema: 2
+id: factorization
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-13.'
+  B1:
+    title: Static inspection of Factorization.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: b457df0aa360def4cb2f71f5eeee3d03c94755a9b5523e4630ef387ed60d346e
+    notes: Uses ModLoader and Forge.
+  ft:
+    title: 'Minecraft Forum: Factorization thread, page 71'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1284592-factorization-0-8-108?page=71
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  fr:
+    title: 'Full Retro 1.2.5 modpack: mod and author list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.curseforge.com/minecraft/modpacks/full-retro
+    notes: Compiled years later by the pack maker, Rsge.
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Which release is this? The file is dated 2012-07-13.
+next: Capture the listed pages with the Windows tool.

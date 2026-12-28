@@ -1,0 +1,117 @@
+schema: 2
+id: lmm-bsp
+record_level: full
+name:
+  value: Bodacious Space Pirates maids (モーレツ宇宙海賊)
+  confidence: probable
+  direct:
+  - w15
+  indirect:
+  - F1
+  note: Matched by abbreviation and character names inside; the English title is for this catalog.
+kind: pack
+summary: Texture pack that dresses the maids as characters from Bodacious Space Pirates.
+people:
+- person: conatsu
+  role: author
+  claim:
+    value: conatsu
+    confidence: probable
+    direct:
+    - w15
+licensing:
+  class: restrictive
+  claim:
+    value: No commercial use and no reposting by others.
+    confidence: confirmed
+    direct:
+    - con
+  applies_to: project
+relations:
+- type: addon-of
+  mod: littlemaidmob
+  claim:
+    value: Pack for littleMaidMob
+    confidence: probable
+    direct:
+    - w15
+external_ids: {}
+releases:
+- id: v1
+  version:
+    value: v1
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with, and dated in the lifetime of, littleMaidMob 1.2.5.
+  released:
+    value: about 2012-04-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: confirmed
+    direct:
+    - B1
+    note: Loaded by the mod it belongs to.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder, left zipped
+    confidence: probable
+    direct:
+    - w15
+    indirect:
+    - F1
+  requires:
+  - mod: littlemaidmob
+    claim:
+      value: Required, with the SR2 and Aug models included in the main mod
+      confidence: probable
+      direct:
+      - w15
+  licensing:
+    class: restrictive
+    claim:
+      value: No commercial use and no reposting by others.
+      confidence: confirmed
+      direct:
+      - con
+    applies_to: project
+  files:
+  - sha256: 0db0b59baf5ef4d7f781de2374a288571e262944d3245941571ab5512a1fbc37
+    original_names:
+    - littleMaidMob-BSP_mtex_v1.zip
+    role: textures
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Version stated by the author
+categories:
+- Textures
+original_title: モーレツ宇宙海賊
+links:
+- type: original-thread
+  url: http://forum.minecraftuser.jp/viewtopic.php?t=176
+  state: unavailable

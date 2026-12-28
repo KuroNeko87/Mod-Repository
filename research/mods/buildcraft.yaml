@@ -1,0 +1,172 @@
+schema: 2
+id: buildcraft
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-12, 2012-08-09.'
+  B1:
+    title: Static inspection of buildcraft-client-A-core-3.1.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 37baebd2a66fa06c387401dc2582975ddc9bce02d1a6688d21988e346f164e9c
+    notes: 'Version text: 3.1.5. Uses ModLoader and Forge. Refers to BuildCraft API.'
+  B2:
+    title: Static inspection of buildcraft-client-B-builders-3.1.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 8bdc1bd2798ef1ead0570f19a61b1db3c776644ffeb2978da28941d976c0a085
+    notes: 'Version text: 3.1.5. Uses ModLoader and Forge. Refers to BuildCraft API.'
+  B3:
+    title: Static inspection of buildcraft-client-B-energy-3.1.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 6589a6a06296ee27438b89bc13d888f7954b93d72d20e10a4084647973474e5b
+    notes: 'Version text: 3.1.5. Uses ModLoader and Forge. Refers to BuildCraft API.'
+  B4:
+    title: Static inspection of buildcraft-client-B-factory-3.1.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: d0d6d13c971b326e1a77d55feb85a2bf47899b94a0a6fc81e4ab8c0d6ac8bd17
+    notes: 'Version text: 3.1.5. Uses ModLoader and Forge. Refers to BuildCraft API.'
+  B5:
+    title: Static inspection of buildcraft-client-B-transport-3.1.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 215e5db27347227055e30545925c359026c3a75646d322994ebbe12e05bfba50
+    notes: 'Version text: 3.1.5. Uses ModLoader and Forge. Refers to BuildCraft API.'
+  B6:
+    title: Static inspection of buildcraft-client-C-silicon-3.1.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: edb6c28956cff3880812d6aea0b00aa0077c043b3cba500de810f2048d975975
+    notes: 'Version text: 3.1.5. Uses ModLoader and Forge. Refers to BuildCraft API.'
+  B7:
+    title: Static inspection of buildcraft-client-3.1.6.102.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: d818d56467e37d651401a2a844f21a468026f41ec10e12ac5989d990266dc3d9
+    notes: 'Version text: 3.1.6. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from buildcraft-client-3.1.6.102.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 3258a35173f949d64fe48f52c985d549ea9b76834438ef9acb1a196bfc1d2c82
+    path: research/private/bundled/d818d56467e37d65/mcmod.info
+  D2:
+    title: mod_BuildCraftBuilders.info, from buildcraft-client-3.1.6.102.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f199e6599d08626caa57c1e1876ae6a7a9d3ec80087ffa1d99e0f8c39f32482f
+    path: research/private/bundled/d818d56467e37d65/mod_BuildCraftBuilders.info
+  D3:
+    title: mod_BuildCraftCore.info, from buildcraft-client-3.1.6.102.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: d5c0a3b705ea3443ccee8e6b855891c26f269493c40044131abe28da86ddf115
+    path: research/private/bundled/d818d56467e37d65/mod_BuildCraftCore.info
+  D4:
+    title: mod_BuildCraftDevel.info, from buildcraft-client-3.1.6.102.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: a7db7ca091cb2563fb6112c1444cf1d49c44e0dae3dcd9c7fffab470f4f83100
+    path: research/private/bundled/d818d56467e37d65/mod_BuildCraftDevel.info
+  D5:
+    title: mod_BuildCraftEnergy.info, from buildcraft-client-3.1.6.102.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: afc6830c731e715da917d42bac20dc396b92f7649e9939f76edb28a266949164
+    path: research/private/bundled/d818d56467e37d65/mod_BuildCraftEnergy.info
+  D6:
+    title: mod_BuildCraftFactory.info, from buildcraft-client-3.1.6.102.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 3a803f536f761b89cd2c528eee9e317807270b78afc6660d1d03721f7ac7539f
+    path: research/private/bundled/d818d56467e37d65/mod_BuildCraftFactory.info
+  D7:
+    title: mod_BuildCraftSilicon.info, from buildcraft-client-3.1.6.102.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 2908f2f310d2cf89095cd7c8cece452b2a7175520927c78b133a04352a3d67d6
+    path: research/private/bundled/d818d56467e37d65/mod_BuildCraftSilicon.info
+  D8:
+    title: mod_BuildCraftTransport.info, from buildcraft-client-3.1.6.102.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 01ab9948df08f6fa8347cb17bf8ee24b64df2372502a23fe29dbf93f4f8af86f
+    path: research/private/bundled/d818d56467e37d65/mod_BuildCraftTransport.info
+  bcs:
+    title: Credits and links inside the BuildCraft 3.1.5 and 3.1.6 files
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: d818d56467e37d651401a2a844f21a468026f41ec10e12ac5989d990266dc3d9
+  mc:
+    title: 'MCArchive: buildcraft, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: buildcraft, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

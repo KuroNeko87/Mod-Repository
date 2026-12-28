@@ -1,0 +1,118 @@
+schema: 2
+id: sneaky-pipes
+record_level: full
+name:
+  value: Sneaky Pipes
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: addon
+summary: Adds pipes that insert items into any chosen side of a machine.
+people:
+- person: krapht
+  role: author
+  claim:
+    value: Krapht
+    confidence: probable
+    direct:
+    - mc
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: buildcraft
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - B1
+external_ids:
+  mcarchive:
+    slug: sneaky-pipes
+    url: https://mcarchive.net/mods/sneaky-pipes
+releases:
+- id: 0.1.1
+  version:
+    value: 0.1.1
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+  released:
+    value: about 2012-04-14
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: buildcraft
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The code uses its interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 688f6e5102861afe66a1d89ef980e355d06c35ee936f0dc51faee6938ac27cd2
+    original_names:
+    - SneakyPipes-0.1.1.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/sneaky-pipes?gvsn=1.2.5
+      hash: sha256:688f6e5102861afe66a1d89ef980e355d06c35ee936f0dc51faee6938ac27cd2
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Technology

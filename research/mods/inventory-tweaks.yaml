@@ -1,0 +1,65 @@
+schema: 2
+id: inventory-tweaks
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-08-06.'
+  B1:
+    title: Static inspection of InvTweaks-1.41b-1.2.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 9a3bfad7e469c867a562616bcb896de6faa1eaa0616fdc74718ce2c50cf5af45
+    notes: 'Version text: 1.41b (1.2.5). Uses ModLoader.'
+  D1:
+    title: README-fr.txt, from InvTweaks-1.41b-1.2.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 134a367b91d50c23c58ea8369edd1aa2e6c0f8f0b16c553d25365f65a8cc41f9
+    path: research/private/bundled/9a3bfad7e469c867/doc/README-fr.txt
+  D2:
+    title: README.txt, from InvTweaks-1.41b-1.2.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 9b607c09ae514340f284844ef228e970875f2533fa358e8d4a68c95d2c492de6
+    path: research/private/bundled/9a3bfad7e469c867/doc/README.txt
+  D3:
+    title: license.txt, from InvTweaks-1.41b-1.2.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: c2d671cda7d0ded18b45c1c3a6234b3855b3d3533ba11d94727229686fae8b06
+    path: research/private/bundled/9a3bfad7e469c867/doc/license.txt
+  mc:
+    title: 'MCArchive: invtweaks, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/invtweaks?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: invtweaks, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

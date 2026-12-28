@@ -1,0 +1,77 @@
+schema: 2
+id: starting-inventory
+status: complete
+sources:
+  F1:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: Two names, identical contents; dated 2012-04-04.
+  B1:
+    title: Static inspection of Starting Inventory 1.2.5.a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 13249d2fda310f3a43e09b1b7bf9a39e1568d2cdffd7bc1610cf5feb38b58846
+    notes: Reports "1.2.5.a updated by bspkrs". ModLoader only. Reads mods/daftpvf/startingInventory.txt.
+  T1:
+    title: DaftPVF's Mods (maintained by bspkrs)
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1281180-daftpvfs-mods-treecapitator-crystalwing
+    published: '2012-02-08'
+    notes: Later state of the thread. States CC BY-NC-SA 3.0, allows packs with credit, and also asks people not
+      to repost on other sites.
+  T2:
+    title: '[1.0.0] DaftPVF''s mods'
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1272373-1-0-0-daftpvfs-mods
+    notes: Original author thread; explains the text file format.
+  T3:
+    title: 'CurseForge: StartingInventory'
+    reliability: curated
+    type: project-page
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.curseforge.com/minecraft/mc-mods/startinginventory
+  fc:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: Web search
+  query: Starting Inventory mod Minecraft 1.2.5.a bspkrs DaftPVF
+  date: '2026-12-27'
+  result: found
+  language: en
+- where: Minecraft Forum
+  query: 1.2.5.a changelog
+  date: '2026-12-27'
+  result: nothing
+  note: Visible changelog starts at 1.3.2.
+  language: en
+- where: MCArchive
+  query: Full mod list
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Research with Treecapitator and Floating Ruins, which share the thread.

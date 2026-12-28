@@ -1,0 +1,131 @@
+schema: 2
+id: transformers
+record_level: full
+name:
+  value: Transformers
+  confidence: confirmed
+  direct:
+  - tx
+  indirect:
+  - F1
+kind: addon
+summary: Converts power between IndustrialCraft 2 and BuildCraft 3 in both directions.
+people:
+- person: snyke
+  role: author
+  claim:
+    value: Snyke
+    confidence: confirmed
+    direct:
+    - tx
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '1.3'
+  version:
+    value: '1.3'
+    confidence: probable
+    direct:
+    - tq
+    indirect:
+    - F1
+    note: A user running IC2 1.97 and BuildCraft 3.1.6.36 names this version.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - tq
+    indirect:
+    - F1
+  released:
+    value: '2012-06-26'
+    confidence: probable
+    direct:
+    - tq
+    indirect:
+    - F1
+    note: The author posted "released" that day, and the archive carries the same date.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The code uses its interfaces.
+  - mod: buildcraft
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The code uses its interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 62e31fb5de764e212c5477ce10d05440702661819547eb9bbb47cd98b6efe29e
+    original_names:
+    - TransformersClient v1.3.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+  known_bugs:
+    value: A user reported crashes when placing items with the "loss fix"
+    confidence: probable
+    direct:
+    - tq
+categories:
+- Technology
+links:
+- type: original-thread
+  url: https://forum.industrial-craft.net/thread/5789-addon-1-115-transformers-beta-1-v2-0-convert-ic2-bc3-energy-back-forth/
+  state: search-extract
+wanted:
+- Later versions for 1.2.5

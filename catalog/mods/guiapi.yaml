@@ -1,0 +1,112 @@
+schema: 2
+id: guiapi
+record_level: full
+name:
+  value: GuiAPI
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: library
+summary: Lets mods add their own settings screens.
+people:
+- person: lahwran
+  role: author
+  claim:
+    value: Lahwran
+    confidence: probable
+    direct:
+    - mc
+- person: sharose
+  role: author
+  claim:
+    value: ShaRose
+    confidence: probable
+    direct:
+    - mc
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: guiapi
+    url: https://mcarchive.net/mods/guiapi
+releases:
+- id: 0.14.4
+  version:
+    value: 0.14.4
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+    note: Listed under this version by MCArchive with the same hash.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-07-25
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: probable
+    direct:
+    - B1
+    note: Replaces game classes directly.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 717200932312646b19b9fecbaa2e2daf26902d25e4053eb6e55fdb8fde173496
+    original_names:
+    - GuiAPI-0.14.4-1.2.5.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/guiapi?gvsn=1.2.5
+      hash: sha256:717200932312646b19b9fecbaa2e2daf26902d25e4053eb6e55fdb8fde173496
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Library

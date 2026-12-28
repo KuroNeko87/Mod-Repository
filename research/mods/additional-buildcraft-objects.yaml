@@ -1,0 +1,75 @@
+schema: 2
+id: additional-buildcraft-objects
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-05-24.'
+  B1:
+    title: Static inspection of buildcraft-C-additionalbuildcraftobjects-f301@75bc315-100.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: d929ecbf7b49140f1d4b41e7c6356924c2ba35783d7a8755659d935a4901bbfd
+    notes: Uses ModLoader and Forge. Refers to BuildCraft API.
+  D1:
+    title: README.txt, from buildcraft-C-additionalbuildcraftobjects-f301@75bc315-100.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 0466bf7420f78dce4b8cb0bed577a5cf24492f926b882ecc7eacb10fdcf21db8
+    path: research/private/bundled/d929ecbf7b49140f/README.txt
+  B2:
+    title: Static inspection of buildcraft-C-additionalbuildcraftobjects-latest.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 682d0b2284de1739ef1b9cf420c068212ad1d30e8e93f91349aacd2b62c105b9
+    notes: Uses ModLoader and Forge. Refers to BuildCraft API.
+  D2:
+    title: README.txt, from buildcraft-C-additionalbuildcraftobjects-latest.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 0466bf7420f78dce4b8cb0bed577a5cf24492f926b882ecc7eacb10fdcf21db8
+    path: research/private/bundled/682d0b2284de1739/README.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  fr:
+    title: 'Full Retro 1.2.5 modpack: mod and author list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.curseforge.com/minecraft/modpacks/full-retro
+    notes: Compiled years later by the pack maker, Rsge.
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Which build is "latest"?
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

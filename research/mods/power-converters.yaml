@@ -1,0 +1,38 @@
+schema: 2
+id: power-converters
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-05-04.'
+  B1:
+    title: Static inspection of PowerConvertersBC3_Client_1.3.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 6e65faaf3d0ccf48e34f049729627ef30c0dd9712abbde7ab9a80c7c8e8c8a03
+    notes: Uses ModLoader and Forge. Refers to BuildCraft API, IC2 API.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

@@ -1,0 +1,49 @@
+schema: 2
+id: bcic2-crossover
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-29.'
+  B1:
+    title: Static inspection of BCIC2crossover.IB.v0.08.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 298531f6a0e9e4da857155f05a5fc085aa940bbe584b2816a7322e33b20a7972
+    notes: 'Version text: IBv0.08 for MC 1.2.5, BC 3.1.5, IC2 1.95b. Uses ModLoader and Forge. Refers to BuildCraft
+      API, IC2 API.'
+  bx:
+    title: 'IC2 forum: BuildCraft-IndustrialCraft Crossover Mod'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://forum.industrial-craft.net/thread/2444-addon-1-112-buildcraft-industrialcraft-crossover-mod-v2-0-ssp-smp/?pageNo=34
+    notes: Mentions 1.28 for Minecraft 1.2.5 with BuildCraft 2.2.14.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- What does IB stand for?
+next: Capture the listed pages with the Windows tool.

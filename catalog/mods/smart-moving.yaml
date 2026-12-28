@@ -1,0 +1,123 @@
+schema: 2
+id: smart-moving
+record_level: full
+name:
+  value: Smart Moving
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Adds climbing, crawling, sliding, swimming and faster movement.
+people:
+- person: divisor
+  role: author
+  claim:
+    value: Divisor
+    confidence: probable
+    direct:
+    - mc
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: smart-moving
+    url: https://mcarchive.net/mods/smart-moving
+releases:
+- id: unversioned-modloader-client
+  version:
+    value: null
+    confidence: unknown
+    note: No version text inside. The date fits the 9.x series.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-31
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder or minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It contains no Minecraft classes, although the collection keeps it with the jar mods.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  - mod: playerapi
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: render-player-api
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 9be6db17de957e154e2432fffbe21df18abd687765211c59045639b39cf8ff6c
+    original_names:
+    - Smart Moving Client for ModLoader.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/smart-moving?gvsn=1.2.5
+      checked: '2026-12-27'
+      note: MCArchive holds complete packages from 7.6 to 9.5. This file looks like one part taken out of such a
+        package.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Outer package with the readme and other editions
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Movement
+wanted:
+- Complete packages (on MCArchive)

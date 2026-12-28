@@ -1,0 +1,55 @@
+schema: 2
+id: charging-bench
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-05-04.'
+  B1:
+    title: Static inspection of mod_chargingbench-client-1.95b-1.2.5-r1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 95183926ebfabe49afb41329fc1543c2012e4833b82b385d68bb68c0344f9bc4
+    notes: 'Version text: 1.95b. Uses ModLoader and Forge. Refers to IC2 API.'
+  ct:
+    title: 'IC2 forum: [AddOn v1.90] Charging Bench'
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://forum.industrial-craft.net/thread/929-addon-v1-90-charging-bench-v1-90-1/
+    published: '2011-09-10'
+  cp2:
+    title: 'IC2 forum: posts by streetstar5, quoting Pantheis'
+    reliability: contemporary
+    type: forum-post
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://forum.industrial-craft.net/user-post-list/2765-streetstar5/
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

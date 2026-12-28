@@ -1,0 +1,53 @@
+schema: 2
+id: adventure-items
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-29.'
+  B1:
+    title: Static inspection of adventureItems.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 952853f33d6691a41ec256d348dfd7ace02630dc64a4678f766d6db6f82cc3aa
+    notes: 'Version text: 0.5. Uses ModLoader.'
+  dw:
+    title: 'Minecraft Forum: Direwolf20 Season 4 thread, page 230'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/show-your-creation/videos/lets-plays/1643383-direwolf20s-lets-play-minecraft-v1-2-5-season-4?page=230
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: Web search
+  query: Adventure Items mod 0.5 1.2.5
+  date: '2026-12-27'
+  result: partial
+  language: en
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Is Chocolatin, the Better Dungeons author, also behind this mod? The two files share a date and a naming style,
+  but no source says so.
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

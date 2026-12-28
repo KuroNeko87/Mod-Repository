@@ -1,0 +1,48 @@
+schema: 2
+id: mystcraft
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-25.'
+  B1:
+    title: Static inspection of mystcraft-client-1.2.5-0.8.6b-Forge-3.3.7.135.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: f275e154990496c8e9723c69295babf2db87b8aad43d1f64785f8b073aed1d71
+    notes: Uses Forge. Contains Minecraft classes aaj, alb, fq, fr, je, os, ra, xd.
+  B2:
+    title: Static inspection of 76815f28-704d-40b2-be6b-136c085d6ade.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 523e82b31123405551a718859819bb97305ada1df6d8d5cc9343a4f6310375c0
+    notes: Uses ModLoader and Forge. Contains Minecraft classes aaj, alb, fq, fr, je, os, ra, xd.
+  mc:
+    title: 'MCArchive: mystcraft, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/mystcraft?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: mystcraft, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions:
+- Which Forge build does the ID-named copy target?
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

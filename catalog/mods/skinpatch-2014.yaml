@@ -1,0 +1,101 @@
+schema: 2
+id: skinpatch-2014
+record_level: full
+name:
+  value: skinpatch
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: unidentified
+summary: Two replacement player classes from November 2014 that change how skins and capes are fetched.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: unversioned
+  version:
+    value: null
+    confidence: unknown
+    note: No version text inside the file.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2014-11-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: confirmed
+    direct:
+    - B1
+    note: Replaces the game classes rv and vq directly.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a4f1dd08daf700a2eea826e2208ef6995f845d768a90acc50c34a45929c4ad23
+    original_names:
+    - skinpatch.zip
+    role: patch
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: needs-review
+    gaps:
+    - Author
+    - Origin
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+  conflicts:
+  - with: Player API client
+    basis: historically-documented
+    claim:
+      value: Both include class vq, so only one can work
+      confidence: probable
+      direct:
+      - B1
+categories:
+- Unidentified
+wanted:
+- Lumy Skin Patch for 1.2.5, a maintained alternative (on CurseForge)

@@ -1,0 +1,137 @@
+schema: 2
+id: aether
+record_level: full
+name:
+  value: The Aether
+  confidence: confirmed
+  direct:
+  - A1
+  - T1
+kind: mod
+summary: Adds a sky dimension of floating islands with its own mobs, dungeons, bosses and equipment.
+people:
+- person: aether-team
+  role: authors
+  claim:
+    value: 303, Shockah, Kingbdogz, Kodaichi, Flan and others
+    confidence: probable
+    direct:
+    - A1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms for the 1.2.5 pre-releases were found. The modern project has its own licence, which is not assumed
+      here.
+relations: []
+external_ids:
+  mcarchive:
+    slug: aether1
+    url: https://mcarchive.net/mods/aether1
+  internet-archive:
+    item: aether-1.9-pre-release-3
+links:
+- type: wiki
+  url: https://aether-archive.fandom.com/wiki/Aether_1.9
+  state: read
+categories:
+- Dimensions
+wanted:
+- 1.9 Pre-Release 2 and 3 (both on MCArchive)
+releases:
+- id: 1.9-pre1
+  version:
+    value: 1.9 Pre-Release
+    confidence: confirmed
+    direct:
+    - B1
+    - A1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+  released:
+    value: 2012-07-19 or 2012-07-20
+    confidence: probable
+    direct:
+    - V1
+    indirect:
+    - F1
+    note: An installation video was up on 2012-07-20.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - A1
+    - T1
+    indirect:
+    - B1
+  side:
+    value: null
+    confidence: unknown
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It replaces the main menu class and was kept with the jar mods.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      - A1
+  - mod: playerapi
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      - A1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No release-specific statement recovered. Terms found for other releases are recorded on the mod, not
+        assumed here.
+  files:
+  - sha256: 17286e2b83711df35bdae1ae4c6d95dc6659a7a8b37b4ad6634842c035cded5f
+    original_names:
+    - Aether_1.9_Pre-Release.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: different-container
+      record: https://mcarchive.net/mods/aether1?gvsn=
+      checked: '2026-12-27'
+      note: MCArchive holds Aether_1.9_Pre-Release.rar (sha256 e03d3eade3dba600daf86a14f8653c7df35ffccc7e6b13bdc45ece3f014ef41c).
+        The contents still need comparing.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Whether this ZIP is original or repacked from the RAR
+    - Terms
+  loader_version:
+    value: Build 152 linked by a period video
+    confidence: probable
+    direct:
+    - V1
+  conflicts:
+  - basis: historically-documented
+    claim:
+      value: Minor issues, per the Battlegear author
+      confidence: probable
+      direct:
+      - T3
+    with: 'Mine & Blade: Battlegear'

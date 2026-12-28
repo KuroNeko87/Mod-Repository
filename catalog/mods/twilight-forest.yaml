@@ -1,0 +1,113 @@
+schema: 2
+id: twilight-forest
+record_level: full
+name:
+  value: The Twilight Forest
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: An enchanted forest dimension with its own creatures, mazes and bosses.
+people:
+- person: benimatic
+  role: author
+  claim:
+    value: Benimatic
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: twilight-forest
+    url: https://mcarchive.net/mods/twilight-forest
+releases:
+- id: 1.10.1
+  version:
+    value: 1.10.1
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-06-08
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 11af7d0bb7f075b2733fbe3e4b79b0ee0f7cd158b1204936b7a1ad9e7d6c39d8
+    original_names:
+    - twilightforest-1.10.1.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/twilight-forest?gvsn=1.2.5
+      hash: sha256:11af7d0bb7f075b2733fbe3e4b79b0ee0f7cd158b1204936b7a1ad9e7d6c39d8
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- World generation
+- Mobs
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/561673-125-the-twilight-forest-v1100-new-caves-new-ore-new-biomes/
+  state: not-opened
+wanted:
+- 1.10.1 server file (on MCArchive)

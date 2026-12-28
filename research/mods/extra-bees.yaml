@@ -1,0 +1,47 @@
+schema: 2
+id: extra-bees
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-23.'
+  B1:
+    title: Static inspection of extrabees-1.3.2d_exp.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: d3cbae5c17ba6ad1c591aaab1953528eb6236e6f126b1f0c088c6a852abd2a3c
+    notes: 'Version text: 1.3.2 experimental. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from extrabees-1.3.2d_exp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: ae338a3a8794cad09081214ff6e8bd629d2fe80e8da88383459cacb36a1db887
+    path: research/private/bundled/d3cbae5c17ba6ad1/mcmod.info
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

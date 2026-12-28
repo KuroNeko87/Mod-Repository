@@ -1,0 +1,56 @@
+schema: 2
+id: dynamic-elevators
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-28.'
+  B1:
+    title: Static inspection of DynamicElevators_Client(v1.6).zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: c46c4b37ffbb0144e10ec8af0b4aa19efd13873dc2a0e9c81940abd04c72c619
+    notes: 'Version text: 1.6.0. Uses ModLoader and Forge.'
+  ie:
+    title: Ironclad49er's Mods
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1273455-1-5-2-ironclad49ers-mods
+    notes: Lists 1.5.1 client and server, and 1.6 single-player for Forge. The mod later moved to SlimeVoid.
+  ee67:
+    title: Equivalent Exchange 2 thread, page 67
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1282288-1-2-5-equivalent-exchange-2-v1-4-6-7?page=67
+    notes: Describes the version before the Forge edition.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

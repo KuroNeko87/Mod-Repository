@@ -1,0 +1,116 @@
+schema: 2
+id: additional-pipes
+record_level: full
+name:
+  value: Additional Pipes
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: addon
+summary: Adds teleport, distribution and other special pipes to BuildCraft.
+people:
+- person: tcooc
+  role: author
+  claim:
+    value: tcooc
+    confidence: probable
+    direct:
+    - fr
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: buildcraft
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - B1
+external_ids: {}
+releases:
+- id: 3.1.0
+  version:
+    value: 3.1.0
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+  released:
+    value: about 2012-05-04
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: buildcraft
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The code uses its interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: d4a4eda300e4af20907fb1f5949384d32a7deba621c2810d87c3beade1218213
+    original_names:
+    - buildcraft-client-DA-additionalpipes-3.1.0.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Technology
+wanted:
+- 3.0.10

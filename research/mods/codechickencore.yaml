@@ -1,0 +1,65 @@
+schema: 2
+id: codechickencore
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-07, 2012-07-23.'
+  B1:
+    title: Static inspection of CodeChickenCore-Client 0.5.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: fc4b24ca3a1dbd442a924cb8ca2036cf14d99d88e3f2e8643bea5d7a82527cb0
+    notes: 'Version text: 0.5.5. Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of 5e1071b8-6150-4e52-b8ce-485b3095cb0e.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 787bb483b61f07a438dcdfe79de007c2fd9094810d68861afbf193eed43f2a52
+    notes: 'Version text: 0.5.3. Uses ModLoader and Forge.'
+  cbs:
+    title: ChickenBones' old versions page
+    reliability: primary
+    type: download-page
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: http://chickenbones.net/Files/Old_Versions/
+    notes: Only the search extract could be read; the page itself loops.
+  mfn:
+    title: 'Minecraft Forum: NEI crash support threads'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/mods-discussion/1386865-i-need-a-help-nei
+    notes: A 2012 reply says CodeChickenCore must be in place before NEI.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

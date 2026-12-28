@@ -1,0 +1,57 @@
+schema: 2
+id: floating-ruins
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-05-20.'
+  B1:
+    title: Static inspection of Floating Ruins 1.2.5.d.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 5924ff70b2c8414268526964d33478447d62cbd139a329a2676eac551a771a78
+    notes: 'Version text: 1.2.5.d modified by bspkrs. Uses ModLoader.'
+  fru:
+    title: 'Planet Minecraft: Floating Ruins changelog'
+    reliability: contemporary
+    type: download-site
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.planetminecraft.com/mod/125-floating-ruins/
+    notes: Dates 1.2.5.d to 20 May 2012.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  bs:
+    title: DaftPVF's Mods (maintained by bspkrs)
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1281180-daftpvfs-mods-treecapitator-crystalwing
+    notes: Later state of the thread. CC BY-NC-SA 3.0; packs allowed with credit; asks people not to repost on other
+      sites.
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

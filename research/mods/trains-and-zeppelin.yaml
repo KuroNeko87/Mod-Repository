@@ -1,0 +1,66 @@
+schema: 2
+id: trains-and-zeppelin
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-08-05, 2012-08-10.'
+  B1:
+    title: Static inspection of TrainModClient_v2.09e.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 79e85c8f3e88d114104026abc6ab45bb59f1244b6dc80161c4b5132aca9442b1
+    notes: 'Version text: 2.09e. Uses ModLoader and Forge. Refers to BuildCraft API.'
+  D1:
+    title: mcmod.info, from TrainModClient_v2.09e.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 682b5d30d76e86c57d31dec4b9f1b68ca970fb437c6f51e1db7db4d1c627897a
+    path: research/private/bundled/79e85c8f3e88d114/mcmod.info
+  B2:
+    title: Static inspection of TrainModClient_v2.1.2b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 729faf71ebf0c6b109b9f21a391a7086c114535602cc97b41a8bdb0fed173415
+    notes: 'Version text: 2.1.2. Uses ModLoader and Forge.'
+  D2:
+    title: mcmod.info, from TrainModClient_v2.1.2b.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 682b5d30d76e86c57d31dec4b9f1b68ca970fb437c6f51e1db7db4d1c627897a
+    path: research/private/bundled/729faf71ebf0c6b1/mcmod.info
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- 2.09e is dated later than 2.1.2b. Was it a parallel line for BuildCraft users?
+next: Capture the Wikispaces site from the Wayback Machine; Wikispaces has closed.

@@ -1,0 +1,38 @@
+schema: 2
+id: nei-ic2
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-29.'
+  B1:
+    title: Static inspection of NEI_IC2Plugin 1.0.2.9.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 63da8cd29e3ab11a31e9e0d48e55e7b5df262e2a0947b24d096eae019e6e71d0
+    notes: Uses ModLoader. Refers to IC2 API, NotEnoughItems.
+  mc:
+    title: 'MCArchive: nei-industrialcraft%C2%B2, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/nei-industrialcraft%C2%B2?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: nei-industrialcraft%C2%B2, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

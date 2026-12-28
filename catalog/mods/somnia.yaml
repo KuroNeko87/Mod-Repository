@@ -1,0 +1,110 @@
+schema: 2
+id: somnia
+record_level: full
+name:
+  value: Somnia
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Simulates the world while you sleep instead of skipping the night.
+people:
+- person: malfunction84
+  role: author
+  claim:
+    value: MALfunction84
+    confidence: confirmed
+    direct:
+    - mc
+    - fr
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: somnia
+    url: https://mcarchive.net/mods/somnia
+releases:
+- id: v24
+  version:
+    value: v24
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+  released:
+    value: about 2012-04-15
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: confirmed
+    direct:
+    - D1
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a7ce69929ff69a9385365720d2d574bed7edd259b4cb96e2c0e4d64f0e106511
+    original_names:
+    - '[1.2.5] Somnia v24.zip'
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/somnia?gvsn=1.2.5
+      hash: sha256:a7ce69929ff69a9385365720d2d574bed7edd259b4cb96e2c0e4d64f0e106511
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Survival
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/162771-
+  state: not-opened
+wanted:
+- v23 (on MCArchive)

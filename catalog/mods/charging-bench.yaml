@@ -1,0 +1,130 @@
+schema: 2
+id: charging-bench
+record_level: full
+name:
+  value: Charging Bench
+  confidence: confirmed
+  direct:
+  - ct
+  indirect:
+  - F1
+kind: addon
+summary: A bench that charges many IndustrialCraft 2 tools and batteries at once.
+people:
+- person: drashian
+  role: original author
+  claim:
+    value: Drashian
+    confidence: confirmed
+    direct:
+    - ct
+- person: pantheis
+  role: maintainer of the 1.2.5 versions
+  claim:
+    value: Pantheis
+    confidence: probable
+    direct:
+    - cp2
+    note: A forum quote has Pantheis attaching a beta for IC2 1.103 and Minecraft 1.2.5. That is a later file than
+      this one.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: ic2
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - B1
+external_ids: {}
+releases:
+- id: 1.95b
+  version:
+    value: 1.95b
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-05-04
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The code uses its interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 95183926ebfabe49afb41329fc1543c2012e4833b82b385d68bb68c0344f9bc4
+    original_names:
+    - mod_chargingbench-client-1.95b-1.2.5-r1.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Technology
+links:
+- type: original-thread
+  url: https://forum.industrial-craft.net/thread/929-addon-v1-90-charging-bench-v1-90-1/
+  state: search-extract
+wanted:
+- The version for IC2 1.103

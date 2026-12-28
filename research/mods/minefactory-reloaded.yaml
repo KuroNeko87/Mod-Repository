@@ -1,0 +1,39 @@
+schema: 2
+id: minefactory-reloaded
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-03.'
+  B1:
+    title: Static inspection of MineFactoryReloadedBC3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: df429be2c1299b8180a2f5d9b760ffbca7f0c19c0f0762686c9bd185955490cc
+    notes: 'Uses ModLoader and Forge. Refers to BuildCraft API. Packed inside: MineFactoryReloaded_Client_1.5.3.zip,
+      MineFactoryReloaded_Server_1.5.3.zip.'
+  mc:
+    title: 'MCArchive: minefactory-reloaded, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/minefactory-reloaded?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: minefactory-reloaded, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

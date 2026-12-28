@@ -1,0 +1,109 @@
+schema: 2
+id: factorization
+record_level: full
+name:
+  value: Factorization
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Early version of the automation mod with routers, packagers and custom materials.
+people:
+- person: neptunepink
+  role: author
+  claim:
+    value: neptunepink
+    confidence: probable
+    direct:
+    - fr
+    - ft
+licensing:
+  class: restrictive
+  claim:
+    value: Modpack use allowed under conditions.
+    confidence: probable
+    direct:
+    - ft
+    note: From a later version of the thread.
+  applies_to: other-releases
+relations: []
+external_ids: {}
+releases:
+- id: unversioned
+  version:
+    value: null
+    confidence: unknown
+    note: No version text inside the file.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-13
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: restrictive
+    claim:
+      value: Modpack use allowed under conditions.
+      confidence: probable
+      direct:
+      - ft
+      note: From a later version of the thread.
+    applies_to: other-releases
+  files:
+  - sha256: b457df0aa360def4cb2f71f5eeee3d03c94755a9b5523e4630ef387ed60d346e
+    original_names:
+    - Factorization.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+categories:
+- Technology
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1284592-factorization-0-8-108
+  state: search-extract

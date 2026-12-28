@@ -1,0 +1,38 @@
+schema: 2
+id: more-pistons
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-17.'
+  B1:
+    title: Static inspection of More Pistons v1.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 26bde8e3d91a9141cf71f8be80628d3b6b6cf983d77373967fbd68a479175103
+    notes: 'Version text: v1.0 for [1.2.5]. Uses ModLoader and Forge. Contains Minecraft classes abc.'
+  mc:
+    title: 'MCArchive: more-pistons, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/more-pistons?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: more-pistons, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

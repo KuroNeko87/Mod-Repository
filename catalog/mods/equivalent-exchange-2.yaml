@@ -1,0 +1,127 @@
+schema: 2
+id: equivalent-exchange-2
+record_level: full
+name:
+  value: Equivalent Exchange 2
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Assigns every item an energy value and lets you transmute one into another.
+people:
+- person: x3n0ph0b3
+  role: author
+  claim:
+    value: x3n0ph0b3
+    confidence: confirmed
+    direct:
+    - D1
+- person: pahimar
+  role: maintainer
+  claim:
+    value: pahimar
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: ee2
+    url: https://mcarchive.net/mods/ee2
+releases:
+- id: 1.4.6.7
+  version:
+    value: 1.4.6.7
+    confidence: conflicting
+    direct:
+    - mc
+    - D1
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.4.6.7
+      from: file name and MCArchive
+    - value: 1.4.6.0
+      from: bundled mod information
+    note: The information file was probably not updated.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-07-25
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 29e39dac91c7753bfc67a49741a96b827f2e38edbcf84de49195c57630c70695
+    original_names:
+    - EE2ClientV1.4.6.7.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ee2?gvsn=1.2.5
+      hash: sha256:29e39dac91c7753bfc67a49741a96b827f2e38edbcf84de49195c57630c70695
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Magic
+- Technology
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1282288-1-2-5-equivalent-exchange-2-v1-4-6-7
+  state: search-extract
+wanted:
+- 1.4.6.0 to 1.4.6.6 (on MCArchive; 1.4.6.6 is also named in Mods.txt)

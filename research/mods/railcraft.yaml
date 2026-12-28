@@ -1,0 +1,100 @@
+schema: 2
+id: railcraft
+status: complete
+sources:
+  F1:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: Newest entries 2012-07-22 and 2012-08-10.
+  B1:
+    title: Static inspection of Railcraft_Client_5.4.7b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 994bda2ca960fd931482b47858a74a46ebd3fef7684c1213ed1a52846c8f56b6
+    notes: Reports 5.4.7. Forge mod. Default block IDs 202, 204, 205, 207, 208, 209.
+  B2:
+    title: Static inspection of Railcraft_Client_6.0.0pre25.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 5a189fc6b08f86a635deaf44874fd9f921d18f359a128d483e39e53842ea11d6
+    notes: Reports 6.0.0pre25. Adds default block IDs 210 and 211.
+  I1:
+    title: Railcraft 6.0.0pre25 mod information
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 3095c6e07d42c2d0a32008d4ad5cf417e70726380e8f98fcc5d0ff13ef8779bd
+    path: research/private/bundled/5a189fc6b08f86a6/mcmod.info
+    notes: Names CovertJaguar, Minecraft 1.2.5 and railcraft.wikispaces.com. Bundled in Railcraft_Client_6.0.0pre25.zip
+  T1:
+    title: 'Minecraft Japan Wiki: RailCraft'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://minecraftjapan.miraheze.org/wiki/MOD%E8%A7%A3%E8%AA%AC/RailCraft
+    notes: Lists the same six block IDs for 1.2.5 and says 6.0.0.0 changed IDs.
+    group: jpwiki
+  T2:
+    title: 'Deep_Red: Railcraft introduction'
+    reliability: contemporary
+    type: blog
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: http://minecraftteach.blogspot.com/2013/02/railcraft_5566.html
+    published: '2013-02-11'
+    notes: Chinese. Lists client 5.4.7b with server 5.4.7 for 1.2.5.
+  T3:
+    title: 'Feed The Beast forum: Railcraft pack terms quoted'
+    reliability: contemporary
+    type: forum-post
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://forum.feed-the-beast.com/threads/my-resonant-rise-lets-play-resonant-rise-modpack.18437/page-14
+    published: '2013-05-22'
+    notes: Second-hand copy of the terms.
+  A1:
+    title: 'MCArchive: Railcraft'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/railcraft?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: Web search
+  query: Railcraft 5.4.7b OR 6.0.0 1.2.5 CovertJaguar changelog license
+  date: '2026-12-27'
+  result: found
+  language: en
+- where: MCArchive
+  query: railcraft, 1.2.5
+  date: '2026-12-27'
+  result: partial
+  note: 13 files hidden.
+  language: en
+- where: Minecraft Japan Wiki
+  query: RailCraft
+  date: '2026-12-27'
+  result: unavailable
+  note: Search extract read; page fetch failed.
+  language: ja
+questions:
+- Was 6.0.0pre25 ever posted publicly?
+next: Open the original thread (topic 701990) in the Wayback Machine for July and August 2012.

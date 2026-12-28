@@ -1,0 +1,57 @@
+schema: 2
+id: minechem
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-30.'
+  B1:
+    title: Static inspection of Minechem V1.6 - 1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: a50f43ee16ec3330d93307bc81344bc699b8a80913c1ac490ae22e7e03fb72f0
+    notes: 'Version text: V1 - 1.2.5. Uses ModLoader and Forge. Packed inside: mods/Minechem V1 - 1.2.5.zip.'
+  D1:
+    title: Chemical Dictionary.txt, from Minechem V1.6 - 1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 83480fbf58ebdeb9242c3c605fa76189a7b7c48d74dbf0a07387b802565b6112
+    path: research/private/bundled/a50f43ee16ec3330/minechem/Chemical Dictionary.txt
+  D2:
+    title: Readme.txt, from Minechem V1.6 - 1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: cffe4503a1900f3f966cadd2dbf3817a4c6a655c98a796966cb019881c821b1e
+    path: research/private/bundled/a50f43ee16ec3330/Readme.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Did the code change at all between V1 and 1.6?
+next: Capture the listed pages with the Windows tool.

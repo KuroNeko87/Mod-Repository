@@ -1,0 +1,56 @@
+schema: 2
+id: compact-solars
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-03.'
+  B1:
+    title: Static inspection of mod_compactsolars-client-2.3.2.10.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: e879cd4ec506244d6a433afd04c742e20d3079e256b60c8826bb0c7766e02510
+    notes: Uses ModLoader and Forge.
+  D1:
+    title: compactsolarsversion.properties, from mod_compactsolars-client-2.3.2.10.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 65c267cba5ca994821885b28fb1836d059f52caf3c4d592dcd42f507e8fb98f4
+    path: research/private/bundled/e879cd4ec506244d/compactsolarsversion.properties
+  D2:
+    title: mcmod.info, from mod_compactsolars-client-2.3.2.10.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 9da586163a4c7aa75e504806101bb862ce41f737332aa60962499ef3ad969f23
+    path: research/private/bundled/e879cd4ec506244d/mcmod.info
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

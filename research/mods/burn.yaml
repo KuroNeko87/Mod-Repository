@@ -1,0 +1,44 @@
+schema: 2
+id: burn
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-08.'
+  B1:
+    title: Static inspection of burn1.2.5c.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 1ba47cb1966eea65b957f6d84f1a2ad31e73b6b1edfeb429b8d321f609a8c96e
+    notes: 'Version text: 1.2.5c. Uses ModLoader.'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: Web search
+  query: burn mod 1.2.5c fire
+  date: '2026-12-27'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Who wrote it, and what exactly does it add?
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

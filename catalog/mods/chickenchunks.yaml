@@ -1,0 +1,114 @@
+schema: 2
+id: chickenchunks
+record_level: full
+name:
+  value: ChickenChunks
+  confidence: confirmed
+  direct:
+  - cbs
+  indirect:
+  - F1
+kind: mod
+summary: Keeps chosen areas of the world loaded with chunk loaders.
+people:
+- person: chickenbones
+  role: author
+  claim:
+    value: Chicken_Bones
+    confidence: confirmed
+    direct:
+    - cbs
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 1.0.1
+  version:
+    value: 1.0.1
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-25
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: codechickencore
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 50f1d9638550c52a51660e8f47e5dc7e266602decb44737e9a7da06900ec655a
+    original_names:
+    - ChickenChunks-Client 1.0.1.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Utility
+links:
+- type: download-page
+  url: http://chickenbones.net/Files/Old_Versions/
+  state: unavailable
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/909223-125-smp-chickenbones-mods/
+  state: not-opened

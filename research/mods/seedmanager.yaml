@@ -1,0 +1,46 @@
+schema: 2
+id: seedmanager
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-05-29.'
+  B1:
+    title: Static inspection of SeedManager-2.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: e7b55f65b131e5fcc22e02c5a5ee514b678690c4254758dc49ac2a7ed81af27a
+    notes: 'Version text: v2.4. Uses ModLoader and Forge. Refers to BuildCraft API, IC2 API.'
+  sm:
+    title: 'IC2 forum: SeedManager thread, page 3'
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://forum.industrial-craft.net/thread/5152-ic2-1-109-seedmanager-v3-0-2-taking-the-hassle-out-of-agriculture/?pageNo=3
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

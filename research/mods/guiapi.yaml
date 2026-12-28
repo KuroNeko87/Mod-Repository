@@ -1,0 +1,38 @@
+schema: 2
+id: guiapi
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-25.'
+  B1:
+    title: Static inspection of GuiAPI-0.14.4-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 717200932312646b19b9fecbaa2e2daf26902d25e4053eb6e55fdb8fde173496
+    notes: Contains Minecraft classes cd.
+  mc:
+    title: 'MCArchive: guiapi, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/guiapi?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: guiapi, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

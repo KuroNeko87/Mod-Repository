@@ -1,0 +1,110 @@
+schema: 2
+id: id-resolver-forge-patch
+record_level: full
+name:
+  value: ID Resolver patch for Forge 3.3.8.152
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: patch
+summary: Block and Item classes for one Forge build, patched to work with ID Resolver.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: patches
+  mod: minecraft-forge
+  claim:
+    value: Only for build 3.3.8.152
+    confidence: probable
+    direct:
+    - B1
+external_ids: {}
+releases:
+- id: forge-3.3.8.152
+  version:
+    value: forge-3.3.8.152
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-05
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar, after Forge
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: id-resolver
+    claim:
+      value: Used with it
+      confidence: probable
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 9153830f9bae78272c6af8fab6404c7d3fe20bb747d29130a331d7990604cad1
+    original_names:
+    - IDRPatch_forge-3.3.8.152.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Utility
+wanted:
+- Patches for other Forge builds, especially 3.4.9.171

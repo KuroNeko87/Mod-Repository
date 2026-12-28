@@ -1,0 +1,33 @@
+schema: 2
+id: portal-gun
+record_level: stub
+name:
+  value: Portal Gun
+  confidence: probable
+  direct:
+  - fr
+  indirect:
+  - list
+kind: mod
+summary: Adds the portal gun and related items. Not in the collection, but named in its old file list.
+people:
+- person: ichun
+  role: author
+  claim:
+    value: iChun
+    confidence: probable
+    direct:
+    - fr
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases: []
+categories:
+- Tools
+wanted:
+- The 1.2.5 release named in Mods.txt

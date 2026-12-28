@@ -1,0 +1,38 @@
+schema: 2
+id: bucketcraft
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-10.'
+  B1:
+    title: Static inspection of BucketCraft_1-2-5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 9458ee191c4fae662b867bcd3fc6c098dea70b89b43d6b1d506e6e16b8d0720e
+    notes: 'Version text: MC 1.2.3. Uses ModLoader.'
+  mc:
+    title: 'MCArchive: bucket-craft, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/bucket-craft?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: bucket-craft, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

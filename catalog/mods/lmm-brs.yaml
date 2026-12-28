@@ -1,0 +1,119 @@
+schema: 2
+id: lmm-brs
+record_level: full
+name:
+  value: Black Rock Shooter models (B★RSキャラスキン)
+  confidence: probable
+  direct:
+  - w16
+  indirect:
+  - F1
+  note: Matched by abbreviation and character names inside; the English title is for this catalog.
+kind: pack
+summary: Three maid models based on Black Rock Shooter.
+people:
+- person: aky
+  role: author
+  claim:
+    value: Aky
+    confidence: probable
+    direct:
+    - w16
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: littlemaidmob
+  claim:
+    value: Pack for littleMaidMob
+    confidence: probable
+    direct:
+    - w16
+external_ids: {}
+releases:
+- id: v2a
+  version:
+    value: v2a
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with, and dated in the lifetime of, littleMaidMob 1.2.5.
+  released:
+    value: about 2012-06-06
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: confirmed
+    direct:
+    - B1
+    note: Loaded by the mod it belongs to.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder, left zipped
+    confidence: probable
+    direct:
+    - w16
+    indirect:
+    - F1
+  requires:
+  - mod: littlemaidmob
+    claim:
+      value: Required
+      confidence: probable
+      direct:
+      - w16
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: be93e7ef8a596500c2263482e56433edfdae33dffb23cdd1377fcdf2da3f8f57
+    original_names:
+    - littleMaidMob-BRS_v2a.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Models
+- Textures
+original_title: B★RSキャラスキン
+links:
+- type: original-thread
+  url: http://forum.minecraftuser.jp/viewtopic.php?t=176
+  state: unavailable
+wanted:
+- ver 1α, which used the Aug model

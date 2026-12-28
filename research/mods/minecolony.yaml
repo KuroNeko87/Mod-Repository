@@ -1,0 +1,93 @@
+schema: 2
+id: minecolony
+status: complete
+sources:
+  F1:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: Newest entry 2012-07-14; stored in the 1.2.5 folder.
+  B1:
+    title: Static inspection of MineColony rc20.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: f7a1226db44cef87778f0e457a035cc795c1c8637f4876ceddf34a58a7a8cdf1
+    notes: Version text "MineColony rc20 for Minecraft 1.2.5"; extends BaseMod; no Forge references; contains Minecraft
+      classes nl and ya; default block IDs 97-110 (not 104); reads MineColony.properties from the Minecraft folder.
+  T1:
+    title: Mine Colony RC20 for Minecraft 1.2.5
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://minecolony.proboards.com/thread/779/mine-colony-rc20-minecraft-1
+    published: '2012-07-13'
+    notes: Posts by rscott6666, listed as MineColony Dev. The page itself could not be fetched; only the search
+      extract was read.
+  T2:
+    title: 'MineColony forum: announcement of the merger'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://minecolony.proboards.com/thread/1083/announcement
+    published: '2013-07-29'
+    notes: States that the effort joins rscott6666 and that the mod is renamed MineColonies.
+  T3:
+    title: 'MineColony forum: Let''s update it!'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://minecolony.proboards.com/thread/1007/update
+    notes: A user describes the download as an outer "MineColony rc20.zip" holding a folder "Put into mods folder"
+      with the inner zip. Also says the source was not open.
+  T4:
+    title: 'MineColony forum: Latest Version RC19 or RC20?'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://minecolony.proboards.com/thread/918/latest-version-rc19-rc20
+    published: '2012-08-31'
+  A1:
+    title: 'MCArchive: MineColonies'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/minecolony
+    group: mcarchive
+    notes: Lists only version 0.26 for Beta 1.2_02, credited to Tomasso Lacozzini.
+searches:
+- where: Web search
+  query: MineColony mod Minecraft 1.2.5 rc20 original forum thread author
+  date: '2026-12-27'
+  result: found
+  language: en
+- where: MineColony forum
+  query: thread 779
+  date: '2026-12-27'
+  result: unavailable
+  note: Fetched twice; the site rules file could not be read.
+  language: en
+- where: MCArchive
+  query: Full mod list
+  date: '2026-12-27'
+  result: found
+  language: en
+questions:
+- Does the default block ID range (97-110) work without MineColony.properties? Those IDs belong to Minecraft 1.2.5
+  blocks.
+next: Look for the outer package and MineColony.properties in Wayback captures of the RC20 thread.

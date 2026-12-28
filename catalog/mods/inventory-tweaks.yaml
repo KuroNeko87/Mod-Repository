@@ -1,0 +1,125 @@
+schema: 2
+id: inventory-tweaks
+record_level: full
+name:
+  value: Inventory Tweaks
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Sorts your inventory and refills your hand automatically.
+people:
+- person: jimeowan
+  role: author
+  claim:
+    value: Jimeo Wan
+    confidence: confirmed
+    direct:
+    - D1
+- person: kobata
+  role: developer
+  claim:
+    value: Kobata
+    confidence: probable
+    direct:
+    - mc
+licensing:
+  class: open-source
+  claim:
+    value: MIT licence, included in the file.
+    confidence: confirmed
+    direct:
+    - D3
+  applies_to: this-release
+relations: []
+external_ids:
+  mcarchive:
+    slug: invtweaks
+    url: https://mcarchive.net/mods/invtweaks
+releases:
+- id: 1.41b
+  version:
+    value: 1.41b
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The code says 1.2.5 although the file name says 1.2.4.
+  released:
+    value: about 2012-08-06
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: open-source
+    claim:
+      value: MIT licence, included in the file.
+      confidence: confirmed
+      direct:
+      - D3
+    applies_to: this-release
+  files:
+  - sha256: 9a3bfad7e469c867a562616bcb896de6faa1eaa0616fdc74718ce2c50cf5af45
+    original_names:
+    - InvTweaks-1.41b-1.2.4.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/invtweaks?gvsn=1.2.5
+      hash: sha256:9a3bfad7e469c867a562616bcb896de6faa1eaa0616fdc74718ce2c50cf5af45
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Interface
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/323444-
+  state: not-opened
+wanted:
+- 1.40b and 1.41 (on MCArchive)

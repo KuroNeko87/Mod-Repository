@@ -1,0 +1,9082 @@
+{
+ "format": "legacy-compatibility",
+ "version": 1,
+ "note": "IDs are defaults read from the files and can be changed in config files. Nothing here was confirmed by running the mods.",
+ "releases": {
+  "additional-buildcraft-objects build-100": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     200
+    ],
+    "item": [
+     10300,
+     10301,
+     10302,
+     10303,
+     10304,
+     10305
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "additional-buildcraft-objects latest": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     200
+    ],
+    "item": [
+     10300,
+     10301,
+     10302,
+     10303,
+     10304,
+     10305
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "additional-pipes 3.1.0": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     4047
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "advanced-backpacks 2.3.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     18586
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "advanced-machines 1.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     188
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "advanced-machines 4.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     30031
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "advanced-solar-panels 3.0.0": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     30831,
+     30832
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "adventure-items 0.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     8888
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "aether 1.9-pre1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": "Build 152 linked by a period video",
+   "side": null,
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "playerapi",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     165,
+     166,
+     167,
+     168,
+     169,
+     170,
+     171,
+     172,
+     173,
+     174,
+     175,
+     176,
+     177,
+     178,
+     179,
+     180,
+     181,
+     182,
+     183,
+     184,
+     185,
+     186,
+     187,
+     188,
+     189,
+     190,
+     191,
+     192,
+     193,
+     194,
+     195,
+     196,
+     197,
+     198,
+     199,
+     200,
+     201,
+     202,
+     203,
+     204,
+     205,
+     206,
+     207,
+     208,
+     209,
+     210,
+     211,
+     212,
+     213,
+     214,
+     215,
+     216,
+     217,
+     218,
+     219
+    ],
+    "entity": [
+     108,
+     109,
+     110,
+     111,
+     112,
+     113
+    ],
+    "item": [
+     17256,
+     17257,
+     17258,
+     17259,
+     17260,
+     17261,
+     17262,
+     17263,
+     17264,
+     17265,
+     17266,
+     17267,
+     17268,
+     17269,
+     17270,
+     17271,
+     17272,
+     17273,
+     17274,
+     17275,
+     17276,
+     17277,
+     17278,
+     17279,
+     17280,
+     17281,
+     17282,
+     17283,
+     17284,
+     17285,
+     17286,
+     17287,
+     17288,
+     17289,
+     17290,
+     17291,
+     17292,
+     17293,
+     17294,
+     17295,
+     17296,
+     17297,
+     17298,
+     17299,
+     17300,
+     17301,
+     17302,
+     17303,
+     17304,
+     17305,
+     17306,
+     17307,
+     17308,
+     17309,
+     17310,
+     17311,
+     17312,
+     17313,
+     17314,
+     17315,
+     17316,
+     17317,
+     17318,
+     17319,
+     17320,
+     17321,
+     17322,
+     17323,
+     17324,
+     17325,
+     17326,
+     17327,
+     17328,
+     17329,
+     17330,
+     17331,
+     17332,
+     17333,
+     17334,
+     17335,
+     17336,
+     17337,
+     17338,
+     17339,
+     17340,
+     17341,
+     17342,
+     17343,
+     17344,
+     17345,
+     17346,
+     17347,
+     17348,
+     17349,
+     17350,
+     17351,
+     17355,
+     17356,
+     17357,
+     17358
+    ]
+   },
+   "minecraft_classes": [
+    "xt"
+   ],
+   "reported_conflicts": [
+    {
+     "with_": "Mine & Blade: Battlegear",
+     "text": "Minor issues, per the Battlegear author",
+     "basis": "historically-documented"
+    }
+   ]
+  },
+  "armor-stand 1.2.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     135
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "armorstatushud 1.2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "atmosmobs 1.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "custommobspawner",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     1156,
+     1157,
+     1158,
+     1159,
+     1160,
+     1161,
+     1162,
+     1163,
+     1164,
+     1165,
+     1166,
+     1167,
+     1168,
+     1169,
+     1170,
+     1171,
+     1172,
+     1173,
+     1174,
+     1175,
+     1176,
+     1177,
+     1178,
+     1179,
+     1180,
+     1181,
+     1182,
+     1183,
+     1184,
+     1185,
+     1186,
+     1187,
+     1188,
+     1189,
+     1190,
+     1191,
+     1192,
+     1193,
+     1194,
+     1195,
+     1196
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "battle-towers unversioned": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "entity": [
+     27,
+     28
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "bcic2-crossover ib-0.08": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": "Built for BuildCraft 3.1.5 and IC2 1.95b",
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     210,
+     211,
+     212
+    ],
+    "item": [
+     31000,
+     31256
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "better-animations-collection v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none; works with ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [
+    "acm",
+    "ads",
+    "ahp",
+    "dl",
+    "mu",
+    "nf",
+    "qw",
+    "sx",
+    "sy",
+    "te",
+    "vb",
+    "wr",
+    "ze"
+   ],
+   "reported_conflicts": [
+    {
+     "with_": "Smart Moving",
+     "text": "The optional \"Bending Knees, Please\" part does not work with it",
+     "basis": "historically-documented"
+    },
+    {
+     "with_": "Improved First Person",
+     "text": "The optional \"Bending Knees, Please\" part does not work with it",
+     "basis": "historically-documented"
+    }
+   ]
+  },
+  "better-dungeons 0.94": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     241
+    ],
+    "item": [
+     9144
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "better-furnaces 1.6": {
+   "minecraft": [
+    "1.2.4"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "bucketcraft 1.2.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "buildcraft 3.1.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     32,
+     100,
+     3805,
+     3818,
+     4050,
+     4051,
+     4052,
+     4053,
+     4054,
+     4055,
+     4056,
+     4071
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "buildcraft 3.1.6.102": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     32,
+     100,
+     3805,
+     3818,
+     4050,
+     4051,
+     4052,
+     4053,
+     4054,
+     4055,
+     4056,
+     4065,
+     4067,
+     4069,
+     4070,
+     4071,
+     4072,
+     4073,
+     19150,
+     19152,
+     19256,
+     19257
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "bunyan 1.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "burn 1.2.5c": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     234
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "charging-bench 1.95b": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "chefcraftory pre1.3.4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "guicraftory",
+     "note": "Needed by every other Craftory mod",
+     "confidence": "probable"
+    },
+    {
+     "mod": "farmcraftory",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     167,
+     168,
+     169
+    ],
+    "item": [
+     6856,
+     6857,
+     6858,
+     6859,
+     6860,
+     6861,
+     6862,
+     6863,
+     6864,
+     6865,
+     6866,
+     6867,
+     6868,
+     6869,
+     6870,
+     6871,
+     6872,
+     6873,
+     6874,
+     6875,
+     6876,
+     6877,
+     6878,
+     6879,
+     6880,
+     6881,
+     6882,
+     6883,
+     6884,
+     6885,
+     6886,
+     6887,
+     6888,
+     6889,
+     6890,
+     6891,
+     6892,
+     6893,
+     6894,
+     6895,
+     6896,
+     6897,
+     6898,
+     6899,
+     6900,
+     6901,
+     6902,
+     6903,
+     6904,
+     6905,
+     6906,
+     6907,
+     6908,
+     6909,
+     6910,
+     6911,
+     6912,
+     6913,
+     6914,
+     6915,
+     6916,
+     6917,
+     6918,
+     6919,
+     6920,
+     6921,
+     6922,
+     6923,
+     6924,
+     6925,
+     6926,
+     6927,
+     6928,
+     6929,
+     6930,
+     6931,
+     6932,
+     6933,
+     6934,
+     6935,
+     6936,
+     6937,
+     6938,
+     6939,
+     6940,
+     6941,
+     6942,
+     6943,
+     6944,
+     6956
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "chickenchunks 1.0.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "codechickencore",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "codechickencore 0.5.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "codechickencore 0.5.3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "compact-solars 2.3.2.10": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     183
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "computercraft 1.4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     207,
+     208,
+     209,
+     210
+    ],
+    "item": [
+     4256
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "computercraft 1.41": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     207,
+     208,
+     209,
+     210
+    ],
+    "item": [
+     4256
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "crafting-table-iii 1.8": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     126
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "custommobspawner 1.5.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": null,
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "dimensional-anchors rev3.2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "immibis-core",
+     "note": "The code refers to it",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "doggy-talents 2.2.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "sparrowapi",
+     "note": "Uses it",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     5256,
+     5257,
+     5258,
+     5262,
+     5263,
+     5264,
+     5265,
+     5266,
+     5267,
+     5268
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "dynamic-elevators 1.6.0": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": "This is the Forge edition of 1.6, listed as single-player",
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "ee2-custom-emc v2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "equivalent-exchange-2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "enderstorage 1.1.3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "codechickencore",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     7493
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "enderstorage 1.1.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "codechickencore",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     7493
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "equivalent-exchange-2 1.4.6.7": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     175,
+     176,
+     177,
+     178,
+     179
+    ],
+    "item": [
+     28554
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "extra-bees 1.3.2d-experimental": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "forestry",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "extrabiomesxl 2.2.6": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "extrabiomesxl 2.2.7": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "f4113nc0r3 1.3.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "factorization unversioned": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     252,
+     253,
+     254
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "farmcraftory 1.6.6": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader with Minecraft Forge",
+   "loader_version": null,
+   "side": null,
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "guicraftory",
+     "note": "Unclear",
+     "confidence": "conflicting"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     60,
+     145
+    ],
+    "item": [
+     6356,
+     6357,
+     6358,
+     6359,
+     6360,
+     6361,
+     6362,
+     6363,
+     6364,
+     6365,
+     6366,
+     6367,
+     6368,
+     6369,
+     6370,
+     6371,
+     6372,
+     6373,
+     6374,
+     6375,
+     6376,
+     6377,
+     6378,
+     6379,
+     6380,
+     6381,
+     6382,
+     6383,
+     6384,
+     6385,
+     6386,
+     6387,
+     6388,
+     6389,
+     6390,
+     6391,
+     6416,
+     6417,
+     6418,
+     6419,
+     6420,
+     6421,
+     6422,
+     6423,
+     6424,
+     6425,
+     6426,
+     6427
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "fishcraftory 2.0.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "guicraftory",
+     "note": "Needed by every other Craftory mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     150
+    ],
+    "item": [
+     290,
+     291,
+     292,
+     293,
+     294,
+     6656,
+     6657,
+     6658,
+     6659,
+     6660,
+     6661,
+     6662,
+     6663,
+     6664,
+     6665,
+     6666,
+     6667,
+     6668,
+     6669,
+     6670,
+     6671,
+     6672,
+     6673,
+     6674,
+     6675,
+     6676,
+     6677,
+     6678,
+     6679,
+     6680,
+     6681,
+     6682,
+     6683,
+     6684,
+     6685,
+     6686,
+     6687,
+     6688,
+     6689,
+     6690,
+     6691,
+     6692,
+     6693,
+     6694,
+     6695,
+     6696,
+     6697,
+     6698,
+     6699,
+     6700,
+     6701,
+     6702,
+     6703,
+     6704,
+     6705,
+     6706,
+     6707,
+     6708,
+     6709,
+     6710,
+     6711,
+     6712,
+     6713,
+     6714,
+     6715,
+     6756,
+     6757,
+     6758,
+     6759,
+     6760,
+     6761,
+     6766,
+     6776,
+     6777,
+     6778,
+     6779,
+     6780,
+     6781,
+     6782,
+     6783,
+     6784,
+     6785,
+     6786,
+     6787,
+     6788,
+     6789,
+     6790,
+     6791,
+     6792,
+     6793,
+     6794,
+     6795,
+     6806,
+     6807,
+     6808,
+     6809,
+     6810,
+     6811,
+     6812,
+     6813,
+     6814,
+     6815,
+     6816,
+     6817,
+     6818,
+     6819,
+     6820,
+     6821,
+     6822,
+     6823,
+     6824,
+     6825,
+     6836,
+     6837,
+     8336
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "fishing-block v3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     160
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "floating-ruins 1.2.5.d": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "flora-and-soma 0.3.11": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     3251,
+     3252,
+     3253,
+     3254,
+     3255,
+     3256,
+     3257,
+     3258,
+     3259,
+     3260
+    ],
+    "item": [
+     12401,
+     12402,
+     12403,
+     12404,
+     12405,
+     12406,
+     12407
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "forestry-ic2crops 1.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "forestry",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "forestry 1.4.8.0": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "The code uses its energy interfaces",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     271,
+     301,
+     381,
+     14000
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "forestry 1.4.8.6": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "The code uses its energy interfaces",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     271,
+     301,
+     381,
+     14000
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "forestry 1.4.9.13": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "The code uses its energy interfaces",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     271,
+     301,
+     381,
+     14000
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "fruitcraftory 1.0.4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "guicraftory",
+     "note": "Needed by every other Craftory mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     170,
+     171,
+     172
+    ],
+    "item": [
+     6966
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "gravisuite 1.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     30217,
+     30218,
+     30219
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "gregoriuscore 197-v3b": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "grimoire-of-gaia 1.0.8": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     253,
+     254,
+     255
+    ],
+    "item": [
+     2046,
+     2052,
+     2056,
+     2057,
+     2058,
+     2059,
+     2060,
+     2061,
+     2062,
+     2063,
+     2064,
+     2065,
+     2066,
+     2067,
+     2068,
+     2069,
+     2070,
+     2077,
+     2078,
+     2079,
+     2080,
+     2081,
+     2082,
+     2083,
+     2087,
+     2088,
+     2089,
+     2090,
+     2091,
+     2097,
+     2102,
+     2103,
+     2106,
+     2107,
+     2108,
+     2109,
+     2119,
+     2120
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "guiapi 0.14.4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [
+    "cd"
+   ],
+   "reported_conflicts": []
+  },
+  "guicraftory 1.4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": null,
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "happycampers 2.7": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     159,
+     160,
+     161,
+     163
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "huge-trees-are-huge 2.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none detected",
+   "loader_version": null,
+   "side": "client; a separate server download existed",
+   "install": "minecraft.jar",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [
+    "qk",
+    "zc"
+   ],
+   "reported_conflicts": []
+  },
+  "humans-plus 2.5b": {
+   "minecraft": [
+    "1.2.4"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     4662,
+     4663
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "ic2-defence 1.10": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "f4113nc0r3",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "ic2-nuclear-control 1.1.9b": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "ic2-nuclear-control 1.1.10b": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "ic2 1.97": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "ic2 1.103": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "id-resolver-forge-patch forge-3.3.8.152": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar, after Forge",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "id-resolver",
+     "note": "Used with it",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [
+    "pb",
+    "yr"
+   ],
+   "reported_conflicts": []
+  },
+  "id-resolver 1.2.5-update-2-raw": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "guiapi",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "immibis-core 49.1.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     194
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "immibis-core 49.2.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     194
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "ingameinfo 2.0.0.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "inventory-tweaks 1.41b": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "ipixeli-gender 0.0.1-3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "iron-chests 3.4.2.28": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     181
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "iron-chests 3.8.0.40": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     181
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "jammy-furniture 3.6": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     200,
+     201,
+     202,
+     203,
+     204,
+     205,
+     206,
+     207,
+     208,
+     209,
+     210,
+     211,
+     212,
+     213,
+     214,
+     215,
+     216,
+     217,
+     218,
+     219,
+     220,
+     221,
+     222,
+     223,
+     224,
+     225,
+     226,
+     227,
+     228,
+     229,
+     230,
+     231,
+     232,
+     233,
+     234,
+     235,
+     236,
+     237,
+     238,
+     239,
+     240,
+     241,
+     242,
+     243,
+     244,
+     245,
+     246,
+     247,
+     248,
+     249,
+     250,
+     251,
+     252,
+     253
+    ],
+    "item": [
+     6000,
+     6001,
+     6002,
+     6003,
+     6004,
+     6005,
+     6006,
+     6007,
+     6008,
+     6009,
+     6010,
+     6011,
+     6012,
+     6013,
+     6014,
+     6015,
+     6016,
+     6017,
+     6018,
+     6019,
+     6020,
+     6021,
+     6022,
+     6023,
+     6024,
+     6025,
+     6026,
+     6027,
+     6028,
+     6029,
+     6030,
+     6031,
+     6032,
+     6033,
+     6034,
+     6035,
+     6036,
+     6037,
+     6038,
+     6039,
+     6040,
+     6041,
+     6042,
+     6043,
+     6044,
+     6045,
+     6046,
+     6047,
+     6048,
+     6049,
+     6050,
+     6051,
+     6052,
+     6053,
+     6054,
+     6055,
+     6056
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lamp-posts v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "laser-mod 1.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "littlemaidmob-kimagure-kaihen-sr2 sr2": {
+   "minecraft": null,
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 model included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "littlemaidmob 1.2.5-5c": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "single-player only",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-ackc v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-amagami v2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-bakates v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-beverly3 v2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-brs v2a": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-bsp v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-edith unversioned": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-elsa2 v2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-eoe v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 model included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-evelyn3 v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-extra-arms v1.2.5-1a": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-galaxyangel v2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-gs v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 model included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-hayate v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-hotd v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-imscg v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-imslis v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-is v2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-jamband v3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    },
+    {
+     "mod": "lmm-sa",
+     "note": "Required: every texture folder is made for the SA model",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-kannagi v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-littlevocal v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-magicknightrayearth v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 model included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-mahoro v2r1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-mhf v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-ms unversioned": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-nanoha v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the Aug model included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-natsuirokiseki v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 model included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-nisemonogatari v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-nm unversioned": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-okota-set v1.2.5-1a": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-okota-touhou v1.2.5-1a": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-otomediusg v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-petit v1.2.5-1a": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-rana-kelo v1.2.5-1a": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-s-witch v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-sa v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-sakieosa v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-shion v1.2.5-1a": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-skinload v1.2.5-1a": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-sq v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-steinsgate v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-surumeika v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-tachikoma v1.2.5-1a": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-upotte v1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 and Aug models included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-vxmonsters v0": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-working v2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required, with the SR2 model included in the main mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "lmm-yukkuri v1.2.5-1a": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "littlemaidmob",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "logistics-pipes bc3-0.2.5b": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     7127,
+     7128,
+     7129
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "logistics-pipes 0.5.0.8": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     201
+    ],
+    "item": [
+     7126,
+     7127,
+     7128,
+     7129,
+     7156
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "matmos r12": {
+   "minecraft": [
+    "1.1"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "mffs v1-rev7": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "immibis-core",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "mffs v2-beta4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "mffs v2-2.0.6.1.0": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "millenaire 3.0.0r3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, together with a \"millenaire\" data folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     1515,
+     1516,
+     1517,
+     1518,
+     1519,
+     1520,
+     1521
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "mine-and-blade-battlegear 2.7.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": "3.3.7.135 or newer",
+   "side": "client only",
+   "install": "Forge and PlayerAPI into minecraft.jar, then RenderPlayerAPI, then this zip in the mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "playerapi",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "render-player-api",
+     "note": "Version 1.2 or newer, installed after Forge",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": [
+    {
+     "with_": "Portal Gun",
+     "text": "Crashes the game",
+     "basis": "historically-documented"
+    },
+    {
+     "with_": "Keep Items",
+     "text": "Crashes the game",
+     "basis": "historically-documented"
+    },
+    {
+     "with_": "Dynamic Lights, More Enchanting, Tropicraft, Armor Stand, Aether",
+     "text": "Minor issues",
+     "basis": "historically-documented"
+    }
+   ]
+  },
+  "minechem 1.6": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "unpack the outer file first; the mod is inside its \"mods\" folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     253
+    ],
+    "item": [
+     509,
+     3256,
+     3257,
+     3258,
+     3259,
+     3260
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "minecolony rc20": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": null,
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     97,
+     98,
+     99,
+     100,
+     101,
+     102,
+     103,
+     105,
+     106,
+     107,
+     108,
+     109,
+     110
+    ]
+   },
+   "minecraft_classes": [
+    "nl",
+    "ya"
+   ],
+   "reported_conflicts": []
+  },
+  "minecraft-forge 3.4.9.171": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "is the loader",
+   "loader_version": null,
+   "side": "client; a server file exists",
+   "install": "minecraft.jar, before other jar mods, with META-INF removed",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [
+    "aao",
+    "aaw",
+    "abc",
+    "abw",
+    "acb",
+    "ach",
+    "ack",
+    "acq",
+    "adl",
+    "adn",
+    "adz",
+    "ael",
+    "aem",
+    "aes",
+    "aez",
+    "aff",
+    "afm",
+    "agh",
+    "agm",
+    "agy",
+    "ahg",
+    "ahi",
+    "ahu",
+    "ahy",
+    "aia",
+    "ais",
+    "aiv",
+    "aiy",
+    "ajd",
+    "ajv",
+    "akf",
+    "alb",
+    "alj",
+    "alk",
+    "ama",
+    "amc",
+    "ame",
+    "amn",
+    "bb",
+    "bf",
+    "bh",
+    "bv",
+    "ct",
+    "cu",
+    "cw",
+    "cx",
+    "da",
+    "dq",
+    "dy",
+    "eh",
+    "fq",
+    "fr",
+    "fv",
+    "gf",
+    "gi",
+    "gv",
+    "ha",
+    "hm",
+    "ht",
+    "i",
+    "ic",
+    "ii",
+    "jg",
+    "jt",
+    "jx",
+    "ki",
+    "km",
+    "ko",
+    "kt",
+    "kw",
+    "l",
+    "lg",
+    "lo",
+    "lr",
+    "mm",
+    "mn",
+    "ms",
+    "my",
+    "net/minecraft/client/Minecraft",
+    "net/minecraft/client/MinecraftApplet",
+    "nh",
+    "nn",
+    "of",
+    "ol",
+    "os",
+    "ox",
+    "oz",
+    "pb",
+    "pl",
+    "pp",
+    "pt",
+    "pv",
+    "qa",
+    "qm",
+    "qx",
+    "ra",
+    "rb",
+    "rk",
+    "ro",
+    "rr",
+    "sb",
+    "sd",
+    "sn",
+    "tg",
+    "to",
+    "tu",
+    "tw",
+    "uf",
+    "ug",
+    "ul",
+    "uo",
+    "uu",
+    "vd",
+    "vf",
+    "vl",
+    "vx",
+    "we",
+    "xd",
+    "xh",
+    "xt",
+    "yr",
+    "yw",
+    "zo",
+    "zp"
+   ],
+   "reported_conflicts": []
+  },
+  "minecraft-forge 3.3.8.152": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "is the loader",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar, before other jar mods",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [
+    "aao",
+    "aaw",
+    "abc",
+    "abw",
+    "acb",
+    "ach",
+    "ack",
+    "acq",
+    "adl",
+    "adn",
+    "adz",
+    "ael",
+    "aem",
+    "aes",
+    "aez",
+    "aff",
+    "afm",
+    "agh",
+    "agm",
+    "agy",
+    "ahg",
+    "ahi",
+    "ahu",
+    "ahy",
+    "aia",
+    "ais",
+    "aiv",
+    "aiy",
+    "ajd",
+    "ajv",
+    "akf",
+    "alb",
+    "alj",
+    "alk",
+    "ama",
+    "amc",
+    "ame",
+    "amn",
+    "bb",
+    "bf",
+    "bh",
+    "bv",
+    "ct",
+    "cu",
+    "cw",
+    "cx",
+    "da",
+    "dq",
+    "dy",
+    "eh",
+    "fq",
+    "fr",
+    "fv",
+    "gf",
+    "gi",
+    "gv",
+    "ha",
+    "hm",
+    "ht",
+    "i",
+    "ic",
+    "ii",
+    "jg",
+    "jt",
+    "jx",
+    "ki",
+    "km",
+    "ko",
+    "kt",
+    "kw",
+    "l",
+    "lg",
+    "lo",
+    "lr",
+    "mm",
+    "mn",
+    "ms",
+    "my",
+    "net/minecraft/client/Minecraft",
+    "net/minecraft/client/MinecraftApplet",
+    "nh",
+    "nn",
+    "of",
+    "ol",
+    "os",
+    "ox",
+    "oz",
+    "pb",
+    "pl",
+    "pp",
+    "pt",
+    "pv",
+    "qa",
+    "qm",
+    "qx",
+    "ra",
+    "rb",
+    "rk",
+    "ro",
+    "rr",
+    "sb",
+    "sd",
+    "sn",
+    "tg",
+    "to",
+    "tu",
+    "tw",
+    "uf",
+    "ug",
+    "ul",
+    "uo",
+    "uu",
+    "vf",
+    "vl",
+    "vx",
+    "we",
+    "xd",
+    "xh",
+    "xt",
+    "yr",
+    "yw",
+    "zo",
+    "zp"
+   ],
+   "reported_conflicts": []
+  },
+  "minefactory-reloaded 1.5.3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client and server, packed together",
+   "install": "unpack the outer file, then put the client archive in the mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "Supported",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     124,
+     125,
+     129,
+     130,
+     131,
+     132
+    ],
+    "item": [
+     124,
+     987,
+     988
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "mo-creatures 3.7.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client file; multiplayer supported",
+   "install": "mods folder, after ModLoader, Forge, GuiAPI and CustomMobSpawner",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "modloader",
+     "note": "Listed as a requirement",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "guiapi",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "custommobspawner",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     4028
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "mobegg 1.2.5-2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder, left zipped",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     22457
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "mobport 0.3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "more-pistons 1.0": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     210,
+     211,
+     212,
+     213,
+     214,
+     215,
+     216,
+     217,
+     218,
+     219,
+     220
+    ]
+   },
+   "minecraft_classes": [
+    "abc"
+   ],
+   "reported_conflicts": []
+  },
+  "mypeople 0.8": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "mystcraft 0.8.6b-forge-3.3.7.135": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [
+    "aaj",
+    "alb",
+    "fq",
+    "fr",
+    "je",
+    "os",
+    "ra",
+    "xd"
+   ],
+   "reported_conflicts": []
+  },
+  "mystcraft 0.8.6b-other-build": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [
+    "aaj",
+    "alb",
+    "fq",
+    "fr",
+    "je",
+    "os",
+    "ra",
+    "xd"
+   ],
+   "reported_conflicts": []
+  },
+  "nei-buildcraft 1.0.2.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "not-enough-items",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "Adds recipes for it",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "nei-buildcraft 1.0.3.6": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "not-enough-items",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "Adds recipes for it",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "nei-forestry 1.0.0.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "not-enough-items",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "forestry",
+     "note": "Adds recipes for it",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "nei-forestry 1.1.1.20": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "not-enough-items",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "forestry",
+     "note": "Adds recipes for it",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "nei-ic2 1.0.2.9": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "not-enough-items",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Adds recipes for it",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "nei-railcraft 1.3.1.2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": null,
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "not-enough-items",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "railcraft",
+     "note": "Adds recipes for it",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "nei-redpower 1.3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "not-enough-items",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "redpower-2",
+     "note": "Adds recipes for it",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "nei-thaumcraft 1.0.6.15": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "not-enough-items",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "thaumcraft",
+     "note": "Adds recipes for it",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "nei-thaumcraft 1.1.1.19": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": null,
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "not-enough-items",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "thaumcraft",
+     "note": "Adds recipes for it",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "nei-thermal-expansion 1.0.1.2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": null,
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "not-enough-items",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "thermal-expansion",
+     "note": "Adds recipes for it",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "neipatch unversioned": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "needs Not Enough Items",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar, over an older NEI",
+   "requires": [
+    {
+     "mod": "not-enough-items",
+     "note": "Replaces three of its classes",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "nether-ores 1.2.3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     140
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "not-enough-items 1.3.0.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader with Minecraft Forge support",
+   "loader_version": null,
+   "side": "client file",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "codechickencore",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [
+    "gb"
+   ],
+   "reported_conflicts": []
+  },
+  "not-enough-items 1.2.2.4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader with Minecraft Forge support",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "codechickencore",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [
+    "gb"
+   ],
+   "reported_conflicts": []
+  },
+  "omniwrench pr2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     28100
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "optifine 1.2.5-hd-c6": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [
+    "aaw",
+    "acq",
+    "adz",
+    "amd",
+    "ct",
+    "hu",
+    "jy",
+    "l",
+    "lr",
+    "lv",
+    "mx",
+    "nl",
+    "nq",
+    "vl",
+    "wc",
+    "zq"
+   ],
+   "reported_conflicts": []
+  },
+  "pamfish-patch unversioned": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "pams-harvestcraft",
+     "note": "Required: all 18 mod items it can hand out exist in version 5.3.8.2",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [
+    "act"
+   ],
+   "reported_conflicts": []
+  },
+  "pams-clay-spawn 1.0": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "pams-desertcraft 1.7": {
+   "minecraft": [
+    "1.2.4"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     192,
+     203,
+     204
+    ],
+    "item": [
+     5217,
+     5218,
+     5219,
+     5220,
+     5221,
+     5222,
+     5223,
+     5224,
+     5225,
+     5226,
+     5227,
+     5228,
+     5229,
+     5230,
+     5231,
+     5246,
+     5247,
+     5248,
+     5249,
+     5250
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "pams-earthcraft 1.6.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     167,
+     206,
+     207,
+     208,
+     209,
+     210,
+     211,
+     212,
+     240,
+     241
+    ],
+    "item": [
+     5756,
+     5757,
+     5758,
+     5759,
+     5760,
+     5761,
+     5762,
+     5772,
+     5773,
+     5774,
+     5775,
+     5776,
+     5777,
+     5778,
+     5779,
+     5780,
+     5781,
+     5782,
+     5783,
+     5784,
+     5785,
+     5786,
+     5788,
+     5789,
+     5790,
+     5791,
+     5792,
+     5793,
+     5794,
+     5804,
+     5805,
+     5820,
+     5821,
+     5822,
+     5823,
+     5836,
+     5837,
+     5838,
+     5839,
+     5840,
+     5841,
+     5842,
+     5843,
+     5844,
+     5846,
+     5847,
+     5848,
+     5849,
+     5850,
+     5851,
+     5852,
+     5853,
+     5854,
+     5856,
+     5857,
+     5858,
+     5859,
+     5860,
+     5861,
+     5862,
+     5863,
+     5864,
+     5866,
+     5867,
+     5868,
+     5869,
+     5870,
+     5871,
+     5872,
+     5873,
+     5874,
+     5876,
+     5877,
+     5878,
+     5879,
+     5880,
+     5881,
+     5882,
+     5883,
+     5884,
+     5886,
+     5887,
+     5888,
+     5889,
+     5890,
+     5891,
+     5892,
+     5893,
+     5894,
+     5896,
+     5897,
+     5898,
+     5899,
+     5900,
+     5901,
+     5902,
+     5903,
+     5904,
+     5906,
+     5907,
+     5908,
+     5909,
+     5910,
+     5911,
+     5912,
+     5913,
+     5914,
+     5916,
+     5917,
+     5918,
+     5919,
+     5920,
+     5921,
+     5922,
+     5923,
+     5924,
+     5925,
+     5926,
+     5927,
+     5928,
+     5929,
+     5930,
+     5931,
+     5932,
+     5933,
+     5934,
+     5935,
+     5936,
+     5937,
+     5938,
+     5939,
+     5940,
+     5941,
+     5942,
+     5943,
+     5944,
+     5945,
+     5946,
+     5947,
+     5948,
+     5949,
+     5950,
+     5951,
+     5952,
+     5953,
+     5954,
+     5955,
+     5956,
+     5957,
+     5958,
+     5959,
+     5960,
+     5961,
+     5962,
+     5963,
+     5964,
+     5965,
+     5966,
+     5967,
+     5968,
+     5969,
+     5970,
+     5971,
+     5972,
+     5974,
+     5975,
+     5976,
+     5977,
+     5978,
+     5979,
+     5980,
+     5981,
+     5982,
+     5983,
+     5984,
+     5985,
+     5986,
+     5987,
+     5988,
+     5989,
+     5990,
+     5991,
+     5992,
+     5993,
+     5994,
+     5995,
+     5996,
+     5997,
+     5998,
+     5999,
+     6000,
+     6001,
+     6002,
+     6003,
+     6004,
+     6005
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "pams-get-all-the-seeds 1.2": {
+   "minecraft": [
+    "1.2.4"
+   ],
+   "loader": "ModLoader with Minecraft Forge",
+   "loader_version": null,
+   "side": null,
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "pams-harvestcraft 5.3.8.2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     165,
+     166,
+     168,
+     169,
+     170,
+     189,
+     190,
+     191,
+     215,
+     216,
+     217
+    ],
+    "item": [
+     4286,
+     4287,
+     4288,
+     4289,
+     5178,
+     5200,
+     5206,
+     5207,
+     5208,
+     5209,
+     5257,
+     5258,
+     5259,
+     5260,
+     5261,
+     5262,
+     5263,
+     5264,
+     5265,
+     5266,
+     5267,
+     5268,
+     5269,
+     5270,
+     5271,
+     5272,
+     5273,
+     5274,
+     5275,
+     5276,
+     5277,
+     5278,
+     5279,
+     5280,
+     5281,
+     5282,
+     5283,
+     5284,
+     5285,
+     5286,
+     5287,
+     5288,
+     5289,
+     5290,
+     5291,
+     5292,
+     5293,
+     5294,
+     5295,
+     5296,
+     5297,
+     5298,
+     5299,
+     5300,
+     5301,
+     5302,
+     5303,
+     5304,
+     5305,
+     5306,
+     5307,
+     5308,
+     5309,
+     5310,
+     5311,
+     5312,
+     5315,
+     5316,
+     5317,
+     5318,
+     5319,
+     5320,
+     5321,
+     5322,
+     5323,
+     5324,
+     5325,
+     5326,
+     5327,
+     5328,
+     5329,
+     5330,
+     5331,
+     5332,
+     5333,
+     5334,
+     5335,
+     5336,
+     5337,
+     5338,
+     5339,
+     5340,
+     5341,
+     5342,
+     5343,
+     5344,
+     5345,
+     5346,
+     5347,
+     5348,
+     5349,
+     5350,
+     5351,
+     5352,
+     5353,
+     5354,
+     5355,
+     5356,
+     5357,
+     5358,
+     5360,
+     5361,
+     5362,
+     5363,
+     5364,
+     5365,
+     5366,
+     5367,
+     5368,
+     5369,
+     5370,
+     5371,
+     5372,
+     5373,
+     5374,
+     5375,
+     5376,
+     5377,
+     5378,
+     5379,
+     5380,
+     5381,
+     5382,
+     5383,
+     5384,
+     5385,
+     5386,
+     5387,
+     5388,
+     5389,
+     5390,
+     5391,
+     5392,
+     5393,
+     5394,
+     5395,
+     5396,
+     5397,
+     5398,
+     5399,
+     5400,
+     5401,
+     5402,
+     5403,
+     5404,
+     5405,
+     5406,
+     5407,
+     5408,
+     5409,
+     5410,
+     5412,
+     5413,
+     5414,
+     5415,
+     5416,
+     5417,
+     5418,
+     5419,
+     5420,
+     5421,
+     5422,
+     5423,
+     5424,
+     5425,
+     5426,
+     5427,
+     5428,
+     5429,
+     5430,
+     5431,
+     5432,
+     5433,
+     5434,
+     5435,
+     5436,
+     5437,
+     5438,
+     5439,
+     5440,
+     5441,
+     5442,
+     5443,
+     5444,
+     5445,
+     5446,
+     5447,
+     5449,
+     5450,
+     5451,
+     5452,
+     5453,
+     5454,
+     5455,
+     5456,
+     5457,
+     5458,
+     5459,
+     5460,
+     5461,
+     5462,
+     5463,
+     5464,
+     5465,
+     5466,
+     5467,
+     5468,
+     5469,
+     5470,
+     5471,
+     5472,
+     5473,
+     5474,
+     5475,
+     5476,
+     5477,
+     5478,
+     5556,
+     5557,
+     5558,
+     5559,
+     5560,
+     5561,
+     5562,
+     5563,
+     5564,
+     5565,
+     5566,
+     5567,
+     5568,
+     5569,
+     5570,
+     5571,
+     5572,
+     5573,
+     5574,
+     5575,
+     5576,
+     5577,
+     5578,
+     5579,
+     5580,
+     5581,
+     5582,
+     5583,
+     5606,
+     5607,
+     5608,
+     5609,
+     5610,
+     5611,
+     5612,
+     5613,
+     5626,
+     5627,
+     5628,
+     5629,
+     5630,
+     5631,
+     5632,
+     5633,
+     5634,
+     5635,
+     5636,
+     5637,
+     5638,
+     5639,
+     5640,
+     5641,
+     5642,
+     5643,
+     5644,
+     5645,
+     5646,
+     5647,
+     5648,
+     5649,
+     5650,
+     5651,
+     5652,
+     5676,
+     5677,
+     5678,
+     5679,
+     5680,
+     5681,
+     5682,
+     5683,
+     5684,
+     5685,
+     5686,
+     5687,
+     5688,
+     5689,
+     5690,
+     5691,
+     5692,
+     5693,
+     5694,
+     5695,
+     5696,
+     5697,
+     5698,
+     5699,
+     5700,
+     5701,
+     5702,
+     5703,
+     5704,
+     6156,
+     6157,
+     6158,
+     6159,
+     6160,
+     6161,
+     6162,
+     6163,
+     6164,
+     6165,
+     6166,
+     6167,
+     6168,
+     6169,
+     6170,
+     6171,
+     6172,
+     6173,
+     6174,
+     6175,
+     6176,
+     6177,
+     6178,
+     6179,
+     6180,
+     6181,
+     6182,
+     6183,
+     6206,
+     6207,
+     6208,
+     6209,
+     6210,
+     6211,
+     6212,
+     6213,
+     6256,
+     6257,
+     6258,
+     6259,
+     6260,
+     6261,
+     6262,
+     6263,
+     6264,
+     6265,
+     6266,
+     6267,
+     6268,
+     6269,
+     6270,
+     6271,
+     6272,
+     6273,
+     6274,
+     6275,
+     6276,
+     6277,
+     6278,
+     6279,
+     6280,
+     6281,
+     6282,
+     6283,
+     6306,
+     6307,
+     6308,
+     6309,
+     6310,
+     6311,
+     6312,
+     6313
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "pams-melon-spawn 1.0": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "pams-simple-recipes 1.5": {
+   "minecraft": [
+    "1.2.4"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "parachute 1.2.5-20120601": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "playerapi client-1.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [
+    "vq"
+   ],
+   "reported_conflicts": []
+  },
+  "playerapi render-1.4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [
+    "vq",
+    "we"
+   ],
+   "reported_conflicts": []
+  },
+  "power-converters 1.3.4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     190
+    ],
+    "item": [
+     17900
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "powercraft 3.4.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "powercraft 3.4.9x": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "pstone-recipes 49.0.0": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "immibis-core",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "equivalent-exchange-2",
+     "note": "Supported",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "pull-cart 1.2.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "railcraft 5.4.7b": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client file; server file 5.4.7 existed",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     85,
+     202,
+     204,
+     205,
+     207,
+     208,
+     209
+    ],
+    "item": [
+     7000
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "railcraft 6.0.0pre25": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client file",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     85,
+     202,
+     204,
+     205,
+     207,
+     208,
+     209,
+     210,
+     211
+    ],
+    "item": [
+     7000
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "rc-mod 2.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "unpack the outer file; the inner archive goes in the mods folder and the sounds in the resources folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "redpower-2 2.0pr5b2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client files; a matching set of server files exists",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143,
+     144,
+     145,
+     146,
+     147,
+     148,
+     149,
+     150,
+     151,
+     152,
+     155
+    ],
+    "item": [
+     1000,
+     1001,
+     1002,
+     1003,
+     1004,
+     1005,
+     1006,
+     1007,
+     1008,
+     1009,
+     1010,
+     1011,
+     1012,
+     1013,
+     1014,
+     1015,
+     1016,
+     1017,
+     1018,
+     1019,
+     1020,
+     1021,
+     1022,
+     1023,
+     1024,
+     1025,
+     1026,
+     1027,
+     1028,
+     1029,
+     1030,
+     1031,
+     1032,
+     1033,
+     1034,
+     1035,
+     1036,
+     1037,
+     1038,
+     1039,
+     1040,
+     1041,
+     1042,
+     1043,
+     1044,
+     1045,
+     1046,
+     1047,
+     1048,
+     1049,
+     1050,
+     1051,
+     1052,
+     1053,
+     1054,
+     1055,
+     1056,
+     1057,
+     1058,
+     1059,
+     1060,
+     1061,
+     1062,
+     1063,
+     1064,
+     1065,
+     1066,
+     1067,
+     1068,
+     1069,
+     1070,
+     1071,
+     1072,
+     1073,
+     1075,
+     1076,
+     1077,
+     1078
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "reis-minimap 3.2-04": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [
+    "aiy"
+   ],
+   "reported_conflicts": []
+  },
+  "reis-minimap 3.2-05": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [
+    "aiy"
+   ],
+   "reported_conflicts": []
+  },
+  "render-player-api 1.3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [
+    "we"
+   ],
+   "reported_conflicts": []
+  },
+  "robotobloks-realistic-sky unversioned-1.2.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [
+    "l"
+   ],
+   "reported_conflicts": []
+  },
+  "ruins 7.4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "seasoncraftory 0.8.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "guicraftory",
+     "note": "Needed by every other Craftory mod",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     2,
+     18,
+     78,
+     79,
+     164
+    ]
+   },
+   "minecraft_classes": [
+    "abn",
+    "gu"
+   ],
+   "reported_conflicts": []
+  },
+  "seedmanager 2.4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "skinpatch-2014 unversioned": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [
+    "rv",
+    "vq"
+   ],
+   "reported_conflicts": [
+    {
+     "with_": "Player API client",
+     "text": "Both include class vq, so only one can work",
+     "basis": "historically-documented"
+    }
+   ]
+  },
+  "smart-moving unversioned-modloader-client": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder or minecraft.jar",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "playerapi",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "render-player-api",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "sneaky-pipes 0.1.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     7850,
+     7851,
+     7852,
+     7853
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "somnia v24": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [
+    "pm"
+   ],
+   "reported_conflicts": []
+  },
+  "sound-mod-enabler unversioned": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "none",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [
+    "ck"
+   ],
+   "reported_conflicts": []
+  },
+  "sparrowapi unversioned": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": null,
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "starting-inventory 1.2.5.a": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "single-player",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "statuseffecthud 1.12": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "steves-carts 1.4.4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     168,
+     169,
+     170,
+     171,
+     172,
+     173,
+     174
+    ],
+    "item": [
+     400,
+     401
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "steves-carts 1.5.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     168,
+     169,
+     170,
+     171,
+     172,
+     173,
+     174
+    ],
+    "item": [
+     400,
+     401
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "thaumcraft 2.1.6d": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "thermal-expansion 1.0.4.3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     600,
+     610
+    ],
+    "item": [
+     28000,
+     28001,
+     28002,
+     28003,
+     28010
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "thermal-expansion bc3-1.0.4.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     600,
+     601,
+     610
+    ],
+    "item": [
+     28000,
+     28001,
+     28002,
+     28003,
+     28010
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "tool-rack 1.2.0": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     3747
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "trains-and-zeppelin 2.09e": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "trains-and-zeppelin 2.1.2b": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "transformers 1.3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "ic2",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     200,
+     201
+    ],
+    "item": [
+     4329
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "treecapitator 1.2.5.e": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     17
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "treecapitator 1.2.5.h": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     17
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "treecapitator ml-1.2.5.r01": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "ModLoader",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "modloader",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "tropicraft 3.0.5": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "minecraft.jar",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     210,
+     211,
+     213,
+     214,
+     215,
+     216,
+     217,
+     218,
+     219,
+     221,
+     222,
+     223,
+     224,
+     225,
+     226,
+     227,
+     228,
+     229,
+     230,
+     231,
+     232,
+     233,
+     234,
+     235,
+     236,
+     237,
+     238,
+     239,
+     240,
+     241,
+     242,
+     243,
+     244,
+     245,
+     246,
+     247,
+     248
+    ],
+    "item": [
+     14514,
+     14515,
+     14516,
+     14517,
+     14518,
+     14519,
+     14520,
+     14521,
+     14522,
+     14523,
+     14524,
+     14525,
+     14526,
+     14527,
+     14528,
+     14529,
+     14530,
+     14531,
+     14532,
+     14533,
+     14538,
+     14540,
+     14541,
+     14546,
+     14547,
+     14548,
+     14549,
+     14550,
+     14551,
+     14552,
+     14553,
+     14554,
+     14555,
+     14556,
+     15256,
+     15257,
+     15258,
+     15259,
+     15260,
+     15261,
+     15262,
+     15263,
+     15264,
+     15265,
+     15266,
+     15267,
+     15268,
+     15269,
+     15270,
+     15271,
+     15272,
+     15273,
+     15274,
+     15275,
+     15276,
+     15279,
+     15280,
+     15281,
+     15282,
+     15283,
+     15284,
+     15286,
+     15287,
+     15288,
+     15289,
+     22759,
+     22760,
+     22761,
+     22762,
+     23256
+    ]
+   },
+   "minecraft_classes": [
+    "lr",
+    "rg",
+    "zg"
+   ],
+   "reported_conflicts": []
+  },
+  "tubestuff 49.1.2": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "immibis-core",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "twilight-forest 1.10.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     130,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139
+    ],
+    "item": [
+     7701,
+     7702,
+     7703,
+     7704,
+     7705,
+     7706,
+     7707,
+     7708,
+     7709,
+     7710,
+     7711,
+     7712,
+     7713,
+     7714,
+     7716,
+     7717,
+     7718,
+     7719,
+     7720,
+     7721,
+     7722,
+     7723,
+     7724,
+     7725,
+     7726,
+     7727,
+     7728
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "visbees 1.4.8.3.r1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "forestry",
+     "note": "1.4.8.0 or newer",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "thaumcraft",
+     "note": "2.1.6 or newer",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "buildcraft",
+     "note": "3.1.5 or newer",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {
+    "item": [
+     256,
+     6000,
+     6001,
+     6002,
+     6003,
+     6004,
+     6005,
+     6006,
+     6050
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "weaponmod 8.6.0": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "wr-cbe core-1.2.2.3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "codechickencore",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "not-enough-items",
+     "note": "The code refers to it",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "wr-cbe core-1.2.2.6": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "codechickencore",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "not-enough-items",
+     "note": "The code refers to it",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "wr-cbe addons-1.2.2.3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "codechickencore",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "not-enough-items",
+     "note": "The code refers to it",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "wr-cbe redpower-1.2.2.1": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "codechickencore",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "not-enough-items",
+     "note": "The code refers to it",
+     "confidence": "probable"
+    },
+    {
+     "mod": "redpower-2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "wr-cbe redpower-1.2.2.3": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "codechickencore",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "not-enough-items",
+     "note": "The code refers to it",
+     "confidence": "probable"
+    },
+    {
+     "mod": "redpower-2",
+     "note": "Required",
+     "confidence": "confirmed"
+    }
+   ],
+   "default_ids": {},
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  },
+  "yfm-addons 0.4": {
+   "minecraft": [
+    "1.2.5"
+   ],
+   "loader": "Minecraft Forge",
+   "loader_version": null,
+   "side": "client",
+   "install": "mods folder",
+   "requires": [
+    {
+     "mod": "minecraft-forge",
+     "note": "Required",
+     "confidence": "confirmed"
+    },
+    {
+     "mod": "forestry",
+     "note": "Required",
+     "confidence": "probable"
+    },
+    {
+     "mod": "thaumcraft",
+     "note": "Required",
+     "confidence": "probable"
+    }
+   ],
+   "default_ids": {
+    "block": [
+     2600
+    ],
+    "item": [
+     26000,
+     26001
+    ]
+   },
+   "minecraft_classes": [],
+   "reported_conflicts": []
+  }
+ },
+ "potential_conflicts": [
+  {
+   "type": "vanilla-block-replaced",
+   "releases": [
+    "farmcraftory 1.6.6"
+   ],
+   "values": [
+    60
+   ],
+   "text": "Appears to replace Minecraft block 60 on purpose (BlockRuneFarmland)",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id-vanilla",
+   "releases": [
+    "minecolony rc20"
+   ],
+   "values": [
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+   ],
+   "text": "Default block IDs 97-103, 105-110 are already used by Minecraft 1.2.5",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id-vanilla",
+   "releases": [
+    "minefactory-reloaded 1.5.3"
+   ],
+   "values": [
+    124
+   ],
+   "text": "Default block IDs 124 are already used by Minecraft 1.2.5",
+   "basis": "static-potential"
+  },
+  {
+   "type": "vanilla-block-replaced",
+   "releases": [
+    "railcraft 5.4.7b"
+   ],
+   "values": [
+    85
+   ],
+   "text": "Appears to replace Minecraft block 85 on purpose (BlockFenceReplacement)",
+   "basis": "static-potential"
+  },
+  {
+   "type": "vanilla-block-replaced",
+   "releases": [
+    "railcraft 6.0.0pre25"
+   ],
+   "values": [
+    85
+   ],
+   "text": "Appears to replace Minecraft block 85 on purpose (BlockFenceReplacement)",
+   "basis": "static-potential"
+  },
+  {
+   "type": "vanilla-block-replaced",
+   "releases": [
+    "seasoncraftory 0.8.5"
+   ],
+   "values": [
+    2,
+    18,
+    78,
+    79
+   ],
+   "text": "Appears to replace Minecraft block 2, 18, 78-79 on purpose (BlockRemoveIce, BlockRemoveSnow, BlockSnowLeaves, BlockSpringGrass)",
+   "basis": "static-potential"
+  },
+  {
+   "type": "vanilla-block-replaced",
+   "releases": [
+    "treecapitator 1.2.5.e"
+   ],
+   "values": [
+    17
+   ],
+   "text": "Appears to replace Minecraft block 17 on purpose (BlockTree)",
+   "basis": "static-potential"
+  },
+  {
+   "type": "vanilla-block-replaced",
+   "releases": [
+    "treecapitator 1.2.5.h"
+   ],
+   "values": [
+    17
+   ],
+   "text": "Appears to replace Minecraft block 17 on purpose (BlockTree)",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "additional-buildcraft-objects build-100",
+    "aether 1.9-pre1"
+   ],
+   "values": [
+    200
+   ],
+   "text": "Both default to block ID 200",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "additional-buildcraft-objects build-100",
+    "jammy-furniture 3.6"
+   ],
+   "values": [
+    200
+   ],
+   "text": "Both default to block ID 200",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "additional-buildcraft-objects build-100",
+    "transformers 1.3"
+   ],
+   "values": [
+    200
+   ],
+   "text": "Both default to block ID 200",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "additional-buildcraft-objects latest",
+    "aether 1.9-pre1"
+   ],
+   "values": [
+    200
+   ],
+   "text": "Both default to block ID 200",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "additional-buildcraft-objects latest",
+    "jammy-furniture 3.6"
+   ],
+   "values": [
+    200
+   ],
+   "text": "Both default to block ID 200",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "additional-buildcraft-objects latest",
+    "transformers 1.3"
+   ],
+   "values": [
+    200
+   ],
+   "text": "Both default to block ID 200",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "advanced-machines 1.5",
+    "aether 1.9-pre1"
+   ],
+   "values": [
+    188
+   ],
+   "text": "Both default to block ID 188",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "bcic2-crossover ib-0.08"
+   ],
+   "values": [
+    210,
+    211,
+    212
+   ],
+   "text": "Both default to block ID 210-212",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "chefcraftory pre1.3.4"
+   ],
+   "values": [
+    167,
+    168,
+    169
+   ],
+   "text": "Both default to block ID 167-169",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "compact-solars 2.3.2.10"
+   ],
+   "values": [
+    183
+   ],
+   "text": "Both default to block ID 183",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "computercraft 1.4"
+   ],
+   "values": [
+    207,
+    208,
+    209,
+    210
+   ],
+   "text": "Both default to block ID 207-210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "computercraft 1.41"
+   ],
+   "values": [
+    207,
+    208,
+    209,
+    210
+   ],
+   "text": "Both default to block ID 207-210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "equivalent-exchange-2 1.4.6.7"
+   ],
+   "values": [
+    175,
+    176,
+    177,
+    178,
+    179
+   ],
+   "text": "Both default to block ID 175-179",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "fruitcraftory 1.0.4"
+   ],
+   "values": [
+    170,
+    171,
+    172
+   ],
+   "text": "Both default to block ID 170-172",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "immibis-core 49.1.1"
+   ],
+   "values": [
+    194
+   ],
+   "text": "Both default to block ID 194",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "immibis-core 49.2.1"
+   ],
+   "values": [
+    194
+   ],
+   "text": "Both default to block ID 194",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "iron-chests 3.4.2.28"
+   ],
+   "values": [
+    181
+   ],
+   "text": "Both default to block ID 181",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "iron-chests 3.8.0.40"
+   ],
+   "values": [
+    181
+   ],
+   "text": "Both default to block ID 181",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "jammy-furniture 3.6"
+   ],
+   "values": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219
+   ],
+   "text": "Both default to block ID 200-219",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "logistics-pipes 0.5.0.8"
+   ],
+   "values": [
+    201
+   ],
+   "text": "Both default to block ID 201",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "aether 1.9-pre1",
+    "minecraft-forge 3.3.8.152"
+   ],
+   "values": [
+    "xt"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class xt, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "aether 1.9-pre1",
+    "minecraft-forge 3.4.9.171"
+   ],
+   "values": [
+    "xt"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class xt, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "more-pistons 1.0"
+   ],
+   "values": [
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219
+   ],
+   "text": "Both default to block ID 210-219",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "pams-desertcraft 1.7"
+   ],
+   "values": [
+    192,
+    203,
+    204
+   ],
+   "text": "Both default to block ID 192, 203-204",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "pams-earthcraft 1.6.5"
+   ],
+   "values": [
+    167,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212
+   ],
+   "text": "Both default to block ID 167, 206-212",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "pams-harvestcraft 5.3.8.2"
+   ],
+   "values": [
+    165,
+    166,
+    168,
+    169,
+    170,
+    189,
+    190,
+    191,
+    215,
+    216,
+    217
+   ],
+   "text": "Both default to block ID 165-166, 168-170, 189-191, 215-217",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "power-converters 1.3.4"
+   ],
+   "values": [
+    190
+   ],
+   "text": "Both default to block ID 190",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "railcraft 5.4.7b"
+   ],
+   "values": [
+    202,
+    204,
+    205,
+    207,
+    208,
+    209
+   ],
+   "text": "Both default to block ID 202, 204-205, 207-209",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "railcraft 6.0.0pre25"
+   ],
+   "values": [
+    202,
+    204,
+    205,
+    207,
+    208,
+    209,
+    210,
+    211
+   ],
+   "text": "Both default to block ID 202, 204-205, 207-211",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "steves-carts 1.4.4"
+   ],
+   "values": [
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174
+   ],
+   "text": "Both default to block ID 168-174",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "steves-carts 1.5.1"
+   ],
+   "values": [
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174
+   ],
+   "text": "Both default to block ID 168-174",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "transformers 1.3"
+   ],
+   "values": [
+    200,
+    201
+   ],
+   "text": "Both default to block ID 200-201",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "aether 1.9-pre1",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    210,
+    211,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219
+   ],
+   "text": "Both default to block ID 210-211, 213-219",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "armor-stand 1.2.5",
+    "twilight-forest 1.10.1"
+   ],
+   "values": [
+    135
+   ],
+   "text": "Both default to block ID 135",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "bcic2-crossover ib-0.08",
+    "computercraft 1.4"
+   ],
+   "values": [
+    210
+   ],
+   "text": "Both default to block ID 210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "bcic2-crossover ib-0.08",
+    "computercraft 1.41"
+   ],
+   "values": [
+    210
+   ],
+   "text": "Both default to block ID 210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "bcic2-crossover ib-0.08",
+    "jammy-furniture 3.6"
+   ],
+   "values": [
+    210,
+    211,
+    212
+   ],
+   "text": "Both default to block ID 210-212",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "bcic2-crossover ib-0.08",
+    "more-pistons 1.0"
+   ],
+   "values": [
+    210,
+    211,
+    212
+   ],
+   "text": "Both default to block ID 210-212",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "bcic2-crossover ib-0.08",
+    "pams-earthcraft 1.6.5"
+   ],
+   "values": [
+    210,
+    211,
+    212
+   ],
+   "text": "Both default to block ID 210-212",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "bcic2-crossover ib-0.08",
+    "railcraft 6.0.0pre25"
+   ],
+   "values": [
+    210,
+    211
+   ],
+   "text": "Both default to block ID 210-211",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "bcic2-crossover ib-0.08",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    210,
+    211
+   ],
+   "text": "Both default to block ID 210-211",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "better-dungeons 0.94",
+    "jammy-furniture 3.6"
+   ],
+   "values": [
+    241
+   ],
+   "text": "Both default to block ID 241",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "better-dungeons 0.94",
+    "pams-earthcraft 1.6.5"
+   ],
+   "values": [
+    241
+   ],
+   "text": "Both default to block ID 241",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "better-dungeons 0.94",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    241
+   ],
+   "text": "Both default to block ID 241",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "burn 1.2.5c",
+    "jammy-furniture 3.6"
+   ],
+   "values": [
+    234
+   ],
+   "text": "Both default to block ID 234",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "burn 1.2.5c",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    234
+   ],
+   "text": "Both default to block ID 234",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "chefcraftory pre1.3.4",
+    "pams-earthcraft 1.6.5"
+   ],
+   "values": [
+    167
+   ],
+   "text": "Both default to block ID 167",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "chefcraftory pre1.3.4",
+    "pams-harvestcraft 5.3.8.2"
+   ],
+   "values": [
+    168,
+    169
+   ],
+   "text": "Both default to block ID 168-169",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "chefcraftory pre1.3.4",
+    "steves-carts 1.4.4"
+   ],
+   "values": [
+    168,
+    169
+   ],
+   "text": "Both default to block ID 168-169",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "chefcraftory pre1.3.4",
+    "steves-carts 1.5.1"
+   ],
+   "values": [
+    168,
+    169
+   ],
+   "text": "Both default to block ID 168-169",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "computercraft 1.4",
+    "jammy-furniture 3.6"
+   ],
+   "values": [
+    207,
+    208,
+    209,
+    210
+   ],
+   "text": "Both default to block ID 207-210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "computercraft 1.4",
+    "more-pistons 1.0"
+   ],
+   "values": [
+    210
+   ],
+   "text": "Both default to block ID 210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "computercraft 1.4",
+    "pams-earthcraft 1.6.5"
+   ],
+   "values": [
+    207,
+    208,
+    209,
+    210
+   ],
+   "text": "Both default to block ID 207-210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "computercraft 1.4",
+    "railcraft 5.4.7b"
+   ],
+   "values": [
+    207,
+    208,
+    209
+   ],
+   "text": "Both default to block ID 207-209",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "computercraft 1.4",
+    "railcraft 6.0.0pre25"
+   ],
+   "values": [
+    207,
+    208,
+    209,
+    210
+   ],
+   "text": "Both default to block ID 207-210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "computercraft 1.4",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    210
+   ],
+   "text": "Both default to block ID 210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "computercraft 1.41",
+    "jammy-furniture 3.6"
+   ],
+   "values": [
+    207,
+    208,
+    209,
+    210
+   ],
+   "text": "Both default to block ID 207-210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "computercraft 1.41",
+    "more-pistons 1.0"
+   ],
+   "values": [
+    210
+   ],
+   "text": "Both default to block ID 210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "computercraft 1.41",
+    "pams-earthcraft 1.6.5"
+   ],
+   "values": [
+    207,
+    208,
+    209,
+    210
+   ],
+   "text": "Both default to block ID 207-210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "computercraft 1.41",
+    "railcraft 5.4.7b"
+   ],
+   "values": [
+    207,
+    208,
+    209
+   ],
+   "text": "Both default to block ID 207-209",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "computercraft 1.41",
+    "railcraft 6.0.0pre25"
+   ],
+   "values": [
+    207,
+    208,
+    209,
+    210
+   ],
+   "text": "Both default to block ID 207-210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "computercraft 1.41",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    210
+   ],
+   "text": "Both default to block ID 210",
+   "basis": "static-potential"
+  },
+  {
+   "type": "item-id",
+   "releases": [
+    "doggy-talents 2.2.1",
+    "pams-harvestcraft 5.3.8.2"
+   ],
+   "values": [
+    5257,
+    5258,
+    5262,
+    5263,
+    5264,
+    5265,
+    5266,
+    5267,
+    5268
+   ],
+   "text": "Both default to item ID 5257-5258, 5262-5268",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "factorization unversioned",
+    "grimoire-of-gaia 1.0.8"
+   ],
+   "values": [
+    253,
+    254
+   ],
+   "text": "Both default to block ID 253-254",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "factorization unversioned",
+    "jammy-furniture 3.6"
+   ],
+   "values": [
+    252,
+    253
+   ],
+   "text": "Both default to block ID 252-253",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "factorization unversioned",
+    "minechem 1.6"
+   ],
+   "values": [
+    253
+   ],
+   "text": "Both default to block ID 253",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "farmcraftory 1.6.6",
+    "redpower-2 2.0pr5b2"
+   ],
+   "values": [
+    145
+   ],
+   "text": "Both default to block ID 145",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "fishcraftory 2.0.1",
+    "redpower-2 2.0pr5b2"
+   ],
+   "values": [
+    150
+   ],
+   "text": "Both default to block ID 150",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "fishing-block v3",
+    "happycampers 2.7"
+   ],
+   "values": [
+    160
+   ],
+   "text": "Both default to block ID 160",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "fruitcraftory 1.0.4",
+    "pams-harvestcraft 5.3.8.2"
+   ],
+   "values": [
+    170
+   ],
+   "text": "Both default to block ID 170",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "fruitcraftory 1.0.4",
+    "steves-carts 1.4.4"
+   ],
+   "values": [
+    170,
+    171,
+    172
+   ],
+   "text": "Both default to block ID 170-172",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "fruitcraftory 1.0.4",
+    "steves-carts 1.5.1"
+   ],
+   "values": [
+    170,
+    171,
+    172
+   ],
+   "text": "Both default to block ID 170-172",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "grimoire-of-gaia 1.0.8",
+    "jammy-furniture 3.6"
+   ],
+   "values": [
+    253
+   ],
+   "text": "Both default to block ID 253",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "grimoire-of-gaia 1.0.8",
+    "minechem 1.6"
+   ],
+   "values": [
+    253
+   ],
+   "text": "Both default to block ID 253",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "id-resolver-forge-patch forge-3.3.8.152",
+    "minecraft-forge 3.3.8.152"
+   ],
+   "values": [
+    "pb",
+    "yr"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class pb, yr, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "id-resolver-forge-patch forge-3.3.8.152",
+    "minecraft-forge 3.4.9.171"
+   ],
+   "values": [
+    "pb",
+    "yr"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class pb, yr, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "jammy-furniture 3.6",
+    "logistics-pipes 0.5.0.8"
+   ],
+   "values": [
+    201
+   ],
+   "text": "Both default to block ID 201",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "jammy-furniture 3.6",
+    "minechem 1.6"
+   ],
+   "values": [
+    253
+   ],
+   "text": "Both default to block ID 253",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "jammy-furniture 3.6",
+    "more-pistons 1.0"
+   ],
+   "values": [
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220
+   ],
+   "text": "Both default to block ID 210-220",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "jammy-furniture 3.6",
+    "pams-desertcraft 1.7"
+   ],
+   "values": [
+    203,
+    204
+   ],
+   "text": "Both default to block ID 203-204",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "jammy-furniture 3.6",
+    "pams-earthcraft 1.6.5"
+   ],
+   "values": [
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    240,
+    241
+   ],
+   "text": "Both default to block ID 206-212, 240-241",
+   "basis": "static-potential"
+  },
+  {
+   "type": "item-id",
+   "releases": [
+    "jammy-furniture 3.6",
+    "pams-earthcraft 1.6.5"
+   ],
+   "values": [
+    6000,
+    6001,
+    6002,
+    6003,
+    6004,
+    6005
+   ],
+   "text": "Both default to item ID 6000-6005",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "jammy-furniture 3.6",
+    "pams-harvestcraft 5.3.8.2"
+   ],
+   "values": [
+    215,
+    216,
+    217
+   ],
+   "text": "Both default to block ID 215-217",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "jammy-furniture 3.6",
+    "railcraft 5.4.7b"
+   ],
+   "values": [
+    202,
+    204,
+    205,
+    207,
+    208,
+    209
+   ],
+   "text": "Both default to block ID 202, 204-205, 207-209",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "jammy-furniture 3.6",
+    "railcraft 6.0.0pre25"
+   ],
+   "values": [
+    202,
+    204,
+    205,
+    207,
+    208,
+    209,
+    210,
+    211
+   ],
+   "text": "Both default to block ID 202, 204-205, 207-211",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "jammy-furniture 3.6",
+    "transformers 1.3"
+   ],
+   "values": [
+    200,
+    201
+   ],
+   "text": "Both default to block ID 200-201",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "jammy-furniture 3.6",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    210,
+    211,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248
+   ],
+   "text": "Both default to block ID 210-211, 213-219, 221-248",
+   "basis": "static-potential"
+  },
+  {
+   "type": "item-id",
+   "releases": [
+    "jammy-furniture 3.6",
+    "visbees 1.4.8.3.r1"
+   ],
+   "values": [
+    6000,
+    6001,
+    6002,
+    6003,
+    6004,
+    6005,
+    6006,
+    6050
+   ],
+   "text": "Both default to item ID 6000-6006, 6050",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "logistics-pipes 0.5.0.8",
+    "transformers 1.3"
+   ],
+   "values": [
+    201
+   ],
+   "text": "Both default to block ID 201",
+   "basis": "static-potential"
+  },
+  {
+   "type": "class-replacement",
+   "releases": [
+    "minecolony rc20",
+    "optifine 1.2.5-hd-c6"
+   ],
+   "values": [
+    "nl"
+   ],
+   "text": "Both contain Minecraft class nl; whichever is installed last wins",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.3.8.152",
+    "more-pistons 1.0"
+   ],
+   "values": [
+    "abc"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class abc, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.3.8.152",
+    "mystcraft 0.8.6b-forge-3.3.7.135"
+   ],
+   "values": [
+    "alb",
+    "fq",
+    "fr",
+    "os",
+    "ra",
+    "xd"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class alb, fq, fr, os, ra, xd, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.3.8.152",
+    "mystcraft 0.8.6b-other-build"
+   ],
+   "values": [
+    "alb",
+    "fq",
+    "fr",
+    "os",
+    "ra",
+    "xd"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class alb, fq, fr, os, ra, xd, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.3.8.152",
+    "optifine 1.2.5-hd-c6"
+   ],
+   "values": [
+    "aaw",
+    "acq",
+    "adz",
+    "ct",
+    "l",
+    "lr",
+    "vl"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class aaw, acq, adz, ct, l, lr, vl, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.3.8.152",
+    "playerapi render-1.4"
+   ],
+   "values": [
+    "we"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class we, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.3.8.152",
+    "reis-minimap 3.2-04"
+   ],
+   "values": [
+    "aiy"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class aiy, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.3.8.152",
+    "reis-minimap 3.2-05"
+   ],
+   "values": [
+    "aiy"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class aiy, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.3.8.152",
+    "render-player-api 1.3"
+   ],
+   "values": [
+    "we"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class we, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.3.8.152",
+    "robotobloks-realistic-sky unversioned-1.2.5"
+   ],
+   "values": [
+    "l"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class l, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.3.8.152",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    "lr"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class lr, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.4.9.171",
+    "more-pistons 1.0"
+   ],
+   "values": [
+    "abc"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class abc, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.4.9.171",
+    "mystcraft 0.8.6b-forge-3.3.7.135"
+   ],
+   "values": [
+    "alb",
+    "fq",
+    "fr",
+    "os",
+    "ra",
+    "xd"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class alb, fq, fr, os, ra, xd, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.4.9.171",
+    "mystcraft 0.8.6b-other-build"
+   ],
+   "values": [
+    "alb",
+    "fq",
+    "fr",
+    "os",
+    "ra",
+    "xd"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class alb, fq, fr, os, ra, xd, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.4.9.171",
+    "optifine 1.2.5-hd-c6"
+   ],
+   "values": [
+    "aaw",
+    "acq",
+    "adz",
+    "ct",
+    "l",
+    "lr",
+    "vl"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class aaw, acq, adz, ct, l, lr, vl, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.4.9.171",
+    "playerapi render-1.4"
+   ],
+   "values": [
+    "we"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class we, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.4.9.171",
+    "reis-minimap 3.2-04"
+   ],
+   "values": [
+    "aiy"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class aiy, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.4.9.171",
+    "reis-minimap 3.2-05"
+   ],
+   "values": [
+    "aiy"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class aiy, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.4.9.171",
+    "render-player-api 1.3"
+   ],
+   "values": [
+    "we"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class we, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.4.9.171",
+    "robotobloks-realistic-sky unversioned-1.2.5"
+   ],
+   "values": [
+    "l"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class l, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "on-top-of-forge",
+   "releases": [
+    "minecraft-forge 3.4.9.171",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    "lr"
+   ],
+   "text": "Replaces Forge's copy of Minecraft class lr, so it goes in after Forge and may undo part of it",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "minefactory-reloaded 1.5.3",
+    "twilight-forest 1.10.1"
+   ],
+   "values": [
+    130,
+    132
+   ],
+   "text": "Both default to block ID 130, 132",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "more-pistons 1.0",
+    "pams-earthcraft 1.6.5"
+   ],
+   "values": [
+    210,
+    211,
+    212
+   ],
+   "text": "Both default to block ID 210-212",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "more-pistons 1.0",
+    "pams-harvestcraft 5.3.8.2"
+   ],
+   "values": [
+    215,
+    216,
+    217
+   ],
+   "text": "Both default to block ID 215-217",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "more-pistons 1.0",
+    "railcraft 6.0.0pre25"
+   ],
+   "values": [
+    210,
+    211
+   ],
+   "text": "Both default to block ID 210-211",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "more-pistons 1.0",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    210,
+    211,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219
+   ],
+   "text": "Both default to block ID 210-211, 213-219",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "nether-ores 1.2.3",
+    "redpower-2 2.0pr5b2"
+   ],
+   "values": [
+    140
+   ],
+   "text": "Both default to block ID 140",
+   "basis": "static-potential"
+  },
+  {
+   "type": "class-replacement",
+   "releases": [
+    "optifine 1.2.5-hd-c6",
+    "robotobloks-realistic-sky unversioned-1.2.5"
+   ],
+   "values": [
+    "l"
+   ],
+   "text": "Both contain Minecraft class l; whichever is installed last wins",
+   "basis": "static-potential"
+  },
+  {
+   "type": "class-replacement",
+   "releases": [
+    "optifine 1.2.5-hd-c6",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    "lr"
+   ],
+   "text": "Both contain Minecraft class lr; whichever is installed last wins",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "pams-desertcraft 1.7",
+    "railcraft 5.4.7b"
+   ],
+   "values": [
+    204
+   ],
+   "text": "Both default to block ID 204",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "pams-desertcraft 1.7",
+    "railcraft 6.0.0pre25"
+   ],
+   "values": [
+    204
+   ],
+   "text": "Both default to block ID 204",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "pams-earthcraft 1.6.5",
+    "railcraft 5.4.7b"
+   ],
+   "values": [
+    207,
+    208,
+    209
+   ],
+   "text": "Both default to block ID 207-209",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "pams-earthcraft 1.6.5",
+    "railcraft 6.0.0pre25"
+   ],
+   "values": [
+    207,
+    208,
+    209,
+    210,
+    211
+   ],
+   "text": "Both default to block ID 207-211",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "pams-earthcraft 1.6.5",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    210,
+    211,
+    240,
+    241
+   ],
+   "text": "Both default to block ID 210-211, 240-241",
+   "basis": "static-potential"
+  },
+  {
+   "type": "item-id",
+   "releases": [
+    "pams-earthcraft 1.6.5",
+    "visbees 1.4.8.3.r1"
+   ],
+   "values": [
+    6000,
+    6001,
+    6002,
+    6003,
+    6004,
+    6005
+   ],
+   "text": "Both default to item ID 6000-6005",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "pams-harvestcraft 5.3.8.2",
+    "power-converters 1.3.4"
+   ],
+   "values": [
+    190
+   ],
+   "text": "Both default to block ID 190",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "pams-harvestcraft 5.3.8.2",
+    "steves-carts 1.4.4"
+   ],
+   "values": [
+    168,
+    169,
+    170
+   ],
+   "text": "Both default to block ID 168-170",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "pams-harvestcraft 5.3.8.2",
+    "steves-carts 1.5.1"
+   ],
+   "values": [
+    168,
+    169,
+    170
+   ],
+   "text": "Both default to block ID 168-170",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "pams-harvestcraft 5.3.8.2",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    215,
+    216,
+    217
+   ],
+   "text": "Both default to block ID 215-217",
+   "basis": "static-potential"
+  },
+  {
+   "type": "class-replacement",
+   "releases": [
+    "playerapi client-1.5",
+    "skinpatch-2014 unversioned"
+   ],
+   "values": [
+    "vq"
+   ],
+   "text": "Both contain Minecraft class vq; whichever is installed last wins",
+   "basis": "static-potential"
+  },
+  {
+   "type": "class-replacement",
+   "releases": [
+    "playerapi render-1.4",
+    "render-player-api 1.3"
+   ],
+   "values": [
+    "we"
+   ],
+   "text": "Both contain Minecraft class we; whichever is installed last wins",
+   "basis": "static-potential"
+  },
+  {
+   "type": "class-replacement",
+   "releases": [
+    "playerapi render-1.4",
+    "skinpatch-2014 unversioned"
+   ],
+   "values": [
+    "vq"
+   ],
+   "text": "Both contain Minecraft class vq; whichever is installed last wins",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "railcraft 6.0.0pre25",
+    "tropicraft 3.0.5"
+   ],
+   "values": [
+    210,
+    211
+   ],
+   "text": "Both default to block ID 210-211",
+   "basis": "static-potential"
+  },
+  {
+   "type": "block-id",
+   "releases": [
+    "redpower-2 2.0pr5b2",
+    "twilight-forest 1.10.1"
+   ],
+   "values": [
+    136,
+    137,
+    138,
+    139
+   ],
+   "text": "Both default to block ID 136-139",
+   "basis": "static-potential"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+schema: 2
+id: better-furnaces
+record_level: full
+name:
+  value: Better Furnaces
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Adds faster furnaces from iron to extreme, with upgrades.
+people:
+- person: thefrogmc
+  role: author
+  claim:
+    value: TheFrogMC
+    confidence: probable
+    direct:
+    - ftbw
+    - bfr
+    note: Based on descriptions of later versions of a mod with this name and these furnaces.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '1.6'
+  version:
+    value: '1.6'
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.4
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name. Whether it runs on 1.2.5 is not known.
+  released:
+    value: about 2012-03-26
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: f9a5d1ec67e77f782a95373f605e9d9a7cf9ac25023d1045cb62be88a331276f
+    original_names:
+    - '[1.2.4]Better_Furnaces_V1.6.zip'
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Technology
+wanted:
+- A 1.2.5 build

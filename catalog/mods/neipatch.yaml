@@ -1,0 +1,111 @@
+schema: 2
+id: neipatch
+record_level: full
+name:
+  value: NEIPatch
+  confidence: probable
+  direct:
+  - fr
+  indirect:
+  - F1
+  note: Listed as "NEI Patch by [unknown]" in the Full Retro pack; it may be the same file.
+kind: patch
+summary: Three replacement classes for an older Not Enough Items, covering fast item transfer and click handling.
+  Dated 2012-04-28; its author is unknown.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: patches
+  mod: not-enough-items
+  claim:
+    value: Replaces NEI classes
+    confidence: confirmed
+    direct:
+    - B1
+external_ids: {}
+releases:
+- id: unversioned
+  version:
+    value: null
+    confidence: unknown
+    note: No version text inside the file.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-04-28
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: needs Not Enough Items
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar, over an older NEI
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  requires:
+  - mod: not-enough-items
+    claim:
+      value: Replaces three of its classes
+      confidence: confirmed
+      direct:
+      - B1
+      note: They match neither 1.2.2.4 nor 1.3.0.1.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 5112a55a12d2469f7895b6b693fd1186dadac95e2a900a7ca76926a33edbf4e5
+    original_names:
+    - NEIPatch.zip
+    role: patch
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: needs-review
+    gaps:
+    - Author
+    - Exact problem it fixed
+    - Target NEI version
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+  changes:
+    value: Rewrites how NEI groups inventory slots and finds the target slot for shift-clicks
+    confidence: probable
+    direct:
+    - B1
+categories:
+- Unidentified

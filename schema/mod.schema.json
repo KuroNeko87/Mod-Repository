@@ -1,0 +1,28 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"Mod record","type":"object","additionalProperties":false,
+"required":["schema","id","name","kind","record_level","summary","people","licensing","relations","releases","external_ids"],
+"$defs":{
+ "claim":{"type":"object","additionalProperties":false,"required":["value","confidence"],"properties":{
+   "value":{},"confidence":{"enum":["confirmed","probable","conflicting","unknown"]},
+   "direct":{"type":"array","items":{"type":"string"}},"indirect":{"type":"array","items":{"type":"string"}},
+   "alternatives":{"type":"array","items":{"type":"object","required":["value","from"],"additionalProperties":false,"properties":{"value":{},"from":{"type":"string"}}}},"note":{"type":"string"}}},
+ "licensing":{"type":"object","additionalProperties":false,"required":["class","claim"],"properties":{
+   "class":{"enum":["explicit-permission","restrictive","unknown","missing","public-domain","open-source"]},"claim":{"$ref":"#/$defs/claim"},"applies_to":{"enum":["this-release","other-releases","project"]}}},
+ "file":{"type":"object","additionalProperties":false,"required":["sha256","original_names","role","comparison","distribution"],"properties":{
+   "sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},"original_names":{"type":"array","minItems":1,"items":{"type":"string"}},"role":{"type":"string"},
+   "comparison":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["archive","result","checked"],"properties":{
+      "archive":{"type":"string"},"result":{"enum":["exact-match","other-release-only","same-name-different-file","different-container","not-found"]},"record":{"type":"string"},"hash":{"type":"string"},"checked":{"type":"string"},"note":{"type":"string"}}}},
+   "distribution":{"type":"object","additionalProperties":false,"required":["archive","state"],"properties":{"archive":{"enum":["included","withdrawn"]},"state":{"enum":["awaiting-approval","published","under-review","removed"]},"urls":{"type":"array","items":{"type":"string"}}}}}},
+ "release":{"type":"object","additionalProperties":false,"required":["id","version","minecraft","released","loader","side","install","requires","licensing","files","research"],"properties":{
+   "id":{"type":"string","pattern":"^[a-z0-9][a-z0-9.\\-]*$"},"version":{"$ref":"#/$defs/claim"},"minecraft":{"$ref":"#/$defs/claim"},"released":{"$ref":"#/$defs/claim"},"loader":{"$ref":"#/$defs/claim"},"loader_version":{"$ref":"#/$defs/claim"},
+   "side":{"$ref":"#/$defs/claim"},"install":{"$ref":"#/$defs/claim"},
+   "requires":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["mod","claim"],"properties":{"mod":{"type":"string"},"claim":{"$ref":"#/$defs/claim"}}}},
+   "conflicts":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["with","basis","claim"],"properties":{"with":{"type":"string"},"basis":{"enum":["static-potential","historically-documented","runtime-confirmed"]},"claim":{"$ref":"#/$defs/claim"}}}},
+   "changes":{"$ref":"#/$defs/claim"},"known_bugs":{"$ref":"#/$defs/claim"},"licensing":{"$ref":"#/$defs/licensing"},"files":{"type":"array","items":{"$ref":"#/$defs/file"}},
+   "research":{"type":"object","additionalProperties":false,"required":["status","gaps"],"properties":{"status":{"enum":["queued","active","needs-review","complete","exhausted"]},"gaps":{"type":"array","items":{"type":"string"}}}}}}},
+"properties":{"schema":{"const":2},"id":{"type":"string","pattern":"^[a-z0-9][a-z0-9\\-]*$"},"record_level":{"enum":["full","stub"]},"name":{"$ref":"#/$defs/claim"},"original_title":{"type":"string"},
+ "aliases":{"type":"array","items":{"type":"string"}},"kind":{"enum":["mod","library","addon","loader","patch","pack","unidentified"]},"categories":{"type":"array","items":{"type":"string"}},"summary":{"type":"string"},
+ "people":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["person","role","claim"],"properties":{"person":{"type":"string"},"role":{"type":"string"},"claim":{"$ref":"#/$defs/claim"}}}},
+ "links":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["type","url"],"properties":{"type":{"type":"string"},"url":{"type":"string"},"state":{"enum":["read","search-extract","unavailable","not-opened"]}}}},
+ "external_ids":{"type":"object","additionalProperties":{"type":"object"}},"licensing":{"$ref":"#/$defs/licensing"},
+ "relations":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["type","mod","claim"],"properties":{"type":{"enum":["addon-of","requires","supports","patches","successor-of","succeeded-by","derived-from"]},"mod":{"type":"string"},"claim":{"$ref":"#/$defs/claim"}}}},
+ "wanted":{"type":"array","items":{"type":"string"}},"releases":{"type":"array","items":{"$ref":"#/$defs/release"}}}}

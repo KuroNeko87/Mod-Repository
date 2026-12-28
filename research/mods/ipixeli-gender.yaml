@@ -1,0 +1,39 @@
+schema: 2
+id: ipixeli-gender
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-18.'
+  B1:
+    title: Static inspection of [1.2.5]iPixeli_Gender_Forge.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: e64122f3f95d8260a5bb37595fe6b33f1e678010538c93deceee918e057f2283
+    notes: 'Version text: Minecraft1.2.5 with Forge3.2.4 | Gender Version: 0.0.1_3. Uses ModLoader and Forge.'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Where did bit.ly/GenderMod point?
+next: Capture the listed pages with the Windows tool.

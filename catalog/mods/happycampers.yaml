@@ -1,0 +1,120 @@
+schema: 2
+id: happycampers
+record_level: full
+name:
+  value: HappyCampers
+  confidence: confirmed
+  direct:
+  - hc
+  indirect:
+  - F1
+kind: mod
+summary: Adds campfires and tents.
+people:
+- person: djgyarados
+  role: author
+  claim:
+    value: DjGyarados
+    confidence: confirmed
+    direct:
+    - hc
+licensing:
+  class: missing
+  claim:
+    value: The thread states no terms.
+    confidence: confirmed
+    direct:
+    - hc
+  applies_to: project
+relations: []
+external_ids: {}
+releases:
+- id: '2.7'
+  version:
+    value: '2.7'
+    confidence: probable
+    direct:
+    - hc
+    indirect:
+    - F1
+    note: '2.7 is the version the author lists for Minecraft 1.2.5. The code carries other numbers: 1.8.1 in one
+      class and 3.14 in another.'
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - hc
+    indirect:
+    - F1
+  released:
+    value: about 2012-04-12
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: confirmed
+    direct:
+    - hc
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: missing
+    claim:
+      value: The thread states no terms.
+      confidence: confirmed
+      direct:
+      - hc
+    applies_to: project
+  files:
+  - sha256: 438d4d7c32ad0463bff5a32b4eafef7a8ea1cfbf4ddfeee253e0f6731e6e283a
+    original_names:
+    - HappyCampers.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+  changes:
+    value: Updated to 1.2.5 and removed the beavers
+    confidence: confirmed
+    direct:
+    - hc
+categories:
+- Survival
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/wip-mods/1439902-wip-1-2-5-v2-7-happycampers-mod
+  state: read
+wanted:
+- 1 to 2.6

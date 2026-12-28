@@ -1,0 +1,100 @@
+schema: 2
+id: custommobspawner
+record_level: full
+name:
+  value: DrZhark's Custom Mob Spawner
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: library
+summary: Controls where creatures spawn. Required by Mo' Creatures and AtmosMobs.
+people:
+- person: drzhark
+  role: author
+  claim:
+    value: DrZhark
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: restrictive
+  claim:
+    value: Only the owner may distribute it; mirrors need written permission. No commercial use.
+    confidence: confirmed
+    direct:
+    - D1
+  applies_to: this-release
+relations: []
+external_ids: {}
+releases:
+- id: 1.5.1
+  version:
+    value: 1.5.1
+    confidence: confirmed
+    direct:
+    - D1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: about 2012-07-18
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: null
+    confidence: unknown
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: conflicting
+    direct:
+    - D1
+    - blog
+    alternatives:
+    - value: mods folder
+      from: bundled readme
+    - value: minecraft.jar
+      from: 2012 installation blog
+  requires: []
+  licensing:
+    class: restrictive
+    claim:
+      value: Only the owner may distribute it; mirrors need written permission. No commercial use.
+      confidence: confirmed
+      direct:
+      - D1
+    applies_to: this-release
+  files:
+  - sha256: 187b53de803108b57ce06df647eb43a9778e7a09932625a35c5a9e7113bb98e0
+    original_names:
+    - CustomMobSpawner 1.5.1.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Library

@@ -1,0 +1,56 @@
+schema: 2
+id: flora-and-soma
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-26.'
+  B1:
+    title: Static inspection of Flora-Soma-0.3.11.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 979a9f2e763c47b64b047f485539bf18ca2eb18180f133a05403363ab4180365
+    notes: 'Version text: 0.3.11 Height. Uses ModLoader and Forge.'
+  inf:
+    title: 'Minecraft Forum: InfiCraft, page 151'
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1275736-1-4-7-inficraft-updated-2013-2-17?page=151
+    notes: mDiyo answers a user running 0.3.11 and 0.3.12.
+  nat:
+    title: 'Minecraft Forum: Natura'
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1294968-natura
+    notes: Says the mod used to be part of InfiCraft as Flora & Soma.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

@@ -1,0 +1,56 @@
+schema: 2
+id: render-player-api
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-16.'
+  B1:
+    title: Static inspection of MC 1.2.5 - Render Player API 1.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 07eb6fd3d93ca24ea7a628e075d2fe17b7f8281aa05637119080e2e5045dd97a
+    notes: Contains Minecraft classes we.
+  D1:
+    title: readme.txt, from MC 1.2.5 - Render Player API 1.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f85046184765e9be6dc70bd5361dc0d558e77f90b598a908e6a1287d86ba56d5
+    path: research/private/bundled/07eb6fd3d93ca24e/readme.txt
+  D2:
+    title: changelog.txt, from MC 1.2.5 - Render Player API 1.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: ba5b1b658541fdff0f5e322531f7323eb6777d6bbbf36b3570c6348cbed57c3c
+    path: research/private/bundled/07eb6fd3d93ca24e/changelog.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

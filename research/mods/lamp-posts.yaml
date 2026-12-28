@@ -1,0 +1,47 @@
+schema: 2
+id: lamp-posts
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-23.'
+  B1:
+    title: Static inspection of LampPosts V1 - 1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: e88e1044e396ec2a59c2536319519b02d062bf515e521425e757e7c8c2a413c2
+    notes: 'Version text: V1 - 1.2.5. Uses ModLoader.'
+  lp:
+    title: '[1.1] Lamp Posts v1.1'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1280846-1-1-lamp-posts-v1-1
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Is this file by Quintinity? Another lamp post mod by a different author existed too.
+next: Capture the listed pages with the Windows tool.

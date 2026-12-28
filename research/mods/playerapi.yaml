@@ -1,0 +1,119 @@
+schema: 2
+id: playerapi
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-18.'
+  B1:
+    title: Static inspection of MC 1.2.5 - Player API client 1.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 465d66e9c2ba0f2b661f638956986573d36c59b2397e9681cd5310124ed9f06a
+    notes: Contains Minecraft classes vq.
+  D1:
+    title: readme.txt, from MC 1.2.5 - Player API client 1.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 5b155af46a8447edc0a1c726aa7e971e5a39a2dd1ee8be735025610a2620b704
+    path: research/private/bundled/465d66e9c2ba0f2b/readme.txt
+  D2:
+    title: changelog.txt, from MC 1.2.5 - Player API client 1.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: df521b80b0a2d18aba8103d2e5d7efdc3ec4587bcfc16fff726235e490ba298f
+    path: research/private/bundled/465d66e9c2ba0f2b/changelog.txt
+  B2:
+    title: Static inspection of MC 1.2.5 - Player API render 1.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 7889306361b4daf92241a2606cb46af2164ed738bfe39a33e959dc2f89355ae4
+    notes: Contains Minecraft classes vq, we.
+  D3:
+    title: changelog.playerapiclient.txt, from MC 1.2.5 - Player API render 1.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: df521b80b0a2d18aba8103d2e5d7efdc3ec4587bcfc16fff726235e490ba298f
+    path: research/private/bundled/7889306361b4daf9/changelog.playerapiclient.txt
+  D4:
+    title: readme.playerapiclient.txt, from MC 1.2.5 - Player API render 1.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 5b155af46a8447edc0a1c726aa7e971e5a39a2dd1ee8be735025610a2620b704
+    path: research/private/bundled/7889306361b4daf9/readme.playerapiclient.txt
+  D5:
+    title: changelog.renderplayerapi.txt, from MC 1.2.5 - Player API render 1.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: ba5b1b658541fdff0f5e322531f7323eb6777d6bbbf36b3570c6348cbed57c3c
+    path: research/private/bundled/7889306361b4daf9/changelog.renderplayerapi.txt
+  D6:
+    title: readme.renderplayerapi.txt, from MC 1.2.5 - Player API render 1.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f85046184765e9be6dc70bd5361dc0d558e77f90b598a908e6a1287d86ba56d5
+    path: research/private/bundled/7889306361b4daf9/readme.renderplayerapi.txt
+  D7:
+    title: readme.txt, from MC 1.2.5 - Player API render 1.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: c1c3a941df4c4f71c0ebbd09a07b4af88548cd89ab886a0d54109fb45075c632
+    path: research/private/bundled/7889306361b4daf9/readme.txt
+  D8:
+    title: changelog.txt, from MC 1.2.5 - Player API render 1.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 278376b8dd2b1fd2bc4f13587623178b628e6798dd1682dca26ba842a283c39c
+    path: research/private/bundled/7889306361b4daf9/changelog.txt
+  mc:
+    title: 'MCArchive: playerapi, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/playerapi?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: playerapi, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

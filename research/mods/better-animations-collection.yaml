@@ -1,0 +1,47 @@
+schema: 2
+id: better-animations-collection
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-20.'
+  B1:
+    title: Static inspection of BetterAnimationsCollectionV1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: dd2e7bb84718f09f8a357d2900a4bf3c3f6c1c6f5f14b5be5558b07b4a65b9f1
+    notes: Contains Minecraft classes acm, ads, ahp, dl, mu, nf, qw, sx, sy, te, vb, wr, ze.
+  ba:
+    title: '[1.2.5] The Better Animations Collection'
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1284100-1-2-5-the-better-animations-collection
+    published: '2012-06-20'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

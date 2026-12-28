@@ -1,0 +1,109 @@
+schema: 2
+id: matmos
+record_level: full
+name:
+  value: MAtmos
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Adds ambient sounds that depend on where you are.
+people:
+- person: hurricaaane
+  role: author
+  claim:
+    value: Hurricaaane
+    confidence: probable
+    direct:
+    - asc
+    note: The code is in the eu.ha3 package; Ha3 is a short form of the name.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: r12
+  version:
+    value: r12
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - '1.1'
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The code says "r12 for 1.1.x", so this is not a 1.2.5 build.
+  released:
+    value: about 2012-03-30
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 9b09e32364c026e3f9dfb7c7b7ce6052310dd7210e181371db35a112c7b399b6
+    original_names:
+    - MAtmos_packaged.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - The sound package this version downloads or needs
+    - Exact release date
+    - Original terms
+categories:
+- Sound
+wanted:
+- The build for 1.2.5 and its sound files

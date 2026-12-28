@@ -1,0 +1,136 @@
+schema: 2
+id: minecolony
+record_level: full
+name:
+  value: MineColony
+  confidence: confirmed
+  direct:
+  - B1
+  - T1
+kind: mod
+summary: Builds a colony of computer-controlled citizens such as miners, farmers, builders and lumberjacks, each
+  working from its own hut.
+people:
+- person: rscott6666
+  role: developer of RC20
+  claim:
+    value: rscott6666
+    confidence: confirmed
+    direct:
+    - T1
+- person: tomasso-lacozzini
+  role: credited author of early version 0.26
+  claim:
+    value: Tomasso Lacozzini
+    confidence: probable
+    direct:
+    - A1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No licence text was reachable. A 2013 user comment says the source was not open.
+relations:
+- type: succeeded-by
+  mod: minecolonies
+  claim:
+    value: MineColonies
+    confidence: probable
+    direct:
+    - T2
+    note: Renamed in 2013 according to the project forum.
+external_ids:
+  mcarchive:
+    slug: minecolony
+    url: https://mcarchive.net/mods/minecolony
+links:
+- type: original-thread
+  url: https://minecolony.proboards.com/thread/779/mine-colony-rc20-minecraft-1
+  state: search-extract
+categories:
+- NPCs
+- Building
+wanted:
+- Outer RC20 package with MineColony.properties
+- RC19 and earlier
+releases:
+- id: rc20
+  version:
+    value: rc20
+    confidence: confirmed
+    direct:
+    - B1
+    - T1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+    - T1
+  released:
+    value: '2012-07-13'
+    confidence: confirmed
+    direct:
+    - T1
+    note: Date of the first forum posts. The newest item inside this copy is dated a day later, so it may be a re-upload.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: The mod class uses only the ModLoader interface.
+  side:
+    value: null
+    confidence: unknown
+    note: Single-player client file; server support not established.
+  install:
+    value: mods folder
+    confidence: probable
+    direct:
+    - T3
+    indirect:
+    - B1
+    note: The original package put this zip in a "Put into mods folder" directory. It also carries two Minecraft
+      classes, which may need installing into minecraft.jar.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No release-specific statement recovered. Terms found for other releases are recorded on the mod, not
+        assumed here.
+  files:
+  - sha256: f7a1226db44cef87778f0e457a035cc795c1c8637f4876ceddf34a58a7a8cdf1
+    original_names:
+    - MineColony rc20.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/minecolony
+      checked: '2026-12-27'
+      note: Only 0.26 for Beta 1.2_02 is listed.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Original outer download, probably with MineColony.properties and instructions
+    - Licence
+    - Changelog
+  known_bugs:
+    value: Occasional crashes while the game shows "Saving chunks"
+    confidence: probable
+    direct:
+    - T1
+    note: From a user reply in the release thread.

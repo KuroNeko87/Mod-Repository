@@ -1,0 +1,20 @@
+schema: 2
+id: minecolonies
+record_level: stub
+name:
+  value: MineColonies
+  confidence: probable
+  indirect:
+  - F0
+kind: mod
+summary: The later continuation of MineColony.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: Not researched yet.
+relations: []
+external_ids: {}
+releases: []

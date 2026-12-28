@@ -1,0 +1,48 @@
+schema: 2
+id: tropicraft
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-05-16.'
+  B1:
+    title: Static inspection of Tropicraft v3.0.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 7c96a2de033d96e2bfc48ba72b25b4f6957b69fd9fdeb029a718680d47d00cb6
+    notes: 'Version text: LAPI Version 3.0 for MC 1.2.5; ModLoader 1.2.5; Tropicraft Dimension v3.0 for MC 1.2.5;
+      Tropicraft v3.0 for MC 1.2.5. Uses ModLoader and Forge. Contains Minecraft classes lr, rg, zg.'
+  D1:
+    title: EncyclopediaTropica.txt, from Tropicraft v3.0.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 6f326b7070ae8289120a6ecb620293066d64c5388636578937107297fbddd4bf
+    path: research/private/bundled/7c96a2de033d96e2/tropicalmod/EncyclopediaTropica.txt
+  mc:
+    title: 'MCArchive: tropicraft, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/tropicraft?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: tropicraft, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

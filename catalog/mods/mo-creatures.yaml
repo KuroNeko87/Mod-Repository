@@ -1,0 +1,171 @@
+schema: 2
+id: mo-creatures
+record_level: full
+name:
+  value: DrZhark's Mo' Creatures
+  confidence: confirmed
+  direct:
+  - R1
+kind: mod
+summary: Adds dozens of animals and monsters, including rideable horses, big cats, sharks, ogres and werewolves.
+people:
+- person: drzhark
+  role: author
+  claim:
+    value: DrZhark
+    confidence: confirmed
+    direct:
+    - R1
+- person: blockdaddy
+  role: textures and design
+  claim:
+    value: Kent C Jensen (BlockDaddy)
+    confidence: confirmed
+    direct:
+    - R1
+- person: atomicstryker
+  role: multiplayer port for 1.2.5
+  claim:
+    value: AtomicStryker
+    confidence: confirmed
+    direct:
+    - R1
+licensing:
+  class: open-source
+  claim:
+    value: The later project is marked GPLv3.
+    confidence: probable
+    direct:
+    - T3
+    note: Not evidence of the terms in 2012.
+  applies_to: other-releases
+relations:
+- type: requires
+  mod: custommobspawner
+  claim:
+    value: Required
+    confidence: confirmed
+    direct:
+    - R1
+    - B1
+- type: requires
+  mod: guiapi
+  claim:
+    value: Required
+    confidence: confirmed
+    direct:
+    - R1
+    - B1
+external_ids:
+  mcarchive:
+    slug: mocreatures
+    url: https://mcarchive.net/mods/mocreatures
+  curseforge:
+    project: 229260
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/viewtopic.php?f=25&t=86929
+  state: not-opened
+categories:
+- Mobs
+wanted:
+- 3.7.1 server build
+- 3.0 to 3.7.0
+releases:
+- id: 3.7.1
+  version:
+    value: 3.7.1
+    confidence: confirmed
+    direct:
+    - R1
+    note: The code still says 3.7.0.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - R1
+    - B1
+  released:
+    value: '2012-07-19'
+    confidence: probable
+    direct:
+    - T1
+    indirect:
+    - F1
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+    - R1
+  side:
+    value: client file; multiplayer supported
+    confidence: probable
+    direct:
+    - R1
+  install:
+    value: mods folder, after ModLoader, Forge, GuiAPI and CustomMobSpawner
+    confidence: confirmed
+    direct:
+    - R1
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - R1
+      - B1
+  - mod: modloader
+    claim:
+      value: Listed as a requirement
+      confidence: confirmed
+      direct:
+      - R1
+      note: Forge for 1.2.5 includes its own ModLoader replacement.
+  - mod: guiapi
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - R1
+      - B1
+  - mod: custommobspawner
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - R1
+      - B1
+  licensing:
+    class: missing
+    claim:
+      value: The readme has a copyright line but no terms.
+      confidence: confirmed
+      direct:
+      - R1
+    applies_to: this-release
+  files:
+  - sha256: 45116713c56e5f608c1f9be4b7799e1ab168d7f8b0b981b99b347045450a106b
+    original_names:
+    - DrZhark's Mo'Creatures Mod v3.7.1.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/mocreatures
+      checked: '2026-12-27'
+      note: Newest listed is 2.13.2 for Beta 1.8.1.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Terms for this release
+  changes:
+    value: Fixed an ExtraBiomes incompatibility, a server crash and a horse color bug
+    confidence: confirmed
+    direct:
+    - R1

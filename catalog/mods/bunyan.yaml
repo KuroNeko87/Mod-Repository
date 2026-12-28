@@ -1,0 +1,109 @@
+schema: 2
+id: bunyan
+record_level: full
+name:
+  value: Bunyan
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Adds giant trees that must be felled piece by piece.
+people:
+- person: scottkillen
+  role: author
+  claim:
+    value: ScottKillen
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: explicit-permission
+  claim:
+    value: 'Minecraft Mod Public License: distribution allowed under its conditions.'
+    confidence: confirmed
+    direct:
+    - D3
+  applies_to: this-release
+relations: []
+external_ids: {}
+releases:
+- id: '1.5'
+  version:
+    value: '1.5'
+    confidence: conflicting
+    direct:
+    - D2
+    indirect:
+    - F1
+    alternatives:
+    - value: '1.5'
+      from: file name
+    - value: '1.3'
+      from: bundled mod information
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-25
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: explicit-permission
+    claim:
+      value: 'Minecraft Mod Public License: distribution allowed under its conditions.'
+      confidence: confirmed
+      direct:
+      - D3
+    applies_to: this-release
+  files:
+  - sha256: 362bbb9823d4982d31c3839558cd46636431c7d0ba3d5be68a08805653c4cc07
+    original_names:
+    - zz_10_bunyan-1.5-ssp.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+categories:
+- World generation

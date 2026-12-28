@@ -1,0 +1,83 @@
+schema: 2
+id: dimensional-anchors
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-22.'
+  B1:
+    title: Static inspection of zdimensional-anchor_rev3.2_for_1.2.5-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 8936b24ffa0184102ce7cc58d4149360dd60f5c34d679eee170e5097dcd87f09
+    notes: Uses ModLoader and Forge.
+  D1:
+    title: mcmod.info, from zdimensional-anchor_rev3.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: c24b5a4188600e0e15d9699208cab3b89b8342aef045668626b7ae2931dc627d
+    path: research/private/bundled/8936b24ffa018410/mcmod.info
+  D2:
+    title: LICENSE.TXT, from zdimensional-anchor_rev3.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/8936b24ffa018410/immibis/LICENSE.TXT
+  D3:
+    title: mod_ImmiChunkLoaders.info.txt, from zdimensional-anchor_rev3.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: c72c3e52281b7ab5e73846d4ad0c1fea307e56216dcdecaa068fd577a2dba624
+    path: research/private/bundled/8936b24ffa018410/immibis/chunkloader/mod_ImmiChunkLoaders.info.txt
+  D4:
+    title: LICENSE.TXT, from zdimensional-anchor_rev3.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/8936b24ffa018410/mod_shared/immibis/LICENSE.TXT
+  D5:
+    title: mod_ImmiChunkLoaders.info.txt, from zdimensional-anchor_rev3.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: c72c3e52281b7ab5e73846d4ad0c1fea307e56216dcdecaa068fd577a2dba624
+    path: research/private/bundled/8936b24ffa018410/mod_shared/immibis/chunkloader/mod_ImmiChunkLoaders.info.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

@@ -1,0 +1,63 @@
+schema: 2
+id: pams-get-all-the-seeds
+status: complete
+sources:
+  F1:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: File name gives version 1.2 and Minecraft 1.2.4; the single class is dated 2012-03-27.
+  B1:
+    title: Static inspection of Pam's Get all the Seeds 1.2 (MC 1.2.4).rar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 91e46e138fbb907b1455cb2ab6de30ef53db0bd7372f6d5fd5500af0ec7791e3
+    notes: One class. Reports "1.2.3". Adds grass seed drops through Forge.
+  T1:
+    title: Pam's Mods
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1274678-1-6-x-1-5-2-others-pams-mods-feb-9th-im-back?cookieTest=1
+    notes: State of late 2013. Covers 1.4.6 and later only. Pack permission dated 2013-01-28 applies to 1.4.6 or
+      higher.
+  T2:
+    title: 'CurseForge: Pam''s Get All the Seeds!'
+    reliability: curated
+    type: project-page
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.curseforge.com/minecraft/mc-mods/pams-get-all-the-seeds
+    notes: Later releases; All Rights Reserved.
+  fc:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: Web search
+  query: Pam's Get all the Seeds mod Minecraft 1.2.4 1.2.5 forum
+  date: '2026-12-27'
+  result: partial
+  note: Later versions only.
+  language: en
+- where: MCArchive
+  query: Full mod list
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Research with Pam's other 1.2.x files.

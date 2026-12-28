@@ -1,0 +1,47 @@
+schema: 2
+id: chickenchunks
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-25.'
+  B1:
+    title: Static inspection of ChickenChunks-Client 1.0.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 50f1d9638550c52a51660e8f47e5dc7e266602decb44737e9a7da06900ec655a
+    notes: Uses ModLoader and Forge. Refers to CodeChickenCore.
+  cbs:
+    title: ChickenBones' old versions page
+    reliability: primary
+    type: download-page
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: http://chickenbones.net/Files/Old_Versions/
+    notes: Only the search extract could be read; the page itself loops.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

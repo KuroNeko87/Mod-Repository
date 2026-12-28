@@ -1,0 +1,104 @@
+schema: 2
+id: rc-mod
+record_level: full
+name:
+  value: The RC Mod
+  confidence: confirmed
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Adds remote-controlled vehicles.
+people:
+- person: skerp
+  role: author
+  claim:
+    value: Skerp
+    confidence: confirmed
+    direct:
+    - B1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '2.1'
+  version:
+    value: '2.1'
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-15
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: unpack the outer file; the inner archive goes in the mods folder and the sounds in the resources folder
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 00f8d792ed15f3c761f30ab653724d1617023cb3691d04455f520d0e5e9541cb
+    original_names:
+    - The RC Mod v2.1[1.2.5].zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Transport

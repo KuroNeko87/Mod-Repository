@@ -1,0 +1,70 @@
+schema: 2
+id: huge-trees-are-huge
+status: needs-review
+sources:
+  F1:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: Named HTv2.1; every entry dated 2012-04-05.
+  B1:
+    title: Static inspection of HTv2.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 5d8b1b5ba87e93ab0c43c7950b89e889b3ba1c7e7de586a4930a7df6de57ce25
+    notes: No mod class and no loader references. Contains Minecraft classes qk and zc, which call the TREE_ classes.
+      Text includes "Generating forest, please wait". Tree options are stored as preferences.
+  T1:
+    title: '[1.4.7] Huge Trees are Huge v2.3.2'
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277438-1-4-7-huge-trees-are-huge-v2-3-2
+    published: '2011-10-02'
+    notes: First post as last edited 2013-01-15. Lists a 1.2.5 client and server download, but not file names.
+  V1:
+    title: 'Video review: Huge Trees are Huge (1.2.5)'
+    reliability: contemporary
+    type: video
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.youtube.com/watch?v=0X6sq9XKW2A
+    notes: 'Links the thread under its title at the time: "[1.2.5] Huge Trees are Huge v2.1 Forests are back! SMP".'
+  fc:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: Web search
+  query: HTv2.1 TPManager TreePref huge trees mod 1.2.5
+  date: '2026-12-27'
+  result: found
+  note: Led to the likely name.
+  language: en
+- where: Web search
+  query: '"Huge Trees are Huge" v2.1 1.2.5 thread author'
+  date: '2026-12-27'
+  result: found
+  language: en
+- where: MCArchive
+  query: Full mod list
+  date: '2026-12-27'
+  result: found
+  language: en
+questions:
+- Is HTv2.1.zip the file name of the author's 1.2.5 client download?
+next: Check Wayback captures of topic 680540 from April to June 2012 for download names.

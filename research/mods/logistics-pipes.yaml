@@ -1,0 +1,74 @@
+schema: 2
+id: logistics-pipes
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-05-07, 2012-08-31.'
+  B1:
+    title: Static inspection of LogisticsPipes-BC3-0.2.5B.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: f61fc5e2ad079a8821d74754a1479b9123092e7ec88b3ad5aa929fea010b7777
+    notes: 'Version text:  (built with Minecraft 1.2.5, Buildcraft 3.1.5, Forge 3.1.2.90). Uses ModLoader and Forge.
+      Refers to BuildCraft API.'
+  D1:
+    title: version.txt, from LogisticsPipes-BC3-0.2.5B.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 490a4b691cd3fb336348a3d99e5b7c4ddb9f1252fad52d728aac5a87c1031fc9
+    path: research/private/bundled/f61fc5e2ad079a88/net/minecraft/src/version.txt
+  B2:
+    title: Static inspection of LogisticsPipes-client-0.5.0.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: a536f48fe64057185cf177ac3cc51df8f1b1b948a752ee1197dd5de11a85fd8c
+    notes: Uses ModLoader and Forge. Refers to BuildCraft API, Forestry API, IC2 API, NotEnoughItems.
+  D2:
+    title: mcmod.info, from LogisticsPipes-client-0.5.0.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 8a65141303514c1cd97121e96af47e25c97b6c01a1bab1ac9758b4184dbc531f
+    path: research/private/bundled/a536f48fe6405718/mcmod.info
+  lpg:
+    title: RS485/LogisticsPipes on GitHub
+    reliability: primary
+    type: repository
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://github.com/RS485/LogisticsPipes
+  mc:
+    title: 'MCArchive: logipipes, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/logipipes?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: logipipes, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

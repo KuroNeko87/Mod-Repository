@@ -1,0 +1,109 @@
+schema: 2
+id: pams-simple-recipes
+record_level: full
+name:
+  value: Pam's Simple Recipes
+  confidence: confirmed
+  direct:
+  - pam
+  indirect:
+  - F1
+kind: mod
+summary: Adds a small set of convenience recipes.
+people:
+- person: pamharvestcraft
+  role: author
+  claim:
+    value: MatrexsVigil (Pam)
+    confidence: confirmed
+    direct:
+    - pam
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '1.5'
+  version:
+    value: '1.5'
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.4
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The file name says 1.2.4. The code says 1.2.3.
+  released:
+    value: about 2012-07-14
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 883a7ab0674c86c65989be3010b0faaa14170a54d0a40d91533623c248b6c190
+    original_names:
+    - Pam's Simple Recipes 1.5 (MC 1.2.4).zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Crafting
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1274678-pams-mods
+  state: search-extract

@@ -1,0 +1,47 @@
+schema: 2
+id: equivalent-exchange-2
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-25.'
+  B1:
+    title: Static inspection of EE2ClientV1.4.6.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 29e39dac91c7753bfc67a49741a96b827f2e38edbcf84de49195c57630c70695
+    notes: 'Version text: %d.%d.%d.%d. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from EE2ClientV1.4.6.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 3ed6619d70ea2fd80532a83b896973a3ee2310248b4cdac7a2ce42332c0e53fa
+    path: research/private/bundled/29e39dac91c7753b/mcmod.info
+  mc:
+    title: 'MCArchive: ee2, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/ee2?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: ee2, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

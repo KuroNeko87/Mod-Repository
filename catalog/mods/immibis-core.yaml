@@ -1,0 +1,177 @@
+schema: 2
+id: immibis-core
+record_level: full
+name:
+  value: Immibis Core
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: library
+summary: Shared code for immibis' mods.
+people:
+- person: immibis
+  role: author
+  claim:
+    value: immibis
+    confidence: confirmed
+    direct:
+    - D2
+licensing:
+  class: open-source
+  claim:
+    value: MIT-style licence, included in the file.
+    confidence: confirmed
+    direct:
+    - D2
+  applies_to: this-release
+relations: []
+external_ids: {}
+releases:
+- id: 49.1.1
+  version:
+    value: 49.1.1
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2012-07-05
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: MIT-style licence, included in the file.
+      confidence: confirmed
+      direct:
+      - D2
+    applies_to: this-release
+  files:
+  - sha256: 49baef27bd278489e64a81008a62ea8f6f6f9135949912fc041503a7ddf4f1b6
+    original_names:
+    - immibis-core_49.1.1_for_1.2.5-client.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+- id: 49.2.1
+  version:
+    value: 49.2.1
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D6
+  released:
+    value: about 2012-08-21
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: open-source
+    claim:
+      value: MIT-style licence, included in the file.
+      confidence: confirmed
+      direct:
+      - D7
+    applies_to: this-release
+  files:
+  - sha256: 2a0bcdf9242d32657c5b38008cd6bd6bc0068ae17a378ed00ae55b3915ceaf33
+    original_names:
+    - immibis-core_49.2.1_for_1.2.5-client.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+categories:
+- Library
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/1001131-
+  state: not-opened

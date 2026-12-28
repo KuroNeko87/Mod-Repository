@@ -1,0 +1,109 @@
+schema: 2
+id: ruins
+record_level: full
+name:
+  value: Ruins
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Generates ruins from template files that players can write themselves.
+people:
+- person: atomicstryker
+  role: maintainer
+  claim:
+    value: AtomicStryker
+    confidence: probable
+    direct:
+    - ru
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '7.4'
+  version:
+    value: '7.4'
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  released:
+    value: about 2012-04-12
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 479779ab0c5f5c3eb1907b61aa937eab6c6cf8909812e772a6a6f35689107ad1
+    original_names:
+    - Ruins 1.2.5 client.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - The templates folder, which this download does not contain
+    - Exact release date
+    - Original terms
+categories:
+- World generation
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1282339-26-1-2-forge-and-neoforge-ruins-structure
+  state: search-extract
+wanted:
+- Template set for 7.4

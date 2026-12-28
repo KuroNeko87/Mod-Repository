@@ -1,0 +1,120 @@
+schema: 2
+id: advanced-solar-panels
+record_level: full
+name:
+  value: Advanced Solar Panels
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: addon
+summary: Adds stronger solar panels to IndustrialCraft 2.
+people:
+- person: sentimel
+  role: author
+  claim:
+    value: SeNtiMeL
+    confidence: probable
+    direct:
+    - mc
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: ic2
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - B1
+external_ids:
+  mcarchive:
+    slug: advancedsolarpanels
+    url: https://mcarchive.net/mods/advancedsolarpanels
+releases:
+- id: 3.0.0
+  version:
+    value: 3.0.0
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-04-23
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The code uses its interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 6481e067ff99d43a00a618b419e933b43c8cb329702092b5e884fde08c2a4405
+    original_names:
+    - mod_zAdvancedSolarPanel_3_0_0_client.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/advancedsolarpanels?gvsn=1.2.5
+      hash: sha256:6481e067ff99d43a00a618b419e933b43c8cb329702092b5e884fde08c2a4405
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Technology

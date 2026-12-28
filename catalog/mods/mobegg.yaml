@@ -1,0 +1,107 @@
+schema: 2
+id: mobegg
+record_level: full
+name:
+  value: mobEgg
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Developer tool that adds an egg for spawning any chosen mob. The source code is included.
+people:
+- person: mmm
+  role: author
+  claim:
+    value: MMM
+    confidence: probable
+    direct:
+    - D1
+    note: The readme is unsigned. Its terms and layout match the littleMaidMob readme word for word.
+licensing:
+  class: explicit-permission
+  claim:
+    value: Use, modification and reposting are allowed; commercial use is not.
+    confidence: confirmed
+    direct:
+    - D1
+  applies_to: this-release
+relations: []
+external_ids: {}
+releases:
+- id: 1.2.5-2
+  version:
+    value: 1.2.5 Rev2
+    confidence: confirmed
+    direct:
+    - D1
+    - B1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: about 2012-04-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder, left zipped
+    confidence: confirmed
+    direct:
+    - D1
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: explicit-permission
+    claim:
+      value: Use, modification and reposting are allowed; commercial use is not.
+      confidence: confirmed
+      direct:
+      - D1
+    applies_to: this-release
+  files:
+  - sha256: da65424f8a12338bafe9985f71deeb060adc2108521439d24aaf5bac49ec47b8
+    original_names:
+    - mobEgg-1_2_5-2.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+categories:
+- Developer tools
+original_title: 開発者向けMob招喚卵MOD mobEgg

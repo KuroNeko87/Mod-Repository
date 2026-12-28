@@ -1,0 +1,44 @@
+schema: 2
+id: yfm-addons
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-24.'
+  B1:
+    title: Static inspection of yfmAddons_0.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 3c3e26a98fe07b12e202c205e47b1f52698628aeac5a45a2f98998f10e9249ec
+    notes: 'Version text: 0.4. Uses ModLoader and Forge.'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: Web search
+  query: yfmAddons Forestry Thaumcraft 1.2.5
+  date: '2026-12-27'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Who is behind "yfm"?
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

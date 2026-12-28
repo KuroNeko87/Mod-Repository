@@ -1,0 +1,123 @@
+schema: 2
+id: advanced-backpacks
+record_level: full
+name:
+  value: Backpack (FML port)
+  confidence: confirmed
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Darkk6's Forge port of MightyPork's wearable backpacks.
+people:
+- person: mightypork
+  role: original author
+  claim:
+    value: MightyPork
+    confidence: confirmed
+    direct:
+    - B1
+- person: darkk6
+  role: author of the FML port
+  claim:
+    value: darkk6
+    confidence: confirmed
+    direct:
+    - B1
+licensing:
+  class: restrictive
+  claim:
+    value: The start-up message marks this version as a test build that should not be distributed.
+    confidence: confirmed
+    direct:
+    - B1
+  applies_to: this-release
+relations: []
+external_ids:
+  mcarchive:
+    slug: mightypork-backpacks
+    url: https://mcarchive.net/mods/mightypork-backpacks
+releases:
+- id: 2.3.5
+  version:
+    value: 2.3.5
+    confidence: conflicting
+    direct:
+    - B1
+    indirect:
+    - F1
+    alternatives:
+    - value: 2.3.5
+      from: file name
+    - value: 1.2.5_v2.5 FML
+      from: version text in the code
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  released:
+    value: about 2012-04-24
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: restrictive
+    claim:
+      value: The start-up message marks this version as a test build that should not be distributed.
+      confidence: confirmed
+      direct:
+      - B1
+    applies_to: this-release
+  files:
+  - sha256: 38c5a4953f03f0f8a43b7567cb3529cdc7ed039478b84880ba57f37bf1d2af6a
+    original_names:
+    - Backpack_v2.3.5_FML_Client.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/mightypork-backpacks?gvsn=1.2.5
+      checked: '2026-12-27'
+      note: MCArchive holds the original 1.2.5 client and server, not this port.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Storage
+wanted:
+- The original MightyPork 1.2.5 files (on MCArchive)

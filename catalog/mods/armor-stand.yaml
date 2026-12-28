@@ -1,0 +1,112 @@
+schema: 2
+id: armor-stand
+record_level: full
+name:
+  value: Armor Stand
+  confidence: confirmed
+  direct:
+  - rs
+  - rs2
+  indirect:
+  - F1
+kind: mod
+summary: Adds a stand that displays a set of armor.
+people:
+- person: risugami
+  role: author
+  claim:
+    value: Risugami
+    confidence: confirmed
+    direct:
+    - rs
+    - rs2
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 1.2.5
+  version:
+    value: 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The code says 1.2.5 without saying what it refers to.
+  released:
+    value: about 2012-04-02
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: c01efdec6eb60978889e1c987a99fa972aabec4aab0f6f8049ca914e904db7a6
+    original_names:
+    - ArmorStand.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Building
+- Storage
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/75440-v123-risugamis-mods-everything-updated/
+  state: not-opened

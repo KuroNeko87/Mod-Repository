@@ -1,0 +1,115 @@
+schema: 2
+id: id-resolver
+record_level: full
+name:
+  value: ID Resolver
+  confidence: confirmed
+  direct:
+  - idt
+  indirect:
+  - F1
+kind: mod
+summary: Finds and fixes clashing block and item IDs when the game starts.
+people:
+- person: sharose
+  role: author
+  claim:
+    value: ShaRose
+    confidence: confirmed
+    direct:
+    - idt
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 1.2.5-update-2-raw
+  version:
+    value: 1.2.5 Update 2, RAW
+    confidence: confirmed
+    direct:
+    - B1
+    note: RAW comes from the file name; it probably means the build without the patched Minecraft classes.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  released:
+    value: about 2012-07-25
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the jar mods in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  - mod: guiapi
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 19451b550d3326275a9a3d5133d637f3450194112ba3f68e378819e5f3e68c76
+    original_names:
+    - IDResolver_1.2.5-Update-2-RAW.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Utility
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1274300-1-5-1-id-resolver-finally-updated
+  state: search-extract
+wanted:
+- The normal (non-RAW) build

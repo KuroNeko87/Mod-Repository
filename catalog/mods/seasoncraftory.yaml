@@ -1,0 +1,120 @@
+schema: 2
+id: seasoncraftory
+record_level: full
+name:
+  value: SeasonCraftory
+  confidence: confirmed
+  direct:
+  - cr
+  indirect:
+  - F1
+kind: mod
+summary: Adds four seasons that change the look of the world.
+people:
+- person: comicretrolution
+  role: author
+  claim:
+    value: ComicRetrolution
+    confidence: confirmed
+    direct:
+    - cr
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 0.8.5
+  version:
+    value: 0.8.5
+    confidence: conflicting
+    direct:
+    - B1
+    indirect:
+    - F1
+    alternatives:
+    - value: 0.8.5
+      from: file name
+    - value: 1.1.0
+      from: version text in the code
+    note: The code still reports an older number, so the file name is the better guide.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-04-14
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: guicraftory
+    claim:
+      value: Needed by every other Craftory mod
+      confidence: probable
+      direct:
+      - cr
+      note: Based on the later thread and period guides.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: e62dd67c3d7d962b22da90c34505eac7b556882e4e605e2977075d4c1ac775a2
+    original_names:
+    - SeasonCraftory0.8.5.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- World generation
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277176-1-6-2-1-5-2-forge-smp-comicretrolutions-craftory
+  state: read

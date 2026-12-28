@@ -1,0 +1,192 @@
+schema: 2
+id: extrabiomesxl
+record_level: full
+name:
+  value: ExtraBiomesXL
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Adds dozens of new biomes, trees and plants.
+people:
+- person: misterfiber
+  role: author
+  claim:
+    value: MisterFiber
+    confidence: confirmed
+    direct:
+    - D4
+- person: scottkillen
+  role: author
+  claim:
+    value: ScottKillen
+    confidence: confirmed
+    direct:
+    - D4
+licensing:
+  class: explicit-permission
+  claim:
+    value: 'Minecraft Mod Public License: distribution allowed under its conditions.'
+    confidence: confirmed
+    direct:
+    - D5
+  applies_to: this-release
+relations: []
+external_ids: {}
+releases:
+- id: 2.2.6
+  version:
+    value: 2.2.6
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2012-07-07
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: explicit-permission
+    claim:
+      value: 'Minecraft Mod Public License: distribution allowed under its conditions.'
+      confidence: confirmed
+      direct:
+      - D5
+    applies_to: this-release
+  files:
+  - sha256: aa539b5e63f45a10af6be28858864131eb4b121e51c251c669256fca0f78c6d5
+    original_names:
+    - extrabiomes-xl-2.2.6-ssp.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 2.2.7
+  version:
+    value: 2.2.7
+    confidence: conflicting
+    direct:
+    - D9
+    indirect:
+    - F1
+    alternatives:
+    - value: 2.2.7
+      from: file name
+    - value: 2.2.6
+      from: bundled mod information
+    note: It differs from 2.2.6 in 25 files, so it is a real update with an old information file.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D6
+  released:
+    value: about 2012-07-28
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: explicit-permission
+    claim:
+      value: 'Minecraft Mod Public License: distribution allowed under its conditions.'
+      confidence: confirmed
+      direct:
+      - D10
+    applies_to: this-release
+  files:
+  - sha256: 88fd2c518b66b0e890c07b11c0a9a15b9aaf178f874d056dcf5e76b12f7a7c7e
+    original_names:
+    - extrabiomes-xl-2.2.7-ssp.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- World generation
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/1090288-
+  state: not-opened
+wanted:
+- '1.16'
