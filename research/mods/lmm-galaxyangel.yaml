@@ -1,0 +1,58 @@
+schema: 2
+id: lmm-galaxyangel
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-14.'
+  B1:
+    title: Static inspection of littleMaidMob-GalaxyAngel_mtex_v2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: c849f77f13abf7db4563381cf426fd3a376e844fc7b07844ac17de2b058b24fb
+    notes: No code; images or sounds only.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  w15:
+    title: 'littleMaidMob wiki: texture packs based on other works'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://w.atwiki.jp/littlemaidmob/pages/15.html
+    group: lmwiki
+    notes: Lists title, author and required models. Says most files can no longer be downloaded because the forum
+      has closed.
+  con:
+    title: Japanese forum thread 176, posts by conatsu
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=2800
+    notes: 'Search extract only. Terms: no commercial use, no reposting or secondary distribution.'
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

@@ -1,0 +1,124 @@
+schema: 2
+id: lmm-mahoro
+record_level: full
+name:
+  value: Mahoromatic model (まほろまてぃっく)
+  confidence: probable
+  direct:
+  - w16
+  indirect:
+  - F1
+  note: Matched by abbreviation and character names inside; the English title is for this catalog.
+kind: pack
+summary: A maid model based on Mahoromatic. The wiki credits MMM and moyu.
+people:
+- person: moyu
+  role: author
+  claim:
+    value: moyu
+    confidence: probable
+    direct:
+    - w16
+- person: mmm
+  role: co-author
+  claim:
+    value: MMM
+    confidence: probable
+    direct:
+    - w16
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: littlemaidmob
+  claim:
+    value: Pack for littleMaidMob
+    confidence: probable
+    direct:
+    - w16
+external_ids: {}
+releases:
+- id: v2r1
+  version:
+    value: v2r1
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with, and dated in the lifetime of, littleMaidMob 1.2.5.
+  released:
+    value: about 2012-04-21
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: confirmed
+    direct:
+    - B1
+    note: Loaded by the mod it belongs to.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder, left zipped
+    confidence: probable
+    direct:
+    - w16
+    indirect:
+    - F1
+  requires:
+  - mod: littlemaidmob
+    claim:
+      value: Required
+      confidence: probable
+      direct:
+      - w16
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 84f00bbddc1e8e205d3c405f66e10a5e7a2c039647795742bed57706cfd04797
+    original_names:
+    - littleMaidMob-1_2_5-Mahoro_mdl%2Bmdltex_v2r1.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Models
+- Textures
+original_title: まほろまてぃっく
+links:
+- type: original-thread
+  url: http://forum.minecraftuser.jp/viewtopic.php?t=176
+  state: unavailable

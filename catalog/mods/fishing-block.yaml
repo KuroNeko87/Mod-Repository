@@ -1,0 +1,107 @@
+schema: 2
+id: fishing-block
+record_level: full
+name:
+  value: Fishing Block
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Adds a block that fishes for you.
+people:
+- person: nicko21
+  role: author
+  claim:
+    value: Nicko21
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: missing
+  claim:
+    value: The bundled readme states no terms.
+    confidence: confirmed
+    direct:
+    - D1
+  applies_to: this-release
+relations: []
+external_ids: {}
+releases:
+- id: v3
+  version:
+    value: V3
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The code says 1.2.5 without saying what it refers to.
+  released:
+    value: about 2012-04-30
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: confirmed
+    direct:
+    - D1
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: missing
+    claim:
+      value: The bundled readme states no terms.
+      confidence: confirmed
+      direct:
+      - D1
+    applies_to: this-release
+  files:
+  - sha256: 5f8964a44154d584d4e21c827a6a80a505b6b74375437dab9817168e81017ae6
+    original_names:
+    - FishingBlockV3.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+categories:
+- Food

@@ -1,0 +1,118 @@
+schema: 2
+id: extra-bees
+record_level: full
+name:
+  value: Extra Bees
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: addon
+summary: Adds many bee species and products to Forestry.
+people:
+- person: binnie
+  role: author
+  claim:
+    value: Alex Binnie
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: forestry
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - D1
+external_ids: {}
+releases:
+- id: 1.3.2d-experimental
+  version:
+    value: 1.3.2 experimental (d)
+    confidence: confirmed
+    direct:
+    - B1
+    note: The letter d comes from the file name.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2012-07-23
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: forestry
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - D1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: d3cbae5c17ba6ad1c591aaab1953528eb6236e6f126b1f0c088c6a852abd2a3c
+    original_names:
+    - extrabees-1.3.2d_exp.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Farming
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/1324321-125spforestry-extra-bees-100-adds-new-species-and-combs/
+  state: not-opened
+wanted:
+- 1.3.2 stable

@@ -1,0 +1,223 @@
+schema: 2
+id: powercraft
+record_level: full
+name:
+  value: PowerCraft
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Conveyor belts, logic gates, lasers, a transmutation chamber and more redstone machines.
+people:
+- person: mightypork
+  role: author
+  claim:
+    value: MightyPork
+    confidence: confirmed
+    direct:
+    - D2
+- person: ercinee
+  role: helped with conveyor belts
+  claim:
+    value: Ercinee
+    confidence: confirmed
+    direct:
+    - D2
+- person: xor19
+  role: developer
+  claim:
+    value: XOR19
+    confidence: confirmed
+    direct:
+    - D4
+- person: rapus95
+  role: developer
+  claim:
+    value: Rapus95
+    confidence: confirmed
+    direct:
+    - D4
+- person: darkhog
+  role: contributor
+  claim:
+    value: Darkhog
+    confidence: confirmed
+    direct:
+    - D4
+licensing:
+  class: restrictive
+  claim:
+    value: Distribution in original or modified form is allowed with conditions
+    confidence: conflicting
+    direct:
+    - D2
+    - D1
+    alternatives:
+    - value: Distribution in original or modified form is allowed with conditions
+      from: bundled LICENSE.txt
+    - value: All rights reserved; not for modpacks
+      from: bundled readme.txt
+    note: Two files in the same download disagree.
+  applies_to: this-release
+relations: []
+external_ids: {}
+releases:
+- id: 3.4.5
+  version:
+    value: 3.4.5
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D3
+  released:
+    value: about 2012-07-17
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: restrictive
+    claim:
+      value: Distribution in original or modified form is allowed with conditions
+      confidence: conflicting
+      direct:
+      - D2
+      - D1
+      alternatives:
+      - value: Distribution in original or modified form is allowed with conditions
+        from: bundled LICENSE.txt
+      - value: All rights reserved; not for modpacks
+        from: bundled readme.txt
+      note: Two files in the same download disagree.
+    applies_to: this-release
+  files:
+  - sha256: 9477f1c7a50fd0123348c12333cbc77cc7933990a8ea2f9e36ce114a167fe95c
+    original_names:
+    - PowerCraft_v3-4-5_mc1-2-5.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 3.4.9x
+  version:
+    value: 3.4.9x
+    confidence: confirmed
+    direct:
+    - B2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D4
+  released:
+    value: about 2012-08-05
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: restrictive
+    claim:
+      value: Distribution in original or modified form is allowed with conditions
+      confidence: conflicting
+      direct:
+      - D5
+      - D4
+      alternatives:
+      - value: Distribution in original or modified form is allowed with conditions
+        from: bundled LICENSE.txt
+      - value: All rights reserved; not for modpacks
+        from: bundled readme.txt
+      note: Two files in the same download disagree.
+    applies_to: this-release
+  files:
+  - sha256: d05e5afac27de2cbf46d9155ceb05818aed53e0efa96e4f6f415cf317335e7f6
+    original_names:
+    - PowerCraft_v3-4-9_mc1-2-5.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Redstone
+- Technology

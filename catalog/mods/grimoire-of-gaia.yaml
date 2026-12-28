@@ -1,0 +1,113 @@
+schema: 2
+id: grimoire-of-gaia
+record_level: full
+name:
+  value: Grimoire of Gaia
+  confidence: confirmed
+  direct:
+  - gg
+  indirect:
+  - F1
+kind: mod
+summary: Adds monster-girl mobs and their weapons and drops.
+people:
+- person: silentine
+  role: author
+  claim:
+    value: Silentine
+    confidence: confirmed
+    direct:
+    - gg
+licensing:
+  class: restrictive
+  claim:
+    value: Modpack use allowed with credit, a link to the thread and no profit.
+    confidence: confirmed
+    direct:
+    - gg
+  applies_to: other-releases
+relations: []
+external_ids: {}
+releases:
+- id: 1.0.8
+  version:
+    value: 1.0.8
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The code says 1.2.5 without saying what it refers to.
+  released:
+    value: about 2012-08-18
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: restrictive
+    claim:
+      value: Modpack use allowed with credit, a link to the thread and no profit.
+      confidence: confirmed
+      direct:
+      - gg
+    applies_to: other-releases
+  files:
+  - sha256: 97beb32cd64502cf053a0ce931dfd33245f68b4b3217995e36f37a04a1ac122d
+    original_names:
+    - GrimoireofGaia1.0.8.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+categories:
+- Mobs
+- Combat
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1284614-grimoire-of-gaia-3-1-12-2-1-7-1-updated-01-27-2020
+  state: search-extract

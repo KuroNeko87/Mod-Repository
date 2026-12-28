@@ -1,0 +1,129 @@
+schema: 2
+id: nei-ic2
+record_level: full
+name:
+  value: NEI IC2 Plugin
+  confidence: confirmed
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: addon
+summary: Adds IndustrialCraft 2 recipes to Not Enough Items.
+people:
+- person: mistaqur
+  role: author
+  claim:
+    value: mistaqur
+    confidence: confirmed
+    direct:
+    - B1
+    note: The code is in the mistaqur package.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: not-enough-items
+  claim:
+    value: Plugin
+    confidence: confirmed
+    direct:
+    - B1
+external_ids:
+  mcarchive:
+    slug: nei-industrialcraft%C2%B2
+    url: https://mcarchive.net/mods/nei-industrialcraft%C2%B2
+releases:
+- id: 1.0.2.9
+  version:
+    value: 1.0.2.9
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-29
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  - mod: not-enough-items
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: ic2
+    claim:
+      value: Adds recipes for it
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 63da8cd29e3ab11a31e9e0d48e55e7b5df262e2a0947b24d096eae019e6e71d0
+    original_names:
+    - NEI_IC2Plugin 1.0.2.9.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/nei-industrialcraft%C2%B2?gvsn=1.2.5
+      checked: '2026-12-27'
+      note: Some of its entries were hidden and could not be checked.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Interface
+wanted:
+- 1.0.3.11 (on MCArchive)

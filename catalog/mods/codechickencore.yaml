@@ -1,0 +1,178 @@
+schema: 2
+id: codechickencore
+record_level: full
+name:
+  value: CodeChickenCore
+  confidence: confirmed
+  direct:
+  - cbs
+  indirect:
+  - F1
+kind: library
+summary: Shared code for Chicken_Bones' mods, including Not Enough Items.
+people:
+- person: chickenbones
+  role: author
+  claim:
+    value: Chicken_Bones
+    confidence: confirmed
+    direct:
+    - cbs
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 0.5.5
+  version:
+    value: 0.5.5
+    confidence: confirmed
+    direct:
+    - B1
+    note: Version marker in the code.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-23
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - mfn
+    indirect:
+    - F1
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: fc4b24ca3a1dbd442a924cb8ca2036cf14d99d88e3f2e8643bea5d7a82527cb0
+    original_names:
+    - CodeChickenCore-Client 0.5.5.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 0.5.3
+  version:
+    value: 0.5.3
+    confidence: confirmed
+    direct:
+    - B2
+    note: Version marker in the code. The file name is only an ID given by a launcher.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-06-07
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - mfn
+    indirect:
+    - F1
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 787bb483b61f07a438dcdfe79de007c2fd9094810d68861afbf193eed43f2a52
+    original_names:
+    - 5e1071b8-6150-4e52-b8ce-485b3095cb0e.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Library
+links:
+- type: download-page
+  url: http://chickenbones.net/Files/Old_Versions/
+  state: unavailable
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/909223-125-smp-chickenbones-mods/
+  state: not-opened

@@ -1,0 +1,83 @@
+schema: 2
+id: iron-chests
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-03, 2012-07-12.'
+  B1:
+    title: Static inspection of mod_ironchests-client-3.4.2.28.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 7c838ad6dd762020858ff42f13a71d41117731b0ebbbd32733ecd81bace118cf
+    notes: Uses ModLoader and Forge.
+  D1:
+    title: ironchestversion.properties, from mod_ironchests-client-3.4.2.28.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 1d8ccbf376379bea0061b41d496dfc310c9d17bdf6e06672e38204def07a539c
+    path: research/private/bundled/7c838ad6dd762020/ironchestversion.properties
+  D2:
+    title: mcmod.info, from mod_ironchests-client-3.4.2.28.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: e56fda377adcf044fca8200de9e2365e813fde8309679db5ee8761f3c7c59219
+    path: research/private/bundled/7c838ad6dd762020/mcmod.info
+  B2:
+    title: Static inspection of mod_ironchests-client-3.8.0.40.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 413826f2fcd81f973d160de4e3c6eaca52bb8140599d3fa1f649101495c19c7d
+    notes: Uses ModLoader and Forge.
+  D3:
+    title: ironchestversion.properties, from mod_ironchests-client-3.8.0.40.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: b1a1f07df2b4da3e9118ccc1fb911cb96e5f27e5e71c0251df93c762d4ab592d
+    path: research/private/bundled/413826f2fcd81f97/ironchestversion.properties
+  D4:
+    title: mcmod.info, from mod_ironchests-client-3.8.0.40.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 39c43543f9cd5b07723108e2ef6c884eaaff20375b8b681f1048564871574de0
+    path: research/private/bundled/413826f2fcd81f97/mcmod.info
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

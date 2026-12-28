@@ -1,0 +1,120 @@
+schema: 2
+id: nei-thermal-expansion
+record_level: full
+name:
+  value: NEI Thermal Expansion Plugin
+  confidence: confirmed
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: addon
+summary: Adds Thermal Expansion recipes to Not Enough Items.
+people:
+- person: mistaqur
+  role: author
+  claim:
+    value: mistaqur
+    confidence: confirmed
+    direct:
+    - B1
+    note: The code is in the mistaqur package.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: not-enough-items
+  claim:
+    value: Plugin
+    confidence: confirmed
+    direct:
+    - B1
+external_ids:
+  mcarchive:
+    slug: nei-thermal-expansion
+    url: https://mcarchive.net/mods/nei-thermal-expansion
+releases:
+- id: 1.0.1.2
+  version:
+    value: 1.0.1.2
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+    note: Listed under this version by MCArchive with the same hash.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-08-17
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: null
+    confidence: unknown
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: not-enough-items
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: thermal-expansion
+    claim:
+      value: Adds recipes for it
+      confidence: probable
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 586bc817e2d5352fa0f545eee611051c44d44244b0f8c5dddb20221a36d2052d
+    original_names:
+    - NEI_thermalexpansion_1.0.1.2.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/nei-thermal-expansion?gvsn=1.2.5
+      hash: sha256:586bc817e2d5352fa0f545eee611051c44d44244b0f8c5dddb20221a36d2052d
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Interface

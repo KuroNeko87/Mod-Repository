@@ -1,0 +1,38 @@
+schema: 2
+id: laser-mod
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-09.'
+  B1:
+    title: Static inspection of Laser Mod 1.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 7127a259346715f56881d86a7316aa2205803c6353e34e994cd358c0f7c14720
+    notes: 'Version text: 1.4. Uses ModLoader and Forge.'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

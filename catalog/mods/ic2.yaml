@@ -1,0 +1,185 @@
+schema: 2
+id: ic2
+record_level: full
+name:
+  value: IndustrialCraft 2
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Electric machines, generators, nuclear reactors, crops and high-tech tools.
+people:
+- person: ic2-team
+  role: author
+  claim:
+    value: IC2 Dev Team (Alblaka, Player and others)
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: ic2
+    url: https://mcarchive.net/mods/ic2
+releases:
+- id: '1.97'
+  version:
+    value: '1.97'
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-06-23
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 87dc6daa69b0594512db09bb736e8eaf7a6d9c0df1d264c97bca6ba01180a98a
+    original_names:
+    - industrialcraft-2-client_1.97.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ic2?gvsn=1.2.5
+      hash: sha256:87dc6daa69b0594512db09bb736e8eaf7a6d9c0df1d264c97bca6ba01180a98a
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: '1.103'
+  version:
+    value: '1.103'
+    confidence: confirmed
+    direct:
+    - B2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-08-09
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: d993095b177b5fea54613cdd085d39536841efc67991d5f93706749cc7a30e67
+    original_names:
+    - industrialcraft-2-client_1.103.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ic2?gvsn=1.2.5
+      hash: sha256:d993095b177b5fea54613cdd085d39536841efc67991d5f93706749cc7a30e67
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Technology
+links:
+- type: project-site
+  url: http://www.industrial-craft.net
+  state: not-opened
+wanted:
+- 1.95b and other 1.2.5 builds
+- Server files (on MCArchive)

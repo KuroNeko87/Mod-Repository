@@ -1,0 +1,56 @@
+schema: 2
+id: lmm-okota-touhou
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-21.'
+  B1:
+    title: Static inspection of littleMaidMob-okotaTOUHOU_V1.2.5-1a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 03874e6d871b83ada35a45de33495ea34354485727ace977db6828d4cff1e28a
+    notes: Class files only; no version text found.
+  D1:
+    title: readme.txt, from littleMaidMob-okotaTOUHOU_V1.2.5-1a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 60717c7d797b25b681e0261181332d55d322ddc9b8dd0e1fe5fd10337b405e11
+    path: research/private/bundled/03874e6d871b83ad/readme.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  w16:
+    title: 'littleMaidMob wiki: maid models'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://w.atwiki.jp/littlemaidmob/pages/16.html
+    group: lmwiki
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

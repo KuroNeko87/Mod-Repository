@@ -1,0 +1,197 @@
+schema: 2
+id: ic2-nuclear-control
+record_level: full
+name:
+  value: IC2 Nuclear Control
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: addon
+summary: Adds remote monitors, thermometers and alarms for IndustrialCraft 2 reactors.
+people:
+- person: shedar
+  role: author
+  claim:
+    value: Shedar
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: ic2
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - B1
+external_ids: {}
+releases:
+- id: 1.1.9b
+  version:
+    value: 1.1.9b
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-06-18
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The code uses its interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 66123e5bbfd30f57674d8d011f3a69cce23342716472779384be8566875ff968
+    original_names:
+    - IC2NuclearControl_client_v1.1.9b.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 1.1.10b
+  version:
+    value: 1.1.10b
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2012-07-17
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+      note: The code uses its interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 76a6ad47d1f6ba92309382aeae8b850f172ebee9a7b4cc80a3094e9deda2377d
+    original_names:
+    - IC2NuclearControl_client_v1.1.10b.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Technology
+links:
+- type: original-thread
+  url: http://forum.industrial-craft.net/index.php?page=Thread&threadID=5915
+  state: not-opened
+wanted:
+- 1.1.8

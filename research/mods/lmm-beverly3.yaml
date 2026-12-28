@@ -1,0 +1,47 @@
+schema: 2
+id: lmm-beverly3
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-07.'
+  B1:
+    title: Static inspection of littleMaidMob-Beverly3-v2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: c67ec0221791c9a939629d7df36652532ecaae84ec2d7fd638efef8c84e08e14
+    notes: Class files only; no version text found.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  w16:
+    title: 'littleMaidMob wiki: maid models'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://w.atwiki.jp/littlemaidmob/pages/16.html
+    group: lmwiki
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

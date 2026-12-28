@@ -1,0 +1,38 @@
+schema: 2
+id: optifine
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-19.'
+  B1:
+    title: Static inspection of OptiFine_1.2.5_HD_C6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 7d67b32c758156f6dabe0693dec9b35c1092126e391b7961c6375a4846a4f354
+    notes: Contains Minecraft classes aaw, acq, adz, amd, ct, hu, jy, l, lr, lv, mx, nl, nq, vl, wc, zq.
+  mc:
+    title: 'MCArchive: optifine, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/optifine?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: optifine, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

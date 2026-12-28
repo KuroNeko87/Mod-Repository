@@ -1,0 +1,56 @@
+schema: 2
+id: lmm-yukkuri
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-21.'
+  B1:
+    title: Static inspection of littleMaidMob-Yukkuri_V1.2.5-1a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 4d1132b5320dc1b5fa553f2948aabaa96f026427e32bec7024bc5866c7d0186b
+    notes: Class files only; no version text found.
+  D1:
+    title: readme.txt, from littleMaidMob-Yukkuri_V1.2.5-1a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 360203b681142d442ff9a2977f440273bcd03717a0e2543018153530d0c21ed3
+    path: research/private/bundled/4d1132b5320dc1b5/readme.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  w16:
+    title: 'littleMaidMob wiki: maid models'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://w.atwiki.jp/littlemaidmob/pages/16.html
+    group: lmwiki
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

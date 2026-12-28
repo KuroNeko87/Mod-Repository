@@ -1,0 +1,39 @@
+schema: 2
+id: pamfish-patch
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2015-03-14.'
+  B1:
+    title: Static inspection of pamfish.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 739c67ff5ff9e9553418be986d3c97191ada7382ecce7bc9ef3216909e371d3e
+    notes: Contains Minecraft classes act.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Did Pam publish it, or was it made by a player? The 2015 date is three years after HarvestCraft 5.3.8.2.
+next: Look for a fishing add-on in Wayback captures of the HarvestCraft thread.

@@ -1,0 +1,45 @@
+schema: 2
+id: modloader
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: No dates inside.
+  rs:
+    title: 'Minecraft Forum: Armor Stand Mod video thread'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/show-your-creation/videos/1617330-armor-stand-mod
+  rs2:
+    title: 'Minecraft Forum: I got this idea from Risugami'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/minecraft-java-edition/suggestions/51253-tool-racks
+  mc:
+    title: 'MCArchive: modloader, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/modloader?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: modloader, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

@@ -1,0 +1,111 @@
+schema: 2
+id: mffs
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-22, 2012-07-29, 2012-08-25.'
+  B1:
+    title: Static inspection of mffs_rev7_for_1.2.5-client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 845d8c5570a1bc8d1eda5d7dd27ca712b9de120b1c383870f0c67d257716b36e
+    notes: 'Version text: /mffs/mod_ModularForceFieldSystem.info.txt; version. Uses ModLoader and Forge. Refers
+      to IC2 API.'
+  D1:
+    title: mcmod.info, from mffs_rev7_for_1.2.5-client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: bc4b3777a2771f714269bc0ecae75e9981307115065411ca82df5f5ab6a9e52c
+    path: research/private/bundled/845d8c5570a1bc8d/mcmod.info
+  D2:
+    title: changelog.txt, from mffs_rev7_for_1.2.5-client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: a018da6bf4afde0a8892c50396800ad66b91e813fb735cb5ea695468246ccb51
+    path: research/private/bundled/845d8c5570a1bc8d/mffs/changelog.txt
+  D3:
+    title: mod_ModularForceFieldSystem.info.txt, from mffs_rev7_for_1.2.5-client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 8c1badd4dfb986fe2e2e0e162d13d86467ca789ae5b60fcb9b1f370e48b9897e
+    path: research/private/bundled/845d8c5570a1bc8d/mffs/mod_ModularForceFieldSystem.info.txt
+  D4:
+    title: changelog.txt, from mffs_rev7_for_1.2.5-client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: a018da6bf4afde0a8892c50396800ad66b91e813fb735cb5ea695468246ccb51
+    path: research/private/bundled/845d8c5570a1bc8d/mod_shared/mffs/changelog.txt
+  D5:
+    title: mod_ModularForceFieldSystem.info.txt, from mffs_rev7_for_1.2.5-client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 8c1badd4dfb986fe2e2e0e162d13d86467ca789ae5b60fcb9b1f370e48b9897e
+    path: research/private/bundled/845d8c5570a1bc8d/mod_shared/mffs/mod_ModularForceFieldSystem.info.txt
+  B2:
+    title: Static inspection of mod_ModularForceFieldSystemV2_beta4_client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: d7ad3166fb6f54e60cb51dc944a43fadd51edbdbdfdf428e46f2d1a6b0529ebd
+    notes: 'Version text: V2 for 1.2.5 Beta4. Uses ModLoader and Forge. Refers to IC2 API.'
+  B3:
+    title: Static inspection of mod_ModularForceFieldSystemV2.0.6.1.0_client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: e6c963b0c911dde7aa2caf0fe4774eea86961a7baa9e2b4f787187bd2be6df67
+    notes: Uses ModLoader and Forge. Refers to IC2 API.
+  D6:
+    title: mcmod.info, from mod_ModularForceFieldSystemV2.0.6.1.0_client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 12b21aa6a8f1a467554267073e71d57e8cc5fdc88731910ccbeccca4d9e40e7c
+    path: research/private/bundled/e6c963b0c911dde7/mcmod.info
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

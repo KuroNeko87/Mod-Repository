@@ -1,0 +1,123 @@
+schema: 2
+id: bucketcraft
+record_level: full
+name:
+  value: BucketCraft
+  confidence: confirmed
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Adds buckets made from different materials.
+people:
+- person: kuzon
+  role: author
+  claim:
+    value: Kuzon
+    confidence: confirmed
+    direct:
+    - B1
+- person: mightypork
+  role: author
+  claim:
+    value: MightyPork
+    confidence: confirmed
+    direct:
+    - B1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: bucket-craft
+    url: https://mcarchive.net/mods/bucket-craft
+releases:
+- id: 1.2.5
+  version:
+    value: for 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+    note: The code still says "MC 1.2.3". No separate version number was found.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: conflicting
+    direct:
+    - mc
+    - B1
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.2.5
+      from: file name and MCArchive
+    - value: 1.2.3
+      from: version text in the code
+  released:
+    value: about 2012-04-10
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 9458ee191c4fae662b867bcd3fc6c098dea70b89b43d6b1d506e6e16b8d0720e
+    original_names:
+    - BucketCraft_1-2-5.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/bucket-craft?gvsn=1.2.5
+      hash: sha256:9458ee191c4fae662b867bcd3fc6c098dea70b89b43d6b1d506e6e16b8d0720e
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Tools

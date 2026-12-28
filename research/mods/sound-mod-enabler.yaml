@@ -1,0 +1,39 @@
+schema: 2
+id: sound-mod-enabler
+status: needs-review
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2015-07-05.'
+  B1:
+    title: Static inspection of Sound Enabler.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: cb4895587109dd8f0001b41e369d3d2e2a9be593d77b5a5199d379f8a32dbe3c
+    notes: Contains Minecraft classes ck.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Who made it, and which resource server did it use?
+next: Search for "SoundModEnabler.cfg" on the archived Minecraft Forum.

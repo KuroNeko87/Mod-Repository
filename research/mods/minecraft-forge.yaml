@@ -1,0 +1,139 @@
+schema: 2
+id: minecraft-forge
+status: complete
+sources:
+  F1:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: One file has an ID instead of a name.
+  B1:
+    title: Static inspection of forge-1.2.5-3.4.9.171-client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: dd6f66865bf04b89fd80a5041c6f9e81e0caefd266097447c73d7e924f67875a
+    notes: Contains 124 replaced or added short-named Minecraft classes.
+  B2:
+    title: Static inspection of 9fdb49e5-f2ff-42eb-b6dc-fb5e09891665.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 606e7e860725a3beac211c8814377be05fce2f0d4d31e6591a08a56124883e68
+    notes: Contains 123 short-named Minecraft classes.
+  I1:
+    title: Forge 3.4.9.171 mod information
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 2209b82cd4100116dfdf5563fc12a9e43c4c7d86eb90a648f08be963fc0c70a5
+    path: research/private/bundled/dd6f66865bf04b89/mod_MinecraftForge.info
+    notes: Bundled in forge-1.2.5-3.4.9.171-client.zip
+  I2:
+    title: Forge 3.3.8.152 mod information
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 166f4ac714d6fa40435b070b6a12d38f97b415197df1c910fb73057e92919089
+    path: research/private/bundled/606e7e860725a3be/mod_MinecraftForge.info
+    notes: Bundled in 9fdb49e5-f2ff-42eb-b6dc-fb5e09891665.jar
+  L1:
+    title: Minecraft Forge Public Licence 1.0
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 43b7f97838919135ac63f8e4e62f3df1e023348820435387b04bbd8307da2ec0
+    path: research/private/bundled/dd6f66865bf04b89/MinecraftForge-License.txt
+    notes: Bundled in forge-1.2.5-3.4.9.171-client.zip
+  L2:
+    title: FML licence (LGPL 2.1 or later)
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 0aa26af4f30d160818c2483eb172363833c2f2fa7eccd37208150694d4405131
+    path: research/private/bundled/dd6f66865bf04b89/LICENSE-fml.txt
+    notes: Bundled in forge-1.2.5-3.4.9.171-client.zip
+  L3:
+    title: Minecraft Forge Public Licence, 3.3.8.152 copy
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 43b7f97838919135ac63f8e4e62f3df1e023348820435387b04bbd8307da2ec0
+    path: research/private/bundled/606e7e860725a3be/MinecraftForge-License.txt
+    notes: Bundled in 9fdb49e5-f2ff-42eb-b6dc-fb5e09891665.jar
+  P1:
+    title: FML build information
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 7e7ad1fadc9116db6b569c60dfc430efeb6838a4fdb94fcfde74c5769f1ed461
+    path: research/private/bundled/dd6f66865bf04b89/fmlversion.properties
+    notes: Bundled in forge-1.2.5-3.4.9.171-client.zip
+  P2:
+    title: FML build information, 3.3.8.152
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 323e2f128edd43d47930ac66918e4e74de863630b5a52b5e8fa9dc04317bce01
+    path: research/private/bundled/606e7e860725a3be/fmlversion.properties
+    notes: Bundled in 9fdb49e5-f2ff-42eb-b6dc-fb5e09891665.jar
+  T1:
+    title: Forge downloads for 1.2.5
+    reliability: primary
+    type: download-page
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://files.minecraftforge.net/net/minecraftforge/forge/index_1.2.5.html
+    notes: 'Client 3.4.9.171: MD5 4daa9b21a8205fcbed43ed7fc8b0a341, dated 2012-08-03.'
+  A1:
+    title: 'MCArchive: Minecraft Forge, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/minecraftforge?gvsn=1.2.5
+    group: mcarchive
+  T2:
+    title: 'Mine & Blade: Battlegear thread, installation steps'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1279775-1-2-5-forge-mine-blade-battlegear-discontinued
+searches:
+- where: Web search
+  query: mcarchive.net Minecraft Forge 1.2.5 3.4.9.171
+  date: '2026-12-27'
+  result: found
+  language: en
+- where: MCArchive
+  query: minecraftforge, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Compare build 152 with the hash on Forge's own page.

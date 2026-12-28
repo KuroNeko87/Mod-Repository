@@ -1,0 +1,197 @@
+schema: 2
+id: computercraft
+record_level: full
+name:
+  value: ComputerCraft
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Adds programmable computers and robot turtles that run Lua.
+people:
+- person: dan200
+  role: author
+  claim:
+    value: dan200
+    confidence: confirmed
+    direct:
+    - D4
+- person: cloudy
+  role: developer
+  claim:
+    value: Cloudy
+    confidence: confirmed
+    direct:
+    - D4
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: supports
+  mod: redpower-2
+  claim:
+    value: Bundled cable support
+    confidence: probable
+    direct:
+    - B1
+external_ids:
+  mcarchive:
+    slug: computer-craft
+    url: https://mcarchive.net/mods/computer-craft
+releases:
+- id: '1.4'
+  version:
+    value: '1.4'
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-27
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 90dfc5fbbd90f3547358a7d57019c5648ef1f39c15b2f6518eb82ab34c4429c3
+    original_names:
+    - ComputerCraft1.4.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/computer-craft?gvsn=1.2.5
+      checked: '2026-12-27'
+      note: Some of its entries were hidden and could not be checked.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: '1.41'
+  version:
+    value: '1.41'
+    confidence: confirmed
+    direct:
+    - D8
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-07-29
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 3064290af16f8a63ad755183b3d018abcf08ad8ddebd36cfe78dc931ba53bbcc
+    original_names:
+    - ComputerCraft1.41.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/computer-craft?gvsn=1.2.5
+      hash: sha256:3064290af16f8a63ad755183b3d018abcf08ad8ddebd36cfe78dc931ba53bbcc
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Technology
+links:
+- type: project-site
+  url: http://www.computercraft.info
+  state: not-opened
+wanted:
+- 1.33 and the 1.41 server file (on MCArchive)

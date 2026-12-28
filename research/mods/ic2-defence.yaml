@@ -1,0 +1,55 @@
+schema: 2
+id: ic2-defence
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-08-24.'
+  B1:
+    title: Static inspection of add_IC2_09_Defence-v1.10.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 59ad469c4db94c0bcd1f3c61a31cb6d09c0999d0c6fe20552363ac7ec0bcdb3b
+    notes: 'Version text: MC 1.2.5 for IC2 1.9.7. Uses ModLoader and Forge.'
+  fp:
+    title: 'IC2 forum: posts by F4113nb34st'
+    reliability: primary
+    type: forum-post
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://forum.industrial-craft.net/user-post-list/2312-f4113nb34st/?pageNo=27
+  dg:
+    title: 'Modrinth: later mod based on DeFence'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://modrinth.com/project/DGNuTCAG
+    notes: Describes chain link fences, barbed wire and code doors from the old mod.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

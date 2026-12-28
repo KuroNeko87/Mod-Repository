@@ -1,0 +1,47 @@
+schema: 2
+id: thaumcraft
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-22.'
+  B1:
+    title: Static inspection of ThaumCraft2.1.6d.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: a6aa6cf8ea6b633ece8a8227b07a176c80199ecb403d886f398f6de9d769768c
+    notes: 'Version text: 2.1.6d. Uses ModLoader and Forge.'
+  mc:
+    title: 'MCArchive: thaumcraft, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/thaumcraft?gvsn=1.2.5
+    group: mcarchive
+  fr:
+    title: 'Full Retro 1.2.5 modpack: mod and author list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.curseforge.com/minecraft/modpacks/full-retro
+    notes: Compiled years later by the pack maker, Rsge.
+searches:
+- where: MCArchive
+  query: thaumcraft, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

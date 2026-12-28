@@ -1,0 +1,71 @@
+schema: 2
+id: littlemaidmob-kimagure-kaihen-sr2
+status: complete
+sources:
+  F1:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: Newest entry 2012-07-12.
+  B1:
+    title: Static inspection of littleMaidMob-kimagurekaihen _SR2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 78fdfdf776dd55a92154b06f9d65fec8324d7e1f37a9d232183eb0a3bf6787dd
+    notes: Contains images and a readme only; no code.
+  R1:
+    title: Bundled readme (Japanese)
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 666cac954af90b1393f9a7daaaa573ffa30f8cffbe76559be93febb7cc9c2b3f
+    path: research/private/bundled/78fdfdf776dd55a9/read me.txt
+    notes: Signed OIGAMI; describes a whim remake of the default textures. Bundled in littleMaidMob-kimagurekaihen
+      _SR2.zip
+  T1:
+    title: 'littleMaidMob wiki: original textures'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://w.atwiki.jp/littlemaidmob/pages/14.html
+    published: '2019-08-31'
+    notes: Lists the pack, its author, the SR2 model requirement and the original forum post. Notes that most forum
+      files are no longer reachable.
+  fc:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: Web search
+  query: littleMaidMob きまぐれ改変 SR2 メイドさん モデル テクスチャ
+  date: '2026-12-27'
+  result: found
+  language: ja
+- where: littleMaidMob wiki
+  query: original texture list
+  date: '2026-12-27'
+  result: found
+  language: ja
+- where: MCArchive
+  query: Full mod list
+  date: '2026-12-27'
+  result: found
+  language: en
+questions:
+- Was there a non-SR2 version? The name suggests one.
+next: Check Wayback for forum post p46837.

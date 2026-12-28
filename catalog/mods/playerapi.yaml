@@ -1,0 +1,161 @@
+schema: 2
+id: playerapi
+record_level: full
+name:
+  value: Player API
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: library
+summary: Lets several mods change player behavior without replacing the same game class.
+people:
+- person: divisor
+  role: author
+  claim:
+    value: Divisor
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: playerapi
+    url: https://mcarchive.net/mods/playerapi
+releases:
+- id: client-1.5
+  version:
+    value: client 1.5
+    confidence: confirmed
+    direct:
+    - D1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2012-06-18
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: probable
+    direct:
+    - B1
+    note: Replaces game classes directly.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: confirmed
+    direct:
+    - D1
+    note: Copy all class files to their places in the jar.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 465d66e9c2ba0f2b661f638956986573d36c59b2397e9681cd5310124ed9f06a
+    original_names:
+    - MC 1.2.5 - Player API client 1.5.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/playerapi?gvsn=1.2.5
+      hash: sha256:465d66e9c2ba0f2b661f638956986573d36c59b2397e9681cd5310124ed9f06a
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: render-1.4
+  version:
+    value: render 1.4
+    confidence: confirmed
+    direct:
+    - D7
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D3
+  released:
+    value: about 2012-06-18
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: probable
+    direct:
+    - B2
+    note: Replaces game classes directly.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: confirmed
+    direct:
+    - D7
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7889306361b4daf92241a2606cb46af2164ed738bfe39a33e959dc2f89355ae4
+    original_names:
+    - MC 1.2.5 - Player API render 1.4.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/playerapi?gvsn=1.2.5
+      hash: sha256:7889306361b4daf92241a2606cb46af2164ed738bfe39a33e959dc2f89355ae4
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Library
+wanted:
+- Client 1.4 and server 1.4 (on MCArchive)

@@ -1,0 +1,55 @@
+schema: 2
+id: transformers
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-26.'
+  B1:
+    title: Static inspection of TransformersClient v1.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 62e31fb5de764e212c5477ce10d05440702661819547eb9bbb47cd98b6efe29e
+    notes: Uses ModLoader and Forge. Refers to BuildCraft API, IC2 API.
+  tx:
+    title: 'IC2 forum: Transformers, convert IC2 and BC3 energy'
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://forum.industrial-craft.net/thread/5789-addon-1-115-transformers-beta-1-v2-0-convert-ic2-bc3-energy-back-forth/
+    published: '2012-04-16'
+  tq:
+    title: 'IC2 forum: posts by harley9699 quoting the thread'
+    reliability: contemporary
+    type: forum-post
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://forum.industrial-craft.net/user-post-list/1427-harley9699/
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

@@ -1,0 +1,48 @@
+schema: 2
+id: sneaky-pipes
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-14.'
+  B1:
+    title: Static inspection of SneakyPipes-0.1.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 688f6e5102861afe66a1d89ef980e355d06c35ee936f0dc51faee6938ac27cd2
+    notes: 'Version text: 0.1.1 (Minecraft 1.2.5, Buildcraft 3.1.5, Forge 3.0.1.75). Uses ModLoader and Forge. Refers
+      to BuildCraft API.'
+  D1:
+    title: version.txt, from SneakyPipes-0.1.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 11ee23b8fc2fc619d6eab6277adb5a527261067ac01ccfc3e11857f55bf18bcd
+    path: research/private/bundled/688f6e5102861afe/net/minecraft/src/buildcraft/sneakypipes/version.txt
+  mc:
+    title: 'MCArchive: sneaky-pipes, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/sneaky-pipes?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: sneaky-pipes, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

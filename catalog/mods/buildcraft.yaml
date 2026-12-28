@@ -1,0 +1,269 @@
+schema: 2
+id: buildcraft
+record_level: full
+name:
+  value: BuildCraft
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Pipes, engines, quarries and builders for automation. The 3.1.5 release is split into six modules; 3.1.6
+  is one file.
+people:
+- person: spacetoad
+  role: author
+  claim:
+    value: SpaceToad
+    confidence: confirmed
+    direct:
+    - bcs
+    note: Named in the copyright line inside the code.
+- person: krapht
+  role: author
+  claim:
+    value: Krapht
+    confidence: confirmed
+    direct:
+    - D1
+- person: sirsengir
+  role: author
+  claim:
+    value: SirSengir
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: buildcraft
+    url: https://mcarchive.net/mods/buildcraft
+releases:
+- id: 3.1.5
+  version:
+    value: 3.1.5
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-04-12
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 37baebd2a66fa06c387401dc2582975ddc9bce02d1a6688d21988e346f164e9c
+    original_names:
+    - buildcraft-client-A-core-3.1.5.zip
+    role: 'client: Core (required by the other modules)'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:37baebd2a66fa06c387401dc2582975ddc9bce02d1a6688d21988e346f164e9c
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 8bdc1bd2798ef1ead0570f19a61b1db3c776644ffeb2978da28941d976c0a085
+    original_names:
+    - buildcraft-client-B-builders-3.1.5.zip
+    role: 'client: Builders'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:8bdc1bd2798ef1ead0570f19a61b1db3c776644ffeb2978da28941d976c0a085
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 6589a6a06296ee27438b89bc13d888f7954b93d72d20e10a4084647973474e5b
+    original_names:
+    - buildcraft-client-B-energy-3.1.5.zip
+    role: 'client: Energy'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:6589a6a06296ee27438b89bc13d888f7954b93d72d20e10a4084647973474e5b
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: d0d6d13c971b326e1a77d55feb85a2bf47899b94a0a6fc81e4ab8c0d6ac8bd17
+    original_names:
+    - buildcraft-client-B-factory-3.1.5.zip
+    role: 'client: Factory'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:d0d6d13c971b326e1a77d55feb85a2bf47899b94a0a6fc81e4ab8c0d6ac8bd17
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 215e5db27347227055e30545925c359026c3a75646d322994ebbe12e05bfba50
+    original_names:
+    - buildcraft-client-B-transport-3.1.5.zip
+    role: 'client: Transport'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:215e5db27347227055e30545925c359026c3a75646d322994ebbe12e05bfba50
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: edb6c28956cff3880812d6aea0b00aa0077c043b3cba500de810f2048d975975
+    original_names:
+    - buildcraft-client-C-silicon-3.1.5.zip
+    role: 'client: Silicon'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:edb6c28956cff3880812d6aea0b00aa0077c043b3cba500de810f2048d975975
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 3.1.6.102
+  version:
+    value: 3.1.6.102
+    confidence: probable
+    direct:
+    - B7
+    - mc
+    indirect:
+    - F1
+    note: The code says 3.1.6; the build number comes from the file name and MCArchive.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-08-09
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: d818d56467e37d651401a2a844f21a468026f41ec10e12ac5989d990266dc3d9
+    original_names:
+    - buildcraft-client-3.1.6.102.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:d818d56467e37d651401a2a844f21a468026f41ec10e12ac5989d990266dc3d9
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Technology
+links:
+- type: project-site
+  url: http://www.mod-buildcraft.com
+  state: not-opened
+wanted:
+- 3.1.5 and 3.1.6 server files
+- Other 3.1.6 builds

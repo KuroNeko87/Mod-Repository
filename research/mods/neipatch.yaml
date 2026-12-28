@@ -1,0 +1,64 @@
+schema: 2
+id: neipatch
+status: needs-review
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-28.'
+  B1:
+    title: Static inspection of NEIPatch.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 5112a55a12d2469f7895b6b693fd1186dadac95e2a900a7ca76926a33edbf4e5
+    notes: Refers to NotEnoughItems.
+  gh:
+    title: thatnerd64/1.2.5-website, pull request 25
+    reliability: curated
+    type: repository
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://github.com/thatnerd64/1.2.5-website/pull/25
+    notes: A 2020s project also carries a file called NEIPatch among its NEI plugins. The page itself could not
+      be opened.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  fr:
+    title: 'Full Retro 1.2.5 modpack: mod and author list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.curseforge.com/minecraft/modpacks/full-retro
+    notes: Compiled years later by the pack maker, Rsge.
+searches:
+- where: Web search
+  query: NEIPatch NotEnoughItems FastTransferManager 1.2.5
+  date: '2026-12-27'
+  result: partial
+  language: en
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Is the Full Retro file identical to this one?
+- Which NEI 1.2.x release do the three classes come from?
+next: Compare with the NEIPatch in the Full Retro pack download, then with NEI 1.2.1 to 1.2.2.3.

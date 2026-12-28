@@ -1,0 +1,123 @@
+schema: 2
+id: minechem
+record_level: full
+name:
+  value: MineChem
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Breaks items into chemical elements and builds new ones.
+people:
+- person: ldjp
+  role: original author
+  claim:
+    value: ldjp
+    confidence: confirmed
+    direct:
+    - D2
+- person: bai1
+  role: maintainer from July 2012
+  claim:
+    value: BAI1
+    confidence: confirmed
+    direct:
+    - D2
+licensing:
+  class: unknown
+  claim:
+    value: The readme says ldjp called the mod open source, but names no licence.
+    confidence: confirmed
+    direct:
+    - D2
+  applies_to: this-release
+relations: []
+external_ids: {}
+releases:
+- id: '1.6'
+  version:
+    value: '1.6'
+    confidence: conflicting
+    direct:
+    - D2
+    - B1
+    indirect:
+    - F1
+    alternatives:
+    - value: '1.6'
+      from: file name and readme
+    - value: V1
+      from: name and code of the packed archive
+    note: Version 1.6 seems to repackage the V1 code file with new documentation.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+  released:
+    value: about 2012-07-30
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: unpack the outer file first; the mod is inside its "mods" folder
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: The readme says ldjp called the mod open source, but names no licence.
+      confidence: confirmed
+      direct:
+      - D2
+    applies_to: this-release
+  files:
+  - sha256: a50f43ee16ec3330d93307bc81344bc699b8a80913c1ac490ae22e7e03fb72f0
+    original_names:
+    - Minechem V1.6 - 1.2.5.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Technology
+links:
+- type: source-code
+  url: https://github.com/perky/Minechem
+  state: not-opened

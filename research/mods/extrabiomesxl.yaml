@@ -1,0 +1,137 @@
+schema: 2
+id: extrabiomesxl
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-07, 2012-07-28.'
+  B1:
+    title: Static inspection of extrabiomes-xl-2.2.6-ssp.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: aa539b5e63f45a10af6be28858864131eb4b121e51c251c669256fca0f78c6d5
+    notes: Uses ModLoader and Forge.
+  D1:
+    title: Change Log.txt, from extrabiomes-xl-2.2.6-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 453496b00d849b30eff3ac940646a69e1682cd7dd0c7cefafb4b51a70d561eef
+    path: research/private/bundled/aa539b5e63f45a10/Change Log.txt
+  D2:
+    title: Credits.txt, from extrabiomes-xl-2.2.6-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 297343ea02a70d52d3b2afc1f0ec816bba3d39954ec4705328d61dac4c31adc2
+    path: research/private/bundled/aa539b5e63f45a10/Credits.txt
+  D3:
+    title: Donors.txt, from extrabiomes-xl-2.2.6-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: a9c3311d447f43504e2ffaeb84cff7dbfc1983111867d0e1e29a9cbbd94a6dd9
+    path: research/private/bundled/aa539b5e63f45a10/Donors.txt
+  D4:
+    title: mcmod.info, from extrabiomes-xl-2.2.6-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: d8054e909278bc8bd7ffe5f2b0a94d757abbb19aae9eceab749566edeae0635d
+    path: research/private/bundled/aa539b5e63f45a10/mcmod.info
+  D5:
+    title: MMPL-1.0.txt, from extrabiomes-xl-2.2.6-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 6d41d0c4fddde60e69899880a592a843d57a287795977a2b19437b1dbac5fdcc
+    path: research/private/bundled/aa539b5e63f45a10/MMPL-1.0.txt
+  B2:
+    title: Static inspection of extrabiomes-xl-2.2.7-ssp.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 88fd2c518b66b0e890c07b11c0a9a15b9aaf178f874d056dcf5e76b12f7a7c7e
+    notes: Uses ModLoader and Forge.
+  D6:
+    title: Change Log.txt, from extrabiomes-xl-2.2.7-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: a599c35ff82c4a356bead1e40462dc86d36ab86e8b00df930b2c91f1b7315d31
+    path: research/private/bundled/88fd2c518b66b0e8/Change Log.txt
+  D7:
+    title: Credits.txt, from extrabiomes-xl-2.2.7-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 4f790e8f51112ee0d4650db97c1de8eb5c987a7d6c155de761b363f08a3e4430
+    path: research/private/bundled/88fd2c518b66b0e8/Credits.txt
+  D8:
+    title: Donors.txt, from extrabiomes-xl-2.2.7-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: a9c3311d447f43504e2ffaeb84cff7dbfc1983111867d0e1e29a9cbbd94a6dd9
+    path: research/private/bundled/88fd2c518b66b0e8/Donors.txt
+  D9:
+    title: mcmod.info, from extrabiomes-xl-2.2.7-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: d8054e909278bc8bd7ffe5f2b0a94d757abbb19aae9eceab749566edeae0635d
+    path: research/private/bundled/88fd2c518b66b0e8/mcmod.info
+  D10:
+    title: MMPL-1.0.txt, from extrabiomes-xl-2.2.7-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 6d41d0c4fddde60e69899880a592a843d57a287795977a2b19437b1dbac5fdcc
+    path: research/private/bundled/88fd2c518b66b0e8/MMPL-1.0.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

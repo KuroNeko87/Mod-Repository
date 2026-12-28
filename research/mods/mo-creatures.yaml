@@ -1,0 +1,88 @@
+schema: 2
+id: mo-creatures
+status: complete
+sources:
+  F1:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: Newest entry 2012-07-18.
+  B1:
+    title: Static inspection of DrZhark's Mo'Creatures Mod v3.7.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 45116713c56e5f608c1f9be4b7799e1ab168d7f8b0b981b99b347045450a106b
+    notes: Reports "v3.7.0 (MC 1.2.5)" although the readme says 3.7.1. Uses Forge, GuiAPI and CustomMobSpawner.
+      Items start at 3772.
+  R1:
+    title: Mo' Creatures 3.7.1 readme
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: cb3f092d21cca1e37f4b2f703d104a28a33772a053a1dd30fb4deac53f775447
+    path: research/private/bundled/45116713c56e5f60/README.txt
+    notes: Creature list, recipes, installation, full changelog and credits. Bundled in DrZhark's Mo'Creatures Mod
+      v3.7.1.zip
+  T1:
+    title: 'Mo'' Creatures Wiki: version history'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://mocreatures.fandom.com/wiki/Version_History
+    notes: Dates 3.7.1 to 2012-07-19.
+  T2:
+    title: How to install Mo' Creatures 1.2.5
+    reliability: contemporary
+    type: blog
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.planetminecraft.com/blog/how-to-install-mo-creatures-125-because-132-version-isnt-out-yet-post-will-update-to-132-when-its-out/
+  T3:
+    title: 'CurseForge: Mo'' Creatures'
+    reliability: curated
+    type: project-page
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.curseforge.com/minecraft/mc-mods/mo-creatures
+    notes: Marks the later project GPLv3.
+  A1:
+    title: 'MCArchive: Mo'' Creatures'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/mocreatures
+    group: mcarchive
+    notes: Seven older releases; no 3.7.1.
+searches:
+- where: Web search
+  query: Mo'Creatures v3.7.1 Minecraft 1.2.5 changelog license
+  date: '2026-12-27'
+  result: found
+  language: en
+- where: Mo' Creatures Wiki
+  query: Version history
+  date: '2026-12-27'
+  result: unavailable
+  note: Search extract read; page fetch failed.
+  language: en
+- where: MCArchive
+  query: mocreatures
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Check the 2012 thread for terms.

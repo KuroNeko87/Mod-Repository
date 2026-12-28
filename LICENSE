@@ -1,6 +1,12 @@
+This license covers only the tools and website code made for this archive
+(the "tools" folder, the "site" folder's code, modarchive.bat and modarchive.ps1).
+The catalog, research ledgers and inventory are under CC0 1.0; see LICENSE-CC0.txt.
+No license here covers any mod, artwork or original document. Those belong to
+their own rights holders.
+
 MIT License
 
-Copyright (c) 2017 ローマン エリック
+Copyright (c) 2017-2026 KuroNeko87
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

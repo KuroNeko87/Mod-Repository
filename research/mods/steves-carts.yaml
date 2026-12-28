@@ -1,0 +1,65 @@
+schema: 2
+id: steves-carts
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-18, 2012-08-02.'
+  B1:
+    title: Static inspection of Steves Carts 1.4.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: b796714f24a16da52ff20df2703486aaa311eab3b6cd71e283cb13f96e8237a9
+    notes: 'Version text: 1.4.1. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from Steves Carts 1.4.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 943ac81af25382b76889b724781ff7659cf370254a1078a879c90914985e5be9
+    path: research/private/bundled/b796714f24a16da5/mcmod.info
+  B2:
+    title: Static inspection of Steves Carts 1.5.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: c55efbf5adf339be03302613bf1ad5857d80aac1a4602d3fcf7f8b8c96c31891
+    notes: 'Version text: 1.5.1. Uses ModLoader and Forge.'
+  D2:
+    title: mcmod.info, from Steves Carts 1.5.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 894f595e1359b0f56153a1760875b6f03dcfabccb63a5fce7dda8953e1a5383d
+    path: research/private/bundled/c55efbf5adf339be/mcmod.info
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Compare with the release dates on the original thread.

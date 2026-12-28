@@ -1,0 +1,83 @@
+schema: 2
+id: tubestuff
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-29.'
+  B1:
+    title: Static inspection of tubestuff_49.1.2_for_1.2.5-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: b6cc96dd95ca8636fda74e27c9e050c869b0f3a3c379cb16facc34a0ee523ee7
+    notes: 'Version text: /immibis/mod_TubeStuff.info.txt; version. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from tubestuff_49.1.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: abe0d95cd8f761fa8d63555c650596ee75e1b6fe8ae3d646f25c3c264d86c8c6
+    path: research/private/bundled/b6cc96dd95ca8636/mcmod.info
+  D2:
+    title: LICENSE.TXT, from tubestuff_49.1.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/b6cc96dd95ca8636/immibis/LICENSE.TXT
+  D3:
+    title: mod_TubeStuff.info.txt, from tubestuff_49.1.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 174eabc64b706e9813ea61202d28b5f6278c0b9d53f78b2cb12312ae3dca1b1c
+    path: research/private/bundled/b6cc96dd95ca8636/immibis/mod_TubeStuff.info.txt
+  D4:
+    title: LICENSE.TXT, from tubestuff_49.1.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/b6cc96dd95ca8636/mod_shared/immibis/LICENSE.TXT
+  D5:
+    title: mod_TubeStuff.info.txt, from tubestuff_49.1.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 174eabc64b706e9813ea61202d28b5f6278c0b9d53f78b2cb12312ae3dca1b1c
+    path: research/private/bundled/b6cc96dd95ca8636/mod_shared/immibis/mod_TubeStuff.info.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

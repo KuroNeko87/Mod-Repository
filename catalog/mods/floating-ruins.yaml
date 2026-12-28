@@ -1,0 +1,122 @@
+schema: 2
+id: floating-ruins
+record_level: full
+name:
+  value: Floating Ruins
+  confidence: confirmed
+  direct:
+  - bs
+  indirect:
+  - F1
+kind: mod
+summary: Generates floating islands with a chest and a spawner.
+people:
+- person: bspkrs
+  role: maintainer
+  claim:
+    value: bspkrs
+    confidence: confirmed
+    direct:
+    - bs
+- person: daftpvf
+  role: original author
+  claim:
+    value: DaftPVF
+    confidence: confirmed
+    direct:
+    - bs
+licensing:
+  class: explicit-permission
+  claim:
+    value: CC BY-NC-SA 3.0 on the later thread, with packs allowed if credited and reposting on other sites discouraged.
+    confidence: confirmed
+    direct:
+    - bs
+  applies_to: other-releases
+relations: []
+external_ids: {}
+releases:
+- id: 1.2.5.d
+  version:
+    value: 1.2.5.d
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The code says 1.2.5 without saying what it refers to.
+  released:
+    value: '2012-05-20'
+    confidence: probable
+    direct:
+    - fru
+    indirect:
+    - F1
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: explicit-permission
+    claim:
+      value: CC BY-NC-SA 3.0 on the later thread, with packs allowed if credited and reposting on other sites discouraged.
+      confidence: confirmed
+      direct:
+      - bs
+    applies_to: other-releases
+  files:
+  - sha256: 5924ff70b2c8414268526964d33478447d62cbd139a329a2676eac551a771a78
+    original_names:
+    - Floating Ruins 1.2.5.d.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+categories:
+- World generation
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1281180-daftpvfs-mods-treecapitator-crystalwing
+  state: read
+wanted:
+- 1.2.5.c

@@ -1,0 +1,107 @@
+schema: 2
+id: pams-earthcraft
+record_level: full
+name:
+  value: Pam's EarthCraft
+  confidence: confirmed
+  direct:
+  - pam
+  indirect:
+  - F1
+kind: mod
+summary: Adds new building blocks, tools and decorations.
+people:
+- person: pamharvestcraft
+  role: author
+  claim:
+    value: MatrexsVigil (Pam)
+    confidence: confirmed
+    direct:
+    - pam
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 1.6.5
+  version:
+    value: 1.6.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The file name says 1.2.5.
+  released:
+    value: about 2012-06-29
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: bd8f2155d143d2c7f9318c92dfba77161f65fe77f2dbf85a2cbd40e275bfebe5
+    original_names:
+    - Pam's EarthCraft 1.6.5 (MC 1.2.5).zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Building
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1274678-pams-mods
+  state: search-extract

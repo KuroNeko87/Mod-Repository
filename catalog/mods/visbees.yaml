@@ -1,0 +1,141 @@
+schema: 2
+id: visbees
+record_level: full
+name:
+  value: VisBees
+  confidence: confirmed
+  direct:
+  - vt
+  indirect:
+  - F1
+kind: addon
+summary: Adds magical bees that link Forestry with Thaumcraft 2.
+people:
+- person: punknium
+  role: author
+  claim:
+    value: Punknium
+    confidence: confirmed
+    direct:
+    - vt
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: forestry
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - vt
+external_ids: {}
+releases:
+- id: 1.4.8.3.r1
+  version:
+    value: 1.4.8.3.R1
+    confidence: conflicting
+    direct:
+    - vt
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.4.8.3.R1
+      from: file name
+    - value: '1.0'
+      from: release thread, 2012-08-03
+    note: The file is dated about 2012-07-04, a month before the thread announced 1.0, so it is probably an earlier
+      build.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - vt
+    indirect:
+    - F1
+  released:
+    value: about 2012-07-04
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: forestry
+    claim:
+      value: 1.4.8.0 or newer
+      confidence: confirmed
+      direct:
+      - vt
+  - mod: thaumcraft
+    claim:
+      value: 2.1.6 or newer
+      confidence: confirmed
+      direct:
+      - vt
+  - mod: buildcraft
+    claim:
+      value: 3.1.5 or newer
+      confidence: confirmed
+      direct:
+      - vt
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: d58e358f16905ca2141175769a3af940269e571e662ac33b59e88199ffb98b6b
+    original_names:
+    - forestry-client-B-VisBees-1.4.8.3.R1.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Farming
+- Magic
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/archive/content-packs/955314-1-2-5-ssp-forestry-visbees-1-0-8-3-12
+  state: search-extract
+wanted:
+- VisBees 1.0

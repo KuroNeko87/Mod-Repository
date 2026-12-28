@@ -1,0 +1,56 @@
+schema: 2
+id: lmm-skinload
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-21.'
+  B1:
+    title: Static inspection of littleMaidMob-skinload_V1.2.5-1a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 3dd7d365e38203c06f25764cf79f9e57ff26921ed04fc78cd23af920ee591536
+    notes: Class files only; no version text found.
+  D1:
+    title: readme.txt, from littleMaidMob-skinload_V1.2.5-1a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 9ec1091af01e3d6e00db99179a87abd4295eb1681933b9cbc69e3d72e9a80244
+    path: research/private/bundled/3dd7d365e38203c0/readme.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  w16:
+    title: 'littleMaidMob wiki: maid models'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://w.atwiki.jp/littlemaidmob/pages/16.html
+    group: lmwiki
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

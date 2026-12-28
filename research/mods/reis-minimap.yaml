@@ -1,0 +1,83 @@
+schema: 2
+id: reis-minimap
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-22, 2012-08-16.'
+  B1:
+    title: Static inspection of [1.2.5]ReiMinimap_v3.2_04.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: d1f72e7fca499d109ac7549ddca266cd17acb121ae07cdfe719ba2195ddc1afe
+    notes: Uses ModLoader. Contains Minecraft classes aiy.
+  D1:
+    title: mcmod.info, from [1.2.5]ReiMinimap_v3.2_04.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 8d45ef60ec5d6f87c60bb29ccb02f3f92fed43e8721e8aea2f2492b24e4314eb
+    path: research/private/bundled/d1f72e7fca499d10/mcmod.info
+  D2:
+    title: mod_ReiMinimap.info, from [1.2.5]ReiMinimap_v3.2_04.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 8d45ef60ec5d6f87c60bb29ccb02f3f92fed43e8721e8aea2f2492b24e4314eb
+    path: research/private/bundled/d1f72e7fca499d10/mod_ReiMinimap.info
+  B2:
+    title: Static inspection of [1.2.5]ReiMinimap_v3.2_05.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: a48a5874dec267f93a91c1811e1b09fbaa1a0a2c9eea81eb48352b53b7a11d1c
+    notes: Uses ModLoader. Contains Minecraft classes aiy.
+  D3:
+    title: mcmod.info, from [1.2.5]ReiMinimap_v3.2_05.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 194bd556df20861ac1a71717ad4ec106a800e13daaeea29179e7e9f88e4205e9
+    path: research/private/bundled/a48a5874dec267f9/mcmod.info
+  D4:
+    title: mod_ReiMinimap.info, from [1.2.5]ReiMinimap_v3.2_05.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 194bd556df20861ac1a71717ad4ec106a800e13daaeea29179e7e9f88e4205e9
+    path: research/private/bundled/a48a5874dec267f9/mod_ReiMinimap.info
+  mc:
+    title: 'MCArchive: reiminimap, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/reiminimap?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: reiminimap, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

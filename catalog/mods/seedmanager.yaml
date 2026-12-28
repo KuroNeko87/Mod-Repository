@@ -1,0 +1,132 @@
+schema: 2
+id: seedmanager
+record_level: full
+name:
+  value: SeedManager
+  confidence: confirmed
+  direct:
+  - sm
+  indirect:
+  - F1
+kind: addon
+summary: Sorts, stores and analyzes IndustrialCraft 2 crop seeds.
+people:
+- person: funnyman3595
+  role: author
+  claim:
+    value: FunnyMan3595
+    confidence: confirmed
+    direct:
+    - sm
+licensing:
+  class: explicit-permission
+  claim:
+    value: The author allowed Bukkit ports with credit and planned an MIT licence for the next release. It is not
+      stated for 2.4 itself.
+    confidence: confirmed
+    direct:
+    - sm
+  applies_to: other-releases
+relations:
+- type: addon-of
+  mod: ic2
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - B1
+external_ids: {}
+releases:
+- id: '2.4'
+  version:
+    value: '2.4'
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-05-29
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The code uses its interfaces.
+  licensing:
+    class: explicit-permission
+    claim:
+      value: The author allowed Bukkit ports with credit and planned an MIT licence for the next release. It is
+        not stated for 2.4 itself.
+      confidence: confirmed
+      direct:
+      - sm
+    applies_to: other-releases
+  files:
+  - sha256: e7b55f65b131e5fcc22e02c5a5ee514b678690c4254758dc49ac2a7ed81af27a
+    original_names:
+    - SeedManager-2.4.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+  known_bugs:
+    value: Tooltips stop showing text on Forge builds that include FML
+    confidence: probable
+    direct:
+    - sm
+categories:
+- Farming
+- Technology
+links:
+- type: original-thread
+  url: https://forum.industrial-craft.net/thread/5152-ic2-1-109-seedmanager-v3-0-2-taking-the-hassle-out-of-agriculture/
+  state: read
+wanted:
+- Bukkit ports of 2.4 (attached to the thread)

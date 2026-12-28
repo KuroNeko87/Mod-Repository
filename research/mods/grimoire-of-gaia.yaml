@@ -1,0 +1,48 @@
+schema: 2
+id: grimoire-of-gaia
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-08-18.'
+  B1:
+    title: Static inspection of GrimoireofGaia1.0.8.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 97beb32cd64502cf053a0ce931dfd33245f68b4b3217995e36f37a04a1ac122d
+    notes: 'Version text: 1.2.5. Uses ModLoader.'
+  gg:
+    title: Grimoire of Gaia 3 thread
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1284614-grimoire-of-gaia-3-1-12-2-1-7-1-updated-01-27-2020
+    published: '2012-07-15'
+    notes: The first post now describes later versions.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

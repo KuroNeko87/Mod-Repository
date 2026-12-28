@@ -1,0 +1,47 @@
+schema: 2
+id: omniwrench
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-08-07.'
+  B1:
+    title: Static inspection of OmniWrench-client-pr2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 1d472f015edeeef93d0d463901233b5c9cacb20f954f2eedeba761a77d68b82b
+    notes: Uses ModLoader and Forge.
+  D1:
+    title: mcmod.info, from OmniWrench-client-pr2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 6d4bdb74c55e5bbf7264690e159dca25c7f0bd62bdb5ce1845c529973ef09b3f
+    path: research/private/bundled/1d472f015edeeef9/mcmod.info
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

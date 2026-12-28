@@ -1,0 +1,55 @@
+schema: 2
+id: custommobspawner
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-18.'
+  B1:
+    title: Static inspection of CustomMobSpawner 1.5.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 187b53de803108b57ce06df647eb43a9778e7a09932625a35c5a9e7113bb98e0
+    notes: Class files only; no version text found.
+  D1:
+    title: readme.txt, from CustomMobSpawner 1.5.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 469a7dc8adcf0bc07f62e5317b03b64f1d2ea16af87117d14109c68ac6b6f1be
+    path: research/private/bundled/187b53de803108b5/readme.txt
+  blog:
+    title: How to install Mo' Creatures 1.2.5
+    reliability: contemporary
+    type: blog
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.planetminecraft.com/blog/how-to-install-mo-creatures-125-because-132-version-isnt-out-yet-post-will-update-to-132-when-its-out/
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

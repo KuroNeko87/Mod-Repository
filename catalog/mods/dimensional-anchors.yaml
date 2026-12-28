@@ -1,0 +1,113 @@
+schema: 2
+id: dimensional-anchors
+record_level: full
+name:
+  value: Dimensional Anchors
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Chunk loaders that keep areas active.
+people:
+- person: immibis
+  role: author
+  claim:
+    value: immibis
+    confidence: confirmed
+    direct:
+    - D2
+licensing:
+  class: open-source
+  claim:
+    value: MIT-style licence, included in the file.
+    confidence: confirmed
+    direct:
+    - D2
+  applies_to: this-release
+relations: []
+external_ids: {}
+releases:
+- id: rev3.2
+  version:
+    value: rev3.2
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2012-07-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: immibis-core
+    claim:
+      value: The code refers to it
+      confidence: probable
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: MIT-style licence, included in the file.
+      confidence: confirmed
+      direct:
+      - D2
+    applies_to: this-release
+  files:
+  - sha256: 8936b24ffa0184102ce7cc58d4149360dd60f5c34d679eee170e5097dcd87f09
+    original_names:
+    - zdimensional-anchor_rev3.2_for_1.2.5-client.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+categories:
+- Utility
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/1001131-
+  state: not-opened

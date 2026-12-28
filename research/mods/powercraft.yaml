@@ -1,0 +1,101 @@
+schema: 2
+id: powercraft
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-17, 2012-08-05.'
+  B1:
+    title: Static inspection of PowerCraft_v3-4-5_mc1-2-5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 9477f1c7a50fd0123348c12333cbc77cc7933990a8ea2f9e36ce114a167fe95c
+    notes: 'Version text: 3.4.5. Uses ModLoader and Forge. Refers to NotEnoughItems.'
+  D1:
+    title: readme.txt, from PowerCraft_v3-4-5_mc1-2-5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: b7d2475e09013a7dbc263efa5af96d1b9d0f162cc4d9a36f3f768768f29a9f88
+    path: research/private/bundled/9477f1c7a50fd012/README/readme.txt
+  D2:
+    title: LICENSE.txt, from PowerCraft_v3-4-5_mc1-2-5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: dbd9bd44d361510fbe3bfc4bb9234fc271b6fc42824278d1b79302ce55beee9d
+    path: research/private/bundled/9477f1c7a50fd012/README/LICENSE.txt
+  D3:
+    title: changelog.txt, from PowerCraft_v3-4-5_mc1-2-5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 3f898206292b47f5b5762d8002ce2590461895340bad5bf2d64aea6d5283b697
+    path: research/private/bundled/9477f1c7a50fd012/README/changelog.txt
+  B2:
+    title: Static inspection of PowerCraft_v3-4-9_mc1-2-5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: d05e5afac27de2cbf46d9155ceb05818aed53e0efa96e4f6f415cf317335e7f6
+    notes: 'Version text: 3.4.9x. Uses ModLoader and Forge. Refers to NotEnoughItems.'
+  D4:
+    title: readme.txt, from PowerCraft_v3-4-9_mc1-2-5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 10abb1554ee2e40a0b1d1d0a280e722435f1f76996f389ccc2770981f68967d3
+    path: research/private/bundled/d05e5afac27de2cb/README/readme.txt
+  D5:
+    title: LICENSE.txt, from PowerCraft_v3-4-9_mc1-2-5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: dbd9bd44d361510fbe3bfc4bb9234fc271b6fc42824278d1b79302ce55beee9d
+    path: research/private/bundled/d05e5afac27de2cb/README/LICENSE.txt
+  D6:
+    title: changelog.txt, from PowerCraft_v3-4-9_mc1-2-5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 591f5a7bc014f982beb19253df23f8680c9fd1b28f44dd51ad2ec86a4674f363
+    path: research/private/bundled/d05e5afac27de2cb/README/changelog.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

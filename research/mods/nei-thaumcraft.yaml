@@ -1,0 +1,47 @@
+schema: 2
+id: nei-thaumcraft
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-24, 2012-07-29.'
+  B1:
+    title: Static inspection of NEI_ThaumcraftPlugin 1.0.6.15.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 5af6d14fe218f801b25a6d0bdedb0bc9172ebd47cc5c0563daf75ed98a066aa7
+    notes: Uses ModLoader. Refers to CodeChickenCore, NotEnoughItems.
+  B2:
+    title: Static inspection of NEI_ThaumcraftPlugin 1.1.1.19.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 5f50c0fb26f0d7027259986973121c5677f0e106ab29034ab7362a69990281dd
+    notes: Refers to CodeChickenCore, NotEnoughItems.
+  mc:
+    title: 'MCArchive: nei-thaumcraft, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/nei-thaumcraft?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: nei-thaumcraft, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

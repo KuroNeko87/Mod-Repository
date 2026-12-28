@@ -1,0 +1,147 @@
+schema: 2
+id: littlemaidmob
+record_level: full
+name:
+  value: littleMaidMob
+  confidence: confirmed
+  direct:
+  - R1
+kind: mod
+summary: Adds small maid companions who can be contracted with cake, kept with sugar, and set to fight, cook, shear
+  or carry torches.
+people:
+- person: mmm
+  role: author
+  claim:
+    value: MMM
+    confidence: probable
+    direct:
+    - T1
+    - T2
+    note: The readme is unsigned; the wiki and the licence copy both name MMM.
+- person: rana-authors
+  role: origin of the first model code
+  claim:
+    value: Kodaichi and 303
+    confidence: confirmed
+    direct:
+    - R1
+    note: The readme says early versions were based on their Rana mod.
+licensing:
+  class: explicit-permission
+  claim:
+    value: Use in videos, modification and reposting are allowed; commercial use is not.
+    confidence: confirmed
+    direct:
+    - R1
+  applies_to: this-release
+relations: []
+external_ids:
+  github:
+    repository: MMM666/littleMaidMob
+aliases:
+- Little Maid Mob
+- リトルメイドMob
+- LMM
+original_title: littleMaidMob
+links:
+- type: original-thread
+  url: http://forum.minecraftuser.jp/viewtopic.php?t=176
+  state: not-opened
+- type: source-code
+  url: https://github.com/MMM666/littleMaidMob
+  state: not-opened
+categories:
+- Companions
+- Mobs
+wanted:
+- Other 1.2.5 revisions
+releases:
+- id: 1.2.5-5c
+  version:
+    value: 1.2.5-5c
+    confidence: conflicting
+    direct:
+    - B1
+    - R1
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.2.5-5c
+      from: file name
+    - value: 1.2.5-5x
+      from: version text in the code
+    - value: 1.2.5 Rev5
+      from: bundled readme
+    note: Three labels for the same fifth revision; the letter suffix is unsettled.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - R1
+    - B1
+  released:
+    value: about 2012-06-29
+    confidence: probable
+    indirect:
+    - F1
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - R1
+    - B1
+  side:
+    value: single-player only
+    confidence: confirmed
+    direct:
+    - R3
+    note: The FAQ says multiplayer is not supported.
+  install:
+    value: mods folder, left zipped
+    confidence: confirmed
+    direct:
+    - R1
+    note: Putting it straight into the jar also works but has no advantage.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - R1
+      - B1
+  licensing:
+    class: explicit-permission
+    claim:
+      value: Modification and reposting allowed; no commercial use.
+      confidence: confirmed
+      direct:
+      - R1
+    applies_to: this-release
+  files:
+  - sha256: 1b35d0ff7fb08ddf5ae567ec4dedad613cbe20cb52317d82f9ca31b52304f1ed
+    original_names:
+    - littleMaidMob-1_2_5-5c.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in the full mod list (222 mods by count) read on this date. Entries hidden behind "more" links were
+        not visible.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Meaning of the 5c and 5x suffixes
+  changes:
+    value: More sound settings; a chat message giving the cause of death of a contracted maid; a new function for
+      modders
+    confidence: confirmed
+    direct:
+    - R1

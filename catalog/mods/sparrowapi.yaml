@@ -1,0 +1,97 @@
+schema: 2
+id: sparrowapi
+record_level: full
+name:
+  value: SparrowAPI (SimplyID)
+  confidence: probable
+  direct:
+  - fr
+  - B1
+  indirect:
+  - F1
+  note: The file name is only an ID given by a launcher. The class names led to the identification.
+kind: library
+summary: Small helper by the Doggy Talents author.
+people:
+- person: raustblackdragon
+  role: author
+  claim:
+    value: RaustBlackDragon
+    confidence: probable
+    direct:
+    - fr
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: unversioned
+  version:
+    value: null
+    confidence: unknown
+    note: No version text inside the file.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - fr
+    indirect:
+    - F1
+    note: Listed in a 1.2.5 pack.
+  released:
+    value: about 2012-04-30
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: null
+    confidence: unknown
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the jar mods in this collection.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 970a5ffb2f993c3e0f71feac4a3e02d4af2cd000921ef9a7af6e197b93e194af
+    original_names:
+    - bc824603-73f1-447a-aca7-2a51e6c17b8c.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Library
+aliases:
+- SimplyID

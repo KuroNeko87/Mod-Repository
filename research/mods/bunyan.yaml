@@ -1,0 +1,65 @@
+schema: 2
+id: bunyan
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-25.'
+  B1:
+    title: Static inspection of zz_10_bunyan-1.5-ssp.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 362bbb9823d4982d31c3839558cd46636431c7d0ba3d5be68a08805653c4cc07
+    notes: Uses ModLoader and Forge.
+  D1:
+    title: LICENSE.txt, from zz_10_bunyan-1.5-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: c53e5c6c23d09dcaccbb450f6e321241a111a64a233493c5719155df98cb880c
+    path: research/private/bundled/362bbb9823d4982d/LICENSE.txt
+  D2:
+    title: mcmod.info, from zz_10_bunyan-1.5-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 9f82ffc84a356972c890271b38582202ab3ce6f4b81c954c9025c23f97a120ee
+    path: research/private/bundled/362bbb9823d4982d/mcmod.info
+  D3:
+    title: MMPL-1.0.txt, from zz_10_bunyan-1.5-ssp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 6d41d0c4fddde60e69899880a592a843d57a287795977a2b19437b1dbac5fdcc
+    path: research/private/bundled/362bbb9823d4982d/MMPL-1.0.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

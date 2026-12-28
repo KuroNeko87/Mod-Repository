@@ -1,0 +1,58 @@
+schema: 2
+id: lmm-eoe
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-02.'
+  B1:
+    title: Static inspection of littleMaidMob-EoE_mtex_v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 11455a74bddc2b2d1f54c4670add1ab067d0c2d8dc32adb07d77157b2ab73aec
+    notes: No code; images or sounds only.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  w15:
+    title: 'littleMaidMob wiki: texture packs based on other works'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://w.atwiki.jp/littlemaidmob/pages/15.html
+    group: lmwiki
+    notes: Lists title, author and required models. Says most files can no longer be downloaded because the forum
+      has closed.
+  con:
+    title: Japanese forum thread 176, posts by conatsu
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=2800
+    notes: 'Search extract only. Terms: no commercial use, no reposting or secondary distribution.'
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

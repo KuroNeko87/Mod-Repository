@@ -1,0 +1,47 @@
+schema: 2
+id: twilight-forest
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-08.'
+  B1:
+    title: Static inspection of twilightforest-1.10.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 11af7d0bb7f075b2733fbe3e4b79b0ee0f7cd158b1204936b7a1ad9e7d6c39d8
+    notes: 'Version text: 1.10.1. Uses ModLoader and Forge.'
+  D1:
+    title: mod_TwilightForest.info, from twilightforest-1.10.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 83216e69403b58a5b0e2897ccfb4211aea2f91424c2f336144dac3396cfb28b0
+    path: research/private/bundled/11af7d0bb7f075b2/mod_TwilightForest.info
+  mc:
+    title: 'MCArchive: twilight-forest, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/twilight-forest?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: twilight-forest, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

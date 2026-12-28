@@ -1,0 +1,47 @@
+schema: 2
+id: visbees
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-04.'
+  B1:
+    title: Static inspection of forestry-client-B-VisBees-1.4.8.3.R1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: d58e358f16905ca2141175769a3af940269e571e662ac33b59e88199ffb98b6b
+    notes: Uses ModLoader and Forge.
+  vt:
+    title: '[1.2.5][SSP][FORESTRY] VisBees 1.0'
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/archive/content-packs/955314-1-2-5-ssp-forestry-visbees-1-0-8-3-12
+    published: '2012-08-03'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

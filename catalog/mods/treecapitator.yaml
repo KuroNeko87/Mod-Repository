@@ -1,0 +1,272 @@
+schema: 2
+id: treecapitator
+record_level: full
+name:
+  value: Treecapitator
+  confidence: confirmed
+  direct:
+  - bs
+  indirect:
+  - F1
+kind: mod
+summary: Fells a whole tree when you chop one block of it.
+people:
+- person: bspkrs
+  role: maintainer
+  claim:
+    value: bspkrs
+    confidence: confirmed
+    direct:
+    - bs
+- person: daftpvf
+  role: original author
+  claim:
+    value: DaftPVF
+    confidence: confirmed
+    direct:
+    - bs
+licensing:
+  class: explicit-permission
+  claim:
+    value: CC BY-NC-SA 3.0 on the later thread, with packs allowed if credited and reposting on other sites discouraged.
+    confidence: confirmed
+    direct:
+    - bs
+  applies_to: other-releases
+relations: []
+external_ids: {}
+releases:
+- id: 1.2.5.e
+  version:
+    value: 1.2.5.e
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The code says 1.2.5 without saying what it refers to.
+  released:
+    value: about 2012-04-04
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: explicit-permission
+    claim:
+      value: CC BY-NC-SA 3.0 on the later thread, with packs allowed if credited and reposting on other sites discouraged.
+      confidence: confirmed
+      direct:
+      - bs
+    applies_to: other-releases
+  files:
+  - sha256: 3e305168f9908ef5e06bfda0c9c9a7f3799dee0e8efc506577f9d118e43d95ce
+    original_names:
+    - Treecapitator 1.2.5.e.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.2.5.h
+  version:
+    value: 1.2.5.h
+    confidence: confirmed
+    direct:
+    - B2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: The code says 1.2.5 without saying what it refers to.
+  released:
+    value: about 2012-06-27
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B2
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+      note: Or Forge, which replaces it.
+  licensing:
+    class: explicit-permission
+    claim:
+      value: CC BY-NC-SA 3.0 on the later thread, with packs allowed if credited and reposting on other sites discouraged.
+      confidence: confirmed
+      direct:
+      - bs
+    applies_to: other-releases
+  files:
+  - sha256: 1fdbd6e265c2f012698e8856f70adfeb856c57b9f49d8c9fd854c36b4dc240e4
+    original_names:
+    - Treecapitator 1.2.5.h.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: ml-1.2.5.r01
+  version:
+    value: ML 1.2.5.r01
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: The code says "ML"; the rest comes from the file name.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-10-05
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B3
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+      note: Or Forge, which replaces it.
+  licensing:
+    class: explicit-permission
+    claim:
+      value: CC BY-NC-SA 3.0 on the later thread, with packs allowed if credited and reposting on other sites discouraged.
+      confidence: confirmed
+      direct:
+      - bs
+    applies_to: other-releases
+  files:
+  - sha256: 4a51f4e5c8cb99474511a72f66123ea0960bab62e109b1179c5916aa9c1b771b
+    original_names:
+    - '[1.2.5]Treecapitator.ML.1.2.5.r01.zip'
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+categories:
+- Tools
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1281180-daftpvfs-mods-treecapitator-crystalwing
+  state: read
+wanted:
+- 1.2.5.a to 1.2.5.d, .f and .g
+- The separate Forge (FML) builds

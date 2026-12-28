@@ -1,0 +1,124 @@
+schema: 2
+id: forestry-ic2crops
+record_level: full
+name:
+  value: Forestry IC2 Crops plugin
+  confidence: confirmed
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: addon
+summary: Lets Forestry farms work with IndustrialCraft 2 crops.
+people:
+- person: mistaqur
+  role: author
+  claim:
+    value: mistaqur
+    confidence: confirmed
+    direct:
+    - B1
+    note: The code is in the mistaqur package.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: forestry
+  claim:
+    value: Plugin
+    confidence: confirmed
+    direct:
+    - B1
+external_ids: {}
+releases:
+- id: '1.1'
+  version:
+    value: '1.1'
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-11
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  - mod: forestry
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: The code uses its interfaces.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 34aa400010196ce4d71bc199c89e3a77e4d532bbec5bce25d3b112bb012129e2
+    original_names:
+    - forestry-client-B-IC2Crops_1.1.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Farming

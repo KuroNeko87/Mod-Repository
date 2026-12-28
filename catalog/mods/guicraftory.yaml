@@ -1,0 +1,124 @@
+schema: 2
+id: guicraftory
+record_level: full
+name:
+  value: GUICraftory
+  confidence: confirmed
+  direct:
+  - T1
+  indirect:
+  - B1
+kind: addon
+summary: 'On-screen display for the Craftory mods: clock, day, season, biome and farming level.'
+people:
+- person: comicretrolution
+  role: author
+  claim:
+    value: ComicRetrolution
+    confidence: confirmed
+    direct:
+    - T1
+licensing:
+  class: restrictive
+  claim:
+    value: Only the owner may distribute it; mirrors need advance written permission. Private modification is allowed;
+      making money from it is not.
+    confidence: confirmed
+    direct:
+    - T1
+    note: From the 2013 state of the thread.
+  applies_to: project
+relations:
+- type: addon-of
+  mod: farmcraftory
+  claim:
+    value: Add-on for FarmCraftory and related mods
+    confidence: confirmed
+    direct:
+    - T1
+    - B1
+- type: supports
+  mod: seasoncraftory
+  claim:
+    value: Shows the season
+    confidence: confirmed
+    direct:
+    - B1
+external_ids: {}
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277176-1-6-2-1-5-2-forge-smp-comicretrolutions-craftory
+  state: read
+categories:
+- Interface
+wanted:
+- 1.3 and earlier
+releases:
+- id: '1.4'
+  version:
+    value: '1.4'
+    confidence: probable
+    indirect:
+    - F1
+    - T2
+    note: A 2011-2012 post lists 1.3, which fits this sequence.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The code reports "1.2.5" where a mod version would normally be.
+  released:
+    value: about 2012-04-25
+    confidence: probable
+    indirect:
+    - F1
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: null
+    confidence: unknown
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - T3
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No release-specific statement recovered. Terms found for other releases are recorded on the mod, not
+        assumed here.
+  files:
+  - sha256: c8b2694776fb1da0197907e29876424456d69833debd9c690835447bd083a612
+    original_names:
+    - GUICraftory1.4.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in the full mod list (222 mods by count) read on this date. Entries hidden behind "more" links were
+        not visible.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Changelog
+    - Release-specific terms

@@ -1,0 +1,38 @@
+schema: 2
+id: pull-cart
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-31.'
+  B1:
+    title: Static inspection of mod_Cart_v1.2.5-Client_MC-125.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 8fb71f9e7c4b0e89d6f0380928edd619a00d12f5585d943d580a4c5e2ede5f0c
+    notes: 'Version text: 1.2.5; MC 1.2.5; V1.2.5. Uses ModLoader.'
+  mc:
+    title: 'MCArchive: pullcart-mod, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/pullcart-mod?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: pullcart-mod, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

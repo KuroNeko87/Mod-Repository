@@ -1,0 +1,47 @@
+schema: 2
+id: ruins
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-12.'
+  B1:
+    title: Static inspection of Ruins 1.2.5 client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 479779ab0c5f5c3eb1907b61aa937eab6c6cf8909812e772a6a6f35689107ad1
+    notes: 'Version text: v7.4 @ 1.2.5. Uses Forge.'
+  ru:
+    title: 'Minecraft Forum: Ruins structure spawning system'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1282339-26-1-2-forge-and-neoforge-ruins-structure?page=205
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Was the template folder a separate download?
+next: Capture the listed pages with the Windows tool.

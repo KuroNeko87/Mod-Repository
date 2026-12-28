@@ -1,0 +1,121 @@
+schema: 2
+id: ee2-custom-emc
+record_level: full
+name:
+  value: EE2 Custom EMC
+  confidence: confirmed
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: addon
+summary: Lets players set their own energy values for Equivalent Exchange 2.
+people:
+- person: pwnedgod
+  role: author
+  claim:
+    value: pwnedgod
+    confidence: confirmed
+    direct:
+    - B1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: equivalent-exchange-2
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - B1
+external_ids: {}
+releases:
+- id: v2
+  version:
+    value: v2
+    confidence: conflicting
+    direct:
+    - B1
+    indirect:
+    - F1
+    alternatives:
+    - value: v2
+      from: file name
+    - value: v1.0 for EE 2 v1+
+      from: version text in the code
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-05
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: equivalent-exchange-2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 3c41e1790c6cd928f9993ddec64c330fc66d546d3e77852701d96614a77d39ea
+    original_names:
+    - EECustomEMCv2_Client.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Magic
+wanted:
+- v1

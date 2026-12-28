@@ -1,0 +1,110 @@
+schema: 2
+id: optifine
+record_level: full
+name:
+  value: OptiFine
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Improves frame rate and adds graphics options.
+people:
+- person: sp614x
+  role: author
+  claim:
+    value: sp614x
+    confidence: probable
+    direct:
+    - mc
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: optifine
+    url: https://mcarchive.net/mods/optifine
+releases:
+- id: 1.2.5-hd-c6
+  version:
+    value: 1.2.5 HD C6
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-07-19
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: probable
+    direct:
+    - B1
+    note: Replaces game classes directly.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7d67b32c758156f6dabe0693dec9b35c1092126e391b7961c6375a4846a4f354
+    original_names:
+    - OptiFine_1.2.5_HD_C6.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/optifine?gvsn=1.2.5
+      hash: sha256:7d67b32c758156f6dabe0693dec9b35c1092126e391b7961c6375a4846a4f354
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Performance
+links:
+- type: project-site
+  url: https://optifine.net/downloads
+  state: not-opened
+wanted:
+- HD MT and Standard editions

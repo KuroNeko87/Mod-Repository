@@ -1,0 +1,47 @@
+schema: 2
+id: chefcraftory
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-14.'
+  B1:
+    title: Static inspection of ChefCraftoryPre1.3.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 342c02256812895cbf244ec3c2ddb102a6219565b7696ec211cc4330ec5a1307
+    notes: 'Version text: 1.1.0. Uses ModLoader and Forge. Refers to FarmCraftory.'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  cr:
+    title: ComicRetrolution's Craftory Mods
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277176-1-6-2-1-5-2-forge-smp-comicretrolutions-craftory
+    notes: Later state of the thread, covering 2.x versions.
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

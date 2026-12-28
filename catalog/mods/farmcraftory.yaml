@@ -1,0 +1,147 @@
+schema: 2
+id: farmcraftory
+record_level: full
+name:
+  value: FarmCraftory
+  confidence: confirmed
+  direct:
+  - T1
+  - B1
+kind: mod
+summary: Farming in the style of Rune Factory and Harvest Moon, with new crops, seed bags, watering cans, sickles
+  and a farming level.
+people:
+- person: comicretrolution
+  role: author
+  claim:
+    value: ComicRetrolution
+    confidence: confirmed
+    direct:
+    - T1
+licensing:
+  class: restrictive
+  claim:
+    value: Only the owner may distribute it; mirrors need advance written permission. Private modification is allowed;
+      making money from it is not.
+    confidence: confirmed
+    direct:
+    - T1
+    note: From the 2013 state of the thread.
+  applies_to: project
+relations:
+- type: supports
+  mod: seasoncraftory
+  claim:
+    value: Restricts crops by season when installed
+    confidence: probable
+    direct:
+    - B1
+    note: The code refers to SeasonCraftory.
+external_ids: {}
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277176-1-6-2-1-5-2-forge-smp-comicretrolutions-craftory
+  state: read
+categories:
+- Farming
+aliases:
+- RuneCraftory
+wanted:
+- 1.x changelog
+- FarmCraftory 2.0 for 1.2.5 (test version named on the thread)
+releases:
+- id: 1.6.6
+  version:
+    value: 1.6.6
+    confidence: conflicting
+    direct:
+    - B1
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.6.6
+      from: file name
+    - value: 1.1.0
+      from: version text in the code
+    note: The code text may be a Minecraft version (1.1) that was never updated.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - T3
+    indirect:
+    - F1
+    note: The newest entry is dated 2012-04-14, after Minecraft 1.2.5 came out.
+  released:
+    value: about 2012-04-14
+    confidence: probable
+    indirect:
+    - F1
+  loader:
+    value: ModLoader with Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: null
+    confidence: unknown
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - T3
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: guicraftory
+    claim:
+      value: Unclear
+      confidence: conflicting
+      direct:
+      - T2
+      - B1
+      alternatives:
+      - value: Required
+        from: 2011-2012 posts
+      - value: Not used by the code
+        from: static inspection
+      note: Players were told to install it first, but this file never refers to it. GUICraftory refers to FarmCraftory
+        instead.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No release-specific statement recovered. Terms found for other releases are recorded on the mod, not
+        assumed here.
+  files:
+  - sha256: 73f93328e826b9af8696eb010580446a8d5f63fef79845173f734a04575734e9
+    original_names:
+    - FarmCraftory1.6.6.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in the full mod list (222 mods by count) read on this date. Entries hidden behind "more" links were
+        not visible.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Changelog
+    - Release-specific terms
+    - 1.2.5 confirmation from the author

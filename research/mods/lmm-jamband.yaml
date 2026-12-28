@@ -1,0 +1,49 @@
+schema: 2
+id: lmm-jamband
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-29.'
+  B1:
+    title: Static inspection of littleMaidMob-jamBAND_mdltex_v3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: f599b0610059e030069f356bd2ffbef8922395ba1f86bb83732e1b4d1119fea2
+    notes: No code; images or sounds only.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  w15:
+    title: 'littleMaidMob wiki: texture packs based on other works'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://w.atwiki.jp/littlemaidmob/pages/15.html
+    group: lmwiki
+    notes: Lists title, author and required models. Says most files can no longer be downloaded because the forum
+      has closed.
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

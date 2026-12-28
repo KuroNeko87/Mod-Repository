@@ -1,0 +1,211 @@
+schema: 2
+id: nei-thaumcraft
+record_level: full
+name:
+  value: NEI Thaumcraft Plugin
+  confidence: confirmed
+  direct:
+  - B2
+  indirect:
+  - F1
+kind: addon
+summary: Adds Thaumcraft 2 recipes to Not Enough Items.
+people:
+- person: mistaqur
+  role: author
+  claim:
+    value: mistaqur
+    confidence: confirmed
+    direct:
+    - B2
+    note: The newer release is in the mistaqur package. The older one still sits in Chicken_Bones' package, so its
+      author is less certain.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: not-enough-items
+  claim:
+    value: Plugin
+    confidence: confirmed
+    direct:
+    - B1
+external_ids:
+  mcarchive:
+    slug: nei-thaumcraft
+    url: https://mcarchive.net/mods/nei-thaumcraft
+releases:
+- id: 1.0.6.15
+  version:
+    value: 1.0.6.15
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+    note: Listed under this version by MCArchive with the same hash.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-06-24
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  - mod: not-enough-items
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: thaumcraft
+    claim:
+      value: Adds recipes for it
+      confidence: probable
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 5af6d14fe218f801b25a6d0bdedb0bc9172ebd47cc5c0563daf75ed98a066aa7
+    original_names:
+    - NEI_ThaumcraftPlugin 1.0.6.15.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/nei-thaumcraft?gvsn=1.2.5
+      hash: sha256:5af6d14fe218f801b25a6d0bdedb0bc9172ebd47cc5c0563daf75ed98a066aa7
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 1.1.1.19
+  version:
+    value: 1.1.1.19
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+    note: Listed under this version by MCArchive with the same hash.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-07-29
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: null
+    confidence: unknown
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: not-enough-items
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: thaumcraft
+    claim:
+      value: Adds recipes for it
+      confidence: probable
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 5f50c0fb26f0d7027259986973121c5677f0e106ab29034ab7362a69990281dd
+    original_names:
+    - NEI_ThaumcraftPlugin 1.1.1.19.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/nei-thaumcraft?gvsn=1.2.5
+      hash: sha256:5f50c0fb26f0d7027259986973121c5677f0e106ab29034ab7362a69990281dd
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Interface
+wanted:
+- 1.1.0.18 (on MCArchive)

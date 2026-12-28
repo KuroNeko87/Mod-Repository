@@ -1,0 +1,196 @@
+schema: 2
+id: not-enough-items
+record_level: full
+name:
+  value: Not Enough Items
+  confidence: confirmed
+  direct:
+  - A1
+  - T2
+kind: mod
+summary: Item browser and recipe viewer with inventory management and cheat tools.
+people:
+- person: chickenbones
+  role: author
+  claim:
+    value: Chicken_Bones
+    confidence: confirmed
+    direct:
+    - T1
+    - A1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms recovered; the author's page could not be opened.
+relations:
+- type: requires
+  mod: codechickencore
+  claim:
+    value: Required
+    confidence: confirmed
+    direct:
+    - B1
+    - B2
+external_ids:
+  mcarchive:
+    slug: nei
+    url: https://mcarchive.net/mods/nei
+  curseforge:
+    file: 2233263
+aliases:
+- NEI
+links:
+- type: download-page
+  url: http://chickenbones.net/Files/Old_Versions/
+  state: search-extract
+categories:
+- Interface
+- Utility
+wanted:
+- 1.3 and 1.2.2.3 (both on MCArchive)
+releases:
+- id: 1.3.0.1
+  version:
+    value: 1.3.0.1
+    confidence: confirmed
+    direct:
+    - B1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - T1
+    - T2
+  released:
+    value: about 2012-07-30
+    confidence: probable
+    indirect:
+    - F1
+  loader:
+    value: ModLoader with Minecraft Forge support
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client file
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It replaces a Minecraft class and was kept with the jar mods.
+  requires:
+  - mod: codechickencore
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No release-specific statement recovered. Terms found for other releases are recorded on the mod, not
+        assumed here.
+  files:
+  - sha256: 62ae9def1882189061219c85b048bfc30b0f811687bb9fe363a1b06c58d28c4f
+    original_names:
+    - NotEnoughItems-Client 1.3.0.1.zip
+    role: client
+    comparison:
+    - archive: CurseForge
+      result: exact-match
+      record: https://www.curseforge.com/minecraft/mc-mods/notenoughitems/files/2233263
+      hash: md5:273d3f8956e600d84b96e46490e53f91
+      checked: '2026-12-27'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/nei?gvsn=1.2.5
+      checked: '2026-12-27'
+      note: 1.3 is the newest visible release; two files hidden.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Changelog
+    - Terms
+- id: 1.2.2.4
+  version:
+    value: 1.2.2.4
+    confidence: confirmed
+    direct:
+    - B2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - T1
+    note: Listed among the 1.2.5 downloads.
+  released:
+    value: about 2012-06-06
+    confidence: probable
+    indirect:
+    - F1
+  loader:
+    value: ModLoader with Minecraft Forge support
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: It replaces a Minecraft class and was kept with the jar mods.
+  requires:
+  - mod: codechickencore
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No release-specific statement recovered. Terms found for other releases are recorded on the mod, not
+        assumed here.
+  files:
+  - sha256: 45be02410490db9d956fe21db17ff464cfaea6d0bad81f07dadd03e7998309be
+    original_names:
+    - 347186df-1806-40d9-9eaf-fd39e6130b54.jar
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/nei?gvsn=1.2.5
+      checked: '2026-12-27'
+      note: 1.2.2.3 and 1.3 are visible; 1.2.2.4 is not.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Original file name (the launcher replaced it)
+    - Comparison with an official copy

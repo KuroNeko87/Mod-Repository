@@ -1,0 +1,54 @@
+schema: 2
+id: better-furnaces
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-03-26.'
+  B1:
+    title: Static inspection of [1.2.4]Better_Furnaces_V1.6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: f9a5d1ec67e77f782a95373f605e9d9a7cf9ac25023d1045cb62be88a331276f
+    notes: Uses ModLoader.
+  ftbw:
+    title: 'FTB Wiki: Better Furnaces'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://ftbwiki.org/Better_Furnaces
+  bfr:
+    title: 'Modrinth: Better Furnaces Reforged'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://modrinth.com/mod/better-furnaces-reforged
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

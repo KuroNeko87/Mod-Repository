@@ -1,0 +1,192 @@
+schema: 2
+id: thermal-expansion
+record_level: full
+name:
+  value: Thermal Expansion
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Early version of the machine mod, with energy conduits and liquid pipes.
+people:
+- person: kinglemming
+  role: author
+  claim:
+    value: KingLemmingCoFH
+    confidence: confirmed
+    direct:
+    - D1
+- person: cynycal
+  role: author
+  claim:
+    value: Cynycal
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: thermal-expansion
+    url: https://mcarchive.net/mods/thermal-expansion
+releases:
+- id: 1.0.4.3
+  version:
+    value: 1.0.4.3
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-08-15
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a645f982ba9310d248803d5df8e1b25630c30eb6ccd5502986b0dfbbf1f66814
+    original_names:
+    - ThermalExpansion-client-1.0.4.3.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/thermal-expansion?gvsn=1.2.5
+      hash: sha256:a645f982ba9310d248803d5df8e1b25630c30eb6ccd5502986b0dfbbf1f66814
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: bc3-1.0.4.1
+  version:
+    value: 1.0.4.1 for BuildCraft 3
+    confidence: probable
+    direct:
+    - D2
+    indirect:
+    - F1
+    note: The code says 1.0.4.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-24
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 31e0bab065e484618b0643ed24837eb7352122ea7fcc1967c1daecc4571aa875
+    original_names:
+    - ThermalExpansion-client-BC3-1.0.4.1.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: same-name-different-file
+      record: https://mcarchive.net/mods/thermal-expansion?gvsn=1.2.5
+      checked: '2026-12-27'
+      note: MCArchive holds a file with this name but a different hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Technology
+links:
+- type: project-site
+  url: http://thermalexpansion.wikispaces.com
+  state: not-opened
+wanted:
+- 1.0.4.2 and the BuildCraft 2 builds (on MCArchive)

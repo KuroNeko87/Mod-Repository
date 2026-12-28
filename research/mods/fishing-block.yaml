@@ -1,0 +1,47 @@
+schema: 2
+id: fishing-block
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-30.'
+  B1:
+    title: Static inspection of FishingBlockV3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 5f8964a44154d584d4e21c827a6a80a505b6b74375437dab9817168e81017ae6
+    notes: 'Version text: 1.2.5. Uses ModLoader.'
+  D1:
+    title: README.txt, from FishingBlockV3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 5ba813452f3efaebe216d822b679bd8ea4ff0484632648c3e878fb4ecd2b6811
+    path: research/private/bundled/5f8964a44154d584/README.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

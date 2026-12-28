@@ -1,0 +1,38 @@
+schema: 2
+id: advanced-solar-panels
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-23.'
+  B1:
+    title: Static inspection of mod_zAdvancedSolarPanel_3_0_0_client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 6481e067ff99d43a00a618b419e933b43c8cb329702092b5e884fde08c2a4405
+    notes: 'Version text: v3.0.0. Uses ModLoader and Forge. Refers to IC2 API.'
+  mc:
+    title: 'MCArchive: advancedsolarpanels, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/advancedsolarpanels?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: advancedsolarpanels, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

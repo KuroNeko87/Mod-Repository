@@ -1,0 +1,112 @@
+schema: 2
+id: pamfish-patch
+record_level: full
+name:
+  value: HarvestCraft fishing patch (pamfish)
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+  note: Descriptive title for this catalog; the file is called pamfish.zip.
+kind: patch
+summary: Makes the ordinary fishing rod catch Pam's HarvestCraft fish, shellfish and junk. Dated March 2015.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: pams-harvestcraft
+  claim:
+    value: Hands out its items
+    confidence: confirmed
+    direct:
+    - B1
+external_ids: {}
+releases:
+- id: unversioned
+  version:
+    value: null
+    confidence: unknown
+    note: No version text inside the file.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2015-03-14
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: confirmed
+    direct:
+    - B1
+    note: Replaces the game class act (the fishing hook) directly.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  requires:
+  - mod: pams-harvestcraft
+    claim:
+      value: 'Required: all 18 mod items it can hand out exist in version 5.3.8.2'
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 739c67ff5ff9e9553418be986d3c97191ada7382ecce7bc9ef3216909e371d3e
+    original_names:
+    - pamfish.zip
+    role: patch
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Author
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+  conflicts: []
+  changes:
+    value: 'Picks one of 21 catches: raw fish, two other vanilla items, or 18 HarvestCraft items such as salmon,
+      trout, shrimp, clams, cans and fishbones'
+    confidence: confirmed
+    direct:
+    - B1
+categories:
+- Food
+aliases:
+- pamfish

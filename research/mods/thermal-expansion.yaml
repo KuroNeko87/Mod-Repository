@@ -1,0 +1,66 @@
+schema: 2
+id: thermal-expansion
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-24, 2012-08-15.'
+  B1:
+    title: Static inspection of ThermalExpansion-client-1.0.4.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: a645f982ba9310d248803d5df8e1b25630c30eb6ccd5502986b0dfbbf1f66814
+    notes: 'Version text: 1.0.4.3. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from ThermalExpansion-client-1.0.4.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 13aa75f97db59ad4eb404d6220eddd78f6a88ed2fda961d8058e27815a79b08a
+    path: research/private/bundled/a645f982ba9310d2/mcmod.info
+  B2:
+    title: Static inspection of ThermalExpansion-client-BC3-1.0.4.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 31e0bab065e484618b0643ed24837eb7352122ea7fcc1967c1daecc4571aa875
+    notes: 'Version text: 1.0.4. Uses ModLoader and Forge. Refers to IC2 API.'
+  D2:
+    title: mcmod.info, from ThermalExpansion-client-BC3-1.0.4.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: cf11d6332d58afa3334bb485bff526c697b07517415bd7bba155388656c549fc
+    path: research/private/bundled/31e0bab065e48461/mcmod.info
+  mc:
+    title: 'MCArchive: thermal-expansion, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/thermal-expansion?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: thermal-expansion, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions:
+- What differs between the two copies of BC3 1.0.4.1?
+next: Download the MCArchive copy of BC3 1.0.4.1 on the PC and compare class by class.

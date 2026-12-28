@@ -1,0 +1,120 @@
+schema: 2
+id: lmm-jamband
+record_level: full
+name:
+  value: jamBAND maids (jamBAND)
+  confidence: probable
+  direct:
+  - w15
+  indirect:
+  - F1
+  note: Matched by abbreviation and character names inside; the English title is for this catalog.
+kind: pack
+summary: Texture pack for the SA model, based on jamBAND.
+people:
+- person: moyu
+  role: author
+  claim:
+    value: moyu
+    confidence: probable
+    direct:
+    - w15
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: littlemaidmob
+  claim:
+    value: Pack for littleMaidMob
+    confidence: probable
+    direct:
+    - w15
+external_ids: {}
+releases:
+- id: v3
+  version:
+    value: v3
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with, and dated in the lifetime of, littleMaidMob 1.2.5.
+  released:
+    value: about 2012-07-29
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: confirmed
+    direct:
+    - B1
+    note: Loaded by the mod it belongs to.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder, left zipped
+    confidence: probable
+    direct:
+    - w15
+    indirect:
+    - F1
+  requires:
+  - mod: littlemaidmob
+    claim:
+      value: Required
+      confidence: probable
+      direct:
+      - w15
+  - mod: lmm-sa
+    claim:
+      value: 'Required: every texture folder is made for the SA model'
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: f599b0610059e030069f356bd2ffbef8922395ba1f86bb83732e1b4d1119fea2
+    original_names:
+    - littleMaidMob-jamBAND_mdltex_v3.zip
+    role: textures
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Textures
+original_title: jamBAND
+links:
+- type: original-thread
+  url: http://forum.minecraftuser.jp/viewtopic.php?t=176
+  state: unavailable

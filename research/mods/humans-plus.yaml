@@ -1,0 +1,46 @@
+schema: 2
+id: humans-plus
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-04.'
+  B1:
+    title: Static inspection of HumansPlus-1.2.4(v2.5b).zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 412d927c8a666b294e509cba6a660ef63da78652ad476618d7d9be8c6a6b1ee1
+    notes: Uses ModLoader.
+  nm:
+    title: '9Minecraft: Humans+ Mod'
+    reliability: repost
+    type: download-site
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.9minecraft.net/humans-plus-mod
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

@@ -1,0 +1,111 @@
+schema: 2
+id: flora-and-soma
+record_level: full
+name:
+  value: Flora & Soma
+  confidence: confirmed
+  direct:
+  - inf
+  indirect:
+  - F1
+kind: mod
+summary: New trees, berry bushes and Nether plants. It later became Natura.
+people:
+- person: mdiyo
+  role: author
+  claim:
+    value: mDiyo
+    confidence: confirmed
+    direct:
+    - inf
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 0.3.11
+  version:
+    value: 0.3.11
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-04-26
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 979a9f2e763c47b64b047f485539bf18ca2eb18180f133a05403363ab4180365
+    original_names:
+    - Flora-Soma-0.3.11.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- World generation
+aliases:
+- InfiCraft
+- Natura
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1275736-1-4-7-inficraft-updated-2013-2-17
+  state: search-extract
+wanted:
+- 0.3.12
+- 'The other InfiCraft modules: InfiBase 1.0.9, InfiBlocks 0.7.13, InfiTools Core 3.0.7'

@@ -1,0 +1,95 @@
+schema: 2
+id: sound-mod-enabler
+record_level: full
+name:
+  value: Sound Mod Enabler
+  confidence: confirmed
+  direct:
+  - B1
+  indirect:
+  - F1
+  note: Name read from its settings text.
+kind: patch
+summary: Replaces the sound downloader so old versions get their sounds from an address you set. Dated July 2015.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: unversioned
+  version:
+    value: null
+    confidence: unknown
+    note: No version text inside the file.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2015-07-05
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: confirmed
+    direct:
+    - B1
+    note: Replaces the game class ck directly.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: cb4895587109dd8f0001b41e369d3d2e2a9be593d77b5a5199d379f8a32dbe3c
+    original_names:
+    - Sound Enabler.zip
+    role: patch
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: needs-review
+    gaps:
+    - Author
+    - The server address it was used with
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Sound
+- Utility
+aliases:
+- Sound Enabler

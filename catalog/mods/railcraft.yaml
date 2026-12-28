@@ -1,0 +1,200 @@
+schema: 2
+id: railcraft
+record_level: full
+name:
+  value: Railcraft
+  confidence: confirmed
+  direct:
+  - I1
+kind: mod
+summary: Expands minecarts with new tracks, signals, carts, machines and structures.
+people:
+- person: covertjaguar
+  role: author
+  claim:
+    value: CovertJaguar
+    confidence: confirmed
+    direct:
+    - I1
+licensing:
+  class: restrictive
+  claim:
+    value: Modpacks need permission, may not earn revenue and may never include beta builds.
+    confidence: probable
+    direct:
+    - T3
+    note: Quoted in May 2013, after these releases.
+  applies_to: project
+relations:
+- type: supports
+  mod: buildcraft
+  claim:
+    value: Loads after BuildCraft, Forestry and IC2
+    confidence: confirmed
+    direct:
+    - B1
+    - B2
+    note: Optional load order, not a requirement.
+external_ids:
+  mcarchive:
+    slug: railcraft
+    url: https://mcarchive.net/mods/railcraft
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/701990-
+  state: not-opened
+- type: original-wiki
+  url: http://railcraft.wikispaces.com/
+  state: not-opened
+categories:
+- Transport
+wanted:
+- Server 5.4.7
+- Other 5.4.x releases
+- 5.3.2 (named in Mods.txt)
+releases:
+- id: 5.4.7b
+  version:
+    value: 5.4.7b (client)
+    confidence: probable
+    direct:
+    - T2
+    indirect:
+    - F1
+    - B1
+    note: The code reports 5.4.7, so "b" is probably a client-only repackage.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - T1
+    - T2
+  released:
+    value: about 2012-07-22
+    confidence: probable
+    indirect:
+    - F1
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client file; server file 5.4.7 existed
+    confidence: probable
+    direct:
+    - T2
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - B1
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No release-specific statement recovered. Terms found for other releases are recorded on the mod, not
+        assumed here.
+  files:
+  - sha256: 994bda2ca960fd931482b47858a74a46ebd3fef7684c1213ed1a52846c8f56b6
+    original_names:
+    - Railcraft_Client_5.4.7b.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/railcraft
+      checked: '2026-12-27'
+      note: Newest visible 1.2.5 release is 5.3.3; 13 files on that page are hidden.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Original thread capture
+    - What changed in "b"
+  known_bugs:
+    value: Upgrading to 6.0.0.0 changes block and item IDs, which affects existing worlds
+    confidence: probable
+    direct:
+    - T1
+- id: 6.0.0pre25
+  version:
+    value: 6.0.0pre25
+    confidence: confirmed
+    direct:
+    - B2
+    - I1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - I1
+    note: The finished 6.0.0 was for Minecraft 1.3.2, so this is a pre-release from before the move.
+  released:
+    value: about 2012-08-10
+    confidence: probable
+    indirect:
+    - F1
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+    - I1
+  side:
+    value: client file
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - B2
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - I1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No release-specific statement recovered. Terms found for other releases are recorded on the mod, not
+        assumed here.
+  files:
+  - sha256: 5a189fc6b08f86a635deaf44874fd9f921d18f359a128d483e39e53842ea11d6
+    original_names:
+    - Railcraft_Client_6.0.0pre25.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/railcraft
+      checked: '2026-12-27'
+      note: Newest visible 1.2.5 release is 5.3.3; 13 files on that page are hidden.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Whether this pre-release was public
+    - Release notes

@@ -1,0 +1,67 @@
+schema: 2
+id: treecapitator
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-04, 2012-06-27, 2012-10-05.'
+  B1:
+    title: Static inspection of Treecapitator 1.2.5.e.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 3e305168f9908ef5e06bfda0c9c9a7f3799dee0e8efc506577f9d118e43d95ce
+    notes: 'Version text: 1.2.5.e updated by bspkrs. Uses ModLoader.'
+  B2:
+    title: Static inspection of Treecapitator 1.2.5.h.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 1fdbd6e265c2f012698e8856f70adfeb856c57b9f49d8c9fd854c36b4dc240e4
+    notes: 'Version text: 1.2.5.h updated by bspkrs. Uses ModLoader.'
+  B3:
+    title: Static inspection of [1.2.5]Treecapitator.ML.1.2.5.r01.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 4a51f4e5c8cb99474511a72f66123ea0960bab62e109b1179c5916aa9c1b771b
+    notes: 'Version text: ML . Uses ModLoader.'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  bs:
+    title: DaftPVF's Mods (maintained by bspkrs)
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1281180-daftpvfs-mods-treecapitator-crystalwing
+    notes: Later state of the thread. CC BY-NC-SA 3.0; packs allowed with credit; asks people not to repost on other
+      sites.
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- How does ML 1.2.5.r01, dated October 2012, differ from 1.2.5.h?
+next: Capture the listed pages with the Windows tool.

@@ -1,0 +1,115 @@
+schema: 2
+id: minefactory-reloaded
+record_level: full
+name:
+  value: MineFactory Reloaded
+  confidence: confirmed
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Automatic farming, breeding and harvesting machines for BuildCraft 3.
+people:
+- person: powercrystals
+  role: author
+  claim:
+    value: powercrystals
+    confidence: confirmed
+    direct:
+    - B1
+    note: The code is in the powercrystals package.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: minefactory-reloaded
+    url: https://mcarchive.net/mods/minefactory-reloaded
+releases:
+- id: 1.5.3
+  version:
+    value: 1.5.3
+    confidence: confirmed
+    direct:
+    - B1
+    note: Named on both packed archives.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-07-03
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, packed together
+    confidence: confirmed
+    direct:
+    - B1
+  install:
+    value: unpack the outer file, then put the client archive in the mods folder
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The outer file also contains the source code.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: buildcraft
+    claim:
+      value: Supported
+      confidence: probable
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: df429be2c1299b8180a2f5d9b760ffbca7f0c19c0f0762686c9bd185955490cc
+    original_names:
+    - MineFactoryReloadedBC3.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/minefactory-reloaded?gvsn=1.2.5
+      hash: sha256:df429be2c1299b8180a2f5d9b760ffbca7f0c19c0f0762686c9bd185955490cc
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Farming
+- Technology
+wanted:
+- Client 1.5.2 (on MCArchive)

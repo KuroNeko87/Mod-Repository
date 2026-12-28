@@ -1,0 +1,117 @@
+schema: 2
+id: lmm-is
+record_level: full
+name:
+  value: Infinite Stratos maids (IS〈インフィニット・ストラトス〉)
+  confidence: probable
+  direct:
+  - w15
+  indirect:
+  - F1
+  note: Matched by abbreviation and character names inside; the English title is for this catalog.
+kind: pack
+summary: Texture pack that dresses the maids as characters from Infinite Stratos.
+people:
+- person: conatsu
+  role: author
+  claim:
+    value: conatsu
+    confidence: probable
+    direct:
+    - w15
+licensing:
+  class: restrictive
+  claim:
+    value: No commercial use and no reposting by others.
+    confidence: confirmed
+    direct:
+    - con
+  applies_to: project
+relations:
+- type: addon-of
+  mod: littlemaidmob
+  claim:
+    value: Pack for littleMaidMob
+    confidence: probable
+    direct:
+    - w15
+external_ids: {}
+releases:
+- id: v2
+  version:
+    value: v2
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with, and dated in the lifetime of, littleMaidMob 1.2.5.
+  released:
+    value: about 2012-05-06
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: confirmed
+    direct:
+    - B1
+    note: Loaded by the mod it belongs to.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder, left zipped
+    confidence: probable
+    direct:
+    - w15
+    indirect:
+    - F1
+  requires:
+  - mod: littlemaidmob
+    claim:
+      value: Required, with the SR2 and Aug models included in the main mod
+      confidence: probable
+      direct:
+      - w15
+  licensing:
+    class: restrictive
+    claim:
+      value: No commercial use and no reposting by others.
+      confidence: confirmed
+      direct:
+      - con
+    applies_to: project
+  files:
+  - sha256: 15c26d28e29d0e2064a737e1f413bf957f569635e0b24655c82f68db6a833a1c
+    original_names:
+    - littleMaidMob-IS_mtex_v2 (1).zip
+    role: textures
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Version stated by the author
+categories:
+- Textures
+original_title: IS〈インフィニット・ストラトス〉
+links:
+- type: original-thread
+  url: http://forum.minecraftuser.jp/viewtopic.php?t=176
+  state: unavailable

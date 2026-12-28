@@ -1,0 +1,111 @@
+schema: 2
+id: mobport
+record_level: full
+name:
+  value: Mobport
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Lets you catch and move creatures.
+people:
+- person: rionsk
+  role: author
+  claim:
+    value: RionSK
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: restrictive
+  claim:
+    value: Personal use only; no public distribution without written permission.
+    confidence: confirmed
+    direct:
+    - D1
+  applies_to: this-release
+relations: []
+external_ids: {}
+releases:
+- id: '0.3'
+  version:
+    value: '0.3'
+    confidence: conflicting
+    direct:
+    - D1
+    - B1
+    indirect:
+    - F1
+    alternatives:
+    - value: '0.3'
+      from: file name and readme
+    - value: 0.2a
+      from: version text in the code
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2012-07-31
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: restrictive
+    claim:
+      value: Personal use only; no public distribution without written permission.
+      confidence: confirmed
+      direct:
+      - D1
+    applies_to: this-release
+  files:
+  - sha256: 49a679b93e463ef93ad38d59e9266bff290bfd5e0a44eab7b360c9cec354fdbc
+    original_names:
+    - Mobport_0.3.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Mobs

@@ -1,0 +1,39 @@
+schema: 2
+id: smart-moving
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-31.'
+  B1:
+    title: Static inspection of Smart Moving Client for ModLoader.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 9be6db17de957e154e2432fffbe21df18abd687765211c59045639b39cf8ff6c
+    notes: Uses ModLoader. Refers to PlayerAPI, RenderPlayerAPI.
+  mc:
+    title: 'MCArchive: smart-moving, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/smart-moving?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: smart-moving, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions:
+- Which 9.x package contains this exact file?
+next: Unpack the MCArchive packages 9.3 to 9.5 on the PC and look for this hash.

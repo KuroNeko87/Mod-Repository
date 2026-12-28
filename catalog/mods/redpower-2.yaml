@@ -1,0 +1,209 @@
+schema: 2
+id: redpower-2
+record_level: full
+name:
+  value: RedPower 2
+  confidence: confirmed
+  direct:
+  - T1
+  - A1
+kind: mod
+summary: Logic gates, bundled wiring, lamps, machines, frames and a programmable computer, split into seven modules.
+people:
+- person: eloraam
+  role: author
+  claim:
+    value: Eloraam
+    confidence: confirmed
+    direct:
+    - T1
+licensing:
+  class: missing
+  claim:
+    value: No terms in the files, on the release post or on the MCArchive page.
+    confidence: confirmed
+    direct:
+    - B1
+    - T1
+    indirect:
+    - A1
+  applies_to: project
+relations: []
+external_ids:
+  mcarchive:
+    slug: rp2
+    url: https://mcarchive.net/mods/rp2
+  modrinth:
+    project: redpower2-core
+links:
+- type: release-post
+  url: http://www.eloraam.com/blog/2012/04/21/redpower-2-prerelease-5-for-minecraft-1-2-5/
+  state: read
+- type: download-page
+  url: http://www.eloraam.com/download-redpower/
+  state: not-opened
+categories:
+- Redstone
+- Technology
+wanted:
+- The seven pr5b2 server files (held by MCArchive)
+releases:
+- id: 2.0pr5b2
+  version:
+    value: 2.0pr5b2
+    confidence: confirmed
+    direct:
+    - B1
+    - B2
+    - B3
+    - B4
+    - B5
+    - B6
+    - B7
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - T1
+    - A1
+  released:
+    value: about 2012-05-20
+    confidence: probable
+    indirect:
+    - F1
+    note: Prerelease 5 itself was announced on 2012-04-21.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client files; a matching set of server files exists
+    confidence: confirmed
+    direct:
+    - A1
+    - T2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - A1
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: missing
+    claim:
+      value: No terms found in these files.
+      confidence: confirmed
+      direct:
+      - B1
+    applies_to: this-release
+  files:
+  - sha256: e9873e96bd970ebe7e3e430a1d0bcc21d06fd7d4e1c8906b41d83c7d367bb07d
+    original_names:
+    - RedPowerCore-2.0pr5b2.zip
+    role: 'client: Core (required by the other modules)'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:e9873e96bd970ebe7e3e430a1d0bcc21d06fd7d4e1c8906b41d83c7d367bb07d
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 5b3ca0453afdf97e281ac4ea29d2d7dba1f7806ba4b967b20a93c447edb88fc0
+    original_names:
+    - RedPowerLogic-2.0pr5b2.zip
+    role: 'client: Logic'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:5b3ca0453afdf97e281ac4ea29d2d7dba1f7806ba4b967b20a93c447edb88fc0
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: a2f87ae3bfd3e81e4774592eccd0039b84789739fc232a61443457ca1070bb01
+    original_names:
+    - RedPowerWiring-2.0pr5b2.zip
+    role: 'client: Wiring'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:a2f87ae3bfd3e81e4774592eccd0039b84789739fc232a61443457ca1070bb01
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 74fa6f54b481be3a1ad37196e509a12003047e73aa848321b7270a629908c39a
+    original_names:
+    - RedPowerLighting-2.0pr5b2.zip
+    role: 'client: Lighting'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:74fa6f54b481be3a1ad37196e509a12003047e73aa848321b7270a629908c39a
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 8b38dfcdd69d3e6694e4e4f1c2394d0531ae62a2415c04c0178d2af57a2c87a6
+    original_names:
+    - RedPowerWorld-2.0pr5b2.zip
+    role: 'client: World'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:8b38dfcdd69d3e6694e4e4f1c2394d0531ae62a2415c04c0178d2af57a2c87a6
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 54d6b79ca1136594b06ee72258b866a974f07821e7e9ffa01c9eb23d448b4c59
+    original_names:
+    - RedPowerMachine-2.0pr5b2.zip
+    role: 'client: Machine'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:54d6b79ca1136594b06ee72258b866a974f07821e7e9ffa01c9eb23d448b4c59
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 267d10424dfef2159bc6555b80acdea7c767afa290b5268e5d5bc134dee95f63
+    original_names:
+    - RedPowerControl-2.0pr5b2.zip
+    role: 'client: Control (also needs Wiring)'
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:267d10424dfef2159bc6555b80acdea7c767afa290b5268e5d5bc134dee95f63
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - pr5b1 and pr5b2 change notes
+    - Required Forge version
+  known_bugs:
+    value: Frames struggle to move blocks that need support; logic tiles from pr4 worlds can lose state
+    confidence: probable
+    direct:
+    - T1
+    note: Listed for pr5.

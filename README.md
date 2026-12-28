@@ -1,37 +1,39 @@
-## Welcome to GitHub Pages
+# Legacy Mod Archive
 
-You can use the [editor on GitHub](https://github.com/KuroNeko87/Mod-Repository/edit/master/README.md) to maintain and preview the content for your website in Markdown files.
+An independent, noncommercial archive that preserves the history of Minecraft modding, starting with Minecraft 1.2.5. Maintained by KuroNeko87.
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+This repository holds the catalog, the research, the tools and the website. It holds no mod files; those will live in a separate repository.
 
-### Markdown
+**See the website:** <https://kuroneko87.github.io/Mod-Repository/>. To see it offline, open `site/preview/index.html` and keep the folder together.
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+**Corrections, credit or removal:** [open an issue](https://github.com/KuroNeko87/Mod-Repository/issues).
 
-```markdown
-Syntax highlighted code block
+**On Windows:** double-click `modarchive.bat` for a menu. The first start needs Python 3.9 or newer and an internet connection.
 
-# Header 1
-## Header 2
-### Header 3
+| Folder | Holds |
+| --- | --- |
+| `catalog/` | One record per mod and one per author. The single source of truth |
+| `research/mods/` | One ledger per mod: sources, searches, open questions, next step |
+| `research/external/` | File hashes published by other archives |
+| `research/private/` | Original documents and saved web pages. Never published; Git ignores it |
+| `inventory/` | What the scanner read from the collection |
+| `reports/` | Reports made from the catalog |
+| `schema/` | Record formats and a [field guide](schema/FIELD-GUIDE.md) |
+| `policy/` | [Preservation, ownership and removal policy](policy/PRESERVATION.md) |
+| `hosting/` | Manifests, release notes and settings for the file repository |
+| `tools/` | The `modarchive` program and its tests |
+| `site/preview/` | The website, built from the catalog |
 
-- Bulleted
-- List
+## Guides
 
-1. Numbered
-2. List
+- [Maintaining the archive](docs/MAINTAINING.md)
+- [Contributing](CONTRIBUTING.md)
+- [Hosting and going live](docs/HOSTING.md)
 
-**Bold** and _Italic_ and `Code` text
+## License
 
-[Link](url) and ![Image](src)
-```
+The tools and website code are MIT. The catalog, research ledgers and inventory are CC0. See [LICENSE](LICENSE). Neither covers any mod, artwork or original document.
 
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
+## Ownership
 
-### Jekyll Themes
-
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/KuroNeko87/Mod-Repository/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://help.github.com/categories/github-pages-basics/) or [contact support](https://github.com/contact) and we’ll help you sort it out.
+The archive claims no ownership of any mod. All rights stay with the authors and other holders. See the policy for corrections, credit and removal.

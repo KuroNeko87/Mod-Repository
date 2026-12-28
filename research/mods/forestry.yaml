@@ -1,0 +1,218 @@
+schema: 2
+id: forestry
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-30, 2012-07-20, 2012-08-03.'
+  B1:
+    title: Static inspection of forestry-client-A-1.4.8.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: a6d8fc6c5d672493b28a053630c8e8bd2df9f4bb21f180ad9e17112114abd1a9
+    notes: Uses ModLoader and Forge. Refers to BuildCraft API.
+  D1:
+    title: CHANGELOG.txt, from forestry-client-A-1.4.8.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 8cbbeae6453d35d04742e22e930bd1a22398e3ba3562c3a96c39218e376419df
+    path: research/private/bundled/a6d8fc6c5d672493/CHANGELOG.txt
+  D2:
+    title: CREDITS.txt, from forestry-client-A-1.4.8.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: e37b95ab8b0be444ef4a6395daa195de338427276b6c599bd2246d5978066767
+    path: research/private/bundled/a6d8fc6c5d672493/CREDITS.txt
+  D3:
+    title: README.txt, from forestry-client-A-1.4.8.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 7b956cc4c34a00c95ccfadf097174695977720366f88aad62bced4c48750f989
+    path: research/private/bundled/a6d8fc6c5d672493/README.txt
+  D4:
+    title: _README.txt, from forestry-client-A-1.4.8.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: a73b59fd53f8132669e4e5f2ddcd9b4e7d6f7f16c475fac8f122555ac6fe6332
+    path: research/private/bundled/a6d8fc6c5d672493/lang/forestry/_README.txt
+  D5:
+    title: mcmod.info, from forestry-client-A-1.4.8.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 15e8dcc622066c9c9e55aaeac6f6eb9afea04fadd160aface039b8c321bd47fc
+    path: research/private/bundled/a6d8fc6c5d672493/mcmod.info
+  D6:
+    title: mod_Forestry.info, from forestry-client-A-1.4.8.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 2dbe8f01313365c0e1ebfcd3d6fdc2afaae3d3a41366e27fb42bd342a72bb4ae
+    path: research/private/bundled/a6d8fc6c5d672493/mod_Forestry.info
+  B2:
+    title: Static inspection of forestry-client-A-1.4.8.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 945d9bf8fae160b7d6fa67c360de6281b45d951ed8fc4e68c7db14bb42ddb712
+    notes: Uses ModLoader and Forge. Refers to BuildCraft API.
+  D7:
+    title: CHANGELOG.txt, from forestry-client-A-1.4.8.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 1201ae64b7255b95d384b01e72a4cd1d4e12676e8ce47bed39d1e8c3aaa6b41f
+    path: research/private/bundled/945d9bf8fae160b7/CHANGELOG.txt
+  D8:
+    title: CREDITS.txt, from forestry-client-A-1.4.8.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: e37b95ab8b0be444ef4a6395daa195de338427276b6c599bd2246d5978066767
+    path: research/private/bundled/945d9bf8fae160b7/CREDITS.txt
+  D9:
+    title: README.txt, from forestry-client-A-1.4.8.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 7b956cc4c34a00c95ccfadf097174695977720366f88aad62bced4c48750f989
+    path: research/private/bundled/945d9bf8fae160b7/README.txt
+  D10:
+    title: _README.txt, from forestry-client-A-1.4.8.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: a73b59fd53f8132669e4e5f2ddcd9b4e7d6f7f16c475fac8f122555ac6fe6332
+    path: research/private/bundled/945d9bf8fae160b7/lang/forestry/_README.txt
+  D11:
+    title: mcmod.info, from forestry-client-A-1.4.8.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 15e8dcc622066c9c9e55aaeac6f6eb9afea04fadd160aface039b8c321bd47fc
+    path: research/private/bundled/945d9bf8fae160b7/mcmod.info
+  D12:
+    title: mod_Forestry.info, from forestry-client-A-1.4.8.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 2dbe8f01313365c0e1ebfcd3d6fdc2afaae3d3a41366e27fb42bd342a72bb4ae
+    path: research/private/bundled/945d9bf8fae160b7/mod_Forestry.info
+  B3:
+    title: Static inspection of forestry-client-A-1.4.9.13.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 740d69396f255158ecf1d141fd8894a9a91e0201b28b5761dbd652dd4692fed9
+    notes: Uses ModLoader and Forge. Refers to BuildCraft API, IC2 API.
+  D13:
+    title: CHANGELOG.txt, from forestry-client-A-1.4.9.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 04d03f466965940883005ff2c4283f6a48fd14fba75e3d4a19e35cdcd92dfc22
+    path: research/private/bundled/740d69396f255158/CHANGELOG.txt
+  D14:
+    title: CREDITS.txt, from forestry-client-A-1.4.9.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 86381ba184109f8dfe839a952758675cc0037ba5ebdb0c0f5a4de2accb2d7142
+    path: research/private/bundled/740d69396f255158/CREDITS.txt
+  D15:
+    title: README.txt, from forestry-client-A-1.4.9.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 7b956cc4c34a00c95ccfadf097174695977720366f88aad62bced4c48750f989
+    path: research/private/bundled/740d69396f255158/README.txt
+  D16:
+    title: _README.txt, from forestry-client-A-1.4.9.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: a73b59fd53f8132669e4e5f2ddcd9b4e7d6f7f16c475fac8f122555ac6fe6332
+    path: research/private/bundled/740d69396f255158/lang/forestry/_README.txt
+  D17:
+    title: mcmod.info, from forestry-client-A-1.4.9.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 15e8dcc622066c9c9e55aaeac6f6eb9afea04fadd160aface039b8c321bd47fc
+    path: research/private/bundled/740d69396f255158/mcmod.info
+  D18:
+    title: mod_Forestry.info, from forestry-client-A-1.4.9.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 2dbe8f01313365c0e1ebfcd3d6fdc2afaae3d3a41366e27fb42bd342a72bb4ae
+    path: research/private/bundled/740d69396f255158/mod_Forestry.info
+  mc:
+    title: 'MCArchive: forestry, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/forestry?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: forestry, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

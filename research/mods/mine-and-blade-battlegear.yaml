@@ -1,0 +1,60 @@
+schema: 2
+id: mine-and-blade-battlegear
+status: complete
+sources:
+  F1:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: Newest entry 2012-05-27.
+  B1:
+    title: Static inspection of [1.2.5] Mine & Blade - Battlegear - 2.7.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: b6b3b7895d3876227cb57319cda95f4d60aee693684b482928265e45c730cc01
+    notes: 'Reports "Mine & Blade: Battlegear", 2.7.5, 1.2.5. Uses Forge and PlayerAPI. Includes Vazkii''s Update
+      Manager 1.2, which contacts Dropbox addresses. Config keys BannerID and ValidWeaponIDs.'
+  T1:
+    title: '[1.2.5] [Forge] Mine & Blade: Battlegear - Discontinued'
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1279775-1-2-5-forge-mine-blade-battlegear-discontinued
+    published: '2011-12-26'
+    notes: First post as last edited 2012-10-29, after later versions; it is not specific to 2.7.5.
+  fc:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: Web search
+  query: '[1.2.5] Mine & Blade Battlegear 2.7.5 Nerd-Boy minecraft forum'
+  date: '2026-12-27'
+  result: found
+  language: en
+- where: Web search
+  query: Battlegear 2.7.5 changelog May 2012
+  date: '2026-12-27'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: Full mod list
+  date: '2026-12-27'
+  result: found
+  language: en
+questions:
+- Was RenderPlayerAPI already needed for 2.7.5?
+next: Check Wayback captures of the thread from late May 2012 for the 2.7.5 changelog.

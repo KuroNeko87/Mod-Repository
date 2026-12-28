@@ -1,0 +1,47 @@
+schema: 2
+id: atmosmobs
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-21.'
+  B1:
+    title: Static inspection of AtmosMobsv1.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: e1a19ce40a990433399ab63530943f17d58f0d358d9c93c7233767052199496b
+    notes: 'Version text: v1.1 (MC 1.2.5). Uses ModLoader and Forge. Refers to CustomMobSpawner.'
+  D1:
+    title: mod_AtmosMobs.info, from AtmosMobsv1.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 27b4740e44b6c1443874b37375ab4fcfbc9cff69f53e9ba15871d90667b47231
+    path: research/private/bundled/e1a19ce40a990433/mod_AtmosMobs.info
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

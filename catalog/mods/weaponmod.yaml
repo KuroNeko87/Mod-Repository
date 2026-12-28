@@ -1,0 +1,107 @@
+schema: 2
+id: weaponmod
+record_level: full
+name:
+  value: Balkon's WeaponMod
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Adds spears, halberds, muskets, cannons and other weapons.
+people:
+- person: balkondeuralpha
+  role: author
+  claim:
+    value: BalkondeurAlpha
+    confidence: probable
+    direct:
+    - mc
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: balkon-weaponmod
+    url: https://mcarchive.net/mods/balkon-weaponmod
+releases:
+- id: 8.6.0
+  version:
+    value: 8.6.0
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The code says 1.2.5 without saying what it refers to.
+  released:
+    value: about 2012-04-18
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: ddcf25b004a0f0d61cc9feca5521a0adfa02819b4a967c69a82f861341661d62
+    original_names:
+    - WeaponMod.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: same-name-different-file
+      record: https://mcarchive.net/mods/balkon-weaponmod?gvsn=1.2.5
+      checked: '2026-12-27'
+      note: MCArchive holds "WeaponMod v8.6.0.zip" with a different hash. This copy reports the same version.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Combat

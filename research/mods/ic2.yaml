@@ -1,0 +1,65 @@
+schema: 2
+id: ic2
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-23, 2012-08-09.'
+  B1:
+    title: Static inspection of industrialcraft-2-client_1.97.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 87dc6daa69b0594512db09bb736e8eaf7a6d9c0df1d264c97bca6ba01180a98a
+    notes: 'Version text: v1.97. Uses ModLoader and Forge. Refers to BuildCraft API, NotEnoughItems.'
+  D1:
+    title: mcmod.info, from industrialcraft-2-client_1.97.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 24ade2de4ab308ee2f470fa43a7196c1a520933b85aed3ed0a6d5c41c9463968
+    path: research/private/bundled/87dc6daa69b05945/mcmod.info
+  B2:
+    title: Static inspection of industrialcraft-2-client_1.103.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: d993095b177b5fea54613cdd085d39536841efc67991d5f93706749cc7a30e67
+    notes: 'Version text: v1.103. Uses ModLoader and Forge. Refers to BuildCraft API.'
+  D2:
+    title: mcmod.info, from industrialcraft-2-client_1.103.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: cd7c2e580ba180aa0d4c457da1bf2c50df2b151a4bcdf20700766660d2721e1d
+    path: research/private/bundled/d993095b177b5fea/mcmod.info
+  mc:
+    title: 'MCArchive: ic2, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/ic2?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: ic2, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

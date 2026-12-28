@@ -1,0 +1,46 @@
+schema: 2
+id: id-resolver
+status: complete
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-25.'
+  B1:
+    title: Static inspection of IDResolver_1.2.5-Update-2-RAW.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 19451b550d3326275a9a3d5133d637f3450194112ba3f68e378819e5f3e68c76
+    notes: 'Version text: 1.2.5 - Update 2. Uses ModLoader. Refers to GuiAPI.'
+  idt:
+    title: 'Minecraft Forum: ID Resolver, page 130'
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1274300-1-5-1-id-resolver-finally-updated?page=130
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

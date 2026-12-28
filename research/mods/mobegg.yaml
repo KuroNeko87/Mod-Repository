@@ -1,0 +1,48 @@
+schema: 2
+id: mobegg
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-22.'
+  B1:
+    title: Static inspection of mobEgg-1_2_5-2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: da65424f8a12338bafe9985f71deeb060adc2108521439d24aaf5bac49ec47b8
+    notes: 'Version text: 1.2.5-2. Uses ModLoader.'
+  D1:
+    title: readme.txt, from mobEgg-1_2_5-2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 22d8b767ac1bdce020fe602386702f540a3a404efc6b2c371d11ecf3d2621a49
+    path: research/private/bundled/da65424f8a12338b/readme.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Can the author be confirmed as MMM?
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

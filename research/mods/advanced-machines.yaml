@@ -1,0 +1,57 @@
+schema: 2
+id: advanced-machines
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-24, 2012-06-07.'
+  B1:
+    title: Static inspection of AdvancedMachinesClient v1.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: cc8a5393cdbb052564b433308df71c8fdd92ff2a166bee2764c35bf92df18e37
+    notes: 'Version text: v1.5 for IC2 1.95. Uses ModLoader and Forge. Refers to IC2 API.'
+  B2:
+    title: Static inspection of AdvancedMachines_4.1_client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: ba1b37b79a6f1c7607536f8661ab62cb198b36d777ddef04da7c349e53a0e932
+    notes: 'Version text: v4.1. Uses ModLoader and Forge. Refers to IC2 API.'
+  mc:
+    title: 'MCArchive: advanced-machines, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/advanced-machines?gvsn=1.2.5
+    group: mcarchive
+  fr:
+    title: 'Full Retro 1.2.5 modpack: mod and author list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.curseforge.com/minecraft/modpacks/full-retro
+    notes: Compiled years later by the pack maker, Rsge.
+searches:
+- where: MCArchive
+  query: advanced-machines, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions:
+- Are 1.5 and 4.1 two separate lines by different people?
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

@@ -1,0 +1,122 @@
+schema: 2
+id: littlemaidmob-kimagure-kaihen-sr2
+record_level: full
+name:
+  value: きまぐれ改変テクスチャ ＳＲ２ (Whimsical Remake Textures SR2)
+  confidence: probable
+  direct:
+  - T1
+  indirect:
+  - R1
+  - F1
+  note: The English name is a translation made for this catalog.
+kind: pack
+summary: Texture pack that redraws the default maids for the SR2 model.
+people:
+- person: oigami
+  role: author
+  claim:
+    value: OIGAMI
+    confidence: confirmed
+    direct:
+    - R1
+licensing:
+  class: missing
+  claim:
+    value: No terms in the readme or on the wiki page.
+    confidence: confirmed
+    direct:
+    - R1
+    indirect:
+    - T1
+  applies_to: this-release
+relations:
+- type: addon-of
+  mod: littlemaidmob
+  claim:
+    value: Texture pack for littleMaidMob
+    confidence: probable
+    direct:
+    - T1
+    indirect:
+    - R1
+external_ids: {}
+original_title: きまぐれ改変テクスチャ ＳＲ２
+links:
+- type: original-post
+  url: http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=1960#p46837
+  state: not-opened
+categories:
+- Textures
+wanted:
+- Non-SR2 version, if it existed
+releases:
+- id: sr2
+  version:
+    value: SR2
+    confidence: probable
+    direct:
+    - T1
+    indirect:
+    - F1
+    note: SR2 names the model it fits; no separate version number was found.
+  minecraft:
+    value: null
+    confidence: unknown
+    note: Not stated. Compatibility depends on the littleMaidMob version.
+  released:
+    value: about 2012-07-12
+    confidence: probable
+    indirect:
+    - F1
+  loader:
+    value: none
+    confidence: confirmed
+    direct:
+    - B1
+    note: Contains no code.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+  install:
+    value: mods folder, left zipped
+    confidence: probable
+    indirect:
+    - T1
+    note: Marked on the wiki as supporting the texture pack format.
+  requires:
+  - mod: littlemaidmob
+    claim:
+      value: Required, with the SR2 model included in the main mod
+      confidence: probable
+      direct:
+      - T1
+  licensing:
+    class: missing
+    claim:
+      value: No terms in the bundled readme.
+      confidence: confirmed
+      direct:
+      - R1
+    applies_to: this-release
+  files:
+  - sha256: 78fdfdf776dd55a92154b06f9d65fec8324d7e1f37a9d232183eb0a3bf6787dd
+    original_names:
+    - littleMaidMob-kimagurekaihen _SR2.zip
+    role: textures
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in the full mod list (222 mods by count) read on this date. Entries hidden behind "more" links were
+        not visible.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Compatible littleMaidMob versions
+    - Release date

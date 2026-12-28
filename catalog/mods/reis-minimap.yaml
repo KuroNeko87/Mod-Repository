@@ -1,0 +1,185 @@
+schema: 2
+id: reis-minimap
+record_level: full
+name:
+  value: Rei's Minimap
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: On-screen map with waypoints and optional mob radar.
+people:
+- person: reifnsk
+  role: author
+  claim:
+    value: ReiFNSK
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: reiminimap
+    url: https://mcarchive.net/mods/reiminimap
+releases:
+- id: 3.2-04
+  version:
+    value: '3.2_04'
+    confidence: confirmed
+    direct:
+    - B1
+    note: Version text in the code.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-06-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: d1f72e7fca499d109ac7549ddca266cd17acb121ae07cdfe719ba2195ddc1afe
+    original_names:
+    - '[1.2.5]ReiMinimap_v3.2_04.zip'
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/reiminimap?gvsn=1.2.5
+      checked: '2026-12-27'
+      note: Only 3.2_05 is visible there; one entry was hidden.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 3.2-05
+  version:
+    value: '3.2_05'
+    confidence: confirmed
+    direct:
+    - B2
+    note: Version text in the code.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-08-16
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B2
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a48a5874dec267f93a91c1811e1b09fbaa1a0a2c9eea81eb48352b53b7a11d1c
+    original_names:
+    - '[1.2.5]ReiMinimap_v3.2_05.zip'
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/reiminimap?gvsn=1.2.5
+      hash: sha256:a48a5874dec267f93a91c1811e1b09fbaa1a0a2c9eea81eb48352b53b7a11d1c
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Interface
+wanted:
+- '3.0_04'

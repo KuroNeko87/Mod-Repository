@@ -1,0 +1,132 @@
+schema: 2
+id: starting-inventory
+record_level: full
+name:
+  value: Starting Inventory
+  confidence: confirmed
+  direct:
+  - T2
+  - B1
+kind: mod
+summary: Gives the player a chosen set of items when a new world starts, read from a text file.
+people:
+- person: daftpvf
+  role: original author
+  claim:
+    value: DaftPVF
+    confidence: confirmed
+    direct:
+    - T1
+    - T2
+- person: bspkrs
+  role: maintainer of this release
+  claim:
+    value: bspkrs
+    confidence: confirmed
+    direct:
+    - B1
+    - T1
+licensing:
+  class: restrictive
+  claim:
+    value: Mixed terms
+    confidence: conflicting
+    direct:
+    - T1
+    alternatives:
+    - value: CC BY-NC-SA 3.0, packs allowed with credit
+      from: forum thread
+    - value: Do not post these mods on other sites
+      from: same forum thread
+    note: The two statements pull in different directions.
+  applies_to: project
+relations: []
+external_ids:
+  curseforge:
+    project: 225569
+  github:
+    repository: bspkrs/StartingInventory
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1272373-1-0-0-daftpvfs-mods
+  state: search-extract
+- type: maintainer-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1281180-daftpvfs-mods-treecapitator-crystalwing
+  state: read
+- type: source-code
+  url: https://github.com/bspkrs/StartingInventory
+  state: search-extract
+categories:
+- Utility
+wanted:
+- 1.2.5
+releases:
+- id: 1.2.5.a
+  version:
+    value: 1.2.5.a
+    confidence: confirmed
+    direct:
+    - B1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The maintainer's versions start with the Minecraft version.
+  released:
+    value: about 2012-04-04
+    confidence: probable
+    indirect:
+    - F1
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: single-player
+    confidence: probable
+    direct:
+    - T2
+    note: The original author said his mods were single-player only.
+  install:
+    value: mods folder
+    confidence: probable
+    direct:
+    - T1
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No release-specific statement recovered. Terms found for other releases are recorded on the mod, not
+        assumed here.
+  files:
+  - sha256: 13249d2fda310f3a43e09b1b7bf9a39e1568d2cdffd7bc1610cf5feb38b58846
+    original_names:
+    - Starting Inventory 1.2.5.a.zip
+    - '[1.2.5]Starting Inventory 1.2.5.a.zip'
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in the full mod list (222 mods by count) read on this date. Entries hidden behind "more" links were
+        not visible.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - 1.2.5.a changelog

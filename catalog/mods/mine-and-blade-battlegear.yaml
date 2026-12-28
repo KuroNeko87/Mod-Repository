@@ -1,0 +1,162 @@
+schema: 2
+id: mine-and-blade-battlegear
+record_level: full
+name:
+  value: 'Mine & Blade: Battlegear'
+  confidence: confirmed
+  direct:
+  - B1
+  - T1
+kind: mod
+summary: Adds dual wielding, a separate battle mode, new weapons and shields, and heraldry.
+people:
+- person: nerd-boy
+  role: author
+  claim:
+    value: Nerd_Boy
+    confidence: confirmed
+    direct:
+    - T1
+licensing:
+  class: restrictive
+  claim:
+    value: 'Modpack use allowed under conditions: credit, a link to the thread, no profit, keep it updated and message
+      the author.'
+    confidence: confirmed
+    direct:
+    - T1
+    note: Stated on the final version of the thread. No open-source licence is named.
+  applies_to: project
+relations:
+- type: requires
+  mod: playerapi
+  claim:
+    value: Required
+    confidence: confirmed
+    direct:
+    - B1
+    - T1
+external_ids: {}
+links:
+- type: original-thread
+  url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1279775-1-2-5-forge-mine-blade-battlegear-discontinued
+  state: read
+categories:
+- Combat
+wanted:
+- 2.7.7.1
+- 2.8.0.1
+- Other 2.x releases
+releases:
+- id: 2.7.5
+  version:
+    value: 2.7.5
+    confidence: confirmed
+    direct:
+    - B1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - B1
+  released:
+    value: about 2012-05-27
+    confidence: probable
+    indirect:
+    - F1
+    note: From the newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+    - T1
+  side:
+    value: client only
+    confidence: confirmed
+    direct:
+    - T1
+    note: The author told players to remove it before joining a server.
+  install:
+    value: Forge and PlayerAPI into minecraft.jar, then RenderPlayerAPI, then this zip in the mods folder
+    confidence: confirmed
+    direct:
+    - T1
+    note: Do not install ModLoader after Forge.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      - T1
+  - mod: playerapi
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      - T1
+  - mod: render-player-api
+    claim:
+      value: Version 1.2 or newer, installed after Forge
+      confidence: probable
+      direct:
+      - T1
+      note: No direct reference was found in this file, so it may apply to later releases only.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No release-specific statement recovered. Terms found for other releases are recorded on the mod, not
+        assumed here.
+  files:
+  - sha256: b6b3b7895d3876227cb57319cda95f4d60aee693684b482928265e45c730cc01
+    original_names:
+    - '[1.2.5] Mine & Blade - Battlegear - 2.7.5.zip'
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in the full mod list (222 mods by count) read on this date. Entries hidden behind "more" links were
+        not visible.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - 2.7.5 changelog
+    - Original download link
+  loader_version:
+    value: 3.3.7.135 or newer
+    confidence: probable
+    direct:
+    - T1
+    note: Stated for the final release.
+  conflicts:
+  - basis: historically-documented
+    claim:
+      value: Crashes the game
+      confidence: probable
+      direct:
+      - T1
+    with: Portal Gun
+  - basis: historically-documented
+    claim:
+      value: Crashes the game
+      confidence: probable
+      direct:
+      - T1
+    with: Keep Items
+  - basis: historically-documented
+    claim:
+      value: Minor issues
+      confidence: probable
+      direct:
+      - T1
+    with: Dynamic Lights, More Enchanting, Tropicraft, Armor Stand, Aether

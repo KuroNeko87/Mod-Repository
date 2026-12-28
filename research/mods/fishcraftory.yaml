@@ -1,0 +1,48 @@
+schema: 2
+id: fishcraftory
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-04-26.'
+  B1:
+    title: Static inspection of FishCraftory2.0.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: fa0b713264f82dea4838ee4a1067b6a23f250c72a6a9f916633152c03ffb853b
+    notes: 'Version text: 1.2.5. Uses ModLoader and Forge. Refers to CustomMobSpawner.'
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+  cr:
+    title: ComicRetrolution's Craftory Mods
+    reliability: primary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277176-1-6-2-1-5-2-forge-smp-comicretrolutions-craftory
+    notes: Later state of the thread, covering 2.x versions.
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Is Custom Mob Spawner required or only supported?
+next: Capture the listed pages with the Windows tool.

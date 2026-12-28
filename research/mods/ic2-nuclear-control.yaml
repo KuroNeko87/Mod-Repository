@@ -1,0 +1,56 @@
+schema: 2
+id: ic2-nuclear-control
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-18, 2012-07-17.'
+  B1:
+    title: Static inspection of IC2NuclearControl_client_v1.1.9b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 66123e5bbfd30f57674d8d011f3a69cce23342716472779384be8566875ff968
+    notes: Uses ModLoader and Forge. Refers to IC2 API.
+  B2:
+    title: Static inspection of IC2NuclearControl_client_v1.1.10b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 76a6ad47d1f6ba92309382aeae8b850f172ebee9a7b4cc80a3094e9deda2377d
+    notes: Uses ModLoader and Forge. Refers to IC2 API.
+  D1:
+    title: mcmod.info, from IC2NuclearControl_client_v1.1.10b.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 51bb647910f967a7b4dac1151b76b615eb893a8f3b946ba34cc155790c51876f
+    path: research/private/bundled/76a6ad47d1f6ba92/mcmod.info
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

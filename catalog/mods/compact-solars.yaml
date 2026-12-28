@@ -1,0 +1,124 @@
+schema: 2
+id: compact-solars
+record_level: full
+name:
+  value: Compact Solar Arrays
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: addon
+summary: Packs 8, 64 or 512 IndustrialCraft 2 solar panels into one block.
+people:
+- person: cpw
+  role: author
+  claim:
+    value: cpw
+    confidence: confirmed
+    direct:
+    - D2
+- person: zippinus
+  role: original idea
+  claim:
+    value: Zippinus
+    confidence: confirmed
+    direct:
+    - D2
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: ic2
+  claim:
+    value: Add-on
+    confidence: confirmed
+    direct:
+    - D2
+external_ids: {}
+releases:
+- id: 2.3.2.10
+  version:
+    value: 2.3.2.10
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2012-06-03
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - D2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: e879cd4ec506244d6a433afd04c742e20d3079e256b60c8826bb0c7766e02510
+    original_names:
+    - mod_compactsolars-client-2.3.2.10.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Technology
+links:
+- type: original-thread
+  url: http://www.minecraftforum.net/topic/981855-
+  state: not-opened

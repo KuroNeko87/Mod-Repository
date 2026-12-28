@@ -1,0 +1,128 @@
+schema: 2
+id: redpower-2
+status: complete
+sources:
+  F1:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: Newest entries 2012-05-20.
+  B1:
+    title: Static inspection of RedPowerCore-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: e9873e96bd970ebe7e3e430a1d0bcc21d06fd7d4e1c8906b41d83c7d367bb07d
+    notes: Reports 2.0pr5b2. Holds the shared configuration.
+  B2:
+    title: Static inspection of RedPowerLogic-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 5b3ca0453afdf97e281ac4ea29d2d7dba1f7806ba4b967b20a93c447edb88fc0
+    notes: Reports 2.0pr5b2. Refers to RedPower Core.
+  B3:
+    title: Static inspection of RedPowerWiring-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: a2f87ae3bfd3e81e4774592eccd0039b84789739fc232a61443457ca1070bb01
+    notes: Reports 2.0pr5b2. Refers to RedPower Core.
+  B4:
+    title: Static inspection of RedPowerLighting-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 74fa6f54b481be3a1ad37196e509a12003047e73aa848321b7270a629908c39a
+    notes: Reports 2.0pr5b2. Refers to RedPower Core.
+  B5:
+    title: Static inspection of RedPowerWorld-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 8b38dfcdd69d3e6694e4e4f1c2394d0531ae62a2415c04c0178d2af57a2c87a6
+    notes: Reports 2.0pr5b2. Refers to RedPower Core.
+  B6:
+    title: Static inspection of RedPowerMachine-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 54d6b79ca1136594b06ee72258b866a974f07821e7e9ffa01c9eb23d448b4c59
+    notes: Reports 2.0pr5b2. Refers to RedPower Core.
+  B7:
+    title: Static inspection of RedPowerControl-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 267d10424dfef2159bc6555b80acdea7c767afa290b5268e5d5bc134dee95f63
+    notes: Reports 2.0pr5b2. Refers to RedPower Core.
+  R1:
+    title: Default configuration with all block and item IDs
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: ba866285a73ef31cc591dfa603a8a30c6208120ab62c3d1bee2a173128ff121a
+    path: research/private/bundled/e9873e96bd970ebe/eloraam/core/default.cfg
+    notes: Bundled in RedPowerCore-2.0pr5b2.zip
+  T1:
+    title: Red Power 2 Prerelease 5 (for Minecraft 1.2.5)
+    reliability: primary
+    type: blog
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: http://www.eloraam.com/blog/2012/04/21/redpower-2-prerelease-5-for-minecraft-1-2-5/
+    published: '2012-04-21'
+    notes: Covers pr5, not pr5b2.
+  A1:
+    title: 'MCArchive: RedPower 2, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+    group: mcarchive
+    notes: Lists seven client and seven server files with hashes.
+  T2:
+    title: 'Modrinth: RedPower 2 Control 2.0pr5b2'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://modrinth.com/mod/redpower2-control/version/2.0pr5b2
+    notes: Lists Core and Wiring as required. An unofficial 2022 upload.
+searches:
+- where: Web search
+  query: mcarchive.net mods redpower 2.0pr5b2
+  date: '2026-12-27'
+  result: found
+  language: en
+- where: Web search
+  query: RedPower 2 Eloraam 2.0pr5b2 release notes license
+  date: '2026-12-27'
+  result: partial
+  note: Release post found; no terms.
+  language: en
+questions: []
+next: None needed beyond the change notes.

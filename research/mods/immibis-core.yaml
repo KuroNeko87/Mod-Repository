@@ -1,0 +1,137 @@
+schema: 2
+id: immibis-core
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-07-05, 2012-08-21.'
+  B1:
+    title: Static inspection of immibis-core_49.1.1_for_1.2.5-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 49baef27bd278489e64a81008a62ea8f6f6f9135949912fc041503a7ddf4f1b6
+    notes: 'Version text: /immibis/mod_ImmibisCore.info.txt; version. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from immibis-core_49.1.1_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: e56f7f557bae7d20ab16c8fdba8b43cdd490a2b02dff7a974094b956ae80e242
+    path: research/private/bundled/49baef27bd278489/mcmod.info
+  D2:
+    title: LICENSE.TXT, from immibis-core_49.1.1_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/49baef27bd278489/immibis/LICENSE.TXT
+  D3:
+    title: mod_ImmibisCore.info.txt, from immibis-core_49.1.1_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 64888bdf6ff03e9b6d3db40d391af3ba7d7e79e2905c17778cc693b10b3ec1f7
+    path: research/private/bundled/49baef27bd278489/immibis/mod_ImmibisCore.info.txt
+  D4:
+    title: LICENSE.TXT, from immibis-core_49.1.1_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/49baef27bd278489/mod_shared/immibis/LICENSE.TXT
+  D5:
+    title: mod_ImmibisCore.info.txt, from immibis-core_49.1.1_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 64888bdf6ff03e9b6d3db40d391af3ba7d7e79e2905c17778cc693b10b3ec1f7
+    path: research/private/bundled/49baef27bd278489/mod_shared/immibis/mod_ImmibisCore.info.txt
+  B2:
+    title: Static inspection of immibis-core_49.2.1_for_1.2.5-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 2a0bcdf9242d32657c5b38008cd6bd6bc0068ae17a378ed00ae55b3915ceaf33
+    notes: 'Version text: /immibis/core/mod_ImmibisCore.info.txt; version. Uses ModLoader and Forge.'
+  D6:
+    title: mcmod.info, from immibis-core_49.2.1_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: aff8af4829b7105bb10070514491e8184cb7fa7e71c1e824b045c6c6335bf106
+    path: research/private/bundled/2a0bcdf9242d3265/mcmod.info
+  D7:
+    title: LICENSE.TXT, from immibis-core_49.2.1_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/2a0bcdf9242d3265/immibis/LICENSE.TXT
+  D8:
+    title: mod_ImmibisCore.info.txt, from immibis-core_49.2.1_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 0da43c926a10b7178f6a3cbd626550c1d7e5b48abd8ac2433ec023b292a1fb7c
+    path: research/private/bundled/2a0bcdf9242d3265/immibis/core/mod_ImmibisCore.info.txt
+  D9:
+    title: LICENSE.TXT, from immibis-core_49.2.1_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/2a0bcdf9242d3265/mod_shared/immibis/LICENSE.TXT
+  D10:
+    title: mod_ImmibisCore.info.txt, from immibis-core_49.2.1_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 0da43c926a10b7178f6a3cbd626550c1d7e5b48abd8ac2433ec023b292a1fb7c
+    path: research/private/bundled/2a0bcdf9242d3265/mod_shared/immibis/core/mod_ImmibisCore.info.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

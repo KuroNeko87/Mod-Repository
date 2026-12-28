@@ -1,0 +1,92 @@
+schema: 2
+id: aether
+status: complete
+sources:
+  F1:
+    title: File name, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: Newest entry 2012-07-19.
+  B1:
+    title: Static inspection of Aether_1.9_Pre-Release.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 17286e2b83711df35bdae1ae4c6d95dc6659a7a8b37b4ad6634842c035cded5f
+    notes: Reports "MC 1.2.5 Version 1.9"; title screen says "Aether 1.9 Pre-release". Uses Forge and PlayerAPI.
+      Contains Minecraft class xt, the main menu. Block IDs 165-219 by default.
+  A1:
+    title: 'MCArchive: The Aether'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/aether1?gvsn=
+    group: mcarchive
+    notes: Lists three 1.2.5 pre-releases as RAR files, requires Forge and Player API.
+  V1:
+    title: 'Video: How to install the Aether 1.9 pre-release'
+    reliability: contemporary
+    type: video
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.youtube.com/watch?v=I7dbnjIgJm0
+    published: '2012-07-20'
+    notes: Links Forge build 152 and Player API.
+  T1:
+    title: 'Aether Archive wiki: Aether 1.9'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://aether-archive.fandom.com/wiki/Aether_1.9
+    group: aetherwiki
+  T2:
+    title: 'Minecraft Japan Wiki: Aether'
+    reliability: curated
+    type: wiki
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://minecraftjapan.miraheze.org/wiki/MOD%E8%A7%A3%E8%AA%AC/Aether_Collaboration_Mod
+    group: jpwiki
+    notes: Pre-release 2 on 2012-07-22; pre-release 3 on 2012-08-12.
+  A2:
+    title: 'Internet Archive: Aether 1.9 Pre-release 3'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://archive.org/details/aether-1.9-pre-release-3
+    group: archiveorg
+  T3:
+    title: 'Mine & Blade: Battlegear thread'
+    reliability: contemporary
+    type: forum-thread
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1279775-1-2-5-forge-mine-blade-battlegear-discontinued
+searches:
+- where: Web search
+  query: Aether mod 1.9 Pre-Release Minecraft 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+- where: MCArchive
+  query: aether1
+  date: '2026-12-27'
+  result: found
+  language: en
+questions:
+- Did the author ever ship a ZIP?
+next: Compare contents with MCArchive's RAR once downloads are allowed.

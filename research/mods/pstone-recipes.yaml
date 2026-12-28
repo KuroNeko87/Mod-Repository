@@ -1,0 +1,56 @@
+schema: 2
+id: pstone-recipes
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-05-21.'
+  B1:
+    title: Static inspection of pstone-recipes_49.0.0_for_1.2.5-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: eeb2a2c1e08a015f6c21f711b8c5ac0a0ba064f234718a5863608a4c1770fce4
+    notes: 'Version text: /immibis/mod_PStoneRecipes.info.txt; version. Uses ModLoader.'
+  D1:
+    title: LICENSE.TXT, from pstone-recipes_49.0.0_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/eeb2a2c1e08a015f/immibis/LICENSE.TXT
+  D2:
+    title: mod_PStoneRecipes.info.txt, from pstone-recipes_49.0.0_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2026-12-27'
+    capture: original-file
+    rights: private-research
+    sha256: 1bdd74020d405283a09c02406cb83747e99a6635efe187b00d6d3a66f90642ae
+    path: research/private/bundled/eeb2a2c1e08a015f/immibis/mod_PStoneRecipes.info.txt
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions: []
+next: Capture the listed pages with the Windows tool.

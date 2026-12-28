@@ -1,0 +1,107 @@
+schema: 2
+id: humans-plus
+record_level: full
+name:
+  value: Humans+
+  confidence: confirmed
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Adds many kinds of human characters, good and evil, with quests.
+people:
+- person: okushama
+  role: author
+  claim:
+    value: okushama
+    confidence: confirmed
+    direct:
+    - B1
+    note: The code is in the okushama package.
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 2.5b
+  version:
+    value: 2.5b
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.4
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name. Whether it runs on 1.2.5 is not known.
+  released:
+    value: about 2012-04-04
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge for 1.2.5 includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 412d927c8a666b294e509cba6a660ef63da78652ad476618d7d9be8c6a6b1ee1
+    original_names:
+    - HumansPlus-1.2.4(v2.5b).zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- NPCs
+- Mobs
+wanted:
+- A 1.2.5 build

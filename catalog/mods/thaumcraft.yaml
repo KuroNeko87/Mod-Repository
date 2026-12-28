@@ -1,0 +1,111 @@
+schema: 2
+id: thaumcraft
+record_level: full
+name:
+  value: Thaumcraft 2
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Magic based on vis, wands, seals and research.
+people:
+- person: azanor
+  role: author
+  claim:
+    value: Azanor
+    confidence: probable
+    direct:
+    - mc
+    - fr
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: thaumcraft
+    url: https://mcarchive.net/mods/thaumcraft
+releases:
+- id: 2.1.6d
+  version:
+    value: 2.1.6d
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+  released:
+    value: about 2012-06-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a6aa6cf8ea6b633ece8a8227b07a176c80199ecb403d886f398f6de9d769768c
+    original_names:
+    - ThaumCraft2.1.6d.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/thaumcraft?gvsn=1.2.5
+      hash: sha256:a6aa6cf8ea6b633ece8a8227b07a176c80199ecb403d886f398f6de9d769768c
+      checked: '2026-12-27'
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Magic
+aliases:
+- ThaumCraft
+wanted:
+- 2.1.0 to 2.1.6c (on MCArchive)

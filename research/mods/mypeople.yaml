@@ -1,0 +1,53 @@
+schema: 2
+id: mypeople
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-29.'
+  B1:
+    title: Static inspection of MyPeople Mod LATEST.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: 53367b53857552716b3ef6450ebac1afadf7df4784658efbc83901b7f7adb7bc
+    notes: 'Version text: 0.8. Uses ModLoader.'
+  nm:
+    title: '9Minecraft: My People Mod'
+    reliability: repost
+    type: download-site
+    retrieved: '2026-12-27'
+    capture: search-extract
+    rights: private-research
+    url: https://www.9minecraft.net/my-people-mod
+    notes: Describes cloning and the Clone Tracker; names no author in the extract.
+  mclist:
+    title: 'MCArchive: full mod list'
+    reliability: curated
+    type: web-page
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods?gvsn=
+    group: mcarchive
+searches:
+- where: Web search
+  query: MyPeople mod minecraft 1.2.5
+  date: '2026-12-27'
+  result: partial
+  language: en
+- where: MCArchive
+  query: full mod list
+  date: '2026-12-27'
+  result: nothing
+  language: en
+questions:
+- Who wrote it?
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

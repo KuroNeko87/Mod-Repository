@@ -1,0 +1,47 @@
+schema: 2
+id: nei-forestry
+status: active
+sources:
+  F1:
+    title: File names, folder and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    notes: 'Newest item inside: 2012-06-25, 2012-07-29.'
+  B1:
+    title: Static inspection of NEI_ForestryPlugin 1.0.0.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: bddd560630657e3c9b1e28d7a860f6b6cbf5270ac7c36d67bb44c2beb70c08b9
+    notes: Uses ModLoader. Refers to Forestry API, NotEnoughItems.
+  B2:
+    title: Static inspection of NEI_ForestryPlugin 1.1.1.20.zip
+    reliability: primary
+    type: binary
+    retrieved: '2026-12-27'
+    capture: none
+    rights: private-research
+    sha256: cac9598afd81c18694942dead78b425f46c533671aba404333382c852bfce411
+    notes: Uses ModLoader and Forge. Refers to Forestry API, NotEnoughItems.
+  mc:
+    title: 'MCArchive: nei-forestry, 1.2.5'
+    reliability: curated
+    type: archive-record
+    retrieved: '2026-12-27'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/nei-forestry?gvsn=1.2.5
+    group: mcarchive
+searches:
+- where: MCArchive
+  query: nei-forestry, 1.2.5
+  date: '2026-12-27'
+  result: found
+  language: en
+questions: []
+next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

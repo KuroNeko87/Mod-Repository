@@ -1,0 +1,112 @@
+schema: 2
+id: millenaire
+record_level: full
+name:
+  value: Millénaire
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Living villages from several historic cultures that trade, build and give quests.
+people:
+- person: kinniken
+  role: author
+  claim:
+    value: Kinniken
+    confidence: probable
+    direct:
+    - fr
+    - rpg
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 3.0.0r3
+  version:
+    value: 3.0.0r3
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name or collection folder.
+  released:
+    value: about 2012-07-31
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+  install:
+    value: mods folder, together with a "millenaire" data folder
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The code reads its villages, goods and languages from outside files that are not in this archive.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 52197d5d293372874a4c0d7849677ecd6c423e0b871ab06a94a923ecff08a549
+    original_names:
+    - millenaire3.0.0r3.zip
+    role: client
+    comparison:
+    - archive: MCArchive
+      result: not-found
+      checked: '2026-12-27'
+      note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - The "millenaire" data folder with its cultures, buildings and quests
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- NPCs
+- World generation
+links:
+- type: project-site
+  url: http://millenaire.org
+  state: not-opened
+wanted:
+- Complete 3.0.0r3 package with the data folder
