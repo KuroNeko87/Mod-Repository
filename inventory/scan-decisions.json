@@ -1,0 +1,4 @@
+{
+ "note": "Add a file here only after looking at its VirusTotal report. decision is allow or hold. For allow, flagged is the number of detections you accepted; if more engines flag the file later, it goes back on hold.",
+ "files": {}
+}

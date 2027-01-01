@@ -1,7 +1,7 @@
 """Tests use small made-up archives and hand-built classes, never real mods."""
 import hashlib, http.server, io, json, os, socket, struct, sys, tempfile, threading, time, unittest, zipfile
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
-from modarchive import __main__ as cli, capture, compat, hosting, report, scan, site, validate
+from modarchive import __main__ as cli, capture, compat, hosting, report, scan, site, validate, virustotal
 from modarchive.classfile import ClassFile, ClassError
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
@@ -183,8 +183,80 @@ class Command(unittest.TestCase):
             os.makedirs(os.path.join(d, "hosting")); c = os.path.join(d, "hosting", "config.json"); one = {"mffs": m["mffs"]}
             keep = {k: m[k] for k in m}; h = next(f["sha256"] for x in m["mffs"]["releases"] for f in x["files"])
             for live in (False, True):
-                json.dump(dict(live=live, repository="o/r", mirrors=["https://mirror.example/x"]), open(c, "w")); site.build(keep, r, p, inv, os.path.join(d, "s"), d); t = open(os.path.join(d, "s", "mods", "mffs.html"), encoding="utf-8").read()
+                json.dump(dict(live=live, repository="o/r", mirrors=["https://mirror.example/x"]), open(c, "w")); virustotal.save(d, {f["sha256"]: dict(state="known", checked="2027-01-02", scanned="2027-01-01", flagged=0, engines=70) for x in m["mffs"]["releases"] for f in x["files"]}); site.build(keep, r, p, inv, os.path.join(d, "s"), d); t = open(os.path.join(d, "s", "mods", "mffs.html"), encoding="utf-8").read()
                 s.assertEqual("https://github.com/o/r/releases/download/files-mffs/" in t, live); s.assertEqual("mirror.example" in t, live)
             open(os.path.join(d, "mine.txt"), "w").close(); s.assertRaises(SystemExit, site.build, one, r, p, inv, d, d)
+
+class VT(http.server.BaseHTTPRequestHandler):
+    """A made-up VirusTotal."""
+    known, got, sent, mode, keys = {}, [], [], "", set()
+    def log_message(s, *a): pass
+    def out(s, code, body):
+        b = json.dumps(body).encode(); s.send_response(code); s.send_header("Content-Length", str(len(b))); s.end_headers(); s.wfile.write(b)
+    def err(s, code, name): s.out(code, {"error": {"code": name, "message": "x"}})
+    def do_GET(s):
+        VT.got.append(s.path); VT.keys.add(s.headers.get("x-apikey"))
+        if VT.mode == "badkey": return s.err(401, "WrongCredentialsError")
+        if VT.mode == "quota" or (VT.mode == "quota-after-3" and len(VT.got) > 3): return s.err(429, "QuotaExceededError")
+        if VT.mode == "busy-once": VT.mode = ""; return s.err(503, "TransientError")
+        if VT.mode == "redirect": s.send_response(302); s.send_header("Location", "/stolen"); s.send_header("Content-Length", "0"); s.end_headers(); return
+        if s.path == "/files/upload_url": return s.out(200, {"data": "http://%s/big" % s.headers["Host"]})
+        h = s.path.split("/")[-1]; s.out(200, {"data": {"attributes": VT.known[h]}}) if h in VT.known else s.err(404, "NotFoundError")
+    def do_POST(s):
+        VT.got.append(s.path); b = s.rfile.read(int(s.headers["Content-Length"] or 0))
+        if s.path.endswith("/analyse"): return s.err(403, "ForbiddenError") if VT.mode == "norescan" else s.out(200, {"data": {"type": "analysis", "id": "1"}})
+        VT.sent.append((s.path, b)); s.out(200, {"data": {"type": "analysis", "id": "1"}})
+def vt(bad=0, clean=60, when=1798761600, extra=None):
+    names = {"Engine%d" % i: {"category": "malicious", "result": "Gen.Variant <b>%d" % i} for i in range(bad)}
+    return dict(last_analysis_stats=dict(malicious=bad, suspicious=0, undetected=clean, harmless=0, timeout=2, **{"type-unsupported": 9}), last_analysis_results=dict(names, Good={"category": "undetected", "result": None}), last_analysis_date=when)
+class VirusTotal(unittest.TestCase):
+    DAY = "2027-01-10"
+    def setUp(s):
+        VT.known, VT.got, VT.sent, VT.mode, VT.keys = {}, [], [], "", set()
+        s.srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), VT); threading.Thread(target=s.srv.serve_forever, daemon=True).start()
+        s.t = tempfile.TemporaryDirectory(); s.root = s.t.name; s.naps = []; s.h = ["%064x" % i for i in range(8)]
+    def tearDown(s): s.srv.shutdown(); s.srv.server_close(); s.t.cleanup()
+    def cl(s, pause=0): return virustotal.Client("SECRET", "http://127.0.0.1:%d" % s.srv.server_port, pause, s.naps.append)
+    def go(s, limit=99, day=None, **k): s.log = []; return virustotal.run(s.root, s.h, s.cl(**k), limit, day or s.DAY, s.log.append)
+    def test_results_and_verdicts(s):
+        for h, a in zip(s.h, (vt(), vt(1), vt(3), vt(0, 5), {})): VT.known[h] = a
+        s.assertEqual(s.go()[0], 8); r = virustotal.load(s.root); v = virustotal.verdicts(s.root, s.h)
+        s.assertEqual([v[h] for h in s.h[:6]], ["clear", "review", "held", "waiting", "waiting", "waiting"]); s.assertEqual(r[s.h[0]], dict(state="known", checked=s.DAY, scanned="2027-01-01", flagged=0, engines=60))
+        s.assertEqual(r[s.h[1]]["names"], {"Engine0": "Gen.Variant <b>0"}); s.assertEqual(r[s.h[5]]["state"], "unknown")
+    def test_limit_and_next_day(s):
+        VT.known = {h: vt() for h in s.h}; s.assertEqual(s.go(3)[:2], (3, 5)); s.assertEqual(s.go(3)[:2], (3, 2)); s.assertEqual(s.go(99)[:2], (2, 0)); s.assertEqual(s.go(99)[:2], (0, 0)); s.assertEqual(len(set(VT.got)), 8)
+    def test_pace(s): s.go(3, pause=15.5); s.assertEqual(len(s.naps), 2); s.assertTrue(all(15 < n <= 15.5 for n in s.naps))
+    def test_daily_allowance_keeps_what_was_learned(s):
+        VT.mode = "quota-after-3"; n, left, why = s.go(); s.assertEqual((left, len(virustotal.load(s.root))), (5, 3)); s.assertIn("allowance", why)
+    def test_wrong_key(s): VT.mode = "badkey"; s.assertRaises(virustotal.BadKey, s.go); s.assertEqual(len(VT.got), 1)
+    def test_short_outage(s): VT.mode = "busy-once"; s.assertEqual(s.go()[1:], (0, None))
+    def test_key_does_not_follow_redirects(s): VT.mode = "redirect"; s.go(1); s.assertNotIn("/stolen", VT.got)
+    def test_old_scans_are_renewed(s):
+        s.h = s.h[:1]; VT.known[s.h[0]] = vt(when=1400000000); s.go(); s.assertEqual(s.go(day="2027-01-11")[0], 1); s.assertTrue(VT.got[-1].endswith("/analyse")); s.assertEqual(s.go(day="2027-01-11")[0], 0)
+        VT.known[s.h[0]] = vt(1, when=1799712000); s.go(day="2027-01-12"); e = virustotal.load(s.root)[s.h[0]]; s.assertEqual((e["scanned"], e["flagged"], "sent" in e), ("2027-01-12", 1, False)); s.assertEqual(s.go(day="2027-01-13")[0], 0)
+    def test_renewal_not_allowed(s):
+        VT.known = {h: vt(when=1400000000) for h in s.h}; s.go(); VT.mode = "norescan"; s.assertEqual(s.go(day="2027-01-11")[0], 1); s.assertEqual(virustotal.verdict(virustotal.load(s.root)[s.h[0]]), "clear")
+    def test_send_only_unknown_and_unchanged(s):
+        c = os.path.join(s.root, "col"); os.makedirs(c); inv = []
+        for n, b in (("a [1].jar", b"one"), ("b\u00a7.zip", b"two"), ("c.zip", b"three")): open(os.path.join(c, n), "wb").write(b); inv.append(dict(path=n, sha256=hashlib.sha256(b).hexdigest(), size=len(b)))
+        s.h = [r["sha256"] for r in inv]; VT.known[s.h[0]] = vt(); s.go(); open(os.path.join(c, "c.zip"), "wb").write(b"THREE"); before = scan.hash_tree(c)
+        s.assertEqual(virustotal.send(s.root, c, inv, s.cl(), s.DAY, lambda *a: None)[0], 1); s.assertEqual(len(VT.sent), 1); s.assertIn(b"two", VT.sent[0][1]); s.assertEqual(before, scan.hash_tree(c)); s.assertEqual(virustotal.send(s.root, c, inv, s.cl(), s.DAY, lambda *a: None)[0], 0)
+        VT.known[s.h[1]] = vt(); s.go(day="2027-01-11"); s.assertEqual(virustotal.verdicts(s.root, s.h)[s.h[1]], "clear")
+    def test_large_upload(s): s.cl().upload("x.zip", b"0" * (virustotal.BIG + 1)); s.assertEqual(VT.sent[0][0], "/big")
+    def test_decisions(s):
+        e = dict(state="known", flagged=1, engines=60); V = virustotal.verdict
+        s.assertEqual([V(e, dict(decision="allow", flagged=1)), V(dict(e, flagged=2), dict(decision="allow", flagged=1)), V(dict(e, flagged=0), dict(decision="hold")), V(None, dict(decision="allow", flagged=9))], ["clear", "review", "held", "waiting"])
+    def test_hold_reaches_links_and_staging(s):
+        rows = [dict(sha256=h, state="awaiting-approval", planned_locations=["u"]) for h in s.h]; VT.known = {s.h[0]: vt(), s.h[1]: vt(1), s.h[2]: vt(9)}; s.go(); os.makedirs(os.path.join(s.root, "hosting")); json.dump(dict(live=True, repository="o/r"), open(os.path.join(s.root, "hosting", "config.json"), "w"))
+        s.assertEqual(list(hosting.links(s.root, rows)), s.h[:1]); s.assertEqual([r["sha256"] for r in hosting.cleared(s.root, rows)], s.h[:1])
+    def test_site_text(s):
+        m, r, p = validate.load(ROOT); inv = json.load(open(os.path.join(ROOT, "inventory", "collection.json"), encoding="utf-8")); S = site.Site({}, {}, {}, inv[:1], s.t.name, None); h = s.h
+        S.vt = {h[0]: virustotal.read({"attributes": vt()}, s.DAY), h[1]: virustotal.read({"attributes": vt(2)}, s.DAY), h[2]: dict(state="unknown", checked=s.DAY)}
+        s.assertIn("No engine flagged this file (0 of 60). Scanned 1 January 2027.", S.scan(h[0])); s.assertIn("2 of 62 engines", S.scan(h[1])); s.assertIn("&lt;b&gt;", S.scan(h[1])); s.assertNotIn("Gen.Variant <b>", S.scan(h[1])); s.assertIn("does not know", S.scan(h[2])); s.assertIn("Not checked yet", S.scan(h[3]))
+    def test_no_key_changes_nothing(s):
+        k = os.environ.pop("VT_API_KEY", None)
+        try: s.assertEqual(cli.main(["virustotal"]), 0)
+        finally:
+            if k: os.environ["VT_API_KEY"] = k
 
 if __name__ == "__main__": unittest.main()

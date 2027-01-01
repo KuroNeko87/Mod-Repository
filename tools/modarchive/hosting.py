@@ -1,6 +1,6 @@
 """Prepare the separate download repository, check mirrors against it and make verified backups. Nothing here uploads."""
 import hashlib, json, os, re, shutil, urllib.parse
-from . import report
+from . import report, virustotal
 
 TAG = lambda mod: "files-" + mod
 def upload_name(mod, rel, sha, name):
@@ -27,10 +27,15 @@ def plan(root, mods, inv):
         rows.append(dict(r, upload_name=up, release_tag=TAG(r["mod"]), collection_path=src, planned_locations=loc))
     return rows
 
+def cleared(root, rows):
+    """Rows that may be offered: not withdrawn, and the VirusTotal check found nothing or a person approved the file."""
+    v = virustotal.verdicts(root, [r["sha256"] for r in rows])
+    return [r for r in rows if r.get("state") not in ("under-review", "removed") and v[r["sha256"]] == "clear"]
+
 def links(root, rows):
     """sha256 -> download addresses the website may show. Empty until the archive is switched live."""
     if not config(root).get("live"): return {}
-    return {r["sha256"]: r["planned_locations"] for r in rows if r["state"] not in ("under-review", "removed")}
+    return {r["sha256"]: r["planned_locations"] for r in cleared(root, rows)}
 
 def write(root, mods, res, inv):
     rows = plan(root, mods, inv); out = os.path.join(root, "hosting", "files-repository"); rel = os.path.join(out, "releases")
@@ -38,7 +43,7 @@ def write(root, mods, res, inv):
     names = [r["upload_name"] for r in rows]; assert len(set(names)) == len(names), "upload names must be unique"
     J = lambda p, d: open(os.path.join(out, p), "w", encoding="utf-8", newline="\n").write(json.dumps(d, indent=1, ensure_ascii=False) + "\n")
     J("manifest.json", dict(format="legacy-mod-files", version=1, note="Hashes identify the files. Addresses may change; hashes do not.", files=[{k: v for k, v in r.items() if k not in ("locations", "collection_path")} for r in rows]))
-    J("download-map.json", {r["sha256"]: r["planned_locations"] for r in rows})
+    J("download-map.json", {r["sha256"]: r["planned_locations"] for r in cleared(root, rows)})
     open(os.path.join(out, "SHA256SUMS"), "w", encoding="utf-8", newline="\n").write("".join("%s  %s\n" % (r["sha256"], r["upload_name"]) for r in sorted(rows, key=lambda r: r["upload_name"])))
     by = {}
     for r in rows: by.setdefault(r["mod"], []).append(r)

@@ -29,6 +29,7 @@ This repository holds the catalog, the research, the tools and the website. It h
 - [Maintaining the archive](docs/MAINTAINING.md)
 - [Contributing](CONTRIBUTING.md)
 - [Hosting and going live](docs/HOSTING.md)
+- [The daily VirusTotal check](docs/VIRUSTOTAL.md)
 
 ## License
 
