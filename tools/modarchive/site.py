@@ -1,7 +1,7 @@
 """Static website generator: plain HTML, one stylesheet, one small search script. Opens straight from disk."""
-import html, json, os, shutil
+import datetime, html, json, os, shutil
 from collections import Counter
-from . import hosting, report
+from . import hosting, report, virustotal
 from .compat import _ranges
 from .scan import effective
 from .validate import claims
@@ -24,6 +24,7 @@ class Site:
         s.cap = {}; [s.cap.setdefault(c["mod"], []).append(c) for c in lines("research", "private", "web", "index.jsonl")]
         v = os.path.join(root, "inventory", "variants.json") if root else ""; s.var = {}
         [s.var.setdefault(x["mod"], []).append(x) for x in (json.load(open(v, encoding="utf-8")) if os.path.exists(v) else [])]
+        s.vt, s.dec, s.live = (virustotal.load(root), virustotal.decisions(root), bool(hosting.config(root).get("live"))) if root else ({}, {}, False)
         s.by = {r["sha256"]: r for r in inv}; s.conf = report.conflicts(mods, inv); s.n = 0; s.cx = {}
         for c in s.conf:
             for k in c["releases"]: s.cx.setdefault(k, []).append(c)
@@ -47,7 +48,20 @@ class Site:
         s.n += 1
     def button(s, h):
         u = s.dl.get(h)
-        return '<p class="dl">%s</p>' % " ".join('<a class="btn" href="%s">%s</a>' % (E(x), "Download" if i == 0 else "Mirror %d" % i) for i, x in enumerate(u)) if u else "<button disabled>Download not open yet</button>"
+        return '<p class="dl">%s</p>' % " ".join('<a class="btn" href="%s">%s</a>' % (E(x), "Download" if i == 0 else "Mirror %d" % i) for i, x in enumerate(u)) if u else "<button disabled>%s</button>" % ("Download on hold" if s.live else "Download not open yet")
+    def scan(s, h):
+        """What VirusTotal said, in one line, with the date and the full report."""
+        e, d = s.vt.get(h), s.dec.get(h); v = virustotal.verdict(e, d); day = lambda x: "%d %s" % (int(x[8:]), datetime.date.fromisoformat(x).strftime("%B %Y"))
+        why = ' <span class="meta">%s</span>' % E(d["reason"]) if d and d.get("reason") else ""
+        if not e: t = "Not checked yet."
+        elif e["state"] == "unknown": t = "VirusTotal does not know this file%s." % (", so it was sent there for scanning" if e.get("sent") else " yet")
+        elif e["engines"] < virustotal.ENGINES: t = "Waiting for a complete scan."
+        else:
+            t = ("No engine flagged this file (0 of %d)." % e["engines"] if not e["flagged"] else "<b>%d of %d engines flagged this file.</b>" % (e["flagged"], e["engines"])) + (" Scanned %s." % day(e["scanned"]) if e.get("scanned") else "")
+            if e["flagged"]: t += " %s %s" % (E("; ".join("%s: %s" % x for x in list(e.get("names", {}).items())[:5])) + ".", {"clear": "Checked by a person and approved.", "review": "Often a false alarm with old mods. The download waits until a person has looked.", "held": "The download is on hold."}[v])
+            elif v == "held": t += " The download is on hold."
+            t += ' <a href="%s">Full report</a>' % (virustotal.PAGE % h)
+        return '<p class="vt vt-%s"><span>VirusTotal</span> %s%s</p>' % (v, t, why)
     def rel_row(s, mid, r):
         rows = [("Minecraft", s.claim(mid, r["minecraft"])), ("Released", s.claim(mid, r["released"])), ("Loader", s.claim(mid, r["loader"]))]
         if "loader_version" in r: rows.append(("Loader version", s.claim(mid, r["loader_version"])))
@@ -61,7 +75,7 @@ class Site:
         for f in r["files"]:
             v = s.by[f["sha256"]]
             cm = "".join("<li>%s: <b>%s</b>%s</li>" % (('<a href="%s">%s</a>' % (E(c["record"]), E(c["archive"]))) if c.get("record") else E(c["archive"]), CMP[c["result"]], ". " + E(c["note"]) if c.get("note") else "") for c in f["comparison"]) or "<li>Not compared yet</li>"
-            h += '<div class="file"><p><b>%s</b></p><p class="meta">%s bytes, %s</p><p class="hash"><span>SHA-256</span> <code>%s</code></p><ul>%s</ul>%s</div>' % ("<br>".join(E(n) for n in f["original_names"]), format(v["size"], ","), E(f["role"]), f["sha256"], cm, s.button(f["sha256"]))
+            h += '<div class="file"><p><b>%s</b></p><p class="meta">%s bytes, %s</p><p class="hash"><span>SHA-256</span> <code>%s</code></p><ul>%s</ul>%s%s</div>' % ("<br>".join(E(n) for n in f["original_names"]), format(v["size"], ","), E(f["role"]), f["sha256"], cm, s.scan(f["sha256"]), s.button(f["sha256"]))
         ids = {}
         for f in r["files"]:
             for i in effective(s.by[f["sha256"]])["ids"]: ids.setdefault(i["kind"], set()).add(i["value"])
@@ -153,7 +167,7 @@ class Site:
         ex = sum(any(c["result"] == "exact-match" for c in f["comparison"]) for _, _, f in fs); nf = sum(all(c["result"] == "not-found" for c in f["comparison"]) and bool(f["comparison"]) for _, _, f in fs)
         cc = Counter(c["confidence"] for k in full for _, c in claims(s.m[k])); lc = Counter(s.m[k]["licensing"]["class"] for k in full); tot = sum(cc.values()); rs = Counter(s.r[k]["status"] for k in full)
         bar = lambda d, names: '<dl class="bars">%s</dl>' % "".join('<div><dt>%s</dt><dd><span class="bar" style="width:%d%%"></span> %d</dd></div>' % (E(names.get(k, k)), max(1, round(70 * v / max(d.values()))), v) for k, v in d.most_common())
-        s.page("stats.html", "Statistics | Legacy Mod Archive", '<h1>Statistics</h1><p class="lead">%d records, %d releases and %d distinct files, %.0f MB in total.</p><p>%d files match a copy held by another archive or the official source. %d were not found in any archive that was checked. Other archives may still hold them.</p><h2>What is here</h2>%s<h2>Research progress</h2>%s<h2>How sure each recorded fact is</h2>%s<p>%s facts in total. Unknown means nobody has established it yet, not that it cannot be found.</p><h2>Terms by record</h2>%s' % (len(full), sum(len(s.m[k]["releases"]) for k in full), len(fs), sum(s.by[f["sha256"]]["size"] for _, _, f in fs) / 1e6, ex, nf, bar(Counter(group(k) for k in full), {}), bar(rs, STATUS), bar(cc, CONF), format(tot, ","), bar(lc, LIC)), "stats.html")
+        s.page("stats.html", "Statistics | Legacy Mod Archive", '<h1>Statistics</h1><p class="lead">%d records, %d releases and %d distinct files, %.0f MB in total.</p><p>%d files match a copy held by another archive or the official source. %d were not found in any archive that was checked. Other archives may still hold them.</p><h2>What is here</h2>%s<h2>Research progress</h2>%s<h2>VirusTotal check</h2>%s<p>Nothing found means that no engine flagged the file, not that it is proven safe.</p><h2>How sure each recorded fact is</h2>%s<p>%s facts in total. Unknown means nobody has established it yet, not that it cannot be found.</p><h2>Terms by record</h2>%s' % (len(full), sum(len(s.m[k]["releases"]) for k in full), len(fs), sum(s.by[f["sha256"]]["size"] for _, _, f in fs) / 1e6, ex, nf, bar(Counter(group(k) for k in full), {}), bar(rs, STATUS), bar(Counter(virustotal.verdict(s.vt.get(f["sha256"]), s.dec.get(f["sha256"])) for _, _, f in fs), virustotal.WORD), bar(cc, CONF), format(tot, ","), bar(lc, LIC)), "stats.html")
         s.page("policy.html", "Policy | Legacy Mod Archive", POLICY, "policy.html")
         s.page("404.html", "Page not found | Legacy Mod Archive", '<h1>Page not found</h1><p>The address may have changed. Try the <a href="index.html">list of mods</a>.</p>')
         open(os.path.join(s.out, "style.css"), "w", encoding="utf-8").write(CSS); open(os.path.join(s.out, "search.js"), "w", encoding="utf-8").write(JS); open(os.path.join(s.out, ".nojekyll"), "w").close()
@@ -179,7 +193,7 @@ POLICY = """<h1>Policy</h1><p class="lead">This is an independent, noncommercial
 <h2>What is kept</h2><p>Historical files are included whether their original terms are permissive, restrictive, unknown or undocumented. The original terms are researched and shown on every page. File names, credits and contents are left exactly as they were.</p>
 <h2 id="holders">Corrections, credit and removal</h2><p>You can ask for a correction, claim authorship or request removal. Legitimate removal requests are honored.</p><ol><li>Say which mod or file you mean and how you are connected to it.</li><li>The file's download is paused while the request is reviewed.</li><li>If the request is legitimate, the file is removed here and from mirrors the archive controls. The page stays as a historical record unless you object to that too.</li></ol><p>To send a request, <a href="https://github.com/KuroNeko87/Mod-Repository/issues/new">open an issue on GitHub</a>. Issues are public, so leave out private details such as your address or phone number.</p>
 <h2>How facts are labeled</h2><dl><div><dt>Confirmed</dt><dd>A source that directly states it: the file's own contents, the author, or two independent sources.</dd></div><div><dt>Probable</dt><dd>Good evidence that stops short of a direct statement.</dd></div><div><dt>Sources conflict</dt><dd>Credible sources disagree, and each version is shown.</dd></div><div><dt>Unknown</dt><dd>Not established yet.</dd></div></dl><p>A file name or stored date shows what is in the collection. It never confirms a version or release date by itself.</p>
-<h2>Safety</h2><p>Files are inspected without being run. No check can promise that an old file is safe, so keep backups and use a separate game folder.</p>"""
+<h2>Safety</h2><p>Files are inspected without being run. Each one is also looked up on <a href="https://www.virustotal.com/">VirusTotal</a>, which compares it with dozens of antivirus engines. Files it does not know may be uploaded there, where its users can see them. A file is only offered for download when no engine flags it, or when a person has looked at the detections and given a reason for approving it. No check can promise that an old file is safe, so keep backups and use a separate game folder.</p>"""
 
 CSS = """:root{--bg:#f3f1ea;--panel:#fffefa;--ink:#24261f;--mut:#5d6156;--line:#cfccbf;--head:#33472c;--acc:#2f6a1f;--ok:#2b6620;--prob:#6b5200;--bad:#9a3412;--unk:#55595f}
 @media(prefers-color-scheme:dark){:root{--bg:#1b1d18;--panel:#252821;--ink:#e7e6dd;--mut:#a9ad9f;--line:#41453a;--head:#263620;--acc:#9ccf84;--ok:#9ccf84;--prob:#e2c363;--bad:#f0a27e;--unk:#b3b7bd}}
@@ -190,7 +204,7 @@ h1{font-size:1.7rem;line-height:1.25;margin:1.4rem 0 .5rem}h2{font-size:1.2rem;m
 .f{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:.75rem;margin:1.25rem 0 .5rem}.f label{font-size:.85rem;color:var(--mut)}input[type=search],select{display:block;width:100%;font:inherit;padding:.5rem;border:1px solid var(--mut);background:var(--panel);color:var(--ink);border-radius:2px;margin-top:.2rem;min-height:2.6rem}
 .tw{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--panel);border:1px solid var(--line)}th{background:var(--head);color:#fff;text-align:left;font-size:.85rem}th,td{padding:.55rem .7rem;vertical-align:top;border-bottom:1px solid var(--line)}td p{margin:.15rem 0 0;font-size:.85rem;color:var(--mut)}td:first-child{min-width:15rem}
 dl{margin:.5rem 0}dl>div{display:grid;grid-template-columns:11rem 1fr;gap:.25rem 1rem;padding:.4rem 0;border-top:1px solid var(--line)}dt{color:var(--mut)}dd{margin:0}.req+.req{margin-top:.35rem}
-.rel{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--head);padding:1rem;margin:1rem 0}.st{font-size:.8rem;font-weight:400;color:var(--mut);margin-left:.5rem}.file{border:1px solid var(--line);padding:.7rem;margin:.6rem 0}.file p{margin:.1rem 0}.file ul{margin:.4rem 0;padding-left:1.2rem}code{font:.82rem "Courier New",monospace}.hash span{font-size:.8rem;color:var(--mut)}button{font:inherit;font-size:.85rem;padding:.4rem .8rem;border:1px solid var(--line);background:transparent;color:var(--mut)}
+.rel{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--head);padding:1rem;margin:1rem 0}.st{font-size:.8rem;font-weight:400;color:var(--mut);margin-left:.5rem}.file{border:1px solid var(--line);padding:.7rem;margin:.6rem 0}.file p{margin:.1rem 0}.file ul{margin:.4rem 0;padding-left:1.2rem}code{font:.82rem "Courier New",monospace}.hash span{font-size:.8rem;color:var(--mut)}.vt{border-left:4px solid var(--unk);padding:.15rem 0 .15rem .6rem;margin:.5rem 0!important}.vt span:first-child{font-size:.8rem;color:var(--mut)}.vt-clear{border-color:var(--ok)}.vt-review{border-color:var(--prob)}.vt-held{border-color:var(--bad)}button{font:inherit;font-size:.85rem;padding:.4rem .8rem;border:1px solid var(--line);background:transparent;color:var(--mut)}
 .c{font-size:.75rem;border:1px solid;border-radius:2px;padding:.05rem .35rem;white-space:nowrap}.c-confirmed{color:var(--ok)}.c-probable{color:var(--prob)}.c-conflicting{color:var(--bad)}.c-unknown{color:var(--unk)}.cite{font-size:.75rem}.alt{margin:.2rem 0;padding-left:1.2rem}.alt span{color:var(--mut)}.stub{border:1px dashed var(--mut);padding:.6rem .8rem}.src{list-style:none;padding:0}.src li{padding:.4rem 0;border-top:1px solid var(--line)}.src li:target{background:#d08a1c33}.bar{display:inline-block;height:.8rem;background:var(--acc);vertical-align:middle;margin-right:.4rem}
 .cols{columns:3 13rem;list-style:none;padding:0}.cols li{padding:.2rem 0;break-inside:avoid}.btn{display:inline-block;background:var(--head);color:#fff;text-decoration:none;padding:.45rem .9rem;border-radius:2px}summary{cursor:pointer;padding:.4rem 0;color:var(--acc)}.own{border-top:1px solid var(--line);margin-top:2rem;padding-top:1rem}
 footer{border-top:1px solid var(--line);margin-top:3rem;color:var(--mut);font-size:.85rem}

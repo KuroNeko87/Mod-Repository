@@ -1,7 +1,7 @@
 """modarchive command line. On Windows, start modarchive.bat in the project folder, or run
 python -m modarchive --help from the tools folder."""
-import argparse, json, os, sys
-from . import capture as cap, hosting, report, reports, scan, site, validate, variants
+import argparse, datetime, json, os, sys
+from . import capture as cap, hosting, report, reports, scan, site, validate, variants, virustotal
 
 def rd(root, *p, default=None):
     p = os.path.join(root, *p)
@@ -33,6 +33,8 @@ def main(argv=None):
     p = c("build", "build the website"); p.add_argument("--out", help="default: site/preview")
     p = c("capture", "save the pages listed in the ledgers, or one address"); p.add_argument("--mod"); p.add_argument("--url"); p.add_argument("--only", choices=["original", "wayback"]); p.add_argument("--limit", type=int); p.add_argument("--delay", type=float, default=3); p.add_argument("--list", action="store_true", help="show the queue without downloading")
     c("capture-check", "re-hash every saved page")
+    p = c("virustotal", "check files on VirusTotal by hash; the key comes from VT_API_KEY"); p.add_argument("--limit", type=int, default=480, help="requests for this run")
+    c("virustotal-send", "upload the files VirusTotal does not know; they become visible to its users", "folder")
     c("hosting", "write the file repository's manifests and release notes")
     c("stage", "copy files into an upload folder under their upload names", "folder", "out")
     c("mirror-check", "compare an upload or mirror folder with the manifest", "folder")
@@ -70,12 +72,27 @@ def main(argv=None):
         print("%d addresses. A full run can take hours. Close the window or press Ctrl+C at any time; the next run continues from there." % len(q))
         r = cap.run(q, root, cap.Fetcher(delay=max(x.delay, 1)), x.only != "wayback", x.only != "original")
         print("Saved %d, already had %d, not saved %d. Details: research/private/web/failures.jsonl" % r); return 0
+    if x.cmd in ("virustotal", "virustotal-send"):
+        key = os.environ.get("VT_API_KEY", "").strip(); today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+        hs = sorted({f["sha256"] for m in mods.values() for r in m["releases"] for f in r["files"]})
+        if not key: print("No VirusTotal key is set, so nothing was checked. See docs/VIRUSTOTAL.md."); return 0
+        cl = virustotal.Client(key)
+        try:
+            if x.cmd == "virustotal":
+                print("Checking up to %d of %d files. One request every 15 seconds." % (x.limit, len(hs))); n, left, why = virustotal.run(root, hs, cl, x.limit, today); print("%d requests made, %d files still to do.%s" % (n, left, " Stopped: %s." % why if why else ""))
+            else:
+                try: print("Latest results read for", virustotal.update_from(root, "https://raw.githubusercontent.com/KuroNeko87/Mod-Repository/master/inventory/virustotal.json"), "files.")
+                except Exception as e: print("The published results could not be read (%s). Using the ones on this computer." % type(e).__name__)
+                n, left, why = virustotal.send(root, x.folder, inv, cl, today); print("%d files sent, %d left.%s" % (n, left, " Stopped: %s. Run this again tomorrow." % why if why else ""))
+        except virustotal.BadKey: print("VirusTotal did not accept the key. Copy it again from your VirusTotal profile."); return 1
+        c = virustotal.write_report(root, mods, hs); print(", ".join("%s: %d" % (virustotal.WORD[k], v) for k, v in c.items())); return 0
     if x.cmd == "reports": [print("reports/" + n) for n in reports.write(root, mods, res, ppl, inv)]; return 0
     err = validate.validate(root, inv)
     if err or x.cmd == "validate": print("\n".join(err) if err else "%d records valid" % len(mods)); return int(bool(err))
     if x.cmd in ("hosting", "stage", "mirror-check"):
         rows = hosting.write(root, mods, res, inv) if x.cmd == "hosting" else hosting.plan(root, mods, inv)
         if x.cmd == "hosting": print("%d files in %d releases, %.1f MB. Written to hosting/files-repository. Nothing was uploaded." % (len(rows), len({r["release_tag"] for r in rows}), sum(r["size"] for r in rows) / 1e6)); return 0
+        ok = hosting.cleared(root, rows); print("%d of %d files have passed the VirusTotal check. The others are left out." % (len(ok), len(rows))); rows = ok
         if x.cmd == "stage": outside(x.out, x.folder); print(hosting.stage(x.folder, x.out, rows), "files copied and checked. Nothing was uploaded."); return 0
         miss, bad, extra = hosting.check(x.folder, rows); print("%d expected, %d missing, %d damaged, %d unexpected" % (len(rows), len(miss), len(bad), len(extra))); [print("  missing", b) for b in miss[:50]]; [print("  damaged", b) for b in bad]; [print("  unexpected", b) for b in extra[:50]]; return int(bool(miss or bad))
     if x.cmd == "backup": n, t, bad = hosting.backup(x.folder, x.dest, inv); print("%d new files copied, %d in the backup, %d failed the check" % (n, t, len(bad))); return int(bool(bad))

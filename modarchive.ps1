@@ -48,6 +48,15 @@ function Get-Collection {
     return $path
 }
 
+function Send-Unknown {
+    Write-Host 'This uploads files from the collection that VirusTotal has never seen. Its users can then see them.'
+    if ((Read-Host 'Type Y to go on') -notmatch '^[yY]') { return }
+    $folder = Get-Collection
+    $s = Read-Host 'Paste your VirusTotal API key (it is not shown or saved)' -AsSecureString
+    $env:VT_API_KEY = (New-Object System.Net.NetworkCredential('', $s)).Password
+    try { [void](Invoke-Tool virustotal-send $folder) } finally { Remove-Item Env:VT_API_KEY -ErrorAction SilentlyContinue }
+}
+
 Initialize-Tools
 if ($args.Count -gt 0) { exit (Invoke-Tool @args) }
 
@@ -63,6 +72,7 @@ while ($true) {
     Write-Host '  7  Make or update a backup of the collection'
     Write-Host '  8  Write the hosting manifests (nothing is uploaded)'
     Write-Host '  9  Run the tool tests'
+    Write-Host ' 10  Send files VirusTotal does not know yet (they become visible to its users)'
     Write-Host '  0  Exit'
     switch (Read-Host 'Number') {
         '1' { [void](Invoke-Tool capture); [void](Invoke-Tool capture-check) }
@@ -74,6 +84,7 @@ while ($true) {
         '7' { $d = (Read-Host 'Backup folder, best on another drive').Trim('"'); if ($d) { [void](Invoke-Tool backup (Get-Collection) $d) } }
         '8' { [void](Invoke-Tool hosting) }
         '9' { Push-Location $tools; try { & $py -m unittest discover -s tests } finally { Pop-Location } }
+        '10' { Send-Unknown }
         '0' { exit 0 }
         default { Write-Host 'Type one of the numbers above.' }
     }
