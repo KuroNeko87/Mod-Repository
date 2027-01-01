@@ -1,0 +1,90 @@
+schema: 2
+id: extra-utilities
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of extrautils - 0.2.3b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b6269f69374d999d8d6ff211c71a322efb9d1707c4e141abd0bca9caa691666b
+    notes: 'Version in the code: 0.2.2a. Mod ID: ExtraUtilities. Uses Forge.'
+  D1:
+    title: mcmod.info, from extrautils - 0.2.3b.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cf45fecbe1b56fa1b0e2a8c4c7a7d1fd3823febdc00b07526fc0f240244b7aaa
+    path: research/private/bundled/b6269f69374d999d/mcmod.info
+  B2:
+    title: Static inspection of extrautils-1.0.3c.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2ca6f21ec974e76ada1cccfb0efbf293de6bae42e0e08da3b20b939af0ab1c9d
+    notes: 'Mod ID: ExtraUtilities. Uses Forge.'
+  D2:
+    title: mcmod.info, from extrautils-1.0.3c.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 26fef2b3a403afd4e0ebef9f9e6366f92ba63137d7f444360c0eced9f519c8b5
+    path: research/private/bundled/2ca6f21ec974e76a/mcmod.info
+  B3:
+    title: Static inspection of extrautilities-1.2.12.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a1941ee4d4b965c4d2ddc6ec0e0b1eb3f3ff8c8b492a18a25b5fcf27c67ba58b
+    notes: 'Mod ID: ExtraUtilities. Declares: required-after:Forge@[10.13.2.1291,);after:ForgeMultipart@[1.2.0.336,);after:Baubles;after:ThermalFoundation;after:EE3;before:TConstruct@[1.7.10-1.8.5,).
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from extrautilities-1.2.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cdd7b47ac4dcc5f58da982535c1258b1a2355998ea38d91ef331429210d8b14b
+    path: research/private/bundled/a1941ee4d4b965c4/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

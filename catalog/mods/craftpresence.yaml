@@ -1,0 +1,702 @@
+schema: 2
+id: craftpresence
+record_level: full
+name:
+  value: CraftPresence
+  confidence: confirmed
+  direct:
+  - D2
+  indirect:
+  - F1
+kind: mod
+summary: Shows what you are playing in Discord. A modern mod that still supports old Minecraft versions.
+people:
+- person: cda-gaming
+  role: author
+  claim:
+    value: CDA_Gaming
+    confidence: probable
+    direct:
+    - B1
+licensing:
+  class: open-source
+  claim:
+    value: Apache License 2.0
+    confidence: confirmed
+    direct:
+    - D1
+relations: []
+external_ids:
+  modrinth:
+    slug: craftpresence
+    url: https://modrinth.com/mod/craftpresence
+releases:
+- id: 1.5.3
+  version:
+    value: 1.5.3
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2019-04-09
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 131dd46aff4853fd611284ed9e7772ef80d6f327c78cc17ee6eafbdff38477b9
+    original_names:
+    - CraftPresence-1.2.5-1.5.3.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.5.5
+  version:
+    value: 1.5.5
+    confidence: confirmed
+    direct:
+    - B2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2019-05-28
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 9af34df23f246841dc68831da93afc78d40ab5743938f6dc53014c833620511a
+    original_names:
+    - CraftPresence-1.2.5-1.5.5.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.2.5-1
+  version:
+    value: 1.2.5-1
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2019-12-09
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 3f9af2ab96e616531676e7b5d5dcf209541f0c630e1741e86404812d19237325
+    original_names:
+    - CraftPresence-1.2.5-1.6.0.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+- id: 1.8.12
+  version:
+    value: 1.8.12
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  released:
+    value: about 2022-09-10
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 5927f4904af8fb4ccd26fa6dc831e17fcbcd28e4df4f70b3ffc8dc924e346509
+    original_names:
+    - CraftPresence-Forge-1.2.5-Release-1.8.12.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/craftpresence/version/WokykWDg
+      hash: sha1:fe0620e23eae01f2f2250903ebf7cd2296c953a0
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.8.7
+  version:
+    value: 1.8.7
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2021-09-20
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 02b0763eecccd16956cfc64bc44555d4bf83fbbf69365af4936451cf9e89d3bf
+    original_names:
+    - CraftPresence-Forge-1.2.5-Release-1.8.7.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+- id: 1.8.8
+  version:
+    value: 1.8.8
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2021-09-28
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B6
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B6
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 540b22242f188779e9dced171eaedced8f27a164c69f93bd72c5df1b508d1d9f
+    original_names:
+    - CraftPresence-Forge-1.2.5-Release-1.8.8.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+- id: 1.9.0
+  version:
+    value: 1.9.0
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  released:
+    value: about 2022-09-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 56290d3679aa0316a05507ae99753829f919a35a8319b433a16a83fad10ad6af
+    original_names:
+    - CraftPresence-Forge-1.2.5-Release-1.9.0.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/craftpresence/version/q7oiBnyH
+      hash: sha1:a457a4b880bf6f0b96a584f0ad2bc06d5c3fbb6a
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.9.1
+  version:
+    value: 1.9.1
+    confidence: confirmed
+    direct:
+    - D6
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D6
+    indirect:
+    - F1
+  released:
+    value: about 2022-09-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B8
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B8
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 842d4ba3d0c1f6941a8c555eff221feb1738c8b0a85ce492a87ece3060ad1961
+    original_names:
+    - CraftPresence-Forge-1.2.5-Release-1.9.1.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/craftpresence/version/W7Rj3982
+      hash: sha1:76a981b63edf010b8507a4a4c99052e6a046275a
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.9.2
+  version:
+    value: 1.9.2
+    confidence: confirmed
+    direct:
+    - D8
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D8
+    indirect:
+    - F1
+  released:
+    value: about 2022-09-28
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B9
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B9
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 52ff3f9383249c3b40d167134210e8b3673b72ffd82661e9c37b7732777a2ee9
+    original_names:
+    - CraftPresence-Forge-1.2.5-Release-1.9.2.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/craftpresence/version/D7l5WSIT
+      hash: sha1:ce3d1e300227fa5d71b5bf76d52f3b2342da7883
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+categories:
+- Library
+- Utility
+links:
+- type: link-in-the-file
+  url: https://minecraft.curseforge.com/projects/craftpresence
+  state: not-opened
+- type: link-in-the-file
+  url: https://www.curseforge.com/minecraft/mc-mods/craftpresence
+  state: not-opened
+- type: source-code
+  url: https://gitlab.com/CDAGaming/CraftPresence
+  state: not-opened

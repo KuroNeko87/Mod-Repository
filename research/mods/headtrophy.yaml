@@ -1,0 +1,35 @@
+schema: 2
+id: headtrophy
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of HeadTrophy.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ed540588b9d90ad64f041f7cd043375cac0472a251149d2561d1be679d047508
+    notes: 'Version text: v1.1.0 by CroModders. Uses ModLoader and Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

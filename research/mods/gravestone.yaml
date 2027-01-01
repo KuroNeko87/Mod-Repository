@@ -1,0 +1,134 @@
+schema: 2
+id: gravestone
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of GraveStone-2.16.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 332a40e7554803e8f420fc98245c1dd1af3ff4eedba3b9245070ec3a151435e3
+    notes: 'Version in the code: 2.16.0. Mod ID: GraveStone. Uses Forge.'
+  D1:
+    title: COPYING, from GraveStone-2.16.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+    path: research/private/bundled/332a40e7554803e8/gravestone/COPYING
+  D2:
+    title: COPYING.LESSER, from GraveStone-2.16.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/332a40e7554803e8/gravestone/COPYING.LESSER
+  D3:
+    title: README.md, from GraveStone-2.16.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 50ced0648dd77de947ee6d692f638e0170be86532e21fb935ec31a317bb6909c
+    path: research/private/bundled/332a40e7554803e8/gravestone/README.md
+  D4:
+    title: LICENSE, from GraveStone-2.16.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8c7c15007a7eed1a93a0d647ec1f2eccb7d2269102cc17c083a266c2450323ec
+    path: research/private/bundled/332a40e7554803e8/thaumcraft/api/LICENSE
+  D5:
+    title: README.md, from GraveStone-2.16.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dde16690de385ac510c3d73f2c54b620a1486ca39846af530ecf6b70df3eb209
+    path: research/private/bundled/332a40e7554803e8/thaumcraft/api/README.md
+  B2:
+    title: Static inspection of GraveStone-2.16.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a33df3ad76d7d7c87deb2da90a8e5ad13cc17987a5b3597c0b3ecca51345f3fe
+    notes: 'Version in the code: 2.16.1. Mod ID: GraveStone. Uses Forge.'
+  D6:
+    title: COPYING, from GraveStone-2.16.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+    path: research/private/bundled/a33df3ad76d7d7c8/gravestone/COPYING
+  D7:
+    title: COPYING.LESSER, from GraveStone-2.16.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/a33df3ad76d7d7c8/gravestone/COPYING.LESSER
+  D8:
+    title: README.md, from GraveStone-2.16.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 50ced0648dd77de947ee6d692f638e0170be86532e21fb935ec31a317bb6909c
+    path: research/private/bundled/a33df3ad76d7d7c8/gravestone/README.md
+  D9:
+    title: LICENSE, from GraveStone-2.16.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8c7c15007a7eed1a93a0d647ec1f2eccb7d2269102cc17c083a266c2450323ec
+    path: research/private/bundled/a33df3ad76d7d7c8/thaumcraft/api/LICENSE
+  D10:
+    title: README.md, from GraveStone-2.16.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dde16690de385ac510c3d73f2c54b620a1486ca39846af530ecf6b70df3eb209
+    path: research/private/bundled/a33df3ad76d7d7c8/thaumcraft/api/README.md
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

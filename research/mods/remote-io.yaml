@@ -1,0 +1,61 @@
+schema: 2
+id: remote-io
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of RemoteIO-1.6.4-1.9.3a-DNSfix.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d5042620ee5644f29a377ba12285959fd663b9eb0bbd25607e0190d3aca58d98
+    notes: 'Mod ID: RemoteIO. Declares: after:EnderStorage. Uses Forge.'
+  D1:
+    title: mcmod.info, from RemoteIO-1.6.4-1.9.3a-DNSfix.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b7ed86d0b2ddea0768d655e92c41fc240af7e9cbd6869412af9b8c67922c9df5
+    path: research/private/bundled/d5042620ee5644f2/mcmod.info
+  B2:
+    title: Static inspection of RemoteIO-universal-1.6.4-1.11.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bebe4736c8e2a4c3ef5808355afbef0973ef971a1047289d5d69143cdb5cc9a8
+    notes: 'Mod ID: RemoteIO. Uses Forge.'
+  D2:
+    title: mcmod.info, from RemoteIO-universal-1.6.4-1.11.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b7ed86d0b2ddea0768d655e92c41fc240af7e9cbd6869412af9b8c67922c9df5
+    path: research/private/bundled/bebe4736c8e2a4c3/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

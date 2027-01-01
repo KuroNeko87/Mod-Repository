@@ -1,0 +1,70 @@
+schema: 2
+id: infinibows
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of InfiniBows-1.7.10-universal-coremod-1.3.0.20.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e8daa7883b954a9d0fb03157876bcf7a0a493fa5deeb80f59417886cb284e852
+    notes: 'Mod ID: InfiniBows.'
+  D1:
+    title: CHANGELOG.txt, from InfiniBows-1.7.10-universal-coremod-1.3.0.20.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d4d0dbb90b03d3e413692e3349b8244b57ec49c7bdcc69fee9135ce43adb0e47
+    path: research/private/bundled/e8daa7883b954a9d/CHANGELOG.txt
+  D2:
+    title: LICENSE.txt, from InfiniBows-1.7.10-universal-coremod-1.3.0.20.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 695efc52ef7440954c9949c44602fe127c43117f6cb5ca647c49abdd6f3033fb
+    path: research/private/bundled/e8daa7883b954a9d/LICENSE.txt
+  D3:
+    title: mcmod.info, from InfiniBows-1.7.10-universal-coremod-1.3.0.20.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 22745c3a9c11a10d3d9369328117d7f368c9969ce1414d50efbe95b3ffda25fb
+    path: research/private/bundled/e8daa7883b954a9d/mcmod.info
+  D4:
+    title: README.txt, from InfiniBows-1.7.10-universal-coremod-1.3.0.20.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da6b6aa5633e5c25ba5fa7087d71ce24a3715c67c84502c6043f9dd45daf1e5b
+    path: research/private/bundled/e8daa7883b954a9d/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

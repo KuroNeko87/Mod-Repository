@@ -1,0 +1,35 @@
+schema: 2
+id: throwableslimeballs
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of ThrowableSlimeballs.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 41343393d7a3b06daa9d3489a9553f325f773284cb78b6b66e972fbad38d3e24
+    notes: Contains Minecraft classes aao, acq, ahu, yr.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

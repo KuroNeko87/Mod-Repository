@@ -1,0 +1,129 @@
+schema: 2
+id: tf2-teleporter-and-sentry
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4.'
+  B1:
+    title: Static inspection of TF2Dispenser_Client_1.2.5a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: da7adc156542728bb1a0d52f05c060f01ae027f385ed4763910373c4c3f15c54
+    notes: 'Version text: 1.2.5 by pitman-87. Uses ModLoader. Packed inside: mods/TF2Dispenser.zip.'
+  B2:
+    title: Static inspection of TF2Dispenser_Server_1.2.5a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ab3853ca0c2e81cc1aaf86e670271a13cf100a37dd3d59f9ec050e40f5780573
+    notes: 'Version text: 1.2.5 by pitman-87. Uses ModLoader.'
+  B3:
+    title: Static inspection of TF2Dispenser_Textures.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8af9eacc4d1d3313882310960b0dc44f4344177a4b6f326c991807963a6c90b2
+    notes: No code; images, sounds or data only.
+  B4:
+    title: Static inspection of TF2Teleporter_v2.2.2a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 25448f60c81c7e5a8e9d11b1d05d4c93c97f6b0ade7cec2b3848812a586e428f
+    notes: 'Version text: 1.2.5 by pitman-87. Uses ModLoader.'
+  D1:
+    title: README.txt, from TF2Teleporter_v2.2.2a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9f2674d7e9fe4c3ff61a828ad7f7f818c7a5f28dbc56aad3bebef0e071f46bc8
+    path: research/private/bundled/25448f60c81c7e5a/README.txt
+  B5:
+    title: Static inspection of TF2_Dispenser_1.6.4a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2986fb391a37d27d9a76967dcb9b8b01ca94a3b12847d23455cc253aca495948
+    notes: 'Version in the code: 1.6.4. Mod ID: pitman-87_TF2_Dispenser. Uses Forge.'
+  D2:
+    title: mcmod.info, from TF2_Dispenser_1.6.4a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 025c52e05c5959dacbae951152513c30db38552b094c1afb994caae36f9690fa
+    path: research/private/bundled/2986fb391a37d27d/mcmod.info
+  B6:
+    title: Static inspection of TF2_Sentry_1.6.4a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 90ade11e3d08512362c2b0e107084a12f1fb248e166fefc24caf249ccdf6b7cc
+    notes: 'Version in the code: 1.6.4. Mod ID: pitman-87_TF2_Sentry. Uses Forge.'
+  D3:
+    title: mcmod.info, from TF2_Sentry_1.6.4a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 025c52e05c5959dacbae951152513c30db38552b094c1afb994caae36f9690fa
+    path: research/private/bundled/90ade11e3d085123/mcmod.info
+  B7:
+    title: Static inspection of TF2_Teleporter_1.6.4a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3c47907154cf78a58a7faa19b28a2da117cc53a302e285edfb2d5eb360a2ef2c
+    notes: 'Version in the code: 1.6.4. Mod ID: pitman-87_TF2_Teleporter. Uses Forge.'
+  D4:
+    title: mcmod.info, from TF2_Teleporter_1.6.4a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 025c52e05c5959dacbae951152513c30db38552b094c1afb994caae36f9690fa
+    path: research/private/bundled/3c47907154cf78a5/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

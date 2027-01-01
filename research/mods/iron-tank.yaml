@@ -1,0 +1,89 @@
+schema: 2
+id: iron-tank
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of irontank-1.7.10-1.0.1.50.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1ec0d7751446e276f6619417c938ad039a51416c4d03c81ce5ff36ceb13d75f6
+    notes: 'Mod ID: IronTank. Declares: required-after:BuildCraft|Factory@[7.0.0,). Uses Forge.'
+  D1:
+    title: mcmod.info, from irontank-1.7.10-1.0.1.50.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 56d31e8e1fa7c34d7872bfa08e7349a0a45ca538fb00ac305bd26518d8f387cc
+    path: research/private/bundled/1ec0d7751446e276/mcmod.info
+  B2:
+    title: Static inspection of irontank-1.7.10-1.0.2.54-beta.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 89492b58cdfee7ff0906c05f1f927f1ec9f70afad53bfb65a8007927b3fbbd1d
+    notes: 'Mod ID: IronTank. Declares: required-after:BuildCraft|Factory@[7.0.0,). Uses Forge.'
+  D2:
+    title: mcmod.info, from irontank-1.7.10-1.0.2.54-beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3f29e2b4e25b58dd4ac65bc13f479942bc1f29db5b84bbc5ddf3418ca079c41b
+    path: research/private/bundled/89492b58cdfee7ff/mcmod.info
+  B3:
+    title: Static inspection of irontanks-1.7.10-1.1.16.16.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 191be470c0f7c78c8b07744bacf69ff5e556babc03181f502810a60b5e8fcb10
+    notes: 'Version in the code: 1.7.10-1.1.16.16. Mod ID: IronTank. Declares: required-after:BuildCraft|Factory@[7.0.0,).
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from irontanks-1.7.10-1.1.16.16.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bc5b5fb5c97c246494cc5a2f850d0488f05a096c13c24f587f4d837d269d98ee
+    path: research/private/bundled/191be470c0f7c78c/mcmod.info
+  mr:
+    title: 'Modrinth: Iron Tanks'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/iron-tanks
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,52 @@
+schema: 2
+id: necromancy
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Necromancy-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6b6c3a9611563746e4490e80d9a6c7645ad56eabfc62fa0bf818b8caae4f9445
+    notes: 'Version in the code: 1.7.0. Mod ID: necromancy. Declares: required-after:Forge@10.13.0.1159. Uses Forge.'
+  D1:
+    title: changelog.txt, from Necromancy-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d268d506785cea3b7c390c9e31b9edb859dfc81a04c7093391a3ac2d96e7ef29
+    path: research/private/bundled/6b6c3a9611563746/changelog.txt
+  D2:
+    title: mcmod.info, from Necromancy-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4b6d4b5225046400af8c8c80e5933c21b2cdb2284fa9df6c5e14cff346523110
+    path: research/private/bundled/6b6c3a9611563746/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

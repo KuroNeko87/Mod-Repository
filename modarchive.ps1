@@ -42,7 +42,7 @@ function Invoke-Tool {
 function Get-Collection {
     $path = $null
     if (Test-Path $settings) { $path = (Get-Content $settings -Raw -Encoding UTF8 | ConvertFrom-Json).collection }
-    if (-not $path) { $path = 'F:\PrismLauncher\mods\1.2.5' }
+    if (-not $path) { $path = 'F:\PrismLauncher\mods' }
     while (-not (Test-Path -LiteralPath $path -PathType Container)) { $path = (Read-Host "Folder with the mods (not found: $path)").Trim('"') }
     @{ collection = $path } | ConvertTo-Json | Set-Content $settings -Encoding UTF8
     return $path

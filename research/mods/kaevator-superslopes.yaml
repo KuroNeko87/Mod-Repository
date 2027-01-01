@@ -1,0 +1,44 @@
+schema: 2
+id: kaevator-superslopes
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Kaevator-SuperSlopes-1.2.4-Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 445f2fe92b250592d00f1d86b80df80bdc623579e75ff880b9512cc59d103914
+    notes: 'Version text: 1.2.4 Infi. Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of Kaevator-SuperSlopes-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 53960f682a191db8b7a83f65d831739d18d4db66e573940bffdfe2a7ed78eb56
+    notes: 'Version text: 1.2.4 Infi. Uses ModLoader.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

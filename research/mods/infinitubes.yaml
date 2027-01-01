@@ -1,0 +1,79 @@
+schema: 2
+id: infinitubes
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of infinitubes-57.0.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 57dccaeed296c6cb159609f839d3650c8e059b037818d6e76a1804120b9f1606
+    notes: 'Version in the code: 57.0.5. Mod ID: InfiniTubes. Declares: required-after:ImmibisCore. Uses Forge.'
+  D1:
+    title: changelog.txt, from infinitubes-57.0.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 936e98252f1eeb917fa918fec54f0595e74fe616467c5c1c304dc565b1bd4814
+    path: research/private/bundled/57dccaeed296c6cb/mods/immibis/infinitubes/changelog.txt
+  D2:
+    title: LICENSE.TXT, from infinitubes-57.0.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/57dccaeed296c6cb/mods/immibis/LICENSE.TXT
+  D3:
+    title: LICENSE.TXT, from infinitubes-57.0.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/57dccaeed296c6cb/src/mods/immibis/LICENSE.TXT
+  D4:
+    title: mcmod.info, from infinitubes-57.0.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c0a5121f6e7d8733260a3f96a81ba6d1e1563eec934ff2fd2b7b2253cff66d67
+    path: research/private/bundled/57dccaeed296c6cb/mcmod.info
+  mr:
+    title: 'Modrinth: InfiniTubes'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/infinitubes
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

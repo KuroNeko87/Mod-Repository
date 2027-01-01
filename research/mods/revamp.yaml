@@ -1,0 +1,66 @@
+schema: 2
+id: revamp
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of revamp-1.1.0b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e401d1bd9496284a7467e305026e758871df83faded5b8c8d051c44406384d25
+    notes: 'Version in the code: 1.1.0. Mod ID: Revamp. Uses Forge.'
+  D1:
+    title: mcmod.info, from revamp-1.1.0b.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 812b9680dd515315256219b64ce96eec2871923874c03b81e647b3abd495649d
+    path: research/private/bundled/e401d1bd9496284a/mcmod.info
+  B2:
+    title: Static inspection of revamp-1.2.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 69b3a81620cc59be14101b5655722895d5ef9d3abb52c661df4a029b165e9309
+    notes: 'Version in the code: 1.2.2. Mod ID: Revamp. Uses Forge.'
+  D2:
+    title: mcmod.info, from revamp-1.2.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c35933f951b58999a6dc15cc61bcdf7409b737e6abfe8c2f540cfa81f0c1780c
+    path: research/private/bundled/69b3a81620cc59be/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,120 @@
+schema: 2
+id: bd-lib
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of bdlib-mc164-1.2.1.40.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 02db06f7eb291094cea4b79c058f59c785e9219f1a7b34352b0ebdae0d356f43
+    notes: 'Version in the code: 1.2.1.40. Mod ID: bdlib. Uses Forge.'
+  D1:
+    title: mcmod.info, from bdlib-mc164-1.2.1.40.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c8096f72bafb22be0d9ed8689b8b68fccd2858c37275434295193db99727c897
+    path: research/private/bundled/02db06f7eb291094/mcmod.info
+  B2:
+    title: Static inspection of bdlib-1.9.0.94-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 613b1bd6d60f0cc439a43e02203ec55d9441d39495de99fc91433e295a27ab4b
+    notes: 'Version in the code: 1.9.0.94. Mod ID: bdlib. Uses Forge.'
+  D2:
+    title: mcmod.info, from bdlib-1.9.0.94-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2fa5190fb924f01294846613851d0198f5a52807407715b895ee482a92dbca8b
+    path: research/private/bundled/613b1bd6d60f0cc4/mcmod.info
+  B3:
+    title: Static inspection of bdlib-1.9.3.107-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f66effa549aa6cd385d025e47eaba7bc9f6000f773a5e09210aaeeeee6ed417b
+    notes: 'Version in the code: 1.9.3.107. Mod ID: bdlib. Uses Forge.'
+  D3:
+    title: mcmod.info, from bdlib-1.9.3.107-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6bbcbabe1dfa73d6f66f621d2e914c59206d28cb37f39e7d4d80622731a69ac2
+    path: research/private/bundled/f66effa549aa6cd3/mcmod.info
+  B4:
+    title: Static inspection of bdlib-1.9.4.109-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cdd5d71b919c9c433c5b770f0ff2e721903c0bd4bbba773d7d2d64035bb30fab
+    notes: 'Version in the code: 1.9.4.109. Mod ID: bdlib. Uses Forge.'
+  D4:
+    title: mcmod.info, from bdlib-1.9.4.109-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f01fd681ffad1dfc3dfbea19d6c89a3ca6a463a0c1ee08faac6cd42fe6162c04
+    path: research/private/bundled/cdd5d71b919c9c43/mcmod.info
+  B5:
+    title: Static inspection of bdlib-1.9.5.1-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e61ce89d68e30bf01aab4919d1243fab1a075472b8203973027d88151c87fb2f
+    notes: 'Version in the code: 1.9.5.1. Mod ID: bdlib. Uses Forge.'
+  D5:
+    title: mcmod.info, from bdlib-1.9.5.1-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3b9caab5c68caafac38de3034e82e402b2a4fb6e3cc3cba07d43996ae9fa5ae9
+    path: research/private/bundled/e61ce89d68e30bf0/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

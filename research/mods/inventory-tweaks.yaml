@@ -1,6 +1,6 @@
 schema: 2
 id: inventory-tweaks
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -55,10 +55,287 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/invtweaks?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of InvTweaks-1.41b-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5ee7a0567264c6c23284075c7d0be1d7eb7104bb034c10ecaf090baee46211f1
+    notes: 'Version text: 1.41b (1.2.4). Uses ModLoader.'
+  D4:
+    title: README-fr.txt, from InvTweaks-1.41b-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 134a367b91d50c23c58ea8369edd1aa2e6c0f8f0b16c553d25365f65a8cc41f9
+    path: research/private/bundled/5ee7a0567264c6c2/doc/README-fr.txt
+  D5:
+    title: README.txt, from InvTweaks-1.41b-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9b607c09ae514340f284844ef228e970875f2533fa358e8d4a68c95d2c492de6
+    path: research/private/bundled/5ee7a0567264c6c2/doc/README.txt
+  D6:
+    title: changelog.txt, from InvTweaks-1.41b-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4ddb2d23de5cb1db266690cd6636e045768585f1b6b4273c1b327a29e1c60d3c
+    path: research/private/bundled/5ee7a0567264c6c2/doc/changelog.txt
+  D7:
+    title: license.txt, from InvTweaks-1.41b-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c2d671cda7d0ded18b45c1c3a6234b3855b3d3533ba11d94727229686fae8b06
+    path: research/private/bundled/5ee7a0567264c6c2/doc/license.txt
+  B3:
+    title: Static inspection of InvTweaks.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 38d245c9bfc659f7dd0905e2c55c0ebb0b62e0f50d6b027a5913b1c0076d3f69
+    notes: 'Version text: 1.50 (1.4.7). Uses ModLoader.'
+  D8:
+    title: LICENSE.txt, from InvTweaks.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a951a1d9201d3f595e4f77b9d2fdef078a216fa6a80b10515f27cc763674cd18
+    path: research/private/bundled/38d245c9bfc659f7/LICENSE.txt
+  D9:
+    title: _README.txt, from InvTweaks.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d20ffb971eafb94b1aed5c46a24963eb6fe5f271b31eb1cbdbf75de4fd831d2f
+    path: research/private/bundled/38d245c9bfc659f7/invtweaks/lang/_README.txt
+  B4:
+    title: Static inspection of InventoryTweaks-1.54b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8dee0f463e440d278b3d4585873b46cd0b1eed135d825aca0f54b59f6ef221fa
+    notes: 'Mod ID: inventorytweaks. Declares: required-after:FML@[5.0.0,);required-after:Forge@[7.7.0,). Uses Forge.'
+  D10:
+    title: _README.txt, from InventoryTweaks-1.54b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ad304f4919bed59c8524ad7f8529c4c5cc60a9b0431e09e8903cedede7b9857e
+    path: research/private/bundled/8dee0f463e440d27/invtweaks/lang/_README.txt
+  D11:
+    title: mcmod.info, from InventoryTweaks-1.54b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 725c5d64e451c89f41fb67f2803acc55a5b8114ac19a0a1947c41ab958b8ead2
+    path: research/private/bundled/8dee0f463e440d27/mcmod.info
+  B5:
+    title: Static inspection of InventoryTweaks-MC1.6.2-1.56-b77.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b1aee12ee1558c238d40fbcf16d5e88a808ba0d50d7d920e1f2fe0b8c3a3f40f
+    notes: 'Mod ID: inventorytweaks. Declares: required-after:FML@[6.2.0,);required-after:Forge@[9.10.0,). Uses
+      Forge.'
+  D12:
+    title: _README.txt, from InventoryTweaks-MC1.6.2-1.56-b77.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d20ffb971eafb94b1aed5c46a24963eb6fe5f271b31eb1cbdbf75de4fd831d2f
+    path: research/private/bundled/b1aee12ee1558c23/assets/inventorytweaks/lang/_README.txt
+  D13:
+    title: mcmod.info, from InventoryTweaks-MC1.6.2-1.56-b77.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 617a08426d2f1d25fbc12d700378a8bccbe601efb4352c06a2cc6fbcd3eef13b
+    path: research/private/bundled/b1aee12ee1558c23/mcmod.info
+  B6:
+    title: Static inspection of InventoryTweaks-MC1.6.4-1.57-dev-b83.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3321f03ec4a7bcf2e3bb529ff01532f8529d040a5d62def4b89e944c466331a8
+    notes: 'Mod ID: inventorytweaks. Declares: required-after:FML@[6.2.0,);required-after:Forge@[9.10.0,). Uses
+      Forge.'
+  D14:
+    title: _README.txt, from InventoryTweaks-MC1.6.4-1.57-dev-b83.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d20ffb971eafb94b1aed5c46a24963eb6fe5f271b31eb1cbdbf75de4fd831d2f
+    path: research/private/bundled/3321f03ec4a7bcf2/assets/inventorytweaks/lang/_README.txt
+  D15:
+    title: mcmod.info, from InventoryTweaks-MC1.6.4-1.57-dev-b83.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a99e1e0fac3825bb532dcf59bc8979f8c55ff6031354e83407adb2a8677af0df
+    path: research/private/bundled/3321f03ec4a7bcf2/mcmod.info
+  B7:
+    title: Static inspection of InventoryTweaks-1.58-147.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d66851394ccb3458246f8375f2153b548f12b40980c11d73c3f1a416e73906a2
+    notes: 'Mod ID: inventorytweaks. Declares: required-after:FML@[7.2.0,);required-after:Forge@[10.12.1,). Uses
+      Forge.'
+  D16:
+    title: mcmod.info, from InventoryTweaks-1.58-147.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 238396b604152238fef996a8a0a71f84cb7bbe357ac889f23b1150cde010192d
+    path: research/private/bundled/d66851394ccb3458/mcmod.info
+  D17:
+    title: _README.txt, from InventoryTweaks-1.58-147.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d20ffb971eafb94b1aed5c46a24963eb6fe5f271b31eb1cbdbf75de4fd831d2f
+    path: research/private/bundled/d66851394ccb3458/assets/inventorytweaks/lang/_README.txt
+  B8:
+    title: Static inspection of InventoryTweaks-1.59-asie-lts.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 45470109c6495d641d1c90b9a7b468b5632b82e951eff99fd258a7e248e85aba
+    notes: 'Mod ID: inventorytweaks. Declares: required-after:FML@[7.2.0,);required-after:Forge@[10.12.1,). Uses
+      Forge.'
+  D18:
+    title: mcmod.info, from InventoryTweaks-1.59-asie-lts.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 245b653d3d45eb6ebfa21943198f8b5df67a22029a38bf3c225ae91a8d356dcf
+    path: research/private/bundled/45470109c6495d64/mcmod.info
+  D19:
+    title: _README.txt, from InventoryTweaks-1.59-asie-lts.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d20ffb971eafb94b1aed5c46a24963eb6fe5f271b31eb1cbdbf75de4fd831d2f
+    path: research/private/bundled/45470109c6495d64/assets/inventorytweaks/lang/_README.txt
+  B9:
+    title: Static inspection of InventoryTweaks-1.59-dev-152.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 03aa8f9a012c2a34748648b8556c4391ca985bce744c4a589001c222f978ba04
+    notes: 'Mod ID: inventorytweaks. Declares: required-after:FML@[7.2.0,);required-after:Forge@[10.12.1,). Uses
+      Forge.'
+  D20:
+    title: mcmod.info, from InventoryTweaks-1.59-dev-152.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1ccb24bebf75ce4462a19cd09c5f41441ddbdf57634b9142eaf5dcc4d086c3cb
+    path: research/private/bundled/03aa8f9a012c2a34/mcmod.info
+  D21:
+    title: _README.txt, from InventoryTweaks-1.59-dev-152.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d20ffb971eafb94b1aed5c46a24963eb6fe5f271b31eb1cbdbf75de4fd831d2f
+    path: research/private/bundled/03aa8f9a012c2a34/assets/inventorytweaks/lang/_README.txt
 searches:
 - where: MCArchive
   query: invtweaks, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

@@ -1,0 +1,271 @@
+schema: 2
+id: dragonapi
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of DragonAPI 1.6 v23b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bf30330e9ada3efa3810747ac3ed096cd7ada35371dd8554a357a36c8703c86f
+    notes: 'Version in the code: release. Mod ID: DragonAPI. Declares: after:BuildCraft|Energy;after:IC2;after:ThermalExpansion;after:Thaumcraft;after:powersuits;after:GalacticCraft;after:Mystcraft;after:UniversalElectricity;after:Forestry.
+      Uses Forge.'
+  B2:
+    title: Static inspection of DragonAPI 1.7.10 V12e.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0aab6fd0364f4deaa1f36cff79c91a1cd4b0d98754ec88c75b8462c17e884096
+    notes: 'Mod ID: DragonAPI. Declares: required-after:Forge@[10.13.0.1558,);after:BuildCraft|Energy;after:IC2;after:ThermalExpansion;after:Thaumcraft;after:powersuits;after:GalacticCraft;after:Mystcraft;after:UniversalElectricity;after:For.
+      Uses Forge.'
+  D1:
+    title: license.txt, from DragonAPI 1.7.10 V12e.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/0aab6fd0364f4dea/license.txt
+  D2:
+    title: mcmod.info, from DragonAPI 1.7.10 V12e.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eab5b84a0b96dc3b39aae38c828eda37aefee7f2d7d0d1287b4aa1dfbc819369
+    path: research/private/bundled/0aab6fd0364f4dea/mcmod.info
+  D3:
+    title: License.txt, from DragonAPI 1.7.10 V12e.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/0aab6fd0364f4dea/Reika/DragonAPI/License.txt
+  D4:
+    title: README.md, from DragonAPI 1.7.10 V12e.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 74d90c182ab1e1aac9fb0bd3574482c5dfe8367400d24d2a1dfa7e384a226c40
+    path: research/private/bundled/0aab6fd0364f4dea/Reika/DragonAPI/README.md
+  B3:
+    title: Static inspection of DragonAPI 1.7.10 V15a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: de08f807bfd215ec0cfafd4cb89d986f0b2765df7a6aa4444c5b6ea61a8c8887
+    notes: 'Mod ID: DragonAPI. Declares: required-after:Forge@[10.13.4.1558,);after:BuildCraft|Energy;after:IC2;after:ThermalExpansion;after:Thaumcraft;after:powersuits;after:GalacticCraft;after:Mystcraft;after:UniversalElectricity;after:For.
+      Uses Forge.'
+  D5:
+    title: license.txt, from DragonAPI 1.7.10 V15a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/de08f807bfd215ec/license.txt
+  D6:
+    title: mcmod.info, from DragonAPI 1.7.10 V15a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 03b7ef6e38bb04dfc65460d001adc2c84517f8b5698777f7651ee1d736ca1a18
+    path: research/private/bundled/de08f807bfd215ec/mcmod.info
+  D7:
+    title: License.txt, from DragonAPI 1.7.10 V15a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/de08f807bfd215ec/Reika/DragonAPI/License.txt
+  D8:
+    title: README.md, from DragonAPI 1.7.10 V15a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 74d90c182ab1e1aac9fb0bd3574482c5dfe8367400d24d2a1dfa7e384a226c40
+    path: research/private/bundled/de08f807bfd215ec/Reika/DragonAPI/README.md
+  B4:
+    title: Static inspection of DragonAPI 1.7.10 V16a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 088cbc35861144d31bd6893ec5b2c69cffcad1e5445e648f9b0869a4bbb9b94c
+    notes: 'Mod ID: DragonAPI. Declares: required-after:Forge@[10.13.4.1558,);after:BuildCraft|Energy;after:IC2;after:ThermalExpansion;after:Thaumcraft;after:powersuits;after:GalacticCraft;after:Mystcraft;after:UniversalElectricity;after:For.
+      Uses Forge.'
+  D9:
+    title: license.txt, from DragonAPI 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/088cbc35861144d3/license.txt
+  D10:
+    title: mcmod.info, from DragonAPI 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d268045f36e73555c7dc46d30324bc915a9aaf90638c2252b4a6b082ea4238e
+    path: research/private/bundled/088cbc35861144d3/mcmod.info
+  D11:
+    title: License.txt, from DragonAPI 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/088cbc35861144d3/Reika/DragonAPI/License.txt
+  D12:
+    title: README.md, from DragonAPI 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 74d90c182ab1e1aac9fb0bd3574482c5dfe8367400d24d2a1dfa7e384a226c40
+    path: research/private/bundled/088cbc35861144d3/Reika/DragonAPI/README.md
+  B5:
+    title: Static inspection of DragonAPI 1.7.10 V16d.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c1fbdb375f54803c9bdb990af3a93e792c536958a2462152b08d56f08562d6ee
+    notes: 'Mod ID: DragonAPI. Declares: required-after:Forge@[10.13.4.1558,);after:BuildCraft|Energy;after:IC2;after:ThermalExpansion;after:Thaumcraft;after:powersuits;after:GalacticCraft;after:Mystcraft;after:UniversalElectricity;after:For.
+      Uses Forge.'
+  D13:
+    title: license.txt, from DragonAPI 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/c1fbdb375f54803c/license.txt
+  D14:
+    title: mcmod.info, from DragonAPI 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f70e798ca727fc14e71ca45b91108ae91972a8c049b08a9eecc2c8da62ca185
+    path: research/private/bundled/c1fbdb375f54803c/mcmod.info
+  D15:
+    title: License.txt, from DragonAPI 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/c1fbdb375f54803c/Reika/DragonAPI/License.txt
+  D16:
+    title: README.md, from DragonAPI 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 74d90c182ab1e1aac9fb0bd3574482c5dfe8367400d24d2a1dfa7e384a226c40
+    path: research/private/bundled/c1fbdb375f54803c/Reika/DragonAPI/README.md
+  B6:
+    title: Static inspection of DragonAPI 1.7.10 V9b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 34e43478e11b9d8e5c620dde2e14e8f9bb77a26c5d23f76cf9d3fbaf617f1c84
+    notes: 'Mod ID: DragonAPI. Declares: required-after:Forge@[10.13.0.1291,);after:BuildCraft|Energy;after:IC2;after:ThermalExpansion;after:Thaumcraft;after:powersuits;after:GalacticCraft;after:Mystcraft;after:UniversalElectricity;after:For.
+      Uses Forge.'
+  D17:
+    title: license.txt, from DragonAPI 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/34e43478e11b9d8e/license.txt
+  D18:
+    title: mcmod.info, from DragonAPI 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 83562a61c4f657966917debf850deee4ba6f1516a2b66ded66940ae949573e55
+    path: research/private/bundled/34e43478e11b9d8e/mcmod.info
+  D19:
+    title: License.txt, from DragonAPI 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/34e43478e11b9d8e/Reika/DragonAPI/License.txt
+  D20:
+    title: README.md, from DragonAPI 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 74d90c182ab1e1aac9fb0bd3574482c5dfe8367400d24d2a1dfa7e384a226c40
+    path: research/private/bundled/34e43478e11b9d8e/Reika/DragonAPI/README.md
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

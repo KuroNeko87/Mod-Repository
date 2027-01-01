@@ -45,10 +45,178 @@ sources:
     rights: private-research
     url: https://www.curseforge.com/minecraft/modpacks/full-retro
     notes: Compiled years later by the pack maker, Rsge.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4.'
+  B2:
+    title: Static inspection of Factorization-0.4.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2efee6a8a16088372539eab3f2a206a98d82e6364d6fc6dabfc0896496a42f09
+    notes: 'Mod ID: mod_Factorization. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from Factorization-0.4.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16c8fb2c17eba80fff56e27f96c8675938b5c090d827faad71804288bbc35c3b
+    path: research/private/bundled/2efee6a8a1608837/mcmod.info
+  B3:
+    title: Static inspection of Factorization-0.5.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1e0705059f9145096299774615ba126faf5e616c6c798c139ee5b2c09c633589
+    notes: 'Version in the code: 0.5.0. Mod ID: factorization. Uses ModLoader and Forge.'
+  D2:
+    title: mcmod.info, from Factorization-0.5.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 56321e92f562386b507bc5d7485ee9e521c872eb46232c03f6f5b47afc59f7bc
+    path: research/private/bundled/1e0705059f914509/mcmod.info
+  B4:
+    title: Static inspection of factorization.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f700e9ea40445437b3ecc466ab4b6a158b9b609baf2d634d679fdbfd857211bd
+    notes: 'Version in the code: 0.7.21. Mod ID: factorization. Uses Forge.'
+  D3:
+    title: CHANGELOG, from factorization.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee0077f5b9b9bff320cfaf64079c8a7f659724795660808289c798a6bb01aca9
+    path: research/private/bundled/f700e9ea40445437/CHANGELOG
+  D4:
+    title: mcmod.info, from factorization.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6acd87f9519939b192d6656b4d2c266dc0a379bd983ac79d7255370e3fc542a7
+    path: research/private/bundled/f700e9ea40445437/mcmod.info
+  B5:
+    title: Static inspection of Factorization-0.7.37.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 402cc77027abdb5e20ed3fd27f9f0f949b71ddff70f1ac2e40876bc7976b46ba
+    notes: 'Version in the code: 0.7.37. Mod ID: factorization. Uses Forge.'
+  D5:
+    title: CHANGELOG, from Factorization-0.7.37.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 53d8300de04c4376b609878fd4605db86eadff00b908db8b50ef295969ae2600
+    path: research/private/bundled/402cc77027abdb5e/CHANGELOG
+  D6:
+    title: mcmod.info, from Factorization-0.7.37.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e1a03a45024192cd19cab3270aa641b90c9e8cd5cbe76c5f1e46d453ad2bd8a2
+    path: research/private/bundled/402cc77027abdb5e/mcmod.info
+  B6:
+    title: Static inspection of Factorization-0.8.34.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0c726f02c8eb7516bf3b9fa9291f9c9035416237096546edfc6a46cfe5a130f8
+    notes: 'Version in the code: 0.8.34. Mod ID: factorization. Uses Forge.'
+  D7:
+    title: CHANGELOG, from Factorization-0.8.34.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 74ccaecd74be9dd6fa67438abc771e62372c1bdf95cc114fcd0d8befe1c7c5c9
+    path: research/private/bundled/0c726f02c8eb7516/CHANGELOG
+  D8:
+    title: mcmod.info, from Factorization-0.8.34.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 50a425b28f3d7bfef733780face9aabae4686cc4937cb22fb75ec2ffeba04673
+    path: research/private/bundled/0c726f02c8eb7516/mcmod.info
+  D9:
+    title: README.md, from Factorization-0.8.34.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f4500c51a72c05c2823af250a3bab88fdb60330c29cbc97df6e0be52fa032d87
+    path: research/private/bundled/0c726f02c8eb7516/assets/factorization/lang/README.md
+  mr:
+    title: 'Modrinth: Factorization'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/factorization
+    group: modrinth
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
   result: nothing
   language: en
 questions:

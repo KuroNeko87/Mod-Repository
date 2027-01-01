@@ -1,0 +1,125 @@
+schema: 2
+id: redstone-arsenal
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of RedstoneArsenal-1.0.0.0 (different copy).jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 628086be5fc4b4f3f693be69bb746a4d79ddb5ddad4ba3c8492cdea5bbedf5fe
+    notes: 'Version in the code: 1.0.0.0. Mod ID: RedstoneArsenal. Declares: required-after:Forge@[9.1.11.953,);required-after:CoFHCore@[2.0.0.0,);after:ThermalExpansion.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from RedstoneArsenal-1.0.0.0 (different copy).jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 02d34ca16087c7b2dd18dcba8d7d455e81a17052b5881490f3594f07631dafb0
+    path: research/private/bundled/628086be5fc4b4f3/mcmod.info
+  B2:
+    title: Static inspection of RedstoneArsenal-1.0.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dc1e41dd1010f44930c112659aba5b5d2560ac54296efb26a50a88f9aca05f66
+    notes: 'Version in the code: 1.0.0.0. Mod ID: RedstoneArsenal. Declares: required-after:Forge@[9.1.11.953,);required-after:CoFHCore@[2.0.0.0,);after:ThermalExpansion.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from RedstoneArsenal-1.0.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 02d34ca16087c7b2dd18dcba8d7d455e81a17052b5881490f3594f07631dafb0
+    path: research/private/bundled/dc1e41dd1010f449/mcmod.info
+  B3:
+    title: Static inspection of RedstoneArsenal-[1.7.10]1.1.0RC4-54.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 22d71a2eaac021680ba52057658462ffd846f7d004ab39669ec0bfb777b6baf3
+    notes: 'Version in the code: 1.7.10R1.1.0RC4. Mod ID: RedstoneArsenal. Declares: required-after:CoFHCore@[1.7.10R3.0.0RC5,);after:ThermalExpansion.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from RedstoneArsenal-[1.7.10]1.1.0RC4-54.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c9c34481e94867fdd0d3dd92535d1809f6ae444798351c828efb188441a027d9
+    path: research/private/bundled/22d71a2eaac02168/mcmod.info
+  B4:
+    title: Static inspection of RedstoneArsenal-[1.7.10]1.1.1-89.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 22623bf462deb3f4da165db5043eeaf2fb0316a7a999eb1a4689bc1120305d0a
+    notes: 'Version in the code: 1.7.10R1.1.1. Mod ID: RedstoneArsenal. Declares: required-after:CoFHCore@[1.7.10R3.0.3,);after:ThermalExpansion.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from RedstoneArsenal-[1.7.10]1.1.1-89.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 310ee3a003634d64d2b7a40dd2c16fb147e45f3d94d50d8a9541e9aca0e5e414
+    path: research/private/bundled/22623bf462deb3f4/mcmod.info
+  B5:
+    title: Static inspection of RedstoneArsenal-[1.7.10]1.1.2-92.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 120ea8df61e540b2549c745e6a6abbe11aa6d7eb8d8a67a31ea3aa0e042cdb98
+    notes: 'Version in the code: 1.7.10R1.1.2. Mod ID: RedstoneArsenal. Declares: required-after:CoFHCore@[1.7.10R3.1.0,1.7.10R3.2.0);;after:ThermalExpansion.
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from RedstoneArsenal-[1.7.10]1.1.2-92.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a3503e1d29769c43173ac954a8af0984fb417ccf7e9b1e2c7f1c7d08dee18443
+    path: research/private/bundled/120ea8df61e540b2/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

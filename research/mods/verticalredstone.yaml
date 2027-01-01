@@ -1,0 +1,44 @@
+schema: 2
+id: verticalredstone
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of VerticalRedstone-1.2.5Client.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a1804e4671e493c4145b7f765228d169ae5075240e74b150d7cee20db224fc52
+    notes: 'Version text: v5.2. Uses ModLoader. Contains Minecraft classes ahc.'
+  B2:
+    title: Static inspection of VerticalRedstone-1.2.5Server.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3ed1a17d505a15cc33ad27c96fee26c929f7eb393559081474f04c533389fc11
+    notes: 'Version text: v5.3. Uses ModLoader. Contains Minecraft classes ts.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

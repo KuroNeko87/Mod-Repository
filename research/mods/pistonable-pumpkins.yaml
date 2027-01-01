@@ -1,0 +1,44 @@
+schema: 2
+id: pistonable-pumpkins
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Pistonable-Pumpkins-Client.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 47f89845abd62b44b121ee11beca6f56ccb45b6cfc19d270271b5a727c31a9a9
+    notes: Contains Minecraft classes xa.
+  B2:
+    title: Static inspection of Pistonable-Pumpkins-Server.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 406d53d2fc7cd776160b32b493c753edcdcbf5ed42c29fe69c73482fad1f5444
+    notes: Contains Minecraft classes gc.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

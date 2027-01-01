@@ -1,0 +1,52 @@
+schema: 2
+id: model-citizens
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ModelCitizens-mc1.7.10-1.0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 523707d310656dca50865b4755b69fa5d0cd7df52654435a391808b3e7a3f290
+    notes: 'Version in the code: 1.0.1. Mod ID: modelcitizens. Uses Forge.'
+  D1:
+    title: mcmod.info, from ModelCitizens-mc1.7.10-1.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4596d033851637e2853ec605fe06cff4a84eba7089f1ffcd1934e6db459e21a1
+    path: research/private/bundled/523707d310656dca/mcmod.info
+  D2:
+    title: readme.txt, from ModelCitizens-mc1.7.10-1.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7f280b3f39dbd759107903474085de687d83568226ea24275235b6f9432d825b
+    path: research/private/bundled/523707d310656dca/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

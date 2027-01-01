@@ -1,0 +1,35 @@
+schema: 2
+id: fluid-mechanics
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of Fluid-Mechanics_v0.2.8.27.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a49cfefd416138466a258c01eda1357e7f2fdebee44af89826210b11ab185739
+    notes: 'Version in the code: 0.2.7. Mod ID: Fluid_Mechanics. Declares: after:BasicComponents. Uses Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

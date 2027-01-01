@@ -1,0 +1,44 @@
+schema: 2
+id: dexmark
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of dexmark-Server.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 815fec6455335ebd8eb8a13ac50b2db547f817b685a5de812b038820f73be83d
+    notes: Uses ModLoader and Forge.
+  B2:
+    title: Static inspection of dexmark5-Client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 80964d4a25418b4786a19e6f1d38df5dd60beb1312210239c9da202c210107f2
+    notes: Uses ModLoader and Forge.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

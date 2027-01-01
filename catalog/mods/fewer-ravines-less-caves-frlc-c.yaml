@@ -1,0 +1,91 @@
+schema: 2
+id: fewer-ravines-less-caves-frlc-c
+record_level: full
+name:
+  value: '[Fewer Ravines Less Caves] frlc c'
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: No description was found in the file.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '1.4'
+  version:
+    value: '1.4'
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2012-07-07
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: probable
+    direct:
+    - B1
+    note: Replaces game classes directly.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 871b52732cb5fb73e11c5aea54a082aac5f928985f8eea963f40ad44c30e8132
+    original_names:
+    - '[1.2.5] [Fewer Ravines - Less Caves] frlc_c_1.4.zip'
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author

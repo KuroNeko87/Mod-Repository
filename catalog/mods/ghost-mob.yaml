@@ -1,0 +1,112 @@
+schema: 2
+id: ghost-mob
+record_level: full
+name:
+  value: Ghost Mob
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Adds a ghost mob.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '1.1'
+  version:
+    value: '1.1'
+    confidence: probable
+    direct:
+    - B1
+    note: Text found in the code.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-07-13
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge includes a replacement for ModLoader.
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 685c1c40a9dc3122a1041c890d9254866bf7c7ce8b04376b2c2e3238eaafe313
+    original_names:
+    - GhostMobClient.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 9d490fabf5fa8f73fd7b1b3aaa7e4c0f3b5de8fc16e180c46175fdc10e075012
+    original_names:
+    - GhostMobServer.rar
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author

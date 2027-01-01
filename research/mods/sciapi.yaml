@@ -1,0 +1,43 @@
+schema: 2
+id: sciapi
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SciAPI-1.1.0.0[1.7.10].jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d549389dec9310d355b294e72e1813f7b76b615e77e9baa80315f1f068c23dd8
+    notes: 'Version in the code: 1.1.0.0. Mod ID: sciapi. Uses Forge.'
+  D1:
+    title: mcmod.info, from SciAPI-1.1.0.0[1.7.10].jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 92dab2918aca32169d0b6fa197495b9b3379ba8cc16a45acc2984f8ec64ac004
+    path: research/private/bundled/d549389dec9310d3/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

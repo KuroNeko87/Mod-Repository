@@ -1,0 +1,1021 @@
+schema: 2
+id: projectred
+record_level: full
+name:
+  value: ProjectRed
+  confidence: confirmed
+  direct:
+  - D2
+  indirect:
+  - F1
+kind: mod
+summary: Redstone wiring, logic gates, lighting and machines, made as a successor to RedPower. It is split into
+  several files.
+people:
+- person: mrtjp
+  role: author
+  claim:
+    value: MrTJP
+    confidence: confirmed
+    direct:
+    - D2
+- person: chickenbones
+  role: author
+  claim:
+    value: ChickenBones
+    confidence: confirmed
+    direct:
+    - D2
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 4.3.5.30
+  version:
+    value: 4.3.5.30
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  released:
+    value: about 2014-03-25
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a654345dc8e5879815822dc5a8486ddaf5b1c7e4754b805547aef3580e27a950
+    original_names:
+    - ProjectRedBase-1.6.4-4.3.5.30.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 30b7d8187a428dca74e778d3e27e927f751d46005794631377ab11cbe9573c3f
+    original_names:
+    - ProjectRedCompat-1.6.4-4.3.5.30.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 3f6c7fb8a5a05e1ef38945a63417e866777cb4f2b9ccab9ebc9ecd2d218b285f
+    original_names:
+    - ProjectRedIntegration-1.6.4-4.3.5.30.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 200476624c207e29f2a8376d3111a879a3fc43b286147e8f55bd6c6c66e12045
+    original_names:
+    - ProjectRedLighting-1.6.4-4.3.5.30.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: a2e8909cd5f0f4afa002dda261645aaf5ed2a0018b00c1a5eddf87fd3ef71186
+    original_names:
+    - ProjectRedMechanical-BETA-1.6.4-4.3.5.30.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 89ebd47adb06c57c01f97a5973461edb94c11cc8d0e12c27e9a7d2a5ba868389
+    original_names:
+    - ProjectRedWorld-1.6.4-4.3.5.30.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 4.3.7.32
+  version:
+    value: 4.3.7.32
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  released:
+    value: about 2014-04-01
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: cd6e5b75a63718cd17aae9135963e2601d386a45e29713fda20e0e08934a5698
+    original_names:
+    - ProjectRedBase-1.6.4-4.3.7.32.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 9c9b82a8ae590d5ce21b570f4016ce21962937f4600cff39a9515caedfb71c45
+    original_names:
+    - ProjectRedCompat-1.6.4-4.3.7.32.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: db3ef73baef73b1f9d6a46a582dcd5a208be0b16542a42736782fbc4fc9aaaa9
+    original_names:
+    - ProjectRedIntegration-1.6.4-4.3.7.32.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 98358474c0be818b925d28d282b81a3f2307f372f1dd71eab968c0c35fdee335
+    original_names:
+    - ProjectRedLighting-1.6.4-4.3.7.32.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: f3db6941c95f5c456a0391f0006d28c2e342230bd8aa55a05ccbf1792bfbaaf0
+    original_names:
+    - ProjectRedMechanical-BETA-1.6.4-4.3.7.32.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: b6cc8b30bc0629e5d82409781cff3c45571506083396506567a428fd566829c7
+    original_names:
+    - ProjectRedWorld-1.6.4-4.3.7.32.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 4.7.0pre10.93
+  version:
+    value: 4.7.0pre10.93
+    confidence: confirmed
+    direct:
+    - D16
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D16
+    indirect:
+    - F1
+  released:
+    value: about 2016-01-07
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B13
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B13
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B13
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: c1f3c64c74fc163f36c3e756868333fee3dc06b1da4999ba9e1177df9223a828
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre10.93-Base.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: f0b292cc33cf76275912f14925dcbf52bdcefe2a8de56d05e0a18d49fdd48e09
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre10.93-Compat.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 0f635891fb033efb7e9e3bfb3055cb7c2a4b96c03e1363be69b84d3d8838def8
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre10.93-Fabrication.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 4e81ef99d8655184bc360ea39da8588d09eabcdd41db435fb5d2478df61d33f7
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre10.93-Integration.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 8f3d528c77bb84ec944a799da39a8f9bf151e2f5e5fea14daed6047fa64244aa
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre10.93-Lighting.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 41e68defd76174c117f130da9454f360931b6743aeac3ca73a3626d072575e69
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre10.93-Mechanical.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 65993301b40d412962da0abcbd1496c3e1a7a9684679bcb5a5aa61505010dd5c
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre10.93-World.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 4.7.0pre11.94
+  version:
+    value: 4.7.0pre11.94
+    confidence: confirmed
+    direct:
+    - D24
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D24
+    indirect:
+    - F1
+  released:
+    value: about 2016-02-04
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B20
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B20
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B20
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: f1a594bd3783e96c227f0f9747a15f9989af644a4654235111992aa9f765001e
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre11.94-Base.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 742e0e6d715613bae0d3db2a89ec67d10413a42e4d30d3c77af953b14317d355
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre11.94-Compat.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 42514994cb09e8eaaaf4ef25eb1bd383cae6093a031c0ea06322c77fcf27e410
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre11.94-Fabrication.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 85f6b5637145bb7ee69f11b296f81b9155f97d575f73004dfd13a660efffffe0
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre11.94-Integration.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 7e73690044d3307e0341f1ab05efb10ce0434fafbba838238bf56841da1fcf65
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre11.94-Lighting.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: fb9d6dfef59c4715017e610ba6a6e7c4ab9777615d5a2b023885a41584e4ede2
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre11.94-Mechanical.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 8f7d3901a25ec403680a4616828d84e9a5b2640fad5e4603624fd153587256f6
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre11.94-World.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 4.7.0pre12.95
+  version:
+    value: 4.7.0pre12.95
+    confidence: confirmed
+    direct:
+    - D32
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D32
+    indirect:
+    - F1
+  released:
+    value: about 2016-02-08
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B27
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B27
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B27
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: deed2cf71c90829729d764bdaa1a09a64dec97f7e98655f1f4c87ec90f19c465
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre12.95-Base.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 166a8e633bcf25eb2f0dfa743f2ffed07a1694d4d078fab0ede3a62cc1e57259
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre12.95-Compat.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 3269227562cb875f1ae9067508d1ad3eee284cce6ec5734b2461d946a8d32aff
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre12.95-Fabrication.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 534d95523c092d6c5036538328fbe022448546dc77fadaf039308d2a9455d546
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre12.95-Integration.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: d1f96e4d0e100a7c44e1c063acf897a12588953fb355544ee3de9ef1970bbd5e
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre12.95-Lighting.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 0f0cb3ad332e39cb47b6e445a816a17d2a43d4c5075a6008d619bd236e31d8da
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre12.95-Mechanical.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 3d7981ab6e4b0162bd3d6d98a048461d7b7066b72b16eeb79c4648fcb76b2137
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre12.95-World.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 4.7.0pre9.92
+  version:
+    value: 4.7.0pre9.92
+    confidence: confirmed
+    direct:
+    - D40
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D40
+    indirect:
+    - F1
+  released:
+    value: about 2015-09-01
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B34
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B34
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B34
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7305df9ad76f40347c6d2821501db48b80e3b90802c0df55496e3e81bdba7606
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre9.92-Base.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: b43f1fe68fa9b2fe12079ffca56a4b094c2f1c22069cd3045eec4bc829d41db5
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre9.92-Compat.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 666bacf4b7f014cc6603a383bf3b43e93344545c88c76118720ac5f233551843
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre9.92-Fabrication.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: e8a27898e639dd93233f35a66f7c4109edc1bd7e5d4c621854b83a38c646b6dc
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre9.92-Integration.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: dc74b915f46fc35f6a925af3e1331f9c817187cd98bae78d36f934d4456b980f
+    original_names:
+    - ProjectRed-1.7.10-4.7.0pre9.92-Lighting.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+aliases:
+- ProjectRed Compatibility
+- ProjectRed Core
+- ProjectRed Expansion
+- ProjectRed Exploration
+- ProjectRed Fabrication
+- ProjectRed Illumination
+- ProjectRed Transmission
+- ProjectRed-Integration
+categories:
+- Technology
+- Redstone
+links:
+- type: link-in-the-file
+  url: http://projectredwiki.com
+  state: not-opened

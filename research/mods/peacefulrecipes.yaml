@@ -1,0 +1,36 @@
+schema: 2
+id: peacefulrecipes
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of peacefulrecipes1.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c9fb3f55c552fdbbc5e00352b760ecad9fcf57587f5ecc34407c743e340c1c4b
+    notes: 'Version text: Minecraft 1.2 and above Peaceful Recipes mod. Uses ModLoader. Contains Minecraft classes
+      mv.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

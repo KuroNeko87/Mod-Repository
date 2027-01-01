@@ -1,0 +1,181 @@
+schema: 2
+id: explosives
+record_level: full
+name:
+  value: Explosives
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "The most destructive mod ever made for Minecraft, Explosives+ allows you to reduce
+  your…"'
+people:
+- person: pheenixm
+  role: author
+  claim:
+    value: Pheenixm
+    confidence: probable
+    direct:
+    - B2
+licensing:
+  class: restrictive
+  claim:
+    value: The bundled terms include the wording "all rights reserved".
+    confidence: confirmed
+    direct:
+    - D1
+relations: []
+external_ids: {}
+releases:
+- id: '2.7'
+  version:
+    value: '2.7'
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-03-29
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: restrictive
+    claim:
+      value: The bundled terms include the wording "all rights reserved".
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 46455dad3194f492c11fedd46c6a4e10f5c222e34f45e03e81ce22bddd4a0c60
+    original_names:
+    - Explosives-Server-2.7.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: '3.4'
+  version:
+    value: '3.4'
+    confidence: confirmed
+    direct:
+    - B2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-07-08
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: restrictive
+    claim:
+      value: The bundled terms include the wording "all rights reserved".
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 2ca819a211754a989e25628d67da0f4aa503e7f26544aa59ebfefa7f6c5f5681
+    original_names:
+    - Explosives-v3.4-UNZIP-ME.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+aliases:
+- Explosives +
+links:
+- type: link-in-the-file
+  url: http://ExplosivesPlus.com
+  state: not-opened

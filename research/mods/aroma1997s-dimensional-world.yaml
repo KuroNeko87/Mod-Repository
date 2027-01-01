@@ -1,0 +1,67 @@
+schema: 2
+id: aroma1997s-dimensional-world
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Aroma1997s Dimensional World MC.1.6.4 v.1.0.2.14.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5f5c9943519de6e9025a959a1565b0bcc4537e3976e62759b7d88e24990c20eb
+    notes: 'Version in the code: 1.0.2.14. Mod ID: Aroma1997s Dimension. Declares: required-after:Aroma1997Core.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Aroma1997s Dimensional World MC.1.6.4 v.1.0.2.14.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0356f26a501846db5125d849f7deee276736ed59b6649813e585baceca74f627
+    path: research/private/bundled/5f5c9943519de6e9/mcmod.info
+  B2:
+    title: Static inspection of Aroma1997s-Dimensional-World-1.7.10-1.1.0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ff0c241d3963249c35a7eda5f2769bffd894587f82f07f097983bdfd2808556f
+    notes: 'Mod ID: Aroma1997s Dimension. Declares: required-after:Aroma1997Core. Uses Forge.'
+  D2:
+    title: mcmod.info, from Aroma1997s-Dimensional-World-1.7.10-1.1.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a3e09d94845666f93757c78d5e5b603585c4db86ab0a35900ecacd9b725e6a66
+    path: research/private/bundled/ff0c241d3963249c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

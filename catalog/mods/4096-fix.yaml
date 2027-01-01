@@ -1,0 +1,112 @@
+schema: 2
+id: 4096-fix
+record_level: full
+name:
+  value: 4096 Fix
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: No description was found in the file.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 4096-fix-v4
+  version:
+    value: 4096-Fix-v4
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2012-04-27
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7a4d83d684da93dc6c2c8363d1d84f6b86b7caa71c425e4043932fa2ac50e7d1
+    original_names:
+    - 4096-Fix-v4.0-mc1.2.5.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 575e4fea99c1d794640195f3314070d22e059fce54f20785b861d8ee06d4855b
+    original_names:
+    - 4096-Fix-v4.0-Server-mc1.2.5.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author

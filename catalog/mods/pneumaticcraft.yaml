@@ -1,0 +1,207 @@
+schema: 2
+id: pneumaticcraft
+record_level: full
+name:
+  value: PneumaticCraft
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "A technical mod all about pneumatics!"'
+people:
+- person: minemaarten
+  role: author
+  claim:
+    value: MineMaarten
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 1.11.18
+  version:
+    value: 1.11.18
+    confidence: conflicting
+    direct:
+    - D1
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.11.18
+      from: file name
+    - value: '140'
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 43f086570b5ecb56bbbabec81530e87981cc9ae8d8858bab89248c0155f3285a
+    original_names:
+    - PneumaticCraft-1.7.10-1.11.18-140-universal.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.12.7
+  version:
+    value: 1.12.7
+    confidence: conflicting
+    direct:
+    - D2
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.12.7
+      from: file name
+    - value: '150'
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 60262b06064d38989e842a05a9ef0d8b2198d1a57ad195c7164f9efc3a9a407c
+    original_names:
+    - PneumaticCraft-1.7.10-1.12.7-150-universal.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: cfc0bf8e9ea324719a10ac34a148b7b5cb9c2f9ae950b3ae7de1c580e989e3dd
+    original_names:
+    - PneumaticCraft-1.7.10-1.12.7-152-universal.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+links:
+- type: link-in-the-file
+  url: http://www.minemaarten.com
+  state: not-opened

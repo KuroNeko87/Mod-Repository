@@ -1,0 +1,44 @@
+schema: 2
+id: hunger-tweaks
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Hunger-Tweaks-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 18234f9f6aee38d0155da7fc4aceb4b5b54f80d5ad0cc0394e1ea2ad7ebc88f3
+    notes: Uses ModLoader and Forge. Contains Minecraft classes ne, yw.
+  B2:
+    title: Static inspection of Hunger-Tweaks-1.2.5-Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 39582a80b143f824eb6236554ee38aea68949ff49889972896358c2870170d52
+    notes: Uses Forge. Contains Minecraft classes ih, ti.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

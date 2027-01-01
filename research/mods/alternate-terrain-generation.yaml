@@ -1,0 +1,66 @@
+schema: 2
+id: alternate-terrain-generation
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of ATG-1.6.4-0.9.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e8d5107026ed1a8b4eab14bee5aa9c4e48e95d4af1edc3dd339546772bb2af17
+    notes: 'Version in the code: 0.9.4. Mod ID: ATG. Uses Forge.'
+  D1:
+    title: mcmod.info, from ATG-1.6.4-0.9.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f7f18c39ee7366a345f896c376e7ae04b0504b54be1e6872b53fcb789ff119a8
+    path: research/private/bundled/e8d5107026ed1a8b/mcmod.info
+  B2:
+    title: Static inspection of ATG-1.7.10-0.12.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 97502c3affe2a09d12164ff66ce27947eec49826b6a5eef0905ec861a49d53d5
+    notes: 'Version in the code: 0.10.0. Mod ID: ATG. Uses Forge.'
+  D2:
+    title: mcmod.info, from ATG-1.7.10-0.12.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 505696f98ba7694a68a2b2fb4db3e5c844738a1044201656e28ddd2a0fcd1cc2
+    path: research/private/bundled/97502c3affe2a09d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -36,10 +36,37 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B2:
+    title: Static inspection of F4113nC0r3_Universal-4.0.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bd3ec52173c959b1aaa5bae39735a083369c46c53c4a2a19de736c8a46b54ade
+    notes: 'Version in the code: 1.3.2. Mod ID: F4113nC0r3. Declares: after:IC2. Uses ModLoader and Forge.'
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

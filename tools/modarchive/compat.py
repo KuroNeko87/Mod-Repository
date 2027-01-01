@@ -23,10 +23,13 @@ def groups(records):
         out[label] = dict(ids=ids, classes={c for e in eff for c in e["vanilla"]})
     return out
 
-def findings(records, same_mod=()):
+def findings(records, same_mod=(), versions=None):
+    """versions: {label: [Minecraft versions]}. Only releases for a shared version are compared."""
+    versions = versions or {}; mc = lambda k: set(versions.get(k) or ["1.2.5"])
     g, out = groups(records), []
     van = set(range(VANILLA["blocks"][0], VANILLA["blocks"][1] + 1))
     for a, d in g.items():
+        if "1.2.5" not in mc(a): continue   # the list of Minecraft's own IDs is for 1.2.5
         blocks = d["ids"].get("block", {})
         # a number written straight into the code (no field or setting) for a vanilla ID is normally a deliberate replacement
         rep = {v for v in van & set(blocks) if all(i["method"] == "constructor-literal" for i in blocks[v])}
@@ -34,7 +37,7 @@ def findings(records, same_mod=()):
         hit = (van & set(blocks)) - rep
         if hit: out.append(dict(type="block-id-vanilla", releases=[a], values=sorted(hit), text="Default block IDs %s are already used by Minecraft 1.2.5" % _ranges(hit), basis="static-potential"))
     for a, b in combinations(sorted(g), 2):
-        if frozenset((a, b)) in same_mod: continue
+        if frozenset((a, b)) in same_mod or not mc(a) & mc(b): continue
         for kind in ("block", "item", "entity"):
             hit = set(g[a]["ids"].get(kind, {})) & set(g[b]["ids"].get(kind, {}))
             if hit: out.append(dict(type=kind + "-id", releases=[a, b], values=sorted(hit), text="Both default to %s ID %s" % (kind, _ranges(hit)), basis="static-potential"))

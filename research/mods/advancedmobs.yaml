@@ -1,0 +1,36 @@
+schema: 2
+id: advancedmobs
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of AdvancedMobs-1.9.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8f708d36fec04249a06d18804c5be427a428d14796d8e3b01eee3fc597106013
+    notes: Uses ModLoader. Contains Minecraft classes acy, adg, aic, aja, ajg, akr, alt, ax, cb, cu, ed, fn and
+      16 more.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

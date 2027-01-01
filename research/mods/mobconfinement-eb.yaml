@@ -1,0 +1,35 @@
+schema: 2
+id: mobconfinement-eb
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MobConfinement-2.3.forge1121.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c1bf1ce6275918ed51d333e368e9067dcc6c3ae8337a4289f58db44dd16a722f
+    notes: 'Version in the code: 2.3.forge1121. Mod ID: ayamitsu.mobconfinement. Uses Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

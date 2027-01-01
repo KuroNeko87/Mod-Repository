@@ -1,0 +1,43 @@
+schema: 2
+id: springcoins
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of SpringCoins-v1.0.0-1.2.5Client.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f4eee5797e75161661841bf593aba7058e1383ade6b9384cf5bed4aeca8a4110
+    notes: 'Version text: 1.0.0. Mod ID: mod_SpringCoins. Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of SpringCoins-v1.0.0-1.2.5Server.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1c191a792839fb908de974ed32f71d28a1129eac1026c0baab15fa4581bdbffa
+    notes: 'Version text: 1.0.0. Uses ModLoader and Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,6 +1,6 @@
 schema: 2
 id: mo-creatures
-status: complete
+status: active
 sources:
   F1:
     title: File name, folder and stored dates
@@ -67,6 +67,158 @@ sources:
     url: https://mcarchive.net/mods/mocreatures
     group: mcarchive
     notes: Seven older releases; no 3.7.1.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.7.10.'
+  B2:
+    title: Static inspection of mocreatures-v.3.6.2-1.2.5smp.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d73351115d2f2cd6848299145ddca99bbb02be6055ccb9e9ac55a4d4061d8d2e
+    notes: 'Version text: v3.6.2 (MC 1.2.5). Uses ModLoader and Forge.'
+  D1:
+    title: README.txt, from mocreatures-v.3.6.2-1.2.5smp.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b5e6d3e6fcdcfcf81fa011ca5a007780be5810f52517dc08427010b02306083d
+    path: research/private/bundled/d73351115d2f2cd6/README.txt
+  B3:
+    title: Static inspection of mocreatures-v3.6.2-1.2.5ssp.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4299828839cfa5196e66819a03271aea5ad37b54edfb0d235ce739ec80a5c3d9
+    notes: 'Version text: v3.6.2 (MC 1.2.5). Uses ModLoader and Forge.'
+  D2:
+    title: README.txt, from mocreatures-v3.6.2-1.2.5ssp.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b5e6d3e6fcdcfcf81fa011ca5a007780be5810f52517dc08427010b02306083d
+    path: research/private/bundled/4299828839cfa519/README.txt
+  B4:
+    title: Static inspection of DrZharks MoCreatures Mod v4.7.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a4cacfcafc8f8f9bec28610d6b65cc0ad98f61761f14c1fd21d43261a3e24641
+    notes: 'Version in the code: 4.7.0. Mod ID: MoCreatures. Uses Forge.'
+  D3:
+    title: changelog.txt, from DrZharks MoCreatures Mod v4.7.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ed84123875f5c27e42a5b8fafe65fc15c806986503fcd8193df2bd84f00f61a2
+    path: research/private/bundled/a4cacfcafc8f8f9b/changelog.txt
+  D4:
+    title: mcmod.info, from DrZharks MoCreatures Mod v4.7.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e5e2c88f242c8b4f6990e6da2a39f9692e17005cd14ebea26058eecc73344ae3
+    path: research/private/bundled/a4cacfcafc8f8f9b/mcmod.info
+  D5:
+    title: README.txt, from DrZharks MoCreatures Mod v4.7.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8f8461f8fb5913b4aa9211b9826f362f77256ba3af66b2fd40aaff47ebfc79f0
+    path: research/private/bundled/a4cacfcafc8f8f9b/README.txt
+  B5:
+    title: Static inspection of DrZharks MoCreatures Mod v5.2.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ac2919d8bb656c2caa90122536062e9b51e4e74efee7001a67096d1e317eb06a
+    notes: 'Version in the code: 5.2.3. Mod ID: MoCreatures. Uses Forge.'
+  D6:
+    title: changelog.txt, from DrZharks MoCreatures Mod v5.2.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 01a7c47958fac54ed6857a523ccad8c0ecdf64edf1d89db2cb637847dc6eb5b1
+    path: research/private/bundled/ac2919d8bb656c2c/changelog.txt
+  D7:
+    title: mcmod.info, from DrZharks MoCreatures Mod v5.2.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 94559761aa3f5abfd7afa84e5d2602baa750144632c897eadb94bbdc26e7c015
+    path: research/private/bundled/ac2919d8bb656c2c/mcmod.info
+  D8:
+    title: README.txt, from DrZharks MoCreatures Mod v5.2.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0187287161d14187ab378df0193cebc4c849ebc2e40f7cdc375737d5514e229e
+    path: research/private/bundled/ac2919d8bb656c2c/README.txt
+  B6:
+    title: Static inspection of DrZharks MoCreatures Mod v6.3.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a03882585e5917faf6e1606992fb025269aa5b605e43ed35eae017ea31860feb
+    notes: 'Version in the code: 6.3.1. Mod ID: MoCreatures. Uses Forge.'
+  D9:
+    title: changelog.txt, from DrZharks MoCreatures Mod v6.3.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a9aef9fea83980d639f7a6cae74d0f303e3e63c232777f9e3c36c073c5000633
+    path: research/private/bundled/a03882585e5917fa/changelog.txt
+  D10:
+    title: mcmod.info, from DrZharks MoCreatures Mod v6.3.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 732d4988f67689f298bd66fb472a4cb781e2818338c3b28a59a1cd939ed1e6ce
+    path: research/private/bundled/a03882585e5917fa/mcmod.info
+  D11:
+    title: README.txt, from DrZharks MoCreatures Mod v6.3.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5aa7541b3b8e0c2e3b2f2b1f08a3bf8c570232c9db37711592477ca3038546b3
+    path: research/private/bundled/a03882585e5917fa/README.txt
 searches:
 - where: Web search
   query: Mo'Creatures v3.7.1 Minecraft 1.2.5 changelog license
@@ -83,6 +235,31 @@ searches:
   query: mocreatures
   date: '2026-12-27'
   result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
   language: en
 questions: []
 next: Check the 2012 thread for terms.

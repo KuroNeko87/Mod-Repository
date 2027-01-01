@@ -1,0 +1,53 @@
+schema: 2
+id: littlemaid-dragon
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B1:
+    title: Static inspection of LittleMaidDragon_152v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e78a472bc3bf4011ad7f8068ce5731df110edeac24b3f8fe562ad9a3ac1cc511
+    notes: 'Version text: 152v1. Uses ModLoader.'
+  D1:
+    title: README_LittleMaidDragon.txt, from LittleMaidDragon_152v1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d5b862f600837b636f315a23c0f66ac0bedf0e1af9ac35ef12731f2abdecd714
+    path: research/private/bundled/e78a472bc3bf4011/README_LittleMaidDragon.txt
+  D2:
+    title: LICENSE.txt, from LittleMaidDragon_152v1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5
+    path: research/private/bundled/e78a472bc3bf4011/LICENSE.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

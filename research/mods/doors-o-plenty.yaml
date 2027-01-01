@@ -1,0 +1,44 @@
+schema: 2
+id: doors-o-plenty
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of doorsoplenty-1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ee22d4522f6b21d8366bb1e7aa678f7604ff32ef73a572912d2e2477bc7a729d
+    notes: 'Version in the code: 0.1. Mod ID: doorsoplenty. Declares: required-after:BiomesOPlenty.'
+  D1:
+    title: mcmod.info, from doorsoplenty-1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cc29de7cf2816b92b01c756e0da2bc309e947655a3032667fdea61d16a832ef2
+    path: research/private/bundled/ee22d4522f6b21d8/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,62 @@
+schema: 2
+id: lodos
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B1:
+    title: Static inspection of LodosVer2.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ba2026156f73e5d021fe1397e148ea0e011315355249927f2b5ea8377dd9f30d
+    notes: No code; images, sounds or data only.
+  D1:
+    title: readme.txt, from LodosVer2.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 326b9f3ff37c5bff5e57711230c2abe650f0048f88f582af1759f438f8eaeb59
+    path: research/private/bundled/ba2026156f73e5d0/readme.txt
+  D2:
+    title: readme.txt, from LodosVer2.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c0f9cb0b55c90c1c2082e1bab354be056591b72470312f10fbdfcb0e6b8adca2
+    path: research/private/bundled/ba2026156f73e5d0/textures/readme.txt
+  D3:
+    title: readme.txt, from LodosVer2.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f1a5ff8678996b7c58563e58dfd8855b9fce0ee6da684799c0e651662510cf84
+    path: research/private/bundled/ba2026156f73e5d0/Wapons/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

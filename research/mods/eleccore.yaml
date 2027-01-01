@@ -1,0 +1,64 @@
+schema: 2
+id: eleccore
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ElecCore-1.7.10-1.4.174.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a34e50efc526b511f1d3ee4b834f8bc9a021cda4721c196ce67ab96362b00d2b
+    notes: 'Version in the code: 1.4.174. Mod ID: ElecCore. Declares: required-after:Forge@[10.13.0.1230,). Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from ElecCore-1.7.10-1.4.174.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c14d3ae19600f4d7706c7314eeb54fe1f98d0a6770ea22835c016cb7b38c7e4c
+    path: research/private/bundled/a34e50efc526b511/mcmod.info
+  B2:
+    title: Static inspection of ElecCore-1.7.10-1.4.294.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a5b53193af3d152ef302543ee3b5610612c2596dab168d6049c9a4b033c17c02
+    notes: 'Version in the code: 1.4.294. Mod ID: ElecCore. Declares: required-after:Forge@[10.13.0.1230,). Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from ElecCore-1.7.10-1.4.294.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a88641ecf97f48e544d95542d583e1387d820c03ec84ed2ef6edd9ae9e1ecb9d
+    path: research/private/bundled/a5b53193af3d152e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

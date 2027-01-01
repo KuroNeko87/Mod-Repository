@@ -1,0 +1,43 @@
+schema: 2
+id: blue-power
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BluePower-1.7.10-0.2.962-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 650cf7f26368b71f90d7e55e673959c33df718c90330f079ddd19ef5e70bb1af
+    notes: 'Mod ID: bluepower. Declares: required-after:qmunitylib. Uses Forge.'
+  D1:
+    title: mcmod.info, from BluePower-1.7.10-0.2.962-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3a728cba61946e24b1a0bdd5863b091aed8e6bba893430b1a6bb993b35ad2c8e
+    path: research/private/bundled/650cf7f26368b71f/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

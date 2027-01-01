@@ -1,0 +1,35 @@
+schema: 2
+id: flowercraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B1:
+    title: Static inspection of Flowercraftmod 1.4 - 1.5.2 Forge.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a1483555ecf636b6e4765231edf7c46a335ce884f56a7b6e1af75b2ea6485f7c
+    notes: 'Version in the code: 1.4. Mod ID: Flowercraftmod. Uses ModLoader and Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: exotic-birds
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Exotic Birds 1.7.10-1.4.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b0050238ce2f6e748fdd2dd8f44a2e97ac82ab49e8bf849b6c79274a5ec257c5
+    notes: 'Version in the code: 1.0. Mod ID: exoticbirds. Uses Forge.'
+  D1:
+    title: mcmod.info, from Exotic Birds 1.7.10-1.4.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f7e9707269536c65719144387af09fa25a3c0b7b879a0c7ba7237b58233226b5
+    path: research/private/bundled/b0050238ce2f6e74/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

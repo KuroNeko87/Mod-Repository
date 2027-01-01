@@ -28,10 +28,101 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/guiapi?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2.'
+  B2:
+    title: Static inspection of 243_GuiAPI-0.14.3-1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b7d32ca134dd940d0bfdeb8eb890fe925401542fa322b5e9c452ef79184b5275
+    notes: Contains Minecraft classes cd.
+  B3:
+    title: Static inspection of GuiAPI-0.15.2-1.4.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4e6ba5cd70fbc3fa3bf0de3efa4fd86492ab394cda43bb8fa1159ef8edc63d41
+    notes: 'Version in the code: 0.15.2. Mod ID: GuiAPI.'
+  D1:
+    title: license.html, from GuiAPI-0.15.2-1.4.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 00724aff2d8a2f0ef0d251f8f2534f6490b2de1d54f9bac4a995d44cbd87177e
+    path: research/private/bundled/4e6ba5cd70fbc3fa/de/matthiasmann/twl/license.html
+  D2:
+    title: license.txt, from GuiAPI-0.15.2-1.4.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9ee7fad675137c953efb6e5484b6e13723bfb69c0f3ba348cf881cc9f85af309
+    path: research/private/bundled/4e6ba5cd70fbc3fa/de/matthiasmann/twl/license.txt
+  D3:
+    title: mcmod.info, from GuiAPI-0.15.2-1.4.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c915f913db14cf6361cae8355c9bc46dda5e8da93cca43f8402d7f606a39de14
+    path: research/private/bundled/4e6ba5cd70fbc3fa/mcmod.info
+  B4:
+    title: Static inspection of GuiAPI-0.15.6-1.5.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5fca479a444248f86e30171d8bc17186084f7e828134d4338da8ab8ed6a331e3
+    notes: 'Version in the code: 0.15.6. Mod ID: GuiAPI.'
+  D4:
+    title: mcmod.info, from GuiAPI-0.15.6-1.5.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dffbbde949cd528205948131075fbb17b59835b2052e1118ae9fe90d7275b386
+    path: research/private/bundled/5fca479a444248f8/mcmod.info
 searches:
 - where: MCArchive
   query: guiapi, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

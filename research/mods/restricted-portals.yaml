@@ -1,0 +1,79 @@
+schema: 2
+id: restricted-portals
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of RestrictedPortals-1.7.10-0.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a46df160229c2ce832dc6f3f1050132d0b0ef7028f06a4920727d5779e6cc998
+    notes: 'Version in the code: 0.3. Mod ID: RestrictedPortals. Uses Forge.'
+  D1:
+    title: mcmod.info, from RestrictedPortals-1.7.10-0.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2fef9e43dfc16b46201ce9a6503022249b703955614bc5a8dad7393729e48fbb
+    path: research/private/bundled/a46df160229c2ce8/mcmod.info
+  B2:
+    title: Static inspection of RestrictedPortals-1.7.10-0.3.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c31c10acceeb4f9bbf7c8a8315233d0ea620b54b4f1d25e7b0a84c31ce6479ec
+    notes: 'Version in the code: 0.3.2. Mod ID: RestrictedPortals. Uses Forge.'
+  D2:
+    title: mcmod.info, from RestrictedPortals-1.7.10-0.3.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2fef9e43dfc16b46201ce9a6503022249b703955614bc5a8dad7393729e48fbb
+    path: research/private/bundled/c31c10acceeb4f9b/mcmod.info
+  B3:
+    title: Static inspection of RestrictedPortals-1.7.10-0.3.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 36719ab166d7261e7824467e2b458904ef121973df2d95be79ee16857aa01c67
+    notes: 'Version in the code: 0.3.4. Mod ID: RestrictedPortals. Uses Forge.'
+  D3:
+    title: mcmod.info, from RestrictedPortals-1.7.10-0.3.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ed8f6bae8949c713a7a8ceab0d82d42828d0482d294a77561534db3e09959120
+    path: research/private/bundled/36719ab166d7261e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

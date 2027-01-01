@@ -1,0 +1,196 @@
+schema: 2
+id: chisel
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of chisel-1.6.4-1.5.0fix.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 560d565bc14a777017418c554406743601368a09e7172c5f9c21376bea909274
+    notes: 'Version in the code: 1.5.0. Mod ID: Chisel. Declares: required-after:Autoutils. Uses Forge.'
+  D1:
+    title: License.txt, from chisel-1.6.4-1.5.0fix.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0a293f78adb9e2c8ac7800da60374520f45eb1401b2a91f9ecd407cdf06b4b2d
+    path: research/private/bundled/560d565bc14a7770/License.txt
+  D2:
+    title: mcmod.info, from chisel-1.6.4-1.5.0fix.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a51187ed86495422bcf6b67652f743a1aa61568c69a5cbb6e9d8b70c82aca461
+    path: research/private/bundled/560d565bc14a7770/mcmod.info
+  B2:
+    title: Static inspection of statues-1.6.4-2.1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 03ec28a909ccb5059c9222299a298d72554f6d88961727efd285f07d2743ef85
+    notes: 'Version in the code: 2.1.1. Mod ID: Chisel. Declares: required-after:Autoutils. Uses ModLoader and Forge.'
+  D3:
+    title: License.txt, from statues-1.6.4-2.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 53c3d87628283d519974777852b094534e1c0d2152bf5e737f5ee759dca87375
+    path: research/private/bundled/03ec28a909ccb505/License.txt
+  D4:
+    title: mcmod.info, from statues-1.6.4-2.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7a67e0910c8221c92afe87466f4b36540c0215e5c0c14c2b9fed816b43d180e4
+    path: research/private/bundled/03ec28a909ccb505/mcmod.info
+  B3:
+    title: Static inspection of Chisel-2.9.3.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4f347ca785ff8bf7d0d3e83e0d24496923820227edb6c2b8408107305b8d1d03
+    notes: 'Version in the code: 2.9.3.9. Mod ID: chisel. Declares: after:EE3;after:ForgeMultipart;after:Thaumcraft;after:appliedenergistics2;after:Railcraft;after:AWWayofTime;after:TwilightForest.
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from Chisel-2.9.3.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3228f723c2f4d5b95020842b780a022726f2fc4031049af42b8d9efcf93fece8
+    path: research/private/bundled/4f347ca785ff8bf7/mcmod.info
+  D6:
+    title: LICENSE, from Chisel-2.9.3.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d981254d9583a7af32d6f471f58028b1cae375930c5347c411ae091d5499bc6
+    path: research/private/bundled/4f347ca785ff8bf7/LICENSE
+  B4:
+    title: Static inspection of Chisel-2.9.4.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b30944904acfacff0bfbb98be2632d4e72c1b1d2aa8f3d669e88e368cc7e44df
+    notes: 'Version in the code: 2.9.4.10. Mod ID: chisel. Declares: after:EE3;after:ForgeMultipart;after:Thaumcraft;after:appliedenergistics2;after:Railcraft;after:AWWayofTime;after:TwilightForest.
+      Uses Forge.'
+  D7:
+    title: mcmod.info, from Chisel-2.9.4.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4ef441655e281fe509220b594c4702590f811efb91e9e64b3692412a6a4c97e8
+    path: research/private/bundled/b30944904acfacff/mcmod.info
+  D8:
+    title: LICENSE, from Chisel-2.9.4.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d981254d9583a7af32d6f471f58028b1cae375930c5347c411ae091d5499bc6
+    path: research/private/bundled/b30944904acfacff/LICENSE
+  B5:
+    title: Static inspection of Chisel-2.9.5.11.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 68c8a4f4c7785f939d8fa2e7df56c76afa37dfd2574f738a07d3dfd80d6257a6
+    notes: 'Version in the code: 2.9.5.11. Mod ID: chisel. Declares: after:EE3;after:ForgeMultipart;after:Thaumcraft;after:appliedenergistics2;after:Railcraft;after:AWWayofTime;after:TwilightForest.
+      Uses Forge.'
+  D9:
+    title: LICENSE, from Chisel-2.9.5.11.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d981254d9583a7af32d6f471f58028b1cae375930c5347c411ae091d5499bc6
+    path: research/private/bundled/68c8a4f4c7785f93/LICENSE
+  D10:
+    title: mcmod.info, from Chisel-2.9.5.11.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 944666d2c3535142d49cc190abc99436e9a097d82a3cadff801da2c2e8815219
+    path: research/private/bundled/68c8a4f4c7785f93/mcmod.info
+  B6:
+    title: Static inspection of Chisel2-2.5.1.44.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d818df4be7b373392c643fa453d17f6f2fa07ba7d1043c25e21da9e9a6679051
+    notes: 'Version in the code: 2.5.1.44. Mod ID: chisel. Declares: after:EE3;after:ForgeMultipart;after:Thaumcraft;after:appliedenergistics2;after:Railcraft;after:AWWayofTime;after:TwilightForest.
+      Uses Forge.'
+  D11:
+    title: mcmod.info, from Chisel2-2.5.1.44.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2a9e9b6e5d135ccbe1ff1ea7420a1f02a9a486be08c2708d482f2a3e909cf466
+    path: research/private/bundled/d818df4be7b37339/mcmod.info
+  D12:
+    title: LICENSE, from Chisel2-2.5.1.44.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d981254d9583a7af32d6f471f58028b1cae375930c5347c411ae091d5499bc6
+    path: research/private/bundled/d818df4be7b37339/LICENSE
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

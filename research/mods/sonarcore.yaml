@@ -1,0 +1,43 @@
+schema: 2
+id: sonarcore
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SonarCore-1.7.10-1.1.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9e52a1f43b2b063e7e9a395adc754b42c2743ee1413f752952e5913188a44cf0
+    notes: 'Version in the code: 1.1.3. Mod ID: SonarCore. Uses Forge.'
+  D1:
+    title: mcmod.info, from SonarCore-1.7.10-1.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 725a8aa9e66fb3d98d6144b78981a1e6b91636fb59a4c93fb50220152933ea2c
+    path: research/private/bundled/9e52a1f43b2b063e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

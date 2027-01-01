@@ -1,0 +1,79 @@
+schema: 2
+id: hexcraft
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of HEXCraft-1.7.10-0.13.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3cc05f35a8191ca9f15c5b6be28de9a7e4762575cdeb521581c694791a7e8330
+    notes: 'Version in the code: 0.13.2. Mod ID: hexcraft. Declares: after:IC2. Uses Forge.'
+  D1:
+    title: mcmod.info, from HEXCraft-1.7.10-0.13.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 18e9fcabfec4fa6b323cb6510d1dd3172d4a9be195e74ad76384bea8bcf6b475
+    path: research/private/bundled/3cc05f35a8191ca9/mcmod.info
+  B2:
+    title: Static inspection of HEXCraft-1.7.10-0.6.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c339f982c0e656887a4478a9f240d26085b6b8731a87c8ad708dc9b22ce8b577
+    notes: 'Version in the code: 0.6.1. Mod ID: hexcraft. Uses Forge.'
+  D2:
+    title: mcmod.info, from HEXCraft-1.7.10-0.6.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f5600620f7386beeb2f952abec237eb0fe1017d23f13073ae0699557eb7587aa
+    path: research/private/bundled/c339f982c0e65688/mcmod.info
+  B3:
+    title: Static inspection of HEXCraft-1.7.10-0.8.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: df442c2938f933af33b641ef0f6147c813bbcc8e3b008d7552d7d06679342729
+    notes: 'Version in the code: 0.8.5. Mod ID: hexcraft. Declares: after:IC2. Uses Forge.'
+  D3:
+    title: mcmod.info, from HEXCraft-1.7.10-0.8.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b18177768c7e8ab8852ee34e971518a663041f6a68e41d333e7ef422c42bdbbe
+    path: research/private/bundled/df442c2938f933af/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

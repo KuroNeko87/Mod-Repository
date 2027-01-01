@@ -37,10 +37,37 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B2:
+    title: Static inspection of fishingblock.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a156f460289cd79ef0e09f9023f87044d14bb13109b384adc174eebb45495166
+    notes: 'Version text: 1.2.5. Uses ModLoader.'
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

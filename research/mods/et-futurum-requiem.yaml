@@ -1,0 +1,62 @@
+schema: 2
+id: et-futurum-requiem
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of etfuturum-2.6.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d0442ccfb72e9d9592654be0ee1e9d7b736ae35ae4bf6a349582dc9b19f58b00
+    notes: 'Version in the code: 2.6.2. Mod ID: etfuturum. Declares: required-after:Forge@[10.13.4.1558,);after:Thaumcraft@[4.2.3.5,);after:TwilightForest;after:HardcoreEnderExpansion;after:bluepower;after:MineTweaker3;after:TConstruct;.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from etfuturum-2.6.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0689f9fb8f03056705f8ba9df185614f5a666edce77410505088fc6d2a7a5dfc
+    path: research/private/bundled/d0442ccfb72e9d95/mcmod.info
+  D2:
+    title: asm-license.txt, from etfuturum-2.6.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77c6be0f08b24e94c8310fe23bdf023c06c33c57c33d9f782514582077109e1b
+    path: research/private/bundled/d0442ccfb72e9d95/asm-license.txt
+  mr:
+    title: 'Modrinth: Et Futurum Requiem'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/etfuturum
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

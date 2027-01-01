@@ -1,0 +1,53 @@
+schema: 2
+id: craftable-horse-armour-cha-s
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CrafableHorseArmour 1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 092a77385c916af0f5af022d2bce6b1965951ed40c7819b4f31ab6a0d19d3a15
+    notes: 'Version in the code: 1.1. Mod ID: craftablehorsearmour. Uses Forge.'
+  D1:
+    title: mcmod.info, from CrafableHorseArmour 1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cc29de7cf2816b92b01c756e0da2bc309e947655a3032667fdea61d16a832ef2
+    path: research/private/bundled/092a77385c916af0/mcmod.info
+  mr:
+    title: 'Modrinth: Craftable Horse Armour & Saddle [CHA&S]'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/cha-s
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Open the address stored in the file, or search for the original forum thread.

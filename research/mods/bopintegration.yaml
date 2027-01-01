@@ -1,0 +1,44 @@
+schema: 2
+id: bopintegration
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of BoPIntegration-universal-1.4.7-0.4.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9ad587b4e21b0728ba81c76d20aa9743c749cfc9c2ba4544fcbe2a739d43a6e3
+    notes: 'Version in the code: 0.4.0. Mod ID: BoPIntegration. Declares: required-after:Forge@[6.6.0.497,);required-after:BiomesOPlenty;after:Thaumcraft;after:Forestry.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from BoPIntegration-universal-1.4.7-0.4.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5e8ea4b50858be2d7f2419b85406cb7bb63870fbfedc7b3b262241081fca748d
+    path: research/private/bundled/9ad587b4e21b0728/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

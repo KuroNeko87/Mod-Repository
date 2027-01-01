@@ -1,0 +1,44 @@
+schema: 2
+id: soleryx-default-edit-tekkit
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of §bSoleryx §r§fDefault §fEdit [§6TEKKIT§f].zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b051e4cd0256b78fcde11c4b0a0f67609a9c781f79412623287e420172b5336f
+    notes: No code; images, sounds or data only.
+  D1:
+    title: credits.txt, from §bSoleryx §r§fDefault §fEdit [§6TEKKIT§f].zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 235570511c7a8781332a1f44ae4843f4e08842a5b67dd6e8d4894cb6a765272d
+    path: research/private/bundled/b051e4cd0256b78f/title/credits.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

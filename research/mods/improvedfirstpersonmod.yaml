@@ -1,0 +1,62 @@
+schema: 2
+id: improvedfirstpersonmod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of ImprovedFirstPersonMod_1.2.5r3_forge.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 168e1a7d1dd36d9345fb4a2cabae5fb537873eca81405a34f60f815b96846e94
+    notes: 'Version text: 1.2.5_r3. Uses ModLoader and Forge. Contains Minecraft classes lv, xg.'
+  B2:
+    title: Static inspection of ImprovedFirstPersonMod_1.2.5r3_forge_optifine.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1d0288e57f0a17943c47b7dae87824732449034df9e08d02b7b53f1b37cac356
+    notes: 'Version text: 1.2.5_r3. Uses ModLoader and Forge. Contains Minecraft classes lv, xg.'
+  B3:
+    title: Static inspection of ImprovedFirstPersonMod_1.2.5r3_standalone.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b515d11b37dac6635fcdaecc8c78be23686a66a16326353d32518ac4ce77e226
+    notes: 'Version text: 1.2.5_r3. Uses ModLoader. Contains Minecraft classes lv, we, xg.'
+  B4:
+    title: Static inspection of ImprovedFirstPersonMod_1.2.5r3_standalone_optifine.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 39a4eb9d48d3b374f631291bd958c2926dee6f511faa0c999dc40792165ba832
+    notes: 'Version text: 1.2.5_r3. Uses ModLoader. Contains Minecraft classes lv, we, xg.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,68 @@
+schema: 2
+id: openccsensors
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2.'
+  B1:
+    title: Static inspection of OpenCCSensors-0.1.4c.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 08e129c686194491def6db2a33a06bb1d1fb6e018d55d3291614c1d12bf9fe40
+    notes: 'Version in the code: 0.1.4c. Mod ID: OCS. Declares: required-after:ComputerCraft;after:CCTurtle;after:BuildCraft|Core;after:IC2;after:Thaumcraft;after:AppliedEnergistics.
+      Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from OpenCCSensors-0.1.4c.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c115ae3c6859f9846d8917f335bdc2bc0eef30ab27c96e5125e83cabba43b821
+    path: research/private/bundled/08e129c686194491/mcmod.info
+  B2:
+    title: Static inspection of OpenCCSensors-1.5.2.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cdff5a681f2895a89b8fa2c3ac591b348f652ff0f050cc805df20f452a1de6d5
+    notes: 'Version in the code: 1.5.2.0. Mod ID: OCS. Declares: required-after:ComputerCraft;after:CCTurtle;after:BuildCraft|Core;after:IC2;after:Thaumcraft;after:AppliedEnergistics.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from OpenCCSensors-1.5.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: aff8089135a6179e688b1015f338ed37544603523e59d135ee678b348fa4b82f
+    path: research/private/bundled/cdff5a681f2895a8/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

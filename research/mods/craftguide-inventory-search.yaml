@@ -1,0 +1,43 @@
+schema: 2
+id: craftguide-inventory-search
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of CraftGuideInv.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 777380aa5f68b75aae18fefe3fcf57e0bd3693679717d6ccf04a5d28cf695e5c
+    notes: 'Version text: 1.0. Mod ID: mod_CraftGuideInv. Uses ModLoader.'
+  D1:
+    title: mcmod.info, from CraftGuideInv.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b79f6684a84f803223ccce485772926d9f3dd8be718525f7361d80c3b88abcaa
+    path: research/private/bundled/777380aa5f68b75a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

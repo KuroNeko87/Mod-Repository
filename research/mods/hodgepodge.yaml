@@ -1,0 +1,53 @@
+schema: 2
+id: hodgepodge
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of hodgepodge-2.6.109.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ab333ccad733817d5903e1b01bd79eca3b25f70c8b854e60ae1526038b92caa9
+    notes: 'Version in the code: 2.6.109. Mod ID: hodgepodge. Declares: required-after:gtnhmixins@[2.0.1,);required-after:unimixins@[0.0.20,);required-after:gtnhlib@[0.6.21,);.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from hodgepodge-2.6.109.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cf616aee933daec9c11a15565185dc48ed58f87288bb04f948ea172672f17e73
+    path: research/private/bundled/ab333ccad733817d/mcmod.info
+  mr:
+    title: 'Modrinth: Hodgepodge'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/hodgepodge
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

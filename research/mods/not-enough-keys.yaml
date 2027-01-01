@@ -1,0 +1,93 @@
+schema: 2
+id: not-enough-keys
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of NotEnoughKeys-1.6.4-0.0.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5b0d9cc6d572dbb75fbd1ddef9dd6980ce481ff1d00ca2bf39e14a6cb34786ce
+    notes: 'Version in the code: 0.0.4. Mod ID: notenoughkeys.'
+  B2:
+    title: Static inspection of NotEnoughKeys-1.7.10-1.0.0b29.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 049e6609370fccbf3b4b9097b30730e7bd7f183c4c4a334163d06290a71728be
+    notes: 'Mod ID: notenoughkeys. Uses Forge.'
+  D1:
+    title: mcmod.info, from NotEnoughKeys-1.7.10-1.0.0b29.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 327f062c680c2dd708fd11a4599d7672029f9e5910332d1ce4912fb8a8c6910e
+    path: research/private/bundled/049e6609370fccbf/mcmod.info
+  B3:
+    title: Static inspection of NotEnoughKeys-1.7.10-3.0.0b43-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ea4d540d553858175c7b18301d686865c2fad62a287ef64cc2db2fc1cfce0bd5
+    notes: 'Mod ID: notenoughkeys. Uses Forge.'
+  D2:
+    title: mcmod.info, from NotEnoughKeys-1.7.10-3.0.0b43-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e832b03d6dbfe0ae8b97754f2ad8f74f95f7a83951a4bed100e6bf2a80e448c3
+    path: research/private/bundled/ea4d540d55385817/mcmod.info
+  B4:
+    title: Static inspection of NotEnoughKeys-1.7.10-3.0.0b45-dev-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 475afb1b364f5202b8a505c1f81282984bb3402d57c5b84150d7ee12c94b8ffb
+    notes: 'Mod ID: notenoughkeys. Uses Forge.'
+  D3:
+    title: mcmod.info, from NotEnoughKeys-1.7.10-3.0.0b45-dev-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4fabb0c84f509a1985eda3c29c5d60ab35658cd315a0fd2e3540a36d891034c2
+    path: research/private/bundled/475afb1b364f5202/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

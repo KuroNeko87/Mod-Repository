@@ -1,0 +1,53 @@
+schema: 2
+id: lmm-3m
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of littleMaidMob-1_6_2-3M_mdl_v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cb2b680452483c289de27738b28e251e5029a173b603e51e54b2a4d1cc747977
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of littleMaidMob-1_6_2-3M_mdltex_v1a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 103d4aafe6537e7a06b66208ede235478aa845ffcfc726554ffc082a10e1ea61
+    notes: No code; images, sounds or data only.
+  D1:
+    title: readme.txt, from littleMaidMob-1_6_2-3M_mdltex_v1a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4a6ed457b1be8c5bb0f47fdeec79496ccb9171c17d687b3665b0996f3023dc3a
+    path: research/private/bundled/103d4aafe6537e7a/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

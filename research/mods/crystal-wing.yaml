@@ -1,0 +1,67 @@
+schema: 2
+id: crystal-wing
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4.'
+  B1:
+    title: Static inspection of Crystal Wing 1.2.5.a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8d2eac93e9b2d419ebf693bc33140e5193ea85f08df692a3f0538c50497609d0
+    notes: 'Version text: 1.2.5.a updated by bspkrs. Uses ModLoader.'
+  B2:
+    title: Static inspection of [1.6.4]CrystalWing.Forge.1.6.4.r04.Universal.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a7166e54f10c4d13a848968e7832434fd8819a4bc185fafa3c4a6bc1d360756e
+    notes: 'Version in the code: Forge 1.6.4.r04. Mod ID: CrystalWing. Declares: required-after:bspkrsCore. Uses
+      ModLoader and Forge.'
+  D1:
+    title: LICENSE, from [1.6.4]CrystalWing.Forge.1.6.4.r04.Universal.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de93cbda4d52dfe4b443634dcbaa41bb0782f8d8d17c2fb5e6565069df8dd8a0
+    path: research/private/bundled/a7166e54f10c4d13/LICENSE
+  D2:
+    title: mcmod.info, from [1.6.4]CrystalWing.Forge.1.6.4.r04.Universal.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9d06701285b07adddc197a932fc5826118a3ef5887b1c75bbad0e0e5d5597b53
+    path: research/private/bundled/a7166e54f10c4d13/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

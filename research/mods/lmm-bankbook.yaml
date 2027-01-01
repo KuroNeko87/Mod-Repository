@@ -1,0 +1,160 @@
+schema: 2
+id: lmm-bankbook
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of lmmBankbook-1.0.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2c9033b4ddb4cde2f9e03db4f1273727cc5e17bb188b2a1acb18ae3892250d71
+    notes: 'Version in the code: for 1.7.x. Mod ID: LMMBankbook. Uses Forge.'
+  D1:
+    title: changelog_en.txt, from lmmBankbook-1.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ebe3a7831e38d86ae6823985657acd02f7d882bf982189a1992a504b2bc5a789
+    path: research/private/bundled/2c9033b4ddb4cde2/changelog_en.txt
+  D2:
+    title: changelog_jp.txt, from lmmBankbook-1.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a47c11012be7188e2ee8eec1ce83c15a7e00b10276a47f6f4864c61a1735e0c9
+    path: research/private/bundled/2c9033b4ddb4cde2/changelog_jp.txt
+  D3:
+    title: mcmod.info, from lmmBankbook-1.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a67da431e896f3cfd70ff17515fe2b34260aed1723c3ff4316255b99269b47c6
+    path: research/private/bundled/2c9033b4ddb4cde2/mcmod.info
+  D4:
+    title: readme_jp.txt, from lmmBankbook-1.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f4bc422b2acd9cb726c66c3cb9c927b605e41f898f5d24b9fe02a1ee5f59240b
+    path: research/private/bundled/2c9033b4ddb4cde2/readme_jp.txt
+  B2:
+    title: Static inspection of lmmBankbook-1.1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ebc36b32abd54185e2e25797daef14b2511f515b66e0e8faa15b6d1faa734e0c
+    notes: 'Version in the code: for 1.7.x. Mod ID: LMMBankbook. Uses Forge.'
+  D5:
+    title: changelog_en.txt, from lmmBankbook-1.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1b239cf1c08f780875375080024c0c348845cb4b78fa504141898440fff4a10e
+    path: research/private/bundled/ebc36b32abd54185/changelog_en.txt
+  D6:
+    title: changelog_jp.txt, from lmmBankbook-1.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70be3c22b35eab9dc179e80fffd15534d44c91ef2589668ef57ec739d7e3dd41
+    path: research/private/bundled/ebc36b32abd54185/changelog_jp.txt
+  D7:
+    title: mcmod.info, from lmmBankbook-1.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 435b1b69bce8e1bd8802747f21c8ba86b2cb1920224b9ef3176636cd8470cb3a
+    path: research/private/bundled/ebc36b32abd54185/mcmod.info
+  D8:
+    title: readme_jp.txt, from lmmBankbook-1.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1122cd42dac6dd2ea3063f7105dfa90b0fffe4246a21cbc382caddcdb6ad06c5
+    path: research/private/bundled/ebc36b32abd54185/readme_jp.txt
+  B3:
+    title: Static inspection of lmmBankbook-1.1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fcdfd4b787586feada754802dae08372d9a8d4f64f22c8cac367610466dbd2f6
+    notes: 'Version in the code: for 1.7.x. Mod ID: LMMBankbook. Uses Forge.'
+  D9:
+    title: changelog_en.txt, from lmmBankbook-1.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0d84344a5c6dce06141cb6f1f02a4337f6867b56f0f0cc591406d57a97660daa
+    path: research/private/bundled/fcdfd4b787586fea/changelog_en.txt
+  D10:
+    title: changelog_jp.txt, from lmmBankbook-1.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0a0c675d9ae5af7174e35670a8484f2f0ca543c60b457713508023ae94b524b6
+    path: research/private/bundled/fcdfd4b787586fea/changelog_jp.txt
+  D11:
+    title: mcmod.info, from lmmBankbook-1.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5d9cd80b81e9c1d6ef23b79bc08ef1beccfe78eb0ca09df7a6f98d739d86de4a
+    path: research/private/bundled/fcdfd4b787586fea/mcmod.info
+  D12:
+    title: readme_jp.txt, from lmmBankbook-1.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4ecc9992b2bfee1d062120bd425a8314fc5d7087a646589034ae23894c88dd87
+    path: research/private/bundled/fcdfd4b787586fea/readme_jp.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

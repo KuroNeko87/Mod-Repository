@@ -101,10 +101,144 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4.'
+  B4:
+    title: Static inspection of mffs_rev7_for_1.2.5-bukkit.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3cbc007cbe2df64226c24e691856cd440fa2b8b4a25a4cea266de8b81906cb20
+    notes: 'Version text: /mffs/mod_ModularForceFieldSystem.info.txt; version. Uses Forge.'
+  D7:
+    title: changelog.txt, from mffs_rev7_for_1.2.5-bukkit.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a018da6bf4afde0a8892c50396800ad66b91e813fb735cb5ea695468246ccb51
+    path: research/private/bundled/3cbc007cbe2df642/mffs/changelog.txt
+  B5:
+    title: Static inspection of mod_ModularForceFieldSystemV2.0.6.0.12_client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 05a4f55caa4f385fe1e519e55f13fffbe4132544a17d26624b95e32bab131177
+    notes: 'Mod ID: mod_ModularForceFieldSystem. Uses ModLoader and Forge.'
+  D8:
+    title: mcmod.info, from mod_ModularForceFieldSystemV2.0.6.0.12_client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee952ed6a49f5dd46232c905ef26fc811b4d72d87f93f5062e41c388d011453f
+    path: research/private/bundled/05a4f55caa4f385f/mcmod.info
+  B6:
+    title: Static inspection of modularforcefieldsystem.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f3b00376f67f0a2313fe4ecf7de13cb3495510eafde969912f04dac1e4318a69
+    notes: 'Version in the code: 2.2.8.3.6. Mod ID: ModularForceFieldSystem. Declares: after:ThermalExpansion. Uses
+      Forge.'
+  D9:
+    title: mcmod.info, from modularforcefieldsystem.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d221d4f00018ab8e1683d4a9486d273d66c386c3cb1123e72a4f434eeff8994
+    path: research/private/bundled/f3b00376f67f0a23/mcmod.info
+  B7:
+    title: Static inspection of ModularForcefieldSystem-2.3.0.1.15.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 88821ce7fd053c7935ffa8d6e866c6d8901a75ed5cca58c23f50e2853a595b17
+    notes: 'Version in the code: 2.3.0.1.15. Mod ID: ModularForceFieldSystem. Declares: after:ThermalExpansion.
+      Uses Forge.'
+  D10:
+    title: mcmod.info, from ModularForcefieldSystem-2.3.0.1.15.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a7930404e842f96d749fca4eaa6a0208cf38cbad520ed193c61fa46cb6534438
+    path: research/private/bundled/88821ce7fd053c79/mcmod.info
+  B8:
+    title: Static inspection of Modular-Force-Field-System-3.6.2.70-core.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0f8575e71a49cc52eeb54e5d557bc4c22003a33d97052c4c04416878a83b0e80
+    notes: 'Version in the code: 3.6.2. Mod ID: MFFS. Declares: required-after:ResonantEngine. Uses Forge.'
+  B9:
+    title: Static inspection of Modular-Force-Field-System-3.6.2.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e4a0b0d6e1831e673331e3df7ee862cba9e3a50454890aa3fdf9617bf4a43fa1
+    notes: 'Version in the code: 3.6.2. Mod ID: MFFS. Declares: required-after:CalclaviaCore. Uses Forge.'
+  B10:
+    title: Static inspection of Modular-Force-Field-System-3.6.3.91-core.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0f1a41b1ac33d73b897d5c64016f67f7f8c3056f2d0e1335981f174fc9eba660
+    notes: 'Version in the code: 3.6.3. Mod ID: MFFS. Declares: required-after:ResonantEngine. Uses Forge.'
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

@@ -1,0 +1,118 @@
+schema: 2
+id: thaumic-bases
+record_level: full
+name:
+  value: Thaumic Bases
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: No description was found in the file.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 1.3.1710.4
+  version:
+    value: 1.3.1710.4
+    confidence: conflicting
+    direct:
+    - B1
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.3.1710.4
+      from: file name
+    - value: 1.3.1710.2
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: thaumcraft
+    claim:
+      value: Required ([4.2.3.5,))
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: baubles
+    claim:
+      value: Required ([1.0.1.10,))
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: dummycore
+    claim:
+      value: Required ([1.6,))
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 4a1463028fe07e4997ab45c54867832c1ddb200df34ae88bb1056e165b48193d
+    original_names:
+    - ThaumicBases-1.3.1710.4.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms

@@ -1,0 +1,45 @@
+schema: 2
+id: instantmassivestructuresmod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of InstantMassiveStructuresModV1.1.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9b5b2772dfab7e2707c01a12c5c6ae1e8e556882e6d6a7427a22853a2e2d4c95
+    notes: 'Version text: 1.1. Uses ModLoader. Packed inside: lib/appframework-1.0.3.jar, lib/swing-worker-1.1.jar,
+      EasyModInstaller.jar.'
+  D1:
+    title: readme.txt, from InstantMassiveStructuresModV1.1.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 84bca204fd0ff409a36801eb302bfd63216e3b74d6ebb038579f51a9fbe31ad3
+    path: research/private/bundled/9b5b2772dfab7e27/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

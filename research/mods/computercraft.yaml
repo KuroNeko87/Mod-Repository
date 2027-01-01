@@ -109,10 +109,228 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/computer-craft?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of ComputerCraftServer1.41.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3f8c077323f8f3822bbb72380f4e7438cc7fbd28f7dd2cbc79408eb8fb6f95a1
+    notes: 'Mod ID: mod_ComputerCraft. Uses ModLoader and Forge.'
+  D9:
+    title: license_luabit.txt, from ComputerCraftServer1.41.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0393bb6b9552617bdee377b8320c7150e97d846ce4d48d709896e7de4e764471
+    path: research/private/bundled/3f8c077323f8f382/licenses/license_luabit.txt
+  D10:
+    title: license_luaj.txt, from ComputerCraftServer1.41.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8806e68f2f5433f2d6b63e832bab0b67dc60100c19192240c7bb277750855714
+    path: research/private/bundled/3f8c077323f8f382/licenses/license_luaj.txt
+  D11:
+    title: credits, from ComputerCraftServer1.41.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc50271e59bf38c5138e66df678163f10f4aafbceb65465f6d72b54d2823cf6c
+    path: research/private/bundled/3f8c077323f8f382/lua/rom/help/credits
+  D12:
+    title: mcmod.info, from ComputerCraftServer1.41.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 780a08b0c3706a4de9561e4e1e1f016179e08e2e6cd8319e46486fc4452bfe07
+    path: research/private/bundled/3f8c077323f8f382/mcmod.info
+  B4:
+    title: Static inspection of computercraft.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4fde47d700af7ef436c0033bc044e2033761936944d7532ef1d62a077310dacb
+    notes: 'Version in the code: 1.5. Mod ID: ComputerCraft. Uses ModLoader and Forge.'
+  D13:
+    title: license_luabit.txt, from computercraft.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0393bb6b9552617bdee377b8320c7150e97d846ce4d48d709896e7de4e764471
+    path: research/private/bundled/4fde47d700af7ef4/licenses/license_luabit.txt
+  D14:
+    title: license_luaj.txt, from computercraft.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8806e68f2f5433f2d6b63e832bab0b67dc60100c19192240c7bb277750855714
+    path: research/private/bundled/4fde47d700af7ef4/licenses/license_luaj.txt
+  D15:
+    title: changelog, from computercraft.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6f4deb583c46f41dc700c09b67b463fc465d86c46908ec32d39c8b1af6900abd
+    path: research/private/bundled/4fde47d700af7ef4/lua/rom/help/changelog
+  D16:
+    title: credits, from computercraft.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 27e0e0f6027bd1207fff4cc4dce2c9875db4ebfb1a1435e5f269687b23118339
+    path: research/private/bundled/4fde47d700af7ef4/lua/rom/help/credits
+  D17:
+    title: mcmod.info, from computercraft.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f0714c5e43c6cc58277a5c1ab15d010136f51bf1d73b989f1399b19af68e1928
+    path: research/private/bundled/4fde47d700af7ef4/mcmod.info
+  B5:
+    title: Static inspection of ComputerCraft1.53.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e39b81d1d57a734e73015608d69fe9a69a674ec053a06fd42e0cf07770c11e8b
+    notes: 'Version in the code: 1.53. Mod ID: ComputerCraft. Uses ModLoader and Forge.'
+  D18:
+    title: changelog, from ComputerCraft1.53.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 91a0b9f83825f3af12dde8ab3f5d334f1dc68ce1d775790dca11fbe33f81596b
+    path: research/private/bundled/e39b81d1d57a734e/lua/rom/help/changelog
+  D19:
+    title: credits, from ComputerCraft1.53.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fbf1b206f698f2acc43a7146c146df99ebeb4e859d8778b1a64275ff7b2f1def
+    path: research/private/bundled/e39b81d1d57a734e/lua/rom/help/credits
+  D20:
+    title: mcmod.info, from ComputerCraft1.53.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4e0074367358c59d642f27c8015c8d33894d70713b2572c40cc27872fda008d0
+    path: research/private/bundled/e39b81d1d57a734e/mcmod.info
+  B6:
+    title: Static inspection of ComputerCraft1.63.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1f58a7bab943c0d98bb46e20c940caadbf3128e860feb390972af3afecc95ea8
+    notes: 'Version in the code: 1.63. Mod ID: ComputerCraft. Uses Forge.'
+  D21:
+    title: mcmod.info, from ComputerCraft1.63.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 08309d88a3a37142969b568967d7ed3ee47210b8d6ad342d60bd5ce38cf55b69
+    path: research/private/bundled/1f58a7bab943c0d9/mcmod.info
+  B7:
+    title: Static inspection of ComputerCraft1.75.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8b69b73e2a7095ada0c11ad1e98c5a75cc377f1bcd5fec83ca6963bc12290d87
+    notes: 'Version in the code: 1.75. Mod ID: ComputerCraft. Uses Forge.'
+  D22:
+    title: mcmod.info, from ComputerCraft1.75.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d302de450fd517f1a0c66b1f9a57299ec31951b163f3c9c8c2215649afff1e43
+    path: research/private/bundled/8b69b73e2a7095ad/mcmod.info
+  mr:
+    title: 'Modrinth: ComputerCraft'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/computercraft
+    group: modrinth
 searches:
 - where: MCArchive
   query: computer-craft, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

@@ -1,0 +1,49 @@
+schema: 2
+id: minions
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4.'
+  B1:
+    title: Static inspection of Minions_client_1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 58556ae7efcb3255ede7dbb296dac7852a91c85a2b1ffff697c7cc94dcef0824
+    notes: Uses ModLoader and Forge.
+  B2:
+    title: Static inspection of Minions_1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: abb05cc276b03a8fd757997a9216f06fd469079d0f9ab8dc92419c01035989dd
+    notes: 'Version in the code: 1.7.9b. Mod ID: AS_Minions. Uses Forge. Packed inside: setup/mods/Minions_1.6.4.zip,
+      setup/mods/UpdateCheckerMod_1.6.4.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

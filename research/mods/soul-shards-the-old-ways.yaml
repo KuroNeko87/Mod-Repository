@@ -1,0 +1,43 @@
+schema: 2
+id: soul-shards-the-old-ways
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SoulShards-TOW-1.7.10-0.1-RC9-7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2df1c9dace49093394599efac144797c444908f7fb8d2143de73a44b372d2ccc
+    notes: 'Version in the code: 1.7.10-0.1-RC9-7. Mod ID: SSTOW. Uses Forge.'
+  D1:
+    title: mcmod.info, from SoulShards-TOW-1.7.10-0.1-RC9-7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1c9c8c4165fbe99d08dfa8f279a4568975386588602a6974c457a64173a27d3e
+    path: research/private/bundled/2df1c9dace490933/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -205,6 +205,74 @@ releases:
     - Exact release date
     - Original terms
     - Version stated by the author
+- id: 1.1.0.18
+  version:
+    value: 1.1.0.18
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F2
+    note: MCArchive holds the same file as "NEI_ThaumcraftPlugin 1.1.0.18.zip".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-07-25
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: null
+    confidence: unknown
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: ce1311f3b7389cd7174163019a14ed02e9e2607fa7eb4a951d08bc22b2cf3372
+    original_names:
+    - NEI_ThaumcraftPlugin 1.1.0.18.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/nei-thaumcraft?gvsn=1.2.5
+      hash: sha256:ce1311f3b7389cd7174163019a14ed02e9e2607fa7eb4a951d08bc22b2cf3372
+      checked: '2027-01-01'
+      note: Listed there as "NEI_ThaumcraftPlugin 1.1.0.18.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
 categories:
 - Interface
 wanted:

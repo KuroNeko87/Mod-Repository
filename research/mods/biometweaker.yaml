@@ -1,0 +1,62 @@
+schema: 2
+id: biometweaker
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BiomeTweaker-1.7.10-1.2.128.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d8fd4dc0fd69567938606dfdc644383254cd2fcb50387122ea20f34c2563cca0
+    notes: 'Version in the code: 1.2.128. Mod ID: BiomeTweaker. Uses Forge.'
+  D1:
+    title: mcmod.info, from BiomeTweaker-1.7.10-1.2.128.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5dbb0ff3c40d09dcf8f0139da1b2ccf3eb81bb2772bf35901a8c344538193c7d
+    path: research/private/bundled/d8fd4dc0fd695679/mcmod.info
+  B2:
+    title: Static inspection of BiomeTweaker-1.7.10-2.0.182.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ca2a50ff44063a7e77d2537805b730397e057a083f0d19fd0439f6f3cfa2f64b
+    notes: 'Version in the code: 2.0.182. Mod ID: BiomeTweaker. Declares: before:BiomesOPlenty; after:GalacticraftCore.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from BiomeTweaker-1.7.10-2.0.182.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 901d07e164b80591868fac69d9e30d6161801245dbe67a0b1d37f0d3a9e392f3
+    path: research/private/bundled/ca2a50ff44063a7e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

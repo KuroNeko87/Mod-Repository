@@ -37,10 +37,37 @@ sources:
     rights: private-research
     url: https://www.curseforge.com/minecraft/modpacks/full-retro
     notes: Compiled years later by the pack maker, Rsge.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B2:
+    title: Static inspection of NEI_RedPowerPlugin 1.2.2.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 752e5c52e97596e33a867af67aa40089479eefb84f87e5ee150808aed733f813
+    notes: Uses ModLoader.
 searches:
 - where: MCArchive
   query: nei-redpower2, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

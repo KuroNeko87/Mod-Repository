@@ -1,0 +1,84 @@
+schema: 2
+id: ars-magica-2
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of AM2_1.1.1c.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cbe413b9472276b36c8dfa7b00e1c4c7f15c5d876799efdd428d3201287721e0
+    notes: 'Version in the code: 1.1.1c. Mod ID: arsmagica2. Uses Forge.'
+  D1:
+    title: mcmod.info, from AM2_1.1.1c.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e20195cbecd511bef0f6215f1bc4c4b66cff5f0d01422e790a9192bb2e5c7906
+    path: research/private/bundled/cbe413b9472276b3/mcmod.info
+  B2:
+    title: Static inspection of AM2_1.1.2b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9cc2d63d569695c9237aafa4b224edb0f85c96c1b7d2201b454c954a971539de
+    notes: 'Version in the code: 1.1.2b. Mod ID: arsmagica2. Uses Forge.'
+  D2:
+    title: mcmod.info, from AM2_1.1.2b.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: acb512824f47c201e72c70c08428c2e6025fa9f5d88c70dc6faa6d0c930fa0e5
+    path: research/private/bundled/9cc2d63d569695c9/mcmod.info
+  B3:
+    title: Static inspection of 1.7.10_AM2-1.4.0.009.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: be425660daa136a83c5c736544862507e2d153464a4b0bca72315f91a7f369df
+    notes: 'Version in the code: 1.4.0.009. Mod ID: arsmagica2. Declares: required-after:AnimationAPI. Uses Forge.'
+  D3:
+    title: mcmod.info, from 1.7.10_AM2-1.4.0.009.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f7e42565a1c04aed563cabcdd562e7a192a89383f11801a47e1031bc7601d790
+    path: research/private/bundled/be425660daa136a8/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

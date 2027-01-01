@@ -37,10 +37,261 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/mystcraft?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of mystcraft-bukkit-1.2.5-0.9.1.02.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d8d3b574bce213db0cfd3022d0c584d28af4e3737eea6b9f2726cab755f11eed
+    notes: 'Version text: Mystcraft 0.9.1.02. Uses Forge. Contains Minecraft classes net/minecraft/server/BlockLinkModifier,
+      net/minecraft/server/BlockLinkbookStand, net/minecraft/server/BlockMystCrystal, net/minecraft/server/BlockMystDecay,
+      net/minecraft/server/BlockMystPortal, net/minecraft/server/BlockMystReceptacle, net/minecraft/server/BlockMystWritingDesk,
+      net/minecraft/server/BlockStarFissure, net/minecraft/server/ChunkProviderServer, net/minecraft/server/EntityItem,
+      net/minecraft/server/EntityPlayer, net/minecraft/server/EnumRarity and 13 more.'
+  B4:
+    title: Static inspection of mystcraft-client-1.2.5-0.9.1.02-Forge-3.3.8.152.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 84b728a62422962f4ceb3bd431929eda16e9eaedeb47a3c4cdaeb76d7d200f5a
+    notes: 'Version text: Mystcraft 0.9.1.02. Mod ID: mod_Mystcraft. Uses Forge. Contains Minecraft classes aaj,
+      alb, fq, je, ra, xd.'
+  B5:
+    title: Static inspection of mystcraft-client-1.2.5-0.9.1.02-NoForge.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 033eb058bbc3dd76ff217933d749994d96ba0cc5afec2c4ac3d0d45bf56b3b30
+    notes: Uses Forge. Contains Minecraft classes aaj, aia, alb, fq, fr, je, mn, os, tw, xd.
+  B6:
+    title: Static inspection of mystcraft-server-1.2.5-0.9.1.02-Forge-3.3.8.152.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 23f136464b2dd11b07abac3ff0d1a4d91ccb8f21e229bd8d1c5d657dd7d31655
+    notes: 'Version text: Mystcraft 0.9.1.02. Uses ModLoader and Forge. Contains Minecraft classes ge, gi, ja, km,
+      mm, mp, net/minecraft/server/MinecraftServer, yy, zl.'
+  B7:
+    title: Static inspection of mystcraft-server-1.2.5-0.9.1.02-NoForge.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cacdc25943a7f10d948df6e2a1737ed4264830717fcdbd7a207bfe76a9f13983
+    notes: Uses Forge. Contains Minecraft classes ge, gi, gp, ja, jb, jg, jj, km, mi, mm, mp, net/minecraft/server/MinecraftServer
+      and 4 more.
+  B8:
+    title: Static inspection of mystcraft-uni-1.4.7-0.10.1.00.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3ecf53b469bc48fdbd686e81625c163e21dc6db7edc272242dc8a96ecc64d65b
+    notes: 'Version in the code: 0.10.1.00. Mod ID: Mystcraft. Declares: required-after:Forge@[6.6.0.515,). Uses
+      ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from mystcraft-uni-1.4.7-0.10.1.00.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f0b0a5b395f4a0d5c29c897f9760f98a20599fa245282823fe4a8930b26be986
+    path: research/private/bundled/3ecf53b469bc48fd/mcmod.info
+  B9:
+    title: Static inspection of mystcraft-uni-1.5.2-0.10.4.00.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6df0dded553841253ae9221d9f03fb56db9ad5ada2e6409f4d629d911787595a
+    notes: 'Version in the code: 0.10.4.00. Mod ID: Mystcraft. Declares: required-after:Forge@[6.6.0.515,). Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from mystcraft-uni-1.5.2-0.10.4.00.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6eca7d8f3878ee3aa0a8d03b5c6100d019909652e4d1e0beb6557017036495ba
+    path: research/private/bundled/6df0dded55384125/mcmod.info
+  B10:
+    title: Static inspection of mystcraft-uni-1.6.4-0.10.12.01.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 58cf16e3181c3ae4188647c75b405414d4b67987347035ccbe6eb89f12fdf263
+    notes: 'Version in the code: 0.10.12.01. Mod ID: Mystcraft. Declares: required-after:Forge@[9.11.1.938,). Uses
+      Forge.'
+  D3:
+    title: mcmod.info, from mystcraft-uni-1.6.4-0.10.12.01.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc754187c5da529a000bab1bcff7ccf8286dc85c011b8b9c346b3b188ad827e4
+    path: research/private/bundled/58cf16e3181c3ae4/mcmod.info
+  B11:
+    title: Static inspection of mystcraft-uni-1.6.4-0.10.13.01.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9cfddb7321fe1e9f80b8a062e163cd3a52af50e28c78e95303469daaea27a69d
+    notes: 'Version in the code: 0.10.13.01. Mod ID: Mystcraft. Declares: required-after:Forge@[9.11.1.938,). Uses
+      Forge.'
+  D4:
+    title: mcmod.info, from mystcraft-uni-1.6.4-0.10.13.01.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ea2b9245888c542e2e42865909118befa144a3b26ac11fb64d1f829eee62de90
+    path: research/private/bundled/9cfddb7321fe1e9f/mcmod.info
+  B12:
+    title: Static inspection of mystcraft-1.7.10-0.12.3.01.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4c35608a14a5cede2d397dae0456eea538b36de1476afffb84d221c2a9024712
+    notes: 'Version in the code: 0.12.3.01. Mod ID: Mystcraft. Declares: required-after:Forge@[10.12.1.1083,). Uses
+      Forge.'
+  D5:
+    title: mcmod.info, from mystcraft-1.7.10-0.12.3.01.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 80a21333a4d3d208e39690a8c8c068d9c1f8de99d9013654b8f3410d50bcb4e2
+    path: research/private/bundled/4c35608a14a5cede/mcmod.info
+  B13:
+    title: Static inspection of mystcraft-1.7.10-0.12.3.02.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d567f951991bfc71dcb394ad01fafb651ed6df101e86155c01887195fa553f73
+    notes: 'Version in the code: 0.12.3.02. Mod ID: Mystcraft. Declares: required-after:Forge@[10.12.1.1083,). Uses
+      Forge.'
+  D6:
+    title: mcmod.info, from mystcraft-1.7.10-0.12.3.02.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5a28e0022469800938d058fe36ae9691359886fc70d1236d831386d3d4a6e9d1
+    path: research/private/bundled/d567f951991bfc71/mcmod.info
+  B14:
+    title: Static inspection of mystcraft-1.7.10-0.12.3.03.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e7c5bd5d9b1da3be2bb21bc41ab24647c962d9f225aa7aacb7d0296241d27462
+    notes: 'Version in the code: 0.12.3.03. Mod ID: Mystcraft. Declares: required-after:Forge@[10.12.1.1083,). Uses
+      Forge.'
+  D7:
+    title: mcmod.info, from mystcraft-1.7.10-0.12.3.03.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 890f6b11e18cdfc3e59c6355c591699c1ed22b756afdf2e951e7495430afac31
+    path: research/private/bundled/e7c5bd5d9b1da3be/mcmod.info
+  B15:
+    title: Static inspection of mystcraft-1.7.10-0.12.3.04.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2e04cf46c5b86ffc2ff991d606d6dc9cf5067715ded021705306de0cbebf3265
+    notes: 'Version in the code: 0.12.3.04. Mod ID: Mystcraft. Declares: required-after:Forge@[10.12.1.1083,). Uses
+      Forge.'
+  D8:
+    title: mcmod.info, from mystcraft-1.7.10-0.12.3.04.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1cf0c72e321580a4a8a0dbfa26e75d41ca6bbb6a269b9e1a6450fc5e23918518
+    path: research/private/bundled/2e04cf46c5b86ffc/mcmod.info
+  mr:
+    title: 'Modrinth: Mystcraft'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/mystcraft
+    group: modrinth
 searches:
 - where: MCArchive
   query: mystcraft, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions:

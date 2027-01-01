@@ -1,0 +1,89 @@
+schema: 2
+id: better-world-generation
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2.'
+  B1:
+    title: Static inspection of BWG2_CLIENT_102.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9237736c20bf030f566adc9aeb7b43f82fce6f9cf6115cebf30e155b3d67f3fb
+    notes: Contains Minecraft classes aae, abn, aey, ahy, akl, alb, an, ao, hi, ju, qf, tr and 2 more.
+  B2:
+    title: Static inspection of BWG2_SERVER_102.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a715886497fed60000e4b1b95738c527ca83d2f5acf2c4e27ccfd2837b3bb8ad
+    notes: Contains Minecraft classes au, aw, bg, ej, fh, kg, lt, lv, oo, ql, us, xw and 2 more.
+  B3:
+    title: Static inspection of BWG3_103_SP (Better World Gen).zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c199e35666c3f5ee7c7ad07bad2eb5703277e6a2b11c4b8541f940f8887c0994
+    notes: Contains Minecraft classes abn, alb, aly, an, rs, rz, vx, wp, xd, xx, yg, zz.
+  B4:
+    title: Static inspection of BWG3_FORGE_118b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 03148c06fd465407378b93f402130251467425a9f124df0a2c14fefba79d6125
+    notes: Uses Forge. Contains Minecraft classes aaq, aaz, abb, abe, afc, afe, agw, ahs, in, yc, yn, yy and 2 more.
+  B5:
+    title: Static inspection of BWG4_V107.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b0b7e221fd61cffbb3095b88a49847edebc7a1b022abe307663d075c93ec5dc0
+    notes: 'Version in the code: 1.0.7. Mod ID: BWG4. Uses Forge.'
+  D1:
+    title: mcmod.info, from BWG4_V107.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9e55cb36e757fa80c3d5f89078f628fb277cbaa539a090a0639563d571b84c70
+    path: research/private/bundled/b0b7e221fd61cffb/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

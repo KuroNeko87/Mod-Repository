@@ -1,6 +1,6 @@
 schema: 2
 id: custommobspawner
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -45,10 +45,151 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.7.10.'
+  B2:
+    title: Static inspection of CustomMobSpawner 1.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5b9fa290be9e357b88458eea0f7717185a9c1f044dcd7c6300dd495b268390f2
+    notes: No descriptive text found.
+  D2:
+    title: readme.txt, from CustomMobSpawner 1.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2cad507c41d318475a7aa1a92c2a9594a5389ae982e70bbb27d4b537bf0bb247
+    path: research/private/bundled/5b9fa290be9e357b/readme.txt
+  B3:
+    title: Static inspection of CustomMobSpawner 1.11.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 11392023cce61a221004eda96e2de97dd87f8e71c7cacbbd74123816e61cc15c
+    notes: 'Version in the code: 1.11.2. Mod ID: CustomSpawner. Uses Forge.'
+  D3:
+    title: mcmod.info, from CustomMobSpawner 1.11.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4766f3c7f6f86ae9037df2567632b0c6910495ec25514ce4f1ea2981aca08dad
+    path: research/private/bundled/11392023cce61a22/mcmod.info
+  D4:
+    title: readme.txt, from CustomMobSpawner 1.11.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c4acef77f50bda4fff1b59e1f5f34d93f3254dee00fd527b403ddf413d4699c8
+    path: research/private/bundled/11392023cce61a22/readme.txt
+  B4:
+    title: Static inspection of CustomMobSpawner 2.2.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2086d5878495e6dbcfa200ff74129c525bdd9a6006a3ec8a0d40b058b7a3a1f3
+    notes: 'Version in the code: 2.2.2. Mod ID: CustomSpawner. Uses Forge.'
+  D5:
+    title: mcmod.info, from CustomMobSpawner 2.2.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 11391ce6be65be16bbee15307fb2a9708633947f564255ec0cf759175dde3c6e
+    path: research/private/bundled/2086d5878495e6db/mcmod.info
+  D6:
+    title: readme.txt, from CustomMobSpawner 2.2.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6a2558faeb2cf2f5ce78b827ae058c3eb829c21566e8d3d73e5d06364fe67e10
+    path: research/private/bundled/2086d5878495e6db/readme.txt
+  B5:
+    title: Static inspection of CustomMobSpawner 3.3.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d7116764c7bb72d04f836fb928c06b01acb5a721f0350784bc5f1cf4fc9b36b4
+    notes: 'Version in the code: 3.3.0. Mod ID: CustomSpawner. Uses Forge.'
+  D7:
+    title: changelog.txt, from CustomMobSpawner 3.3.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3cfb632d98c8b9ca4e5a398f6365e8ff231cd07505c673a5199e368133fd2595
+    path: research/private/bundled/d7116764c7bb72d0/changelog.txt
+  D8:
+    title: mcmod.info, from CustomMobSpawner 3.3.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 682eb1e24aa6adb38ca8f23d6033633529f177b2fe29edc43a51a9f49261b6f8
+    path: research/private/bundled/d7116764c7bb72d0/mcmod.info
+  D9:
+    title: readme.txt, from CustomMobSpawner 3.3.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b35d051647d54e899ba3123ef61b26d46050c5da9d3dc0ca67177ebaad1fd749
+    path: research/private/bundled/d7116764c7bb72d0/readme.txt
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

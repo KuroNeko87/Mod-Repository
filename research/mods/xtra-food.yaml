@@ -1,0 +1,44 @@
+schema: 2
+id: xtra-food
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of xtra-food-mod-v1.0.5-1.2.5.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 94cccb377c1fc04e26159d65da6f8b9b50279ad9d2fe87b1dd283ba377b234e7
+    notes: 'Version text: XtraFood 1.0.5 for 1.2.4. Uses ModLoader. Packed inside: Xtra Food Mod v1.0.4/xtrafood/Archive.zip.'
+  B2:
+    title: Static inspection of xtrafood.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 48ed33b5ac2829edd847b460e8eb9b213e50c151fee5acf9cfd3c4dcfb4b4e5c
+    notes: 'Version text: XtraFood 1.0.5 for 1.2.4. Uses ModLoader. Packed inside: xtrafood/Archive.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

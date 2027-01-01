@@ -1,0 +1,82 @@
+schema: 2
+id: forbidden-magic
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Forbidden Magic-1.7.10-0.57.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b3770ec1f65b975d2fc32e52e3fac6d0f8f4e505130d8050ce32b1b585c49050
+    notes: 'Mod ID: ForbiddenMagic. Declares: required-after:Thaumcraft@[4.2.2.0,);after:ThaumicTinkerer;after:AWWayofTime;after:Botania.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Forbidden Magic-1.7.10-0.57.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fdd35e1a27070d8498e10fe7c96d21f136ebbef3bb8ee16302de484c9d636d0e
+    path: research/private/bundled/b3770ec1f65b975d/mcmod.info
+  B2:
+    title: Static inspection of Forbidden Magic-1.7.10-0.573.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ce9d7d3819cf9a29ec0a7af24df09cd0dc305ae88c7c72b67ab38df29c800b39
+    notes: 'Mod ID: ForbiddenMagic. Declares: required-after:Thaumcraft@[4.2.2.0,);after:ThaumicTinkerer;after:AWWayofTime;after:Botania.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from Forbidden Magic-1.7.10-0.573.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bdf789aefb35e9811e295b038f9ee8ad4fa59d0710e82967f947ab96cb7d99eb
+    path: research/private/bundled/ce9d7d3819cf9a29/mcmod.info
+  B3:
+    title: Static inspection of Forbidden Magic-1.7.10-0.575.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d6b239a05a630cfb3b6de01fe14a8674ec14ef8fb34ea75d1ad45b79565d8636
+    notes: 'Mod ID: ForbiddenMagic. Declares: required-after:Thaumcraft@[4.2.2.0,);after:ThaumicTinkerer;after:AWWayofTime;after:Botania.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from Forbidden Magic-1.7.10-0.575.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fb49f0d70d703cca7b2ba5fbedc310d75078d1cf891770355862296f72e23940
+    path: research/private/bundled/d6b239a05a630cfb/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

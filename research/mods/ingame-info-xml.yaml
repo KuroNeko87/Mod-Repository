@@ -1,0 +1,43 @@
+schema: 2
+id: ingame-info-xml
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of InGameInfoXML-1.7.10-2.8.1.82-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a1332303839cf65cdb77335efeeac28133fbc7ead8e8b2e4baedc789c38d0ee8
+    notes: 'Version in the code: 2.8.1.82. Mod ID: InGameInfoXML. Uses Forge.'
+  D1:
+    title: mcmod.info, from InGameInfoXML-1.7.10-2.8.1.82-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba8aac529e8ced31bc1fca7decd96711654a6d9c900ae66e552a48b57939d100
+    path: research/private/bundled/a1332303839cf65c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

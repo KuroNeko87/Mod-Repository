@@ -1,0 +1,44 @@
+schema: 2
+id: jar-hungertweaks
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of (Jar)HungerTweaks_1.4.6_2013.1.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f330d403f1073411ab1aafd86f2b1012a48aaf7e67871c932dca9358a409f05b
+    notes: Uses Forge. Contains Minecraft classes qx, rp.
+  D1:
+    title: readme.txt, from (Jar)HungerTweaks_1.4.6_2013.1.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a7347add6979c641eabe4198699ed789615b0e60c309f6584c8c0cb5ccc03f4d
+    path: research/private/bundled/f330d403f1073411/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: torch-levers
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of TorchLeversV1.3.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 16f7d721178d3ca98a4838024584cb65b6e753ed0873ff0bed720ee136219f13
+    notes: 'Version in the code: 1.3.2. Mod ID: TorchLevers. Uses Forge.'
+  D1:
+    title: mcmod.info, from TorchLeversV1.3.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a60d5b7d9c33b0d031c050abef9a33f1dc40d82a8fd27bb4585462e06a7964c6
+    path: research/private/bundled/16f7d721178d3ca9/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

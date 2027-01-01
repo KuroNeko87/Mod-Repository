@@ -102,12 +102,611 @@ releases:
     gaps:
     - Exact release date
     - Original terms
+- id: 1.9.0
+  version:
+    value: 1.9.0
+    confidence: confirmed
+    direct:
+    - B2
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-05-01
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: fb98a5b8f5c1e4d1400a7531180c3fa8ea312a0b7ba0c1eb6e6287bb56da6519
+    original_names:
+    - twilightforest-1.9.0.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/twilight-forest?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.8.0
+  version:
+    value: 1.8.0
+    confidence: confirmed
+    direct:
+    - B3
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-04-08
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 0afed853187af061951d151eb8ac008ec3d75883dbf63420dd1d527fa088f160
+    original_names:
+    - twilightforest-v1.8.0.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/twilight-forest?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.15.4-mc1.4.7
+  version:
+    value: 1.15.4
+    confidence: confirmed
+    direct:
+    - D2
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: confirmed
+    direct:
+    - D2
+  released:
+    value: about 2013-03-02
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B4
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 266bead77d46f17b4c8a33f2c9a14b797030b5f6c88ee557bfa4328376eb7aff
+    original_names:
+    - TwilightForest.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/twilight-forest?gvsn=1.4.7
+      hash: sha256:266bead77d46f17b4c8a33f2c9a14b797030b5f6c88ee557bfa4328376eb7aff
+      checked: '2027-01-01'
+      note: Listed there as "twilightforest-1.15.4.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.18.1-mc1.5.2
+  version:
+    value: 1.18.1
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D4
+  released:
+    value: about 2013-05-27
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B5
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 813ae87acbe26e69806b1d5fee5cd4f9c83a9399accbcf5ae7db9498a69ca6dc
+    original_names:
+    - twilightforest-1.18.1.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/twilight-forest?gvsn=1.5.2
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.20.5-mc1.6.4
+  version:
+    value: 1.20.5
+    confidence: confirmed
+    direct:
+    - D5
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D5
+    indirect:
+    - F2
+  released:
+    value: about 2014-03-19
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B6
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B6
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B6
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 34b4d75c23ad51c42e3370461b2cad5893a3e03ecd32902075437a224144a361
+    original_names:
+    - Twilight Forest - MC 1.6.4 - 1.20.5.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/twilight-forest?gvsn=1.6.4
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.20.3-mc1.6.4
+  version:
+    value: 1.20.3
+    confidence: confirmed
+    direct:
+    - D6
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D6
+  released:
+    value: about 2013-11-26
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 8028d03b9de7a3a58c68d2e32995f914370bb706dbd1b337a97e3fb5387e6768
+    original_names:
+    - twilightforest-1.20.3.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/twilight-forest?gvsn=1.6.4
+      hash: sha256:8028d03b9de7a3a58c68d2e32995f914370bb706dbd1b337a97e3fb5387e6768
+      checked: '2027-01-01'
+      note: Listed there as "twilightforest-1.20.3.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.3.7-mc1.7.10
+  version:
+    value: 2.3.7
+    confidence: confirmed
+    direct:
+    - D7
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D7
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B8
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B8
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B8
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a985c0712e195bef958d94fb74e3f5132398caa46a1b727faeda9baad6ab8784
+    original_names:
+    - twilightforest-1.7.10-2.3.7.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.4.3-mc1.7.10
+  version:
+    value: 2.4.3
+    confidence: confirmed
+    direct:
+    - D8
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2023-04-01
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B9
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B9
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B9
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 1b2fde1a60832af141022fdefdb17ce29790029514ddd0578754db1e9ea8ddc5
+    original_names:
+    - TwilightForest-2.4.3.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
 categories:
 - World generation
 - Mobs
 links:
 - type: original-thread
   url: http://www.minecraftforum.net/topic/561673-125-the-twilight-forest-v1100-new-caves-new-ore-new-biomes/
+  state: not-opened
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/561673-
   state: not-opened
 wanted:
 - 1.10.1 server file (on MCArchive)

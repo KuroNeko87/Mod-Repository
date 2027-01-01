@@ -1,6 +1,6 @@
 schema: 2
 id: id-resolver
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -36,10 +36,69 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2.'
+  B2:
+    title: Static inspection of IDResolver-1.4.6.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 07c46c92cd19a1dabf930f2630fd9fd53c868ace63001a47dce673c41cfa40de
+    notes: 'Version in the code: 1.4.6.1. Mod ID: IDResolverMod. Declares: after:*. Uses ModLoader.'
+  D1:
+    title: mcmod.info, from IDResolver-1.4.6.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7bf7fdedcacae8e253989bc2866c22e36a1d5370cf7e2b1fea6a077cb6a88362
+    path: research/private/bundled/07c46c92cd19a1da/mcmod.info
+  B3:
+    title: Static inspection of IDResolver-1.5.2.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9c70a7114e2e235abb238d3c65ac512b6c68c790c05f365044df15395bf662c1
+    notes: 'Version in the code: 1.5.1.0. Mod ID: IDResolverMod. Declares: after:*. Uses ModLoader.'
+  D2:
+    title: mcmod.info, from IDResolver-1.5.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bc7cf99cad09c52096f676ac112c5dac56df72c00d101fae858b96ab1997bacb
+    path: research/private/bundled/9c70a7114e2e235a/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

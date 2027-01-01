@@ -1,0 +1,44 @@
+schema: 2
+id: level-storage-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of levelstorage-universal-1.2.3-rc1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 87337d0716747c2d7f5743132dfa2a5c465e9018ca437416815ad99c5b34eaaf
+    notes: 'Version in the code: 1.2.3-rc1. Mod ID: LevelStorage. Declares: required-after:IC2@[2.0,);after:Thaumcraft.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from levelstorage-universal-1.2.3-rc1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e127c4b6a238ecd916806571d31ef01480c35b6313bab4d3c08059a9fc0807cb
+    path: research/private/bundled/87337d0716747c2d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

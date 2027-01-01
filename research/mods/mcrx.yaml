@@ -1,0 +1,45 @@
+schema: 2
+id: mcrx
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of McRx128 for Sphax PureBDCraft-Clay Soldiers v6_2-v7_1 WIP MC125 MOD PATCH_v02.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2d68afe74d122e01f131c2f395df1846843347be27b6ed86d6509737bab74b9f
+    notes: No code; images, sounds or data only.
+  D1:
+    title: credits - Clay Soldiers_v02.txt, from McRx128 for Sphax PureBDCraft-Clay Soldiers v6_2-v7_1 WIP MC125
+      MOD PATCH_v02.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0089159a9c08fbd01ab408413f1235c414a5aeb1d59da1bb292b6b79fd7da2ef
+    path: research/private/bundled/2d68afe74d122e01/credits - Clay Soldiers_v02.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

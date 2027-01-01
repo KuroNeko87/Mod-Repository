@@ -1,0 +1,53 @@
+schema: 2
+id: chococraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Chococraft_1.2.5_v1.6.10.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2f6fbef577e0058d41d0b2cb0c01357a0b4029c21e48ecf3a7fa23bc00138d24
+    notes: 'Version text: 1.6.10. Uses ModLoader. Packed inside: mods/Chococraft 1.6.10.zip.'
+  B2:
+    title: Static inspection of Chococraft_1.6.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7ee220bdf81f4b8a035620878eb33b1b2464117d55540f484f2335b065f60381
+    notes: 'Version text: 1.6.1. Uses ModLoader.'
+  D1:
+    title: readme.txt, from Chococraft_1.6.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bc78981f777de7ce9467a099a05337fd8a380d58f98340c4e202d0a753201c68
+    path: research/private/bundled/7ee220bdf81f4b8a/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

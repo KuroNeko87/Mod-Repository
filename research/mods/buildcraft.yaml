@@ -162,10 +162,1562 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B8:
+    title: Static inspection of buildcraft-2.2.14-mcpc1.2.5-r9.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: afac8bb9db083f3e30bbfa20d633b8746cff370eea239c486d5728f560a3399c
+    notes: 'Version text: 2.2.14. Uses Forge. Contains Minecraft classes net/minecraft/server/BuildCraftBlockUtil,
+      net/minecraft/server/BuildCraftBuilders, net/minecraft/server/BuildCraftCore, net/minecraft/server/BuildCraftEnergy,
+      net/minecraft/server/BuildCraftFactory, net/minecraft/server/BuildCraftTransport, net/minecraft/server/BuildCraftTransport$NamelessClass1494450339,
+      net/minecraft/server/BuildCraftTransport$PipeRecipe, net/minecraft/server/mod_BuildCraftBuilders, net/minecraft/server/mod_BuildCraftCore,
+      net/minecraft/server/mod_BuildCraftEnergy, net/minecraft/server/mod_BuildCraftFactory and 1 more.'
+  B9:
+    title: Static inspection of buildcraft-bukkit-3.1.6.25-r3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1707bbc79dd60cb687f7ef9c1b2f40b35746494c751d5d1c7ad8c27309843e9d
+    notes: 'Version text: 3.1.6. Uses Forge. Contains Minecraft classes net/minecraft/server/BuildCraftBlockUtil,
+      net/minecraft/server/BuildCraftBuilders, net/minecraft/server/BuildCraftCore, net/minecraft/server/BuildCraftCore$RenderMode,
+      net/minecraft/server/BuildCraftEnergy, net/minecraft/server/BuildCraftFactory, net/minecraft/server/BuildCraftSilicon,
+      net/minecraft/server/BuildCraftTransport, net/minecraft/server/BuildCraftTransport$PipeRecipe, net/minecraft/server/mod_BuildCraftBuilders,
+      net/minecraft/server/mod_BuildCraftCore, net/minecraft/server/mod_BuildCraftEnergy and 3 more.'
+  B10:
+    title: Static inspection of buildcraft-client-3.1.6.25.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9e42f2c404ad93a1ade8645e6611591558e76575e55a06d02566fdf6adeeff1b
+    notes: 'Version text: 3.1.6. Mod ID: mod_BuildCraftCore. Uses ModLoader and Forge.'
+  D9:
+    title: mcmod.info, from buildcraft-client-3.1.6.25.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3258a35173f949d64fe48f52c985d549ea9b76834438ef9acb1a196bfc1d2c82
+    path: research/private/bundled/9e42f2c404ad93a1/mcmod.info
+  B11:
+    title: Static inspection of buildcraft-client-3.1.6.51.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 72b014e34ec734dc020d213db18874dc01fb59bc7d74b945a3b5450bb24de020
+    notes: 'Version text: 3.1.6. Mod ID: mod_BuildCraftCore. Uses ModLoader and Forge.'
+  D10:
+    title: mcmod.info, from buildcraft-client-3.1.6.51.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3258a35173f949d64fe48f52c985d549ea9b76834438ef9acb1a196bfc1d2c82
+    path: research/private/bundled/72b014e34ec734dc/mcmod.info
+  B12:
+    title: Static inspection of buildcraft-client-A-core-2.2.14.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6485943acfd42eaa0968912424ccd35c7da57823d9c61a7ba10027980f037ea8
+    notes: 'Version text: 2.2.14. Uses ModLoader and Forge.'
+  B13:
+    title: Static inspection of buildcraft-client-B-builders-2.2.14.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 11570f4c6a316d0a6ea8bf2c18ae69ca64d4cb383fe22933b60d1302c752886c
+    notes: 'Version text: 2.2.14. Uses ModLoader and Forge.'
+  B14:
+    title: Static inspection of buildcraft-client-B-energy-2.2.14.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 412f36ec44f66fddaeecc78f8b342d209a8f5723b3da84e3a6d833f2b4fb1a98
+    notes: 'Version text: 2.2.14. Uses ModLoader and Forge.'
+  B15:
+    title: Static inspection of buildcraft-client-B-factory-2.2.14.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ba54e5b865b94484d901c952b65f549cd27ea17a03a4b2895bb6706132c40324
+    notes: 'Version text: 2.2.14. Uses ModLoader and Forge.'
+  B16:
+    title: Static inspection of buildcraft-client-B-transport-2.2.14.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a49ba6e230821061d2e8721a4932e4c29a099a52e6a61f7c05d0d4e7d1a69c18
+    notes: 'Version text: 2.2.14. Uses ModLoader and Forge.'
+  B17:
+    title: Static inspection of buildcraft-client-DA-additionalpipes-2.1.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 821b01335a495cbbd1558612c82e3e0d54e802105fafab3ca6998e349d3e2b6b
+    notes: 'Version text: 2.1.3 (Minecraft 1.2.5, Buildcraft 2.2.14, Forge 3.0.1.75). Uses ModLoader and Forge.'
+  B18:
+    title: Static inspection of buildcraft-server-3.1.6.102.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bd94dd9f38082464994e50f2ed3c42349e9d7c4109fe92390599f2ad0731eaf5
+    notes: 'Version text: 3.1.6. Mod ID: mod_BuildCraftCore. Uses ModLoader and Forge.'
+  D11:
+    title: mcmod.info, from buildcraft-server-3.1.6.102.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3258a35173f949d64fe48f52c985d549ea9b76834438ef9acb1a196bfc1d2c82
+    path: research/private/bundled/bd94dd9f38082464/mcmod.info
+  B19:
+    title: Static inspection of BuildCraft-v2.2.14-Bukkit-1.2.5.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4ec4bb0c944deaea846157333a90f06931ca958a1975a8d84d47a7515d5857e5
+    notes: 'Version text: 2.2.14. Uses Forge.'
+  B20:
+    title: Static inspection of buildcraft.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 26abfb21512681abd472e58c1e4928262802b2786690611fe7691399034d7e1b
+    notes: 'Version in the code: 3.4.3. Mod ID: BuildCraft|Core. Declares: required-after:Forge@[6.5.0.0,). Uses
+      Forge.'
+  D12:
+    title: LICENSE.txt, from buildcraft.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a6274c42286747474789d93b49c75243bc0702a085649a26b49ec4d228a2cece
+    path: research/private/bundled/26abfb21512681ab/LICENSE.txt
+  D13:
+    title: mcmod.info, from buildcraft.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a39f23e5c76118ffd25815f0a9ec250dd4e3171be3cc07ac24c377d445670cc7
+    path: research/private/bundled/26abfb21512681ab/mcmod.info
+  B21:
+    title: Static inspection of buildcraft-A-3.7.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c62dbabc0a8f6d5c2f63f92b1b91f1bc1fec16b7f397cd594bfe34a9e7dd89ca
+    notes: 'Version in the code: 3.7.2. Mod ID: BuildCraft|Core. Declares: required-after:Forge@[7.7.2.682,). Uses
+      Forge.'
+  D14:
+    title: LICENSE.txt, from buildcraft-A-3.7.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a6274c42286747474789d93b49c75243bc0702a085649a26b49ec4d228a2cece
+    path: research/private/bundled/c62dbabc0a8f6d5c/LICENSE.txt
+  D15:
+    title: mcmod.info, from buildcraft-A-3.7.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 067d82a8c6068f82e9cea7c9aec0d262f409ad792b09255e88484eb2c8df110c
+    path: research/private/bundled/c62dbabc0a8f6d5c/mcmod.info
+  B22:
+    title: Static inspection of buildcraft-A-1.6.4-4.2.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f38995580db06b60b2bd9770ad92805bf5a0a48a8b1bf92a79cbb70a3b2f1005
+    notes: 'Version in the code: 4.2.2. Mod ID: BuildCraft|Core. Declares: required-after:Forge@[9.11.1.953,). Uses
+      Forge.'
+  D16:
+    title: LICENSE.txt, from buildcraft-A-1.6.4-4.2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a6274c42286747474789d93b49c75243bc0702a085649a26b49ec4d228a2cece
+    path: research/private/bundled/f38995580db06b60/LICENSE.txt
+  D17:
+    title: mcmod.info, from buildcraft-A-1.6.4-4.2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c0df22ebe0a40229e9f712f95fa2e55193e6bad3c2963254a5d08da91703c7ea
+    path: research/private/bundled/f38995580db06b60/mcmod.info
+  B23:
+    title: Static inspection of buildcraft-7.1.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e441ef1881d9f0bbcbe60d47a02b76120210764562deb609f175b8ee40b574be
+    notes: 'Version in the code: 7.1.10. Mod ID: BuildCraft|Core. Declares: required-after:Forge@[10.13.2.1236,).
+      Uses Forge.'
+  D18:
+    title: README.md, from buildcraft-7.1.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 18115ac514ef4c347d6f0ef4c2a73c60b5229d2f6a8068ec822db09c2547a49c
+    path: research/private/bundled/e441ef1881d9f0bb/README.md
+  D19:
+    title: mcmod.info, from buildcraft-7.1.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 99ed244231f5f0a2eeb99319f3bb098f462e66a79c1d9468191777b2758d3069
+    path: research/private/bundled/e441ef1881d9f0bb/mcmod.info
+  D20:
+    title: LICENSE, from buildcraft-7.1.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/e441ef1881d9f0bb/LICENSE
+  D21:
+    title: LICENSE.DEJAVU, from buildcraft-7.1.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f311d4b619761e2e546cb2721fddc67482bd409024abfbe8d9d580cf10508b7e
+    path: research/private/bundled/e441ef1881d9f0bb/LICENSE.DEJAVU
+  D22:
+    title: LICENSE.API, from buildcraft-7.1.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a4b9334c454fcb1d4e5fd32e807812e3cb64f6de856d6b2beeee5ac7c77a257
+    path: research/private/bundled/e441ef1881d9f0bb/LICENSE.API
+  D23:
+    title: LICENSE.CoFH, from buildcraft-7.1.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/e441ef1881d9f0bb/LICENSE.CoFH
+  B24:
+    title: Static inspection of buildcraft-7.1.14.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 59465c0bbd970ad187489baaa75f24d88670d875ac065c7be6ca6842701f344d
+    notes: 'Version in the code: 7.1.14. Mod ID: BuildCraft|Core. Declares: required-after:Forge@[10.13.2.1236,).
+      Uses Forge.'
+  D24:
+    title: README.md, from buildcraft-7.1.14.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 18115ac514ef4c347d6f0ef4c2a73c60b5229d2f6a8068ec822db09c2547a49c
+    path: research/private/bundled/59465c0bbd970ad1/README.md
+  D25:
+    title: mcmod.info, from buildcraft-7.1.14.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4d1390e3548507005a6cb74bc8d396eb6ed3cba5667a620585293149491594ee
+    path: research/private/bundled/59465c0bbd970ad1/mcmod.info
+  D26:
+    title: LICENSE, from buildcraft-7.1.14.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/59465c0bbd970ad1/LICENSE
+  D27:
+    title: LICENSE.DEJAVU, from buildcraft-7.1.14.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f311d4b619761e2e546cb2721fddc67482bd409024abfbe8d9d580cf10508b7e
+    path: research/private/bundled/59465c0bbd970ad1/LICENSE.DEJAVU
+  D28:
+    title: LICENSE.API, from buildcraft-7.1.14.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a4b9334c454fcb1d4e5fd32e807812e3cb64f6de856d6b2beeee5ac7c77a257
+    path: research/private/bundled/59465c0bbd970ad1/LICENSE.API
+  D29:
+    title: LICENSE.CoFH, from buildcraft-7.1.14.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/59465c0bbd970ad1/LICENSE.CoFH
+  B25:
+    title: Static inspection of buildcraft-7.1.14-builders.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 19704dad4a0f2cdf1b0b0d7e7912c50749f1632ae15b926f14589146bdf71df2
+    notes: 'Version in the code: 7.1.14. Mod ID: BuildCraft|Builders. Declares: required-after:BuildCraft|Core@7.1.14.
+      Uses Forge.'
+  D30:
+    title: mcmod.info, from buildcraft-7.1.14-builders.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 237f68ebee169f0f75b0b7ef52a12c8b7913b9f3aff8e0c6ec5c09831e902235
+    path: research/private/bundled/19704dad4a0f2cdf/mcmod.info
+  D31:
+    title: LICENSE, from buildcraft-7.1.14-builders.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/19704dad4a0f2cdf/LICENSE
+  B26:
+    title: Static inspection of buildcraft-7.1.14-core.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c9fa189f43d49743a254559fb233d61e7401ef207ef0350935178dd4f3b887eb
+    notes: 'Version in the code: 7.1.14. Mod ID: BuildCraft|Core. Declares: required-after:Forge@[10.13.2.1236,).
+      Uses Forge.'
+  D32:
+    title: mcmod.info, from buildcraft-7.1.14-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e0a950a741e96ab7dad8bac9979b4f9a8eee597e32a7c4afd836880d89d043fd
+    path: research/private/bundled/c9fa189f43d49743/mcmod.info
+  D33:
+    title: LICENSE, from buildcraft-7.1.14-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/c9fa189f43d49743/LICENSE
+  D34:
+    title: LICENSE.API, from buildcraft-7.1.14-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a4b9334c454fcb1d4e5fd32e807812e3cb64f6de856d6b2beeee5ac7c77a257
+    path: research/private/bundled/c9fa189f43d49743/LICENSE.API
+  D35:
+    title: LICENSE.CoFH, from buildcraft-7.1.14-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/c9fa189f43d49743/LICENSE.CoFH
+  D36:
+    title: LICENSE.DEJAVU, from buildcraft-7.1.14-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f311d4b619761e2e546cb2721fddc67482bd409024abfbe8d9d580cf10508b7e
+    path: research/private/bundled/c9fa189f43d49743/LICENSE.DEJAVU
+  B27:
+    title: Static inspection of buildcraft-7.1.14-energy.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1739b8b199abf0ddbb7f8e80bc477d28d3482dbe23c24f2d0824f2d900581710
+    notes: 'Version in the code: 7.1.14. Mod ID: BuildCraft|Energy. Declares: required-after:BuildCraft|Core@7.1.14.
+      Uses Forge.'
+  D37:
+    title: mcmod.info, from buildcraft-7.1.14-energy.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 95dfe75ed7532ab1b2152d1839310ec99c80fc5c14dc4d377f794c2a8613abbd
+    path: research/private/bundled/1739b8b199abf0dd/mcmod.info
+  D38:
+    title: LICENSE, from buildcraft-7.1.14-energy.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/1739b8b199abf0dd/LICENSE
+  B28:
+    title: Static inspection of buildcraft-7.1.14-factory.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8e68033e50c224fe63effe3c912441d4daddf7f722f4f970d81915a865a2ebf2
+    notes: 'Version in the code: 7.1.14. Mod ID: BuildCraft|Factory. Declares: required-after:BuildCraft|Core@7.1.14.
+      Uses Forge.'
+  D39:
+    title: mcmod.info, from buildcraft-7.1.14-factory.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 69864bfdb991f500d473ba660aee78a0286d527f0d1cd4f4cbc41535a7e5777a
+    path: research/private/bundled/8e68033e50c224fe/mcmod.info
+  D40:
+    title: LICENSE, from buildcraft-7.1.14-factory.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/8e68033e50c224fe/LICENSE
+  B29:
+    title: Static inspection of buildcraft-7.1.14-robotics.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 633a5fb46dea0772a97119cc4ca216b701d234fd9d22844d3ead8fed727d63d1
+    notes: 'Version in the code: 7.1.14. Mod ID: BuildCraft|Robotics. Declares: required-after:BuildCraft|Core@7.1.14.
+      Uses Forge.'
+  D41:
+    title: mcmod.info, from buildcraft-7.1.14-robotics.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4aabf664b382333eb284492f0c6392f2430bda922c92753e528a6906052cb003
+    path: research/private/bundled/633a5fb46dea0772/mcmod.info
+  D42:
+    title: LICENSE, from buildcraft-7.1.14-robotics.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/633a5fb46dea0772/LICENSE
+  B30:
+    title: Static inspection of buildcraft-7.1.14-silicon.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 65a41b572066a70b1161d72a1c9c045cee777f31fbdf7fa01782d0a09fa9c21b
+    notes: 'Version in the code: 7.1.14. Mod ID: BuildCraft|Silicon. Declares: required-after:BuildCraft|Core@7.1.14.
+      Uses Forge.'
+  D43:
+    title: mcmod.info, from buildcraft-7.1.14-silicon.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3bb12f518757d4419ef68c730ae55ed2bc4db07db0710c9a457bdf744a2e5b74
+    path: research/private/bundled/65a41b572066a70b/mcmod.info
+  D44:
+    title: LICENSE, from buildcraft-7.1.14-silicon.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/65a41b572066a70b/LICENSE
+  B31:
+    title: Static inspection of buildcraft-7.1.14-transport.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a6aad3a60d45d2423184533621606142e111698057d3f2bc44640521d3555bb0
+    notes: 'Version in the code: 7.1.14. Mod ID: BuildCraft|Transport. Declares: required-after:BuildCraft|Core@7.1.14.
+      Uses Forge.'
+  D45:
+    title: mcmod.info, from buildcraft-7.1.14-transport.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cbf14e7802a793159ba3a8236b28bf566ca96b5bd3347b4df34d772e92e275d4
+    path: research/private/bundled/a6aad3a60d45d242/mcmod.info
+  D46:
+    title: LICENSE, from buildcraft-7.1.14-transport.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/a6aad3a60d45d242/LICENSE
+  B32:
+    title: Static inspection of buildcraft-7.1.16-builders.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3783d6786961f8394721e0afc6758c4b590031b01de280e29af4d623f7334825
+    notes: 'Version in the code: 7.1.16. Mod ID: BuildCraft|Builders. Declares: required-after:BuildCraft|Core@7.1.16.
+      Uses Forge.'
+  D47:
+    title: mcmod.info, from buildcraft-7.1.16-builders.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 237f68ebee169f0f75b0b7ef52a12c8b7913b9f3aff8e0c6ec5c09831e902235
+    path: research/private/bundled/3783d6786961f839/mcmod.info
+  D48:
+    title: LICENSE, from buildcraft-7.1.16-builders.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/3783d6786961f839/LICENSE
+  B33:
+    title: Static inspection of buildcraft-7.1.16-core.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1752a7572e0e646bb7a02fb216314cf81b0dca87aa11dfdfa6831cbb9c50d96b
+    notes: 'Version in the code: 7.1.16. Mod ID: BuildCraft|Core. Declares: required-after:Forge@[10.13.2.1236,).
+      Uses Forge.'
+  D49:
+    title: mcmod.info, from buildcraft-7.1.16-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e0a950a741e96ab7dad8bac9979b4f9a8eee597e32a7c4afd836880d89d043fd
+    path: research/private/bundled/1752a7572e0e646b/mcmod.info
+  D50:
+    title: LICENSE, from buildcraft-7.1.16-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/1752a7572e0e646b/LICENSE
+  D51:
+    title: LICENSE.API, from buildcraft-7.1.16-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a4b9334c454fcb1d4e5fd32e807812e3cb64f6de856d6b2beeee5ac7c77a257
+    path: research/private/bundled/1752a7572e0e646b/LICENSE.API
+  D52:
+    title: LICENSE.CoFH, from buildcraft-7.1.16-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/1752a7572e0e646b/LICENSE.CoFH
+  D53:
+    title: LICENSE.DEJAVU, from buildcraft-7.1.16-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f311d4b619761e2e546cb2721fddc67482bd409024abfbe8d9d580cf10508b7e
+    path: research/private/bundled/1752a7572e0e646b/LICENSE.DEJAVU
+  B34:
+    title: Static inspection of buildcraft-7.1.16-energy.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d4cdbcb071fd7bd6c400a35b5467bf7cc088a5516e7306b393f9ec829f31db25
+    notes: 'Version in the code: 7.1.16. Mod ID: BuildCraft|Energy. Declares: required-after:BuildCraft|Core@7.1.16.
+      Uses Forge.'
+  D54:
+    title: mcmod.info, from buildcraft-7.1.16-energy.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 95dfe75ed7532ab1b2152d1839310ec99c80fc5c14dc4d377f794c2a8613abbd
+    path: research/private/bundled/d4cdbcb071fd7bd6/mcmod.info
+  D55:
+    title: LICENSE, from buildcraft-7.1.16-energy.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/d4cdbcb071fd7bd6/LICENSE
+  B35:
+    title: Static inspection of buildcraft-7.1.16-factory.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 49b665617bd0002d74fbdedf4b0b521fe7166fd1575668cc0d3321855fdb4e30
+    notes: 'Version in the code: 7.1.16. Mod ID: BuildCraft|Factory. Declares: required-after:BuildCraft|Core@7.1.16.
+      Uses Forge.'
+  D56:
+    title: mcmod.info, from buildcraft-7.1.16-factory.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 69864bfdb991f500d473ba660aee78a0286d527f0d1cd4f4cbc41535a7e5777a
+    path: research/private/bundled/49b665617bd0002d/mcmod.info
+  D57:
+    title: LICENSE, from buildcraft-7.1.16-factory.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/49b665617bd0002d/LICENSE
+  B36:
+    title: Static inspection of buildcraft-7.1.16-robotics.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fca59e970cf14350653f8d49a215646c6eda0ecd977f77a6540ff751ee36704e
+    notes: 'Version in the code: 7.1.16. Mod ID: BuildCraft|Robotics. Declares: required-after:BuildCraft|Core@7.1.16.
+      Uses Forge.'
+  D58:
+    title: mcmod.info, from buildcraft-7.1.16-robotics.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4aabf664b382333eb284492f0c6392f2430bda922c92753e528a6906052cb003
+    path: research/private/bundled/fca59e970cf14350/mcmod.info
+  D59:
+    title: LICENSE, from buildcraft-7.1.16-robotics.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/fca59e970cf14350/LICENSE
+  B37:
+    title: Static inspection of buildcraft-7.1.16-silicon.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cd277a034ee2b2093f37b2d64b4a4a8bd1521c70d6a6896f65e0f99e80243712
+    notes: 'Version in the code: 7.1.16. Mod ID: BuildCraft|Silicon. Declares: required-after:BuildCraft|Core@7.1.16.
+      Uses Forge.'
+  D60:
+    title: mcmod.info, from buildcraft-7.1.16-silicon.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3bb12f518757d4419ef68c730ae55ed2bc4db07db0710c9a457bdf744a2e5b74
+    path: research/private/bundled/cd277a034ee2b209/mcmod.info
+  D61:
+    title: LICENSE, from buildcraft-7.1.16-silicon.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/cd277a034ee2b209/LICENSE
+  B38:
+    title: Static inspection of buildcraft-7.1.16-transport.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4fb492e505cb310b93422e7a5761fd156e9e7c9be90d770403656a83954fdaf0
+    notes: 'Version in the code: 7.1.16. Mod ID: BuildCraft|Transport. Declares: required-after:BuildCraft|Core@7.1.16.
+      Uses Forge.'
+  D62:
+    title: mcmod.info, from buildcraft-7.1.16-transport.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cbf14e7802a793159ba3a8236b28bf566ca96b5bd3347b4df34d772e92e275d4
+    path: research/private/bundled/4fb492e505cb310b/mcmod.info
+  D63:
+    title: LICENSE, from buildcraft-7.1.16-transport.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/4fb492e505cb310b/LICENSE
+  B39:
+    title: Static inspection of buildcraft-7.1.17-builders.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e4033c90fb5d40bd2c63c83a543eb11281fb74d0f96bb28d49c618e688edcd63
+    notes: 'Version in the code: 7.1.17. Mod ID: BuildCraft|Builders. Declares: required-after:BuildCraft|Core@7.1.17.
+      Uses Forge.'
+  D64:
+    title: mcmod.info, from buildcraft-7.1.17-builders.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 237f68ebee169f0f75b0b7ef52a12c8b7913b9f3aff8e0c6ec5c09831e902235
+    path: research/private/bundled/e4033c90fb5d40bd/mcmod.info
+  D65:
+    title: LICENSE, from buildcraft-7.1.17-builders.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/e4033c90fb5d40bd/LICENSE
+  B40:
+    title: Static inspection of buildcraft-7.1.17-core.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fbbfe7a9ab6047ebff798dbb6a7363617690707f92e54835d8ecdf9af1ee3759
+    notes: 'Version in the code: 7.1.17. Mod ID: BuildCraft|Core. Declares: required-after:Forge@[10.13.2.1236,).
+      Uses Forge.'
+  D66:
+    title: mcmod.info, from buildcraft-7.1.17-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e0a950a741e96ab7dad8bac9979b4f9a8eee597e32a7c4afd836880d89d043fd
+    path: research/private/bundled/fbbfe7a9ab6047eb/mcmod.info
+  D67:
+    title: LICENSE, from buildcraft-7.1.17-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/fbbfe7a9ab6047eb/LICENSE
+  D68:
+    title: LICENSE.API, from buildcraft-7.1.17-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a4b9334c454fcb1d4e5fd32e807812e3cb64f6de856d6b2beeee5ac7c77a257
+    path: research/private/bundled/fbbfe7a9ab6047eb/LICENSE.API
+  D69:
+    title: LICENSE.CoFH, from buildcraft-7.1.17-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/fbbfe7a9ab6047eb/LICENSE.CoFH
+  D70:
+    title: LICENSE.DEJAVU, from buildcraft-7.1.17-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f311d4b619761e2e546cb2721fddc67482bd409024abfbe8d9d580cf10508b7e
+    path: research/private/bundled/fbbfe7a9ab6047eb/LICENSE.DEJAVU
+  B41:
+    title: Static inspection of buildcraft-7.1.17-energy.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e927931848e84bc0289e4063c9afbee1d4114f2ed6657f23faac74fc321a47d7
+    notes: 'Version in the code: 7.1.17. Mod ID: BuildCraft|Energy. Declares: required-after:BuildCraft|Core@7.1.17.
+      Uses Forge.'
+  D71:
+    title: mcmod.info, from buildcraft-7.1.17-energy.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 95dfe75ed7532ab1b2152d1839310ec99c80fc5c14dc4d377f794c2a8613abbd
+    path: research/private/bundled/e927931848e84bc0/mcmod.info
+  D72:
+    title: LICENSE, from buildcraft-7.1.17-energy.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/e927931848e84bc0/LICENSE
+  B42:
+    title: Static inspection of buildcraft-7.1.17-factory.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 313d6d02588f1a0dc27315008ecdaa944ae8cddce3eda675e185e7afe329ab93
+    notes: 'Version in the code: 7.1.17. Mod ID: BuildCraft|Factory. Declares: required-after:BuildCraft|Core@7.1.17.
+      Uses Forge.'
+  D73:
+    title: mcmod.info, from buildcraft-7.1.17-factory.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 69864bfdb991f500d473ba660aee78a0286d527f0d1cd4f4cbc41535a7e5777a
+    path: research/private/bundled/313d6d02588f1a0d/mcmod.info
+  D74:
+    title: LICENSE, from buildcraft-7.1.17-factory.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/313d6d02588f1a0d/LICENSE
+  B43:
+    title: Static inspection of buildcraft-7.1.17-robotics.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f4c7574d2912b11c370f9b50e7f3a439debec2818c188a57a95177d9cb438c8c
+    notes: 'Version in the code: 7.1.17. Mod ID: BuildCraft|Robotics. Declares: required-after:BuildCraft|Core@7.1.17.
+      Uses Forge.'
+  D75:
+    title: mcmod.info, from buildcraft-7.1.17-robotics.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4aabf664b382333eb284492f0c6392f2430bda922c92753e528a6906052cb003
+    path: research/private/bundled/f4c7574d2912b11c/mcmod.info
+  D76:
+    title: LICENSE, from buildcraft-7.1.17-robotics.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/f4c7574d2912b11c/LICENSE
+  B44:
+    title: Static inspection of buildcraft-7.1.17-silicon.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3d2def178998756a758f0328de3247403968205b4e26edcca7411683ee2221a3
+    notes: 'Version in the code: 7.1.17. Mod ID: BuildCraft|Silicon. Declares: required-after:BuildCraft|Core@7.1.17.
+      Uses Forge.'
+  D77:
+    title: mcmod.info, from buildcraft-7.1.17-silicon.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3bb12f518757d4419ef68c730ae55ed2bc4db07db0710c9a457bdf744a2e5b74
+    path: research/private/bundled/3d2def178998756a/mcmod.info
+  D78:
+    title: LICENSE, from buildcraft-7.1.17-silicon.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/3d2def178998756a/LICENSE
+  B45:
+    title: Static inspection of buildcraft-7.1.17-transport.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 64d0422ca05d5e6aec2e43d68492ca22dd46fd7733cdeac5dd22d4f5052708ee
+    notes: 'Version in the code: 7.1.17. Mod ID: BuildCraft|Transport. Declares: required-after:BuildCraft|Core@7.1.17.
+      Uses Forge.'
+  D79:
+    title: mcmod.info, from buildcraft-7.1.17-transport.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cbf14e7802a793159ba3a8236b28bf566ca96b5bd3347b4df34d772e92e275d4
+    path: research/private/bundled/64d0422ca05d5e6a/mcmod.info
+  D80:
+    title: LICENSE, from buildcraft-7.1.17-transport.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/64d0422ca05d5e6a/LICENSE
+  B46:
+    title: Static inspection of buildcraft-7.1.18.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9795ce722b8ade04d59bdc3ff02e779a601e90528ad271938a5ed0aecd1bb45e
+    notes: 'Version in the code: 7.1.18. Mod ID: BuildCraft|Core. Declares: required-after:Forge@[10.13.2.1236,).
+      Uses Forge.'
+  D81:
+    title: README.md, from buildcraft-7.1.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 18115ac514ef4c347d6f0ef4c2a73c60b5229d2f6a8068ec822db09c2547a49c
+    path: research/private/bundled/9795ce722b8ade04/README.md
+  D82:
+    title: LICENSE.DEJAVU, from buildcraft-7.1.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f311d4b619761e2e546cb2721fddc67482bd409024abfbe8d9d580cf10508b7e
+    path: research/private/bundled/9795ce722b8ade04/LICENSE.DEJAVU
+  D83:
+    title: LICENSE.CoFH, from buildcraft-7.1.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/9795ce722b8ade04/LICENSE.CoFH
+  D84:
+    title: LICENSE.API, from buildcraft-7.1.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a4b9334c454fcb1d4e5fd32e807812e3cb64f6de856d6b2beeee5ac7c77a257
+    path: research/private/bundled/9795ce722b8ade04/LICENSE.API
+  D85:
+    title: mcmod.info, from buildcraft-7.1.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c76897d163854942f93871a72763e794a7d878cb79e5a6c2fa200a811afb1a48
+    path: research/private/bundled/9795ce722b8ade04/mcmod.info
+  D86:
+    title: LICENSE, from buildcraft-7.1.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/9795ce722b8ade04/LICENSE
+  B47:
+    title: Static inspection of buildcraft-7.1.18-builders.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ad4d26657ca3db78db543553407157fca666bcc4f46e6d7808c4710b096488cc
+    notes: 'Version in the code: 7.1.18. Mod ID: BuildCraft|Builders. Declares: required-after:BuildCraft|Core@7.1.18.
+      Uses Forge.'
+  D87:
+    title: mcmod.info, from buildcraft-7.1.18-builders.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 237f68ebee169f0f75b0b7ef52a12c8b7913b9f3aff8e0c6ec5c09831e902235
+    path: research/private/bundled/ad4d26657ca3db78/mcmod.info
+  D88:
+    title: LICENSE, from buildcraft-7.1.18-builders.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/ad4d26657ca3db78/LICENSE
+  B48:
+    title: Static inspection of buildcraft-7.1.18-core.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9b0af1faa0e382e40167608122a27995ba0427cd349d6ef504af3337a2cbfc5c
+    notes: 'Version in the code: 7.1.18. Mod ID: BuildCraft|Core. Declares: required-after:Forge@[10.13.2.1236,).
+      Uses Forge.'
+  D89:
+    title: mcmod.info, from buildcraft-7.1.18-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e0a950a741e96ab7dad8bac9979b4f9a8eee597e32a7c4afd836880d89d043fd
+    path: research/private/bundled/9b0af1faa0e382e4/mcmod.info
+  D90:
+    title: LICENSE, from buildcraft-7.1.18-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/9b0af1faa0e382e4/LICENSE
+  D91:
+    title: LICENSE.API, from buildcraft-7.1.18-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a4b9334c454fcb1d4e5fd32e807812e3cb64f6de856d6b2beeee5ac7c77a257
+    path: research/private/bundled/9b0af1faa0e382e4/LICENSE.API
+  D92:
+    title: LICENSE.CoFH, from buildcraft-7.1.18-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/9b0af1faa0e382e4/LICENSE.CoFH
+  D93:
+    title: LICENSE.DEJAVU, from buildcraft-7.1.18-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f311d4b619761e2e546cb2721fddc67482bd409024abfbe8d9d580cf10508b7e
+    path: research/private/bundled/9b0af1faa0e382e4/LICENSE.DEJAVU
+  B49:
+    title: Static inspection of buildcraft-7.1.18-energy.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e0ddefd7dee23c764238995836ddd63e04573c41c0bbebd3ab2b76119554b6dc
+    notes: 'Version in the code: 7.1.18. Mod ID: BuildCraft|Energy. Declares: required-after:BuildCraft|Core@7.1.18.
+      Uses Forge.'
+  D94:
+    title: mcmod.info, from buildcraft-7.1.18-energy.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 95dfe75ed7532ab1b2152d1839310ec99c80fc5c14dc4d377f794c2a8613abbd
+    path: research/private/bundled/e0ddefd7dee23c76/mcmod.info
+  D95:
+    title: LICENSE, from buildcraft-7.1.18-energy.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/e0ddefd7dee23c76/LICENSE
+  B50:
+    title: Static inspection of buildcraft-7.1.18-robotics.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e4fada40b831558730c47bff132ba0bc5aa21ffaf120cf336d236e75e34aac0f
+    notes: 'Version in the code: 7.1.18. Mod ID: BuildCraft|Robotics. Declares: required-after:BuildCraft|Core@7.1.18.
+      Uses Forge.'
+  D96:
+    title: mcmod.info, from buildcraft-7.1.18-robotics.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4aabf664b382333eb284492f0c6392f2430bda922c92753e528a6906052cb003
+    path: research/private/bundled/e4fada40b8315587/mcmod.info
+  D97:
+    title: LICENSE, from buildcraft-7.1.18-robotics.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/e4fada40b8315587/LICENSE
+  B51:
+    title: Static inspection of buildcraft-7.1.18-silicon.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f8b9f9312c5905a039ab3aa0bba3bab874bd274aec197d023163c19447297c03
+    notes: 'Version in the code: 7.1.18. Mod ID: BuildCraft|Silicon. Declares: required-after:BuildCraft|Core@7.1.18.
+      Uses Forge.'
+  D98:
+    title: mcmod.info, from buildcraft-7.1.18-silicon.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3bb12f518757d4419ef68c730ae55ed2bc4db07db0710c9a457bdf744a2e5b74
+    path: research/private/bundled/f8b9f9312c5905a0/mcmod.info
+  D99:
+    title: LICENSE, from buildcraft-7.1.18-silicon.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/f8b9f9312c5905a0/LICENSE
+  B52:
+    title: Static inspection of buildcraft-7.1.18-transport.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4fca48991d1c5c021ab60f70e357c4a686ee7283b56823114b6c6fe6b0d3b493
+    notes: 'Version in the code: 7.1.18. Mod ID: BuildCraft|Transport. Declares: required-after:BuildCraft|Core@7.1.18.
+      Uses Forge.'
+  D100:
+    title: mcmod.info, from buildcraft-7.1.18-transport.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cbf14e7802a793159ba3a8236b28bf566ca96b5bd3347b4df34d772e92e275d4
+    path: research/private/bundled/4fca48991d1c5c02/mcmod.info
+  D101:
+    title: LICENSE, from buildcraft-7.1.18-transport.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/4fca48991d1c5c02/LICENSE
+  B53:
+    title: Static inspection of buildcraft-7.1.27.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7a0b4c6b394c5caf7adf72fe93493d63e7bc6851ccc432381f8e5319034f0bd0
+    notes: 'Version in the code: 7.1.27. Mod ID: BuildCraft|Core. Declares: required-after:Forge@[10.13.2.1236,).
+      Uses Forge.'
+  D102:
+    title: LICENSE.DEJAVU, from buildcraft-7.1.27.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f311d4b619761e2e546cb2721fddc67482bd409024abfbe8d9d580cf10508b7e
+    path: research/private/bundled/7a0b4c6b394c5caf/LICENSE.DEJAVU
+  D103:
+    title: LICENSE.CoFH, from buildcraft-7.1.27.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/7a0b4c6b394c5caf/LICENSE.CoFH
+  D104:
+    title: LICENSE, from buildcraft-7.1.27.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/7a0b4c6b394c5caf/LICENSE
+  D105:
+    title: LICENSE.API, from buildcraft-7.1.27.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6bee7ac699e47cd3237e57f266d1bc786effc3905e822a04b8ca7c4bdb75f188
+    path: research/private/bundled/7a0b4c6b394c5caf/LICENSE.API
+  D106:
+    title: mcmod.info, from buildcraft-7.1.27.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: aedab1734ee30762630a0db7a0f3a5eeb920b3eb67577ef310fe440d8867b543
+    path: research/private/bundled/7a0b4c6b394c5caf/mcmod.info
+  B54:
+    title: Static inspection of buildcraft-7.1.27-core.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a9cbe47e93166e67570b9bf2de2bc34ae2dfdb1c6a2577f70ee9da2781df7ec3
+    notes: 'Version in the code: 7.1.27. Mod ID: BuildCraft|Core. Declares: required-after:Forge@[10.13.2.1236,).
+      Uses Forge.'
+  D107:
+    title: mcmod.info, from buildcraft-7.1.27-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 55f1dee7759c3e51a7d0cdae14d61a7810f7aff6d3fd62c11495e919fb31ecda
+    path: research/private/bundled/a9cbe47e93166e67/mcmod.info
+  D108:
+    title: LICENSE, from buildcraft-7.1.27-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/a9cbe47e93166e67/LICENSE
+  D109:
+    title: LICENSE.API, from buildcraft-7.1.27-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6bee7ac699e47cd3237e57f266d1bc786effc3905e822a04b8ca7c4bdb75f188
+    path: research/private/bundled/a9cbe47e93166e67/LICENSE.API
+  D110:
+    title: LICENSE.CoFH, from buildcraft-7.1.27-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/a9cbe47e93166e67/LICENSE.CoFH
+  D111:
+    title: LICENSE.DEJAVU, from buildcraft-7.1.27-core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f311d4b619761e2e546cb2721fddc67482bd409024abfbe8d9d580cf10508b7e
+    path: research/private/bundled/a9cbe47e93166e67/LICENSE.DEJAVU
+  B55:
+    title: Static inspection of buildcraft-7.1.27-transport.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: db6a64d8f328bc4243fca9aa5a2b1623b1e96c16826860f50bb36cdd85dbace1
+    notes: 'Version in the code: 7.1.27. Mod ID: BuildCraft|Transport. Declares: required-after:BuildCraft|Core@7.1.27.
+      Uses Forge.'
+  D112:
+    title: mcmod.info, from buildcraft-7.1.27-transport.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dd56dcedb7c64d107fa0498adbc4c26954e3bdb4b23b784910780c4e4924f1c5
+    path: research/private/bundled/db6a64d8f328bc42/mcmod.info
+  D113:
+    title: LICENSE, from buildcraft-7.1.27-transport.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/db6a64d8f328bc42/LICENSE
+  B56:
+    title: Static inspection of buildcraft-compat-7.1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e0459baa058a62765ecb15cb654cb83652a4b65872b2ca6cd0535fe7dccc2bcf
+    notes: 'Version in the code: 7.1.2. Mod ID: BuildCraft|Compat. Declares: required-after:Forge@[10.13.0.1179,);required-after:BuildCraft|Core;after:Forestry;after:BuildCraft|Transport;after:BuildCraft|Builders;after:ThermalExpansion.
+      Uses Forge.'
+  D114:
+    title: mcmod.info, from buildcraft-compat-7.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4db6844cd61f4209411d6b17341063b6dca6ea047b9be98b07adea185e5437bb
+    path: research/private/bundled/e0459baa058a6276/mcmod.info
+  D115:
+    title: LICENSE, from buildcraft-compat-7.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/e0459baa058a6276/LICENSE
+  B57:
+    title: Static inspection of buildcraft-compat-7.1.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b9d98ea8dc96ebf2df21bf6f363dadf95941671037c5cb7257f8dbe481f8d755
+    notes: 'Version in the code: 7.1.3. Mod ID: BuildCraft|Compat. Declares: required-after:Forge@[10.13.0.1179,);required-after:BuildCraft|Core;after:Forestry;after:BuildCraft|Transport;after:BuildCraft|Builders;after:ThermalExpansion.
+      Uses Forge.'
+  D116:
+    title: mcmod.info, from buildcraft-compat-7.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b2e8266aa169a716547cca45ac2cbd295042547052a2bba7462e1dabf31e0f18
+    path: research/private/bundled/b9d98ea8dc96ebf2/mcmod.info
+  D117:
+    title: LICENSE, from buildcraft-compat-7.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/b9d98ea8dc96ebf2/LICENSE
+  B58:
+    title: Static inspection of buildcraft-compat-7.1.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0ace9823b7ea35adbcce57b5d674dff238650f77639eaaaee67851eee775730b
+    notes: 'Version in the code: 7.1.5. Mod ID: BuildCraft|Compat. Declares: required-after:Forge@[10.13.0.1179,);required-after:BuildCraft|Core;after:Forestry;after:BuildCraft|Transport;after:BuildCraft|Builders;after:ThermalExpansion.
+      Uses Forge.'
+  D118:
+    title: mcmod.info, from buildcraft-compat-7.1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 604661d0d043ed8e175787bc8436c64a3b2d2caad4fce1fb0bafd0045820e0bd
+    path: research/private/bundled/0ace9823b7ea35ad/mcmod.info
+  D119:
+    title: LICENSE, from buildcraft-compat-7.1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/0ace9823b7ea35ad/LICENSE
+  mr:
+    title: 'Modrinth: BuildCraft Core'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/buildcraft-core
+    group: modrinth
 searches:
 - where: MCArchive
   query: buildcraft, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

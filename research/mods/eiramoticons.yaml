@@ -1,0 +1,79 @@
+schema: 2
+id: eiramoticons
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of eiramoticons-mc1.7.10-1.0.78.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 267e205cd61759dd2fe2be7555e04836dd9f5c1e0f2afd6b0f72cedb15d66e10
+    notes: 'Mod ID: eiramoticons. Uses Forge.'
+  D1:
+    title: mcmod.info, from eiramoticons-mc1.7.10-1.0.78.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 751cda5d3ef564948f1bae023bcbe98b32798a83c43e44df9cfc778147971ad6
+    path: research/private/bundled/267e205cd61759dd/mcmod.info
+  B2:
+    title: Static inspection of eiramoticons-mc1.7.10-1.2.85-final.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: aec5d14811b41ca923ebaddf21a2e4b2ef999a601382a517e8eacb4e9b8104b9
+    notes: 'Mod ID: eiramoticons. Uses Forge.'
+  D2:
+    title: mcmod.info, from eiramoticons-mc1.7.10-1.2.85-final.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 58b2b80a3099801e463d6832a0e350666d71bfed2a114b35443ca365f965bf75
+    path: research/private/bundled/aec5d14811b41ca9/mcmod.info
+  B3:
+    title: Static inspection of EiraMoticons_1.7.10-1.3.88.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fba151f08917a9cb2649277676de6827b8be9f625ca459f65a7696863cd901cc
+    notes: 'Mod ID: eiramoticons. Uses Forge.'
+  D3:
+    title: mcmod.info, from EiraMoticons_1.7.10-1.3.88.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 610553d5284777b2ece630eec29303e71688d95c792d58bfe7c1249f42846bc4
+    path: research/private/bundled/fba151f08917a9cb/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

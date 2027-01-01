@@ -1,0 +1,61 @@
+schema: 2
+id: ye-olde-tanks
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of YeOldeTanks-1.7.10-1.0.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3636c09b6a3b1161591a755640b99a2c7e6e95d33b9e13625c54e162fc405f82
+    notes: 'Mod ID: YeOldeTanks. Uses Forge.'
+  D1:
+    title: mcmod.info, from YeOldeTanks-1.7.10-1.0.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 38700a45dbd5dcfa102b55d9572afa7cccc909bfe843156383da05b77766b659
+    path: research/private/bundled/3636c09b6a3b1161/mcmod.info
+  B2:
+    title: Static inspection of YeOldeTanks-1.7.10-1.4.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3b1dfc6f94d15ad40a4eb8928c008c58989215082225165294bec541f6d3ed2b
+    notes: 'Version in the code: 1.2.0. Mod ID: YeOldeTanks. Uses Forge.'
+  D2:
+    title: mcmod.info, from YeOldeTanks-1.7.10-1.4.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e7ff82a5fba62853da77f755a723ea233779f2fe452c5c951109bd94ff1cc0e5
+    path: research/private/bundled/3b1dfc6f94d15ad4/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

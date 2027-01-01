@@ -1,0 +1,53 @@
+schema: 2
+id: magic-wands
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of MagicWands_Client_1.2.5_v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5a502f46bf3c7baa548d905fd118a10f37e93ccd9ac63dbaab804dac4f4ba888
+    notes: 'Version text: 1.2.5_v1. Uses ModLoader.'
+  B2:
+    title: Static inspection of MagicWands_Server_1.2.5_v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 209f39f31133a5ba711cb913c454ca931fa6475a195fa0ac3e445d26012a2631
+    notes: 'Version text: 1.2.5_v1. Uses ModLoader.'
+  mc:
+    title: 'MCArchive: magic-wands'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/magic-wands
+    group: mcarchive
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

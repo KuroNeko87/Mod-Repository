@@ -1,0 +1,91 @@
+schema: 2
+id: draconic-evolution
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Draconic-Evolution-1.7.10-1.0.2-Snapshot_5-Bugfix.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 23dcd361c2829ebc8f9cc81fab29fdb9b5acb2ce6b69ef622b6fdb1f793a8fe9
+    notes: 'Version in the code: 1.0.2-snapshot_5. Mod ID: DraconicEvolution. Declares: after:NotEnoughItems;after:NotEnoughItems;after:ThermalExpansion;after:ThermalFoundation;required-after:BrandonsCore@[1.0.0.8,);.
+      Uses Forge.'
+  D1:
+    title: mcmod.info.disabled, from Draconic-Evolution-1.7.10-1.0.2-Snapshot_5-Bugfix.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: db8301b70fbe852458013f489ca5d249665985ade92e802feeb23da30d8c0631
+    path: research/private/bundled/23dcd361c2829ebc/mcmod.info.disabled
+  B2:
+    title: Static inspection of Draconic-Evolution-1.7.10-1.0.2-Snapshot_9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f921333bdedc266fde2cac69183ed750feecf77415a98d0a548ee0c57e12a993
+    notes: 'Version in the code: 1.0.2-snapshot_9. Mod ID: DraconicEvolution. Declares: after:NotEnoughItems;after:NotEnoughItems;after:ThermalExpansion;after:ThermalFoundation;required-after:BrandonsCore@[1.0.0.10,);.
+      Uses Forge.'
+  D2:
+    title: mcmod.info.disabled, from Draconic-Evolution-1.7.10-1.0.2-Snapshot_9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: db8301b70fbe852458013f489ca5d249665985ade92e802feeb23da30d8c0631
+    path: research/private/bundled/f921333bdedc266f/mcmod.info.disabled
+  B3:
+    title: Static inspection of Draconic-Evolution-1.7.10-1.0.2h.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1c52495658bd0b4d4c024d752140e0d147230e906eda7a5b9deb333d687c7971
+    notes: 'Version in the code: 1.0.2h. Mod ID: DraconicEvolution. Declares: after:NotEnoughItems;after:NotEnoughItems;after:ThermalExpansion;after:ThermalFoundation;required-after:BrandonsCore@[1.0.0.11,);.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from Draconic-Evolution-1.7.10-1.0.2h.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7fce7b5145ad053c8ca274c67ff9fb6e75558520a5cea5634fbce4578a1e7eb5
+    path: research/private/bundled/1c52495658bd0b4d/mcmod.info
+  mr:
+    title: 'Modrinth: Draconic Evolution'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/draconic-evolution
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

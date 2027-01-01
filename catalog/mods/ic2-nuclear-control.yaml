@@ -18,6 +18,27 @@ people:
     confidence: confirmed
     direct:
     - D1
+- person: xbony2
+  role: author
+  claim:
+    value: xbony2
+    confidence: confirmed
+    direct:
+    - D7
+- person: zuxelus
+  role: author
+  claim:
+    value: Zuxelus
+    confidence: confirmed
+    direct:
+    - D7
+- person: dmf444
+  role: author
+  claim:
+    value: DMF444
+    confidence: confirmed
+    direct:
+    - D7
 licensing:
   class: unknown
   claim:
@@ -179,6 +200,760 @@ releases:
       result: not-found
       checked: '2026-12-27'
       note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.1.11
+  version:
+    value: 1.1.11
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: confirmed
+    direct:
+    - D2
+  released:
+    value: about 2012-08-19
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 38a83e9627e476ce59a1794ecee5feabee5bfa1112109791a649aa0d9b663b46
+    original_names:
+    - IC2NuclearControl_client_v1.1.11.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.1.10b-mc1.2.5
+  version:
+    value: 1.1.10b
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-07-16
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B4
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 845356e868d28bdd252b4037d27dc26401c9ba09dc3f57831d647f165429898d
+    original_names:
+    - mod_IC2NuclearControl-1.1.10b-mcpc-r1.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: unversioned-mc1.4.7
+  version:
+    value: null
+    confidence: unknown
+    note: No version text was found in the name or the file.
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-01-22
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B5
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 4d4966eb7e49a1384bdc06c722c5c49b489bb8a29fe98c4859782d47b2f998b1
+    original_names:
+    - IC2NuclearControl.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 1.5.1c-mc1.5.2
+  version:
+    value: 1.5.1c
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-05-06
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B6
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B6
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B6
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: ba37079748434edf5efa342f8aeeb366605aea58aeda4defed668aac96fb385a
+    original_names:
+    - IC2NuclearControl-1.5.1c.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.6.2b-mc1.6.4
+  version:
+    value: 1.6.2b
+    confidence: confirmed
+    direct:
+    - D5
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-08-31
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 070024eccd97241434a9c9414b7db2e3937869cb51a83cdefb355266a24ec04d
+    original_names:
+    - IC2NuclearControl-1.6.2b.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.6.2e-mc1.6.4
+  version:
+    value: 1.6.2e
+    confidence: confirmed
+    direct:
+    - D6
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-11-15
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B8
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B8
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B8
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: de91af3e02ffc143d74742da59baf93440e9a81bad4e701c982fb71f8976a636
+    original_names:
+    - IC2NuclearControl-1.6.2e-ic2-experimental.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.3.3a-exist-mc1.7.10
+  version:
+    value: 2.3.3a-Exist
+    confidence: confirmed
+    direct:
+    - B9
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D7
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B9
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B9
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B9
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B9
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 59297254fbd9aae3b60de7909d23ab81d8961c457b76bdd2a1227dc7227be1c6
+    original_names:
+    - IC2NuclearControl-2.3.3a-Exist.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.3.4a-mc1.7.10
+  version:
+    value: 2.3.4a
+    confidence: confirmed
+    direct:
+    - B10
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D8
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B10
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B10
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B10
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B10
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 25008218c0d032e84988c0cd38f2a9ab94937c9423580c591759ff2e18170bd4
+    original_names:
+    - IC2NuclearControl-2.3.4a.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.4.2a-mc1.7.10
+  version:
+    value: 2.4.2a
+    confidence: confirmed
+    direct:
+    - B11
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D9
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B11
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B11
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B11
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B11
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 498c1517a5f8a9de95463ec00aeb6229298936642968edfaaf356a75cfe3444d
+    original_names:
+    - IC2NuclearControl-2.4.2a.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.4.5a-mc1.7.10
+  version:
+    value: 2.4.5a
+    confidence: confirmed
+    direct:
+    - D10
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D10
+  released:
+    value: about 2022-05-22
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B12
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B12
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B12
+  - mod: ic2
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B12
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: d4bc664e5f71dc709d3e82f624827d19499d705d656a5c12bf34f7c7f3ea1356
+    original_names:
+    - IC2NuclearControl-2.4.5a.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
     distribution:
       archive: included
       state: awaiting-approval

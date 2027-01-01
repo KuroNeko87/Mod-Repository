@@ -1,0 +1,53 @@
+schema: 2
+id: k32-tekkit
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of K32_tekkit_3.1.2_v31.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dc6b6abfdd3cdebf47214f4e20e6a73b655d4c10caa8c46474d287b29f6eae70
+    notes: No code; images, sounds or data only.
+  D1:
+    title: credits.txt, from K32_tekkit_3.1.2_v31.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a4dbadce5a7591fbd632ff2bf0f183c952642da70df14d25719a3c47d87d8b9f
+    path: research/private/bundled/dc6b6abfdd3cdebf/credits.txt
+  D2:
+    title: change log 3.1.2 v31.txt, from K32_tekkit_3.1.2_v31.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f6a7d7fe9fb946b34581abdd1bf289c2355623db787fcf0982bf50eca5802969
+    path: research/private/bundled/dc6b6abfdd3cdebf/change log 3.1.2 v31.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: second-screen-mod
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MinecraftSecondScreenMod-1.7.10-1.1.43.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 96b5c533da5e621c9ffe470738c0216ce81b6b270078be62f6a478e454d214e1
+    notes: 'Version in the code: 1.1.43. Mod ID: maxanier_secondscreenmod. Declares: required-after:FML. Uses Forge.'
+  D1:
+    title: mcmod.info, from MinecraftSecondScreenMod-1.7.10-1.1.43.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ed23fcec34f1b2fbdb2310e5c92752e3e1b7df472a6356cb8c12c9743a82f0d7
+    path: research/private/bundled/96b5c533da5e621c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

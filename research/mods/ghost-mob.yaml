@@ -1,0 +1,44 @@
+schema: 2
+id: ghost-mob
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of GhostMobClient.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 685c1c40a9dc3122a1041c890d9254866bf7c7ce8b04376b2c2e3238eaafe313
+    notes: 'Version text: 1.1. Uses ModLoader.'
+  B2:
+    title: Static inspection of GhostMobServer.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9d490fabf5fa8f73fd7b1b3aaa7e4c0f3b5de8fc16e180c46175fdc10e075012
+    notes: 'Version text: 1.1. Uses ModLoader.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

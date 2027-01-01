@@ -1,0 +1,44 @@
+schema: 2
+id: notenoughcodecs
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of NotEnoughCodecs-0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 68540a05a36a532d6ade7e7bc62474d6a9909272278a313e956928b5501ad45e
+    notes: 'Version in the code: 0.1. Mod ID: NotEnoughCodecs.'
+  D1:
+    title: mcmod.info, from NotEnoughCodecs-0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 124fe4f72b7b1a089ec25c50038f648b155c183c7a9b99006ddd0d7b7578c1ec
+    path: research/private/bundled/68540a05a36a532d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Open the address stored in the file, or search for the original forum thread.

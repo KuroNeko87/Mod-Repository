@@ -1,0 +1,438 @@
+schema: 2
+id: gregtech
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of GregTech.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bab3a934e3d67f4484d4f68985cba5eaefc86b00372c353ca871765fbbe1eeec
+    notes: 'Version in the code: MC146_V2.90. Mod ID: GregTech_Addon. Declares: required-after:IC2; after:factorization;
+      after:Railcraft; after:ThermalExpansion; after:ThermalExpansion|Transport; after:ThermalExpansion|Energy;
+      after:ThermalExpansion|Factory; after:XyCraft; after:. Uses Forge.'
+  D1:
+    title: mcmod.info, from GregTech.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 297386f8a15c68097d3c42956711697cb537f7579cd586cbdfef9c3ec78feab8
+    path: research/private/bundled/bab3a934e3d67f44/mcmod.info
+  B2:
+    title: Static inspection of gregtechmod311.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cade11e3a5a46b466419a8991f28bc8f507705300e3b7b0632948d49837a0c54
+    notes: 'Version in the code: MC151. Mod ID: GregTech_Addon. Declares: required-after:IC2; after:factorization;
+      after:Railcraft; after:ThermalExpansion; after:ThermalExpansion|Transport; after:ThermalExpansion|Energy;
+      after:ThermalExpansion|Factory; after:XyCraft; after:. Uses Forge.'
+  D2:
+    title: mcmod.info, from gregtechmod311.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 56d5f84c612b35086df5bd6fcbfe95bcc651e33f8657abf72d40e70ab004c0ea
+    path: research/private/bundled/cade11e3a5a46b46/mcmod.info
+  B3:
+    title: Static inspection of gregtechmod408s.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 62af4c819973b7e49f690057c9be6082ad4174a7301568a4e32159a5f5cf86be
+    notes: 'Version in the code: MC162. Mod ID: gregtech_addon. Declares: required-after:IC2; after:Railcraft; after:ThermalExpansion;
+      after:ThermalExpansion|Transport; after:ThermalExpansion|Energy; after:ThermalExpansion|Factory; before:RedPowerCore;
+      before:RedPowerBase; . Uses Forge.'
+  D3:
+    title: mcmod.info, from gregtechmod408s.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a50dddd3b9971f49d4372afa93912df2f96e955af03ab5aa268f1d1412ec13f9
+    path: research/private/bundled/62af4c819973b7e4/mcmod.info
+  B4:
+    title: Static inspection of gregtech-5.08.33.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0a6fccf3492812d56468613f1783b7d06a337a014bb2e59a5e60714269de3759
+    notes: 'Version in the code: MC1710. Mod ID: gregtech_addon. Declares: required-after:IC2; after:Forestry; after:PFAAGeologica;
+      after:Thaumcraft; after:Railcraft; after:appliedenergistics2; after:ThermalExpansion; after:TwilightForest;
+      after:harvestcraft; after:magicalcr. Uses Forge.'
+  D4:
+    title: mcmod.info, from gregtech-5.08.33.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f2d1ca6f2b04d48db35a78495c15323fa6233621209aa2a6d477f19a01b674a5
+    path: research/private/bundled/0a6fccf3492812d5/mcmod.info
+  B5:
+    title: Static inspection of gregtech-5.09.19.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 617ef19da584d0f2f904e89813987adbeba2a274f1e49d2b035df3d86f2e8aa7
+    notes: 'Version in the code: MC1710. Mod ID: gregtech_addon. Declares: required-after:IC2; after:Forestry; after:PFAAGeologica;
+      after:Thaumcraft; after:Railcraft; after:appliedenergistics2; after:ThermalExpansion; after:TwilightForest;
+      after:harvestcraft; after:magicalcr. Uses Forge.'
+  D5:
+    title: mcmod.info, from gregtech-5.09.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d329b358ab9b073422ca24f9645cc8411734aae745ea87f2d71179f930d4802
+    path: research/private/bundled/617ef19da584d0f2/mcmod.info
+  B6:
+    title: Static inspection of gregtech-5.09.22.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9488b8c2550fc5d1bfcbe2330d4e8d5c8512a262e5b29bb238c3f416de3f09bd
+    notes: 'Version in the code: MC1710. Mod ID: gregtech_addon. Declares: required-after:IC2; after:Forestry; after:PFAAGeologica;
+      after:Thaumcraft; after:Railcraft; after:appliedenergistics2; after:ThermalExpansion; after:TwilightForest;
+      after:harvestcraft; after:magicalcr. Uses Forge.'
+  D6:
+    title: mcmod.info, from gregtech-5.09.22.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d329b358ab9b073422ca24f9645cc8411734aae745ea87f2d71179f930d4802
+    path: research/private/bundled/9488b8c2550fc5d1/mcmod.info
+  B7:
+    title: Static inspection of gregtech-5.09.24.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b7f72b398f2361a4820bfa9b37b608f1306508cd8f106da605649d52513a0b06
+    notes: 'Version in the code: MC1710. Mod ID: gregtech_addon. Declares: required-after:IC2; after:Forestry; after:PFAAGeologica;
+      after:Thaumcraft; after:Railcraft; after:appliedenergistics2; after:ThermalExpansion; after:TwilightForest;
+      after:harvestcraft; after:magicalcr. Uses Forge.'
+  D7:
+    title: mcmod.info, from gregtech-5.09.24.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d329b358ab9b073422ca24f9645cc8411734aae745ea87f2d71179f930d4802
+    path: research/private/bundled/b7f72b398f2361a4/mcmod.info
+  B8:
+    title: Static inspection of gregtech-5.09.25.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 659f0a03d5127806dc8d3176ec86b65db0c8439b1c03474ae410ef6f2053fcf4
+    notes: 'Version in the code: MC1710. Mod ID: gregtech_addon. Declares: required-after:IC2; after:Forestry; after:PFAAGeologica;
+      after:Thaumcraft; after:Railcraft; after:appliedenergistics2; after:ThermalExpansion; after:TwilightForest;
+      after:harvestcraft; after:magicalcr. Uses Forge.'
+  D8:
+    title: mcmod.info, from gregtech-5.09.25.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d329b358ab9b073422ca24f9645cc8411734aae745ea87f2d71179f930d4802
+    path: research/private/bundled/659f0a03d5127806/mcmod.info
+  B9:
+    title: Static inspection of gregtech-5.09.26.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4a396587d04384d93e089de9756e76cbfb9ecab2ce186ec88feaa132d62e61ec
+    notes: 'Version in the code: MC1710. Mod ID: gregtech_addon. Declares: required-after:IC2; after:Forestry; after:PFAAGeologica;
+      after:Thaumcraft; after:Railcraft; after:appliedenergistics2; after:ThermalExpansion; after:TwilightForest;
+      after:harvestcraft; after:magicalcr. Uses Forge.'
+  D9:
+    title: mcmod.info, from gregtech-5.09.26.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d329b358ab9b073422ca24f9645cc8411734aae745ea87f2d71179f930d4802
+    path: research/private/bundled/4a396587d04384d9/mcmod.info
+  B10:
+    title: Static inspection of gregtech-5.09.31.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4bdc832550f5e8c60c59a3e3cb7efda5732f65bd57195fbdc885ad00a9614a18
+    notes: 'Version in the code: MC1710. Mod ID: gregtech_addon. Declares: required-after:IC2; after:Forestry; after:PFAAGeologica;
+      after:Thaumcraft; after:Railcraft; after:appliedenergistics2; after:ThermalExpansion; after:TwilightForest;
+      after:harvestcraft; after:magicalcr. Uses Forge.'
+  D10:
+    title: mcmod.info, from gregtech-5.09.31.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d329b358ab9b073422ca24f9645cc8411734aae745ea87f2d71179f930d4802
+    path: research/private/bundled/4bdc832550f5e8c6/mcmod.info
+  B11:
+    title: Static inspection of gregtech-5.09.52.46.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 781b88df261fa57003f79459f74795dc7caf4cd05cbad333dd2de3244cf892a1
+    notes: 'Version in the code: MC1710. Mod ID: gregtech. Declares: required-after:IC2; required-after:structurelib;
+      required-after:gtnhlib@[0.6.35,); required-after:modularui@[1.1.12,); required-after:appliedenergistics2@[rv3-beta-258,);
+      after:dreamcraft; after:Fores. Uses Forge. Needs structurelib, which is not in the collection. Needs modularui,
+      which is not in the collection.'
+  D11:
+    title: mcmod.info, from gregtech-5.09.52.46.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2ed85389c77bf9c7a720d2f3545b2633ee1f537e55505e622d4421a235bd83c3
+    path: research/private/bundled/781b88df261fa570/mcmod.info
+  B12:
+    title: Static inspection of gregtech_1.7.10-5.07.07.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a71ebc21ff06423b1aa1316b03eebcdc7b4ab133e337d7cbbd8ca95820059646
+    notes: 'Version in the code: MC1710. Mod ID: gregtech_addon. Declares: required-after:IC2; after:Forestry; after:PFAAGeologica;
+      after:Thaumcraft; after:Railcraft; after:appliedenergistics2; after:ThermalExpansion; after:TwilightForest;
+      after:harvestcraft; after:magicalcr. Uses Forge.'
+  D12:
+    title: mcmod.info, from gregtech_1.7.10-5.07.07.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dd8dfc4804ca7a833e1715f0b7f48694fd2cd8204481d6188fb39f8e08b73f6f
+    path: research/private/bundled/a71ebc21ff06423b/mcmod.info
+  B13:
+    title: Static inspection of gregtech_1.7.10-5.08.32.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c2e76b41383d35b436d7bd09b71fa22bd7b8d4d45cd2f4d743031d0760d72575
+    notes: 'Version in the code: MC1710. Mod ID: gregtech_addon. Declares: required-after:IC2; after:Forestry; after:PFAAGeologica;
+      after:Thaumcraft; after:Railcraft; after:appliedenergistics2; after:ThermalExpansion; after:TwilightForest;
+      after:harvestcraft; after:magicalcr. Uses Forge.'
+  D13:
+    title: mcmod.info, from gregtech_1.7.10-5.08.32.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f2d1ca6f2b04d48db35a78495c15323fa6233621209aa2a6d477f19a01b674a5
+    path: research/private/bundled/c2e76b41383d35b4/mcmod.info
+  B14:
+    title: Static inspection of gregtech_1.7.10-5.09.09.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8128d4fd8d29b30ab52da57640630d90303fe13baa4d4da41012f4603d946252
+    notes: 'Version in the code: MC1710. Mod ID: gregtech_addon. Declares: required-after:IC2; after:Forestry; after:PFAAGeologica;
+      after:Thaumcraft; after:Railcraft; after:appliedenergistics2; after:ThermalExpansion; after:TwilightForest;
+      after:harvestcraft; after:magicalcr. Uses Forge.'
+  D14:
+    title: mcmod.info, from gregtech_1.7.10-5.09.09.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d329b358ab9b073422ca24f9645cc8411734aae745ea87f2d71179f930d4802
+    path: research/private/bundled/8128d4fd8d29b30a/mcmod.info
+  B15:
+    title: Static inspection of gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 420aa2319cd5f3a50413736d4791c63324623237c1004483c37cd49b1a742f70
+    notes: 'Version in the code: GT6-MC1710. Mod ID: gregtech. Declares: required-after:gregapi_post. Uses Forge.'
+  D15:
+    title: COPYING.logos, from gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9d9f0f93af5c77a2a5406eef86b4631c2a2dd959de482b602edee42454517baa
+    path: research/private/bundled/420aa2319cd5f3a5/COPYING.logos
+  D16:
+    title: COPYING 2.logos, from gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9d9f0f93af5c77a2a5406eef86b4631c2a2dd959de482b602edee42454517baa
+    path: research/private/bundled/420aa2319cd5f3a5/COPYING 2.logos
+  D17:
+    title: LICENSE, from gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0159b562a6b8cc6db7754367d53af3c38507c57def67714fa20b0a6d851b81b2
+    path: research/private/bundled/420aa2319cd5f3a5/LICENSE
+  D18:
+    title: LICENSE 2.logos, from gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 307fd45abe04ef1755b52b2a20254f59bdde485416b33bf9f6a4e8a4f88d125f
+    path: research/private/bundled/420aa2319cd5f3a5/LICENSE 2.logos
+  D19:
+    title: LICENSE.logos, from gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 307fd45abe04ef1755b52b2a20254f59bdde485416b33bf9f6a4e8a4f88d125f
+    path: research/private/bundled/420aa2319cd5f3a5/LICENSE.logos
+  D20:
+    title: LICENSE 2.assets, from gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e2aaec4ccc681649063335b6c4991fd52570d15f45bd0af97c1cee3cb0375299
+    path: research/private/bundled/420aa2319cd5f3a5/LICENSE 2.assets
+  D21:
+    title: COPYING.assets, from gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499
+    path: research/private/bundled/420aa2319cd5f3a5/COPYING.assets
+  D22:
+    title: LICENSE.assets, from gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e2aaec4ccc681649063335b6c4991fd52570d15f45bd0af97c1cee3cb0375299
+    path: research/private/bundled/420aa2319cd5f3a5/LICENSE.assets
+  D23:
+    title: mcmod.info, from gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f1cf1653522fb3d683f05b5da9f15f2b4af6538dc6185f400ca062056733a892
+    path: research/private/bundled/420aa2319cd5f3a5/mcmod.info
+  D24:
+    title: COPYING.LESSER, from gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118
+    path: research/private/bundled/420aa2319cd5f3a5/COPYING.LESSER
+  D25:
+    title: COPYING, from gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+    path: research/private/bundled/420aa2319cd5f3a5/COPYING
+  D26:
+    title: COPYING 2.assets, from gregtech_1.7.10-6.15.08-unofficial.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499
+    path: research/private/bundled/420aa2319cd5f3a5/COPYING 2.assets
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

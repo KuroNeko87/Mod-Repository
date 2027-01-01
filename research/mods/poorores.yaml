@@ -1,0 +1,43 @@
+schema: 2
+id: poorores
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of PoorOres-1.7.10-1.4.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d1a078f3855b966590066ce57e25a29f8be0981dbeaea74767aed7ab5dfd480c
+    notes: 'Version in the code: 1.7.10-1.4.8. Mod ID: PoorOres. Uses Forge.'
+  D1:
+    title: mcmod.info, from PoorOres-1.7.10-1.4.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5a14178c094fb0a4ee04dbbeaea8272c5435fb4bd124119afaf450f4404c5174
+    path: research/private/bundled/d1a078f3855b9665/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

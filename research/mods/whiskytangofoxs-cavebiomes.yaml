@@ -1,0 +1,63 @@
+schema: 2
+id: whiskytangofoxs-cavebiomes
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of WTFCaveBiomes-1.7.10_v1.53.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 48e4d8b7a19a7abd6eaebd18ad6dd27b8de79e0586f77b9c5f10e2d8cb8b61e8
+    notes: 'Version in the code: 1.53. Mod ID: CaveBiomes. Declares: after:UndergroundBiomes;required-after:WTFCore@[1.64,);required-after:TextureGeneratorLib.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from WTFCaveBiomes-1.7.10_v1.53.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c4938022fd1c09ad46e45850219211d4658c083858c840f795a4728cfa81356a
+    path: research/private/bundled/48e4d8b7a19a7abd/mcmod.info
+  B2:
+    title: Static inspection of WTFCaveBiomes-1.7.10_v1.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4a3fad6810835357ba0e1fc4aa56ff18cc6d10b55a54c5d6480bd0d0d6138543
+    notes: 'Version in the code: 1.6. Mod ID: CaveBiomes. Declares: after:UndergroundBiomes;required-after:WTFCore@[1.7,);required-after:TextureGeneratorLib.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from WTFCaveBiomes-1.7.10_v1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c4938022fd1c09ad46e45850219211d4658c083858c840f795a4728cfa81356a
+    path: research/private/bundled/4a3fad6810835357/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

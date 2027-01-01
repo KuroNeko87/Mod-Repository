@@ -46,10 +46,219 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of IC2NuclearControl_client_v1.1.11.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 38a83e9627e476ce59a1794ecee5feabee5bfa1112109791a649aa0d9b663b46
+    notes: 'Mod ID: mod_IC2NuclearControl. Uses ModLoader and Forge.'
+  D2:
+    title: mcmod.info, from IC2NuclearControl_client_v1.1.11.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 239609a7a90644743682cb13e38a25827838bca722e96815e7ed2193bed5e3bd
+    path: research/private/bundled/38a83e9627e476ce/mcmod.info
+  B4:
+    title: Static inspection of mod_IC2NuclearControl-1.1.10b-mcpc-r1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 845356e868d28bdd252b4037d27dc26401c9ba09dc3f57831d647f165429898d
+    notes: Uses Forge. Contains Minecraft classes net/minecraft/server/mod_IC2NuclearControl.
+  B5:
+    title: Static inspection of IC2NuclearControl.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4d4966eb7e49a1384bdc06c722c5c49b489bb8a29fe98c4859782d47b2f998b1
+    notes: 'Version in the code: 1.4.6. Mod ID: IC2NuclearControl. Declares: after:IC2. Uses Forge.'
+  D3:
+    title: mcmod.info, from IC2NuclearControl.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 49bfc40706ace4d2210b97d5ebd356fa63b6c0114c12bd7464620159066a41d7
+    path: research/private/bundled/4d4966eb7e49a138/mcmod.info
+  B6:
+    title: Static inspection of IC2NuclearControl-1.5.1c.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ba37079748434edf5efa342f8aeeb366605aea58aeda4defed668aac96fb385a
+    notes: 'Version in the code: 1.5.1c. Mod ID: IC2NuclearControl. Declares: after:IC2. Uses Forge.'
+  D4:
+    title: mcmod.info, from IC2NuclearControl-1.5.1c.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2375f34fc6be5b7de0ebee867c16f5cf9181c2e37e7cc4ae100611a4630f2107
+    path: research/private/bundled/ba37079748434edf/mcmod.info
+  B7:
+    title: Static inspection of IC2NuclearControl-1.6.2b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 070024eccd97241434a9c9414b7db2e3937869cb51a83cdefb355266a24ec04d
+    notes: 'Version in the code: 1.6.2b. Mod ID: IC2NuclearControl. Declares: after:IC2. Uses Forge.'
+  D5:
+    title: mcmod.info, from IC2NuclearControl-1.6.2b.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a97d5baabab7f1ccd1082b90893835f27e7dbcf88fd34fd0c715ee6433e3eb87
+    path: research/private/bundled/070024eccd972414/mcmod.info
+  B8:
+    title: Static inspection of IC2NuclearControl-1.6.2e-ic2-experimental.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: de91af3e02ffc143d74742da59baf93440e9a81bad4e701c982fb71f8976a636
+    notes: 'Version in the code: 1.6.2e. Mod ID: IC2NuclearControl. Declares: after:IC2. Uses Forge.'
+  D6:
+    title: mcmod.info, from IC2NuclearControl-1.6.2e-ic2-experimental.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c27c83bdcee4be73e560e9fd0b8f87cc1ca91b62b7210e0ae8ea8223d791f6ef
+    path: research/private/bundled/de91af3e02ffc143/mcmod.info
+  B9:
+    title: Static inspection of IC2NuclearControl-2.3.3a-Exist.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 59297254fbd9aae3b60de7909d23ab81d8961c457b76bdd2a1227dc7227be1c6
+    notes: 'Version in the code: 2.3.3a-Exist. Mod ID: IC2NuclearControl. Declares: required-after:IC2. Uses Forge.'
+  D7:
+    title: mcmod.info, from IC2NuclearControl-2.3.3a-Exist.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16b0fad4350bddcfa7d0881dad2ffab0f483b9b2669cce59bb4bbf961beba66a
+    path: research/private/bundled/59297254fbd9aae3/mcmod.info
+  B10:
+    title: Static inspection of IC2NuclearControl-2.3.4a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 25008218c0d032e84988c0cd38f2a9ab94937c9423580c591759ff2e18170bd4
+    notes: 'Version in the code: 2.3.4a. Mod ID: IC2NuclearControl. Declares: required-after:IC2. Uses Forge.'
+  D8:
+    title: mcmod.info, from IC2NuclearControl-2.3.4a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16b0fad4350bddcfa7d0881dad2ffab0f483b9b2669cce59bb4bbf961beba66a
+    path: research/private/bundled/25008218c0d032e8/mcmod.info
+  B11:
+    title: Static inspection of IC2NuclearControl-2.4.2a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 498c1517a5f8a9de95463ec00aeb6229298936642968edfaaf356a75cfe3444d
+    notes: 'Version in the code: 2.4.2a. Mod ID: IC2NuclearControl. Declares: required-after:IC2. Uses Forge.'
+  D9:
+    title: mcmod.info, from IC2NuclearControl-2.4.2a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16b0fad4350bddcfa7d0881dad2ffab0f483b9b2669cce59bb4bbf961beba66a
+    path: research/private/bundled/498c1517a5f8a9de/mcmod.info
+  B12:
+    title: Static inspection of IC2NuclearControl-2.4.5a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d4bc664e5f71dc709d3e82f624827d19499d705d656a5c12bf34f7c7f3ea1356
+    notes: 'Version in the code: 2.4.5a. Mod ID: IC2NuclearControl. Declares: required-after:IC2. Uses Forge.'
+  D10:
+    title: mcmod.info, from IC2NuclearControl-2.4.5a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5ca949035f86b873c45570919b04cfd873fefa060457f4af7ae7fddb57869b97
+    path: research/private/bundled/d4bc664e5f71dc70/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

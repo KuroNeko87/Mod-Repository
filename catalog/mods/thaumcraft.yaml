@@ -2,14 +2,14 @@ schema: 2
 id: thaumcraft
 record_level: full
 name:
-  value: Thaumcraft 2
+  value: Thaumcraft
   confidence: probable
   direct:
   - B1
   indirect:
   - F1
 kind: mod
-summary: Magic based on vis, wands, seals and research.
+summary: 'Azanor''s magic mod, covering Thaumcraft 2, 3 and 4: research, wands, essentia and arcane infusion.'
 people:
 - person: azanor
   role: author
@@ -19,6 +19,55 @@ people:
     direct:
     - mc
     - fr
+- person: wasliebob
+  role: author
+  claim:
+    value: Wasliebob
+    confidence: confirmed
+    direct:
+    - D8
+- person: iguana-man
+  role: author
+  claim:
+    value: iguana_man
+    confidence: confirmed
+    direct:
+    - D9
+- person: lycaon
+  role: author
+  claim:
+    value: lycaon
+    confidence: confirmed
+    direct:
+    - D9
+- person: xandergryphon
+  role: author
+  claim:
+    value: XanderGryphon
+    confidence: confirmed
+    direct:
+    - D9
+- person: glee8e
+  role: author
+  claim:
+    value: glee8e
+    confidence: confirmed
+    direct:
+    - D16
+- person: ganymedes01
+  role: author
+  claim:
+    value: ganymedes01
+    confidence: confirmed
+    direct:
+    - D17
+- person: djgiannuzz
+  role: author
+  claim:
+    value: DjGiannuzz
+    confidence: confirmed
+    direct:
+    - D19
 licensing:
   class: unknown
   claim:
@@ -103,9 +152,837 @@ releases:
     gaps:
     - Exact release date
     - Original terms
+- id: 2.1.2
+  version:
+    value: 2.1.2
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F2
+    note: MCArchive holds the same file as "ThaumCraft-2.1.2.zip".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-04-15
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a1727f0832fd9020484d3e33720069b90a3bfd0f2e69ff09ab84c2fd74c27115
+    original_names:
+    - Thaumcraft2.1.2.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/thaumcraft?gvsn=1.2.5
+      hash: sha256:a1727f0832fd9020484d3e33720069b90a3bfd0f2e69ff09ab84c2fd74c27115
+      checked: '2027-01-01'
+      note: Listed there as "ThaumCraft-2.1.2.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 3.0.3-mc1.4.7
+  version:
+    value: 3.0.3
+    confidence: confirmed
+    direct:
+    - D2
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: confirmed
+    direct:
+    - D2
+  released:
+    value: about 2013-02-01
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: ce010acb0a8016ff2606bc386735f2ae4d70ca6f9ef034e667b4d65dcfc3e727
+    original_names:
+    - Thaumcraft.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 3.0.5e-mc1.5.2
+  version:
+    value: 3.0.5e
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D4
+  released:
+    value: about 2013-05-26
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B4
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 38c2f9ceb76124150289aaf8f8d051176383876da8c92d65e24447f709d09a65
+    original_names:
+    - Thaumcraft3.0.5e.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 4.1.0g-mc1.6.4
+  version:
+    value: 4.1.0g
+    confidence: confirmed
+    direct:
+    - D7
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D7
+  released:
+    value: about 2014-03-10
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B5
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: e9dc2ee437230982f3175981502b602712fd713615f371aa049e1947e2726d3e
+    original_names:
+    - Thaumcraft4.1.0g.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.1.2-mc1.6.4
+  version:
+    value: 1.1.2
+    confidence: confirmed
+    direct:
+    - B6
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B6
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B6
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B6
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 9ec4d5b82ca27806031f6d1bfe148e513086cde2613e33e3e51ad0b17752e142
+    original_names:
+    - ThaumcraftExtras-1.6.4-1.1.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.6.x-1e-mc1.6.4
+  version:
+    value: 1.6.X-1e
+    confidence: confirmed
+    direct:
+    - D9
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D9
+  released:
+    value: about 2013-11-30
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: f9faf0115e6890771a2dc3f844dec6b26bf3046ebc2ffd9bbdbfba130ebbf816
+    original_names:
+    - thaumcraftmobaspects-1.6.X-1e-build2.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 4.2.3.5-mc1.7.10
+  version:
+    value: 4.2.3.5
+    confidence: confirmed
+    direct:
+    - D11
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D11
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B8
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B8
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B8
+  - mod: baubles
+    claim:
+      value: Required ([1.0.1.10,))
+      confidence: confirmed
+      direct:
+      - B8
+  licensing:
+    class: open-source
+    claim:
+      value: GNU Affero GPL
+      confidence: confirmed
+      direct:
+      - D14
+  files:
+  - sha256: 3dba9786966974701578a658d1bb369bf35bdf5f363079f5ac9c4910a39113be
+    original_names:
+    - Thaumcraft-1.7.10-4.2.3.5.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 1.5.39-mc1.7.10
+  version:
+    value: 1.5.39
+    confidence: confirmed
+    direct:
+    - D16
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D16
+  released:
+    value: about 2025-08-26
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B9
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B9
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B9
+  licensing:
+    class: open-source
+    claim:
+      value: GNU Affero GPL
+      confidence: confirmed
+      direct:
+      - D14
+  files:
+  - sha256: 1b411a54c3fccdb3f7259dfa6bdd11bea8701e3f94515ef78245abd85c97c1f4
+    original_names:
+    - Thaumcraft4Tweaks-1.5.39.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 1.4.2-mc1.7.10
+  version:
+    value: 1.4.2
+    confidence: confirmed
+    direct:
+    - D17
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B10
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B10
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B10
+  - mod: buildcraft
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B10
+  licensing:
+    class: open-source
+    claim:
+      value: GNU Affero GPL
+      confidence: confirmed
+      direct:
+      - D14
+  files:
+  - sha256: 22808bd1c0dd77572f33bc687eae8b9d66c549dc38dd4959ae322ce18a4c152b
+    original_names:
+    - ThaumcraftGates-1.4.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 2a-mc1.7.10
+  version:
+    value: 2A
+    confidence: confirmed
+    direct:
+    - D18
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B11
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B11
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B11
+  licensing:
+    class: open-source
+    claim:
+      value: GNU Affero GPL
+      confidence: confirmed
+      direct:
+      - D14
+  files:
+  - sha256: a9e5f3b49fcac4f899fb508435edb112881668860023006cd84020410557a1fe
+    original_names:
+    - ThaumcraftMobAspects-1.7.2-2A.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.7a-mc1.7.10
+  version:
+    value: 1.7a
+    confidence: confirmed
+    direct:
+    - D19
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D19
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B12
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B12
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B12
+  licensing:
+    class: open-source
+    claim:
+      value: GNU Affero GPL
+      confidence: confirmed
+      direct:
+      - D14
+  files:
+  - sha256: d39e6c8fc27709b04d58ec4c1b625648776dbf01cdf7af2d51388ee215d5d4e8
+    original_names:
+    - thaumcraftneiplugin-1.7.10-1.7a.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
 categories:
 - Magic
 aliases:
 - ThaumCraft
 wanted:
 - 2.1.0 to 2.1.6c (on MCArchive)
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/838839-100-thaumcraft/
+  state: not-opened
+- type: link-in-the-file
+  url: http://wasliebob.nl/TCE.html
+  state: not-opened
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/2011841-thaumcraft
+  state: not-opened

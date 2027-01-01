@@ -1,0 +1,87 @@
+schema: 2
+id: extratic
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of ExtraTiC-1.6.4-0.8.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c59fb87943f009bad1d9c171b48075c41a00c0ea0d320769ae0a440b94be9568
+    notes: 'Version in the code: 0.8.4. Mod ID: ExtraTiC. Declares: required-after:TConstruct;after:Metallurgy3Base@[3.4.0,];after:Natura;after:Mekanisum;after:AppliedEnergistics;after:BiomesOPlenty;after:TSteelworks.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ExtraTiC-1.6.4-0.8.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b59cbdf4a1cd0689af05320361d9ceaaff02533b14e535bd5d967214894d1e81
+    path: research/private/bundled/c59fb87943f009ba/mcmod.info
+  B2:
+    title: Static inspection of ExtraTiC-1.7.10-1.4.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 318e569d097d17bdd8fdfda71de2e1ccd6ab55b7a8bf52d7ad853bb9fd832bfb
+    notes: 'Version in the code: 1.4.5. Mod ID: ExtraTiC. Declares: required-after:TConstruct;after:Metallurgy@[4.0.4,];after:Natura;after:Mekanisum;after:appliedenergistics2;after:BiomesOPlenty;after:TSteelworks;after:BigReactors;after:ExtraUtilities;after:harvestcra.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from ExtraTiC-1.7.10-1.4.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 79a3bad835695d06ac85461f7dbeb1c2407e2baee6f5859ad29cf656c6dd51f1
+    path: research/private/bundled/318e569d097d17bd/mcmod.info
+  B3:
+    title: Static inspection of ExtraTiC-1.7.10-1.4.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 59788ba4dc3dcaef029a41b4edff9c65a1161841121a61a7c4e5f8d36ac9c5e5
+    notes: 'Version in the code: 1.4.6. Mod ID: ExtraTiC. Declares: required-after:TConstruct;after:Metallurgy@[4.0.4,];after:Natura;after:Mekanisum;after:appliedenergistics2;after:BiomesOPlenty;after:TSteelworks;after:BigReactors;after:ExtraUtilities;after:harvestcra.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from ExtraTiC-1.7.10-1.4.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c27f129c05a949c33825da23349d3214d81973dc68e869d9723d583b93590ac5
+    path: research/private/bundled/59788ba4dc3dcaef/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

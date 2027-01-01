@@ -1,6 +1,6 @@
 schema: 2
 id: lmm-sa
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -37,10 +37,46 @@ sources:
     rights: private-research
     url: https://w.atwiki.jp/littlemaidmob/pages/16.html
     group: lmwiki
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B2:
+    title: Static inspection of littleMaidMob-1_5_2-2-SA_mdl+mdltex_v1a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 12f9165f55f23cc39c4da1a1cb7555ebe0e6870202bd3ed86e8e0a9a03ed352a
+    notes: No descriptive text found.
+  D1:
+    title: readme.txt, from littleMaidMob-1_5_2-2-SA_mdl+mdltex_v1a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4a6ed457b1be8c5bb0f47fdeec79496ccb9171c17d687b3665b0996f3023dc3a
+    path: research/private/bundled/12f9165f55f23cc3/readme.txt
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

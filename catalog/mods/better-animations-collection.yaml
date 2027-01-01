@@ -111,6 +111,75 @@ releases:
     confidence: confirmed
     direct:
     - ba
+- id: '1'
+  version:
+    value: '1'
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-06-26
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: probable
+    direct:
+    - B2
+    note: Replaces game classes directly.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: ca58bea0f66c06d01d2956ab013648b5cba11af73aff96ddcf0c8b1ee68decf4
+    original_names:
+    - BetterAnimationsCollection-v1.rar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
 categories:
 - Graphics
 links:

@@ -1,0 +1,52 @@
+schema: 2
+id: shoulder-surfing
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ShoulderSurfing-1.7.10-2.4.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 75ab193022070c547a31eccf2de3f58459403bff218888f8f4216c7d585765d6
+    notes: 'Version in the code: 2.3.2. Mod ID: shouldersurfing. Uses Forge.'
+  D1:
+    title: mcmod.info, from ShoulderSurfing-1.7.10-2.4.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b3dfe47c64a90dd9f0242689f37cba2879cabc5b71c141e846045f554dc43a8f
+    path: research/private/bundled/75ab193022070c54/mcmod.info
+  mr:
+    title: 'Modrinth: Shoulder Surfing Reloaded'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/shoulder-surfing-reloaded
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

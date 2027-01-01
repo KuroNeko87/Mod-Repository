@@ -1,6 +1,6 @@
 schema: 2
 id: powercraft
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -91,10 +91,73 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B3:
+    title: Static inspection of PowerCraft.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bdf062c57cc8a072e9cde757c235c02378da866bfe3f104f52d26c112bca3041
+    notes: 'Version text: 2.5 for 1.2.5. Uses ModLoader and Forge.'
+  D7:
+    title: changelog.txt, from PowerCraft.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89bfd41499973f2bd8877ef4fb5b560d116788ee2642ce648b7a2b612d9eaede
+    path: research/private/bundled/bdf062c57cc8a072/README/changelog.txt
+  D8:
+    title: LICENSE.txt, from PowerCraft.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0f873b3c9206927483acfe3ca7e102f2e0024e17ebd98731ccd48b097171f37e
+    path: research/private/bundled/bdf062c57cc8a072/README/LICENSE.txt
+  D9:
+    title: readme.txt, from PowerCraft.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b0a24b0af03ff2b7e14e1392a421c500669e3152fa3e55e69c33c7c3bb8bb70a
+    path: research/private/bundled/bdf062c57cc8a072/README/readme.txt
+  D10:
+    title: readme.txt~, from PowerCraft.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8500da1510cdbe9db746f0743abeaa288145665382915470e5856c0f15875ed6
+    path: research/private/bundled/bdf062c57cc8a072/README/readme.txt~
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

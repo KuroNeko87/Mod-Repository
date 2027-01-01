@@ -1,0 +1,85 @@
+schema: 2
+id: geostrata
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of GeoStrata 1.6 v23b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: afd68aa6ca1222a0f53ee25323c18bd3c2473c346a15345b216c9ef1042a0414
+    notes: 'Version in the code: Gamma. Mod ID: GeoStrata. Declares: required-after:DragonAPI. Uses Forge.'
+  B2:
+    title: Static inspection of GeoStrata 1.7.10 V16b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8fdf8079eab1b39aab299a6a53f2209d117655abbb3ea22ab786bd53e300bf58
+    notes: 'Mod ID: GeoStrata. Declares: required-after:DragonAPI. Uses Forge.'
+  D1:
+    title: license.txt, from GeoStrata 1.7.10 V16b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/8fdf8079eab1b39a/license.txt
+  D2:
+    title: mcmod.info, from GeoStrata 1.7.10 V16b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 359ffb711963ab4c31db336a6c39e2bb989e94736fb18312f3e0fadc793a35bd
+    path: research/private/bundled/8fdf8079eab1b39a/mcmod.info
+  D3:
+    title: License.txt, from GeoStrata 1.7.10 V16b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/8fdf8079eab1b39a/Reika/GeoStrata/License.txt
+  D4:
+    title: README.md, from GeoStrata 1.7.10 V16b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: afe2f6758c0adb0b9a86aebfd30a450a5e2d3cd579b2da6e00135268eecfc925
+    path: research/private/bundled/8fdf8079eab1b39a/Reika/GeoStrata/README.md
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

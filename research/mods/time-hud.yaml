@@ -1,0 +1,43 @@
+schema: 2
+id: time-hud
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of Time HUD bp1.6.4(4.0.1.7).jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e6c00ada717977989e96097900ed444f842fe1627bc8a5b4d816289b423f3200
+    notes: 'Mod ID: timehud. Uses Forge.'
+  D1:
+    title: mcmod.info, from Time HUD bp1.6.4(4.0.1.7).jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1d99b02e1f41aa9867013f6710cb21091f00af9b50a2cae89f294959b05c8f20
+    path: research/private/bundled/e6c00ada71797798/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,213 @@
+schema: 2
+id: metallurgy
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Metallurgy_Base_Metals_2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b9d87c03400e77c00afdc4b52f61e5a65ef27d3421f4b75ba33fd0a01d9d4077
+    notes: 'Version in the code: 2.3.2. Mod ID: MetallurgyBase. Declares: after:MetallurgyCore. Uses ModLoader and
+      Forge.'
+  B2:
+    title: Static inspection of Metallurgy_Core_2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e6cb5b49b1d1db559dae3d604f28f925f1c9fe683631d9be98e74d96d4473891
+    notes: 'Version in the code: 2.3.4. Mod ID: MetallurgyCore. Uses ModLoader and Forge.'
+  B3:
+    title: Static inspection of Metallurgy_Ender_Metals_2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 37fa0c1882122b8a8b5d27149c774fdd78c8e902264079d8175a7afb71660363
+    notes: 'Version in the code: 2.3.2. Mod ID: MetallurgyEnder. Declares: after:MetallurgyCore. Uses ModLoader
+      and Forge.'
+  B4:
+    title: Static inspection of Metallurgy_Fantasy_Metals_2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 99c94e280efa47e8cfb97039f406e0d7f12f74856998f78cddbf24fc68763a2d
+    notes: 'Version in the code: 2.3.2. Mod ID: MetallurgyFantasy. Declares: after:MetallurgyCore. Uses ModLoader
+      and Forge.'
+  B5:
+    title: Static inspection of Metallurgy_Nether_Metals_2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 793c2b10081120eb1de07d01d072e99f81b2a6b5609e6337089a76156d2380bd
+    notes: 'Version in the code: 2.3.2. Mod ID: MetallurgyNether. Declares: after:MetallurgyCore. Uses ModLoader
+      and Forge.'
+  B6:
+    title: Static inspection of Metallurgy_Precious_Metals_2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d681006e6f9615a5551bcad9c06b60598e8f4fcd012cd5f96c58596c3676b804
+    notes: 'Version in the code: 2.3.2. Mod ID: MetallurgyPrecious. Declares: after:MetallurgyCore. Uses ModLoader
+      and Forge.'
+  B7:
+    title: Static inspection of Metallurgy_Utility_Ores_2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7ced945801af52177f38e044d696d7e38fc8df106850a41defbe2206bc1ed27b
+    notes: 'Version in the code: 2.3.3. Mod ID: MetallurgyUtility. Declares: after:MetallurgyCore. Uses ModLoader
+      and Forge.'
+  B8:
+    title: Static inspection of Metallurgy 3.0.0.0.11.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 82ab877dbd6fd5d9cdfc02765c450049e723567afa354db5a68c28b31836ddc5
+    notes: 'Version in the code: 1. Mod ID: Ideas. Uses Forge.'
+  B9:
+    title: Static inspection of Metallurgy-1.6.4-3.4.0.29.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6c607a134b862fd5a5ec2ab09fe6c0919b2cce9074ab6d4e121eb3f261914da1
+    notes: 'Version in the code: 3.4.0. Mod ID: Metallurgy3Core. Declares: required-after:KeithyUtils@[1.3,];after:Thaumcraft@[4.0.5,].
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Metallurgy-1.6.4-3.4.0.29.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2afdfd0c40c32fa40ab3022aea79ab7093b19777e21d3b99770cba3a89d6c6db
+    path: research/private/bundled/6c607a134b862fd5/mcmod.info
+  B10:
+    title: Static inspection of Metallurgy-1.6.4-3.4.1.32.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b0d29ab8b74fd143b35c5a4d79a195c280aae61fdccb4779acb7d3ab63539ea2
+    notes: 'Version in the code: 3.4.1. Mod ID: Metallurgy3Core. Declares: required-after:KeithyUtils@[1.3,];after:Thaumcraft@[4.0.5,].
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from Metallurgy-1.6.4-3.4.1.32.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 558e05d611762e9bd260266c4dfaa746765650c059f54a1f98d758b6fff200fb
+    path: research/private/bundled/b0d29ab8b74fd143/mcmod.info
+  B11:
+    title: Static inspection of Metallurgy-1.7.10-4.0.6.80.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1733aa799020701f7675016fadb8ea2eeb59961533f1ad19b0f46e4053cf2d5d
+    notes: 'Version in the code: 4.0.6. Mod ID: Metallurgy. Declares: required-after:MetallurgyCore@[4.0.4,];before:UndergroundBiomes;after:Botania;after:TConstruct.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from Metallurgy-1.7.10-4.0.6.80.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9863b2ea8261b436916974c1d8f5608310ee7d9b46749680d60cf7f98b34a447
+    path: research/private/bundled/1733aa799020701f/mcmod.info
+  B12:
+    title: Static inspection of Metallurgy-1.7.10-4.0.8.97.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1da443bc5a8a640b164fa0f9708fa2194a06cbca150a1f91308eef10cc618e3a
+    notes: 'Version in the code: 4.0.8. Mod ID: Metallurgy. Declares: required-after:MetallurgyCore@[4.0.4,];before:UndergroundBiomes;after:Botania;after:TConstruct.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from Metallurgy-1.7.10-4.0.8.97.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cbcd07d5660880ea30c506d02d3cea15cee431bef7bf691261ce9a59c978657f
+    path: research/private/bundled/1da443bc5a8a640b/mcmod.info
+  B13:
+    title: Static inspection of Metallurgy-1.7.10-4.0.9.148.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ee05f0489454237598e1005f18166da65fd63b6d4428cb8b63a54bcebad297b1
+    notes: 'Version in the code: 4.0.9. Mod ID: Metallurgy. Declares: required-after:MetallurgyCore@[4.0.5,];before:UndergroundBiomes;after:Botania;after:TConstruct.
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from Metallurgy-1.7.10-4.0.9.148.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f08ffa4b33467458165a15789f14654945298d389fb1dc0d9b2eaaf952bfa908
+    path: research/private/bundled/ee05f04894542375/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

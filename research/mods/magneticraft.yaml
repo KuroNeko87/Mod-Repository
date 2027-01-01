@@ -1,0 +1,82 @@
+schema: 2
+id: magneticraft
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of magneticraft-0.5.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 36ca680957a254682f17dbae1aeb29660db393769a282624beb921c6c25e3378
+    notes: 'Version in the code: 0.5.1. Mod ID: Magneticraft. Declares: required-after:ForgeMultipart;after:BuildCraft|Core;after:CoFHCore;after:IC2;after:Railcraft;after:ImmersiveEngineering.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from magneticraft-0.5.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8bf79e9c761ba33ce2a57a1e8e8eb9670b0f96c93f7f28f4b0565b39d1499501
+    path: research/private/bundled/36ca680957a25468/mcmod.info
+  B2:
+    title: Static inspection of magneticraft-0.6.0-final.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 55fdd5377b9d0164d507885d8449b57d4c8bda1ce960ff66659d223f981bec48
+    notes: 'Version in the code: 0.6.0-final. Mod ID: Magneticraft. Declares: required-after:ForgeMultipart;after:BuildCraft|Core;after:CoFHCore;after:IC2;after:Railcraft;after:ImmersiveEngineering.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from magneticraft-0.6.0-final.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 83ce6c45dbf56636a6f4064ea07ecf20600b2ecbf213cd0e7d743032ecb4438b
+    path: research/private/bundled/55fdd5377b9d0164/mcmod.info
+  B3:
+    title: Static inspection of magneticraft-0.6.1-final.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 47bdf6e08c40e2c3a551d5e4c411dbbed42a9009b8b7bcc88922479746e7e732
+    notes: 'Version in the code: 0.6.0-final. Mod ID: Magneticraft. Declares: required-after:ForgeMultipart;after:BuildCraft|Core;after:CoFHCore;after:IC2;after:Railcraft;after:ImmersiveEngineering.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from magneticraft-0.6.1-final.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 83ce6c45dbf56636a6f4064ea07ecf20600b2ecbf213cd0e7d743032ecb4438b
+    path: research/private/bundled/47bdf6e08c40e2c3/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

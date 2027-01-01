@@ -1,0 +1,44 @@
+schema: 2
+id: more-villages-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of MoreVillagesModClient.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 76815ffe66a9ad184f3bbdbd677866b02a635097047a0bfd5c9c374910714c01
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of MoreVillagesModServer.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c9e9a1a94ba8d86bafcd7f36a3e01bceef04a920c469c3c95f7a34655ed4d6dd
+    notes: No descriptive text found.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

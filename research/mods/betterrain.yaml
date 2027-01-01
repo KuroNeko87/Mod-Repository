@@ -1,0 +1,61 @@
+schema: 2
+id: betterrain
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BetterRain-1.7.10-1.0.2.2BETA.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6584455999f7be5ea29495807dd22cff159e697cfdfa275b00bb920c8ae310a7
+    notes: 'Version in the code: 1.0.2.2BETA. Mod ID: betterrain. Uses Forge.'
+  D1:
+    title: mcmod.info, from BetterRain-1.7.10-1.0.2.2BETA.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f804672a8e6a116369fd9cf7e74adf79c35e06eff31154d12c89a306657d9e75
+    path: research/private/bundled/6584455999f7be5e/mcmod.info
+  B2:
+    title: Static inspection of BetterRain-1.7.10-1.0.2.5BETA.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1b53f9706a2b813ed9965144c71201ab48510d81bb5330de8fcd4595c68b1985
+    notes: 'Version in the code: 1.0.2.5BETA. Mod ID: betterrain. Uses Forge.'
+  D2:
+    title: mcmod.info, from BetterRain-1.7.10-1.0.2.5BETA.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a6e729946b16496dcc701ed811be128e3bb2478663d8c3096b4834531df1f6ba
+    path: research/private/bundled/1b53f9706a2b813e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

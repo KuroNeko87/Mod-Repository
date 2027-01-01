@@ -18,6 +18,83 @@ people:
     confidence: confirmed
     direct:
     - D1
+- person: alblaka
+  role: author
+  claim:
+    value: Alblaka
+    confidence: confirmed
+    direct:
+    - D3
+- person: player
+  role: author
+  claim:
+    value: Player
+    confidence: confirmed
+    direct:
+    - D3
+- person: alexthesax
+  role: author
+  claim:
+    value: alexthesax
+    confidence: confirmed
+    direct:
+    - D3
+- person: elementalist
+  role: author
+  claim:
+    value: Elementalist
+    confidence: confirmed
+    direct:
+    - D3
+- person: richardg
+  role: author
+  claim:
+    value: RichardG
+    confidence: confirmed
+    direct:
+    - D3
+- person: feanturi
+  role: author
+  claim:
+    value: Feanturi
+    confidence: confirmed
+    direct:
+    - D3
+- person: tahu44
+  role: author
+  claim:
+    value: tahu44
+    confidence: confirmed
+    direct:
+    - D3
+- person: lurch1985
+  role: author
+  claim:
+    value: Lurch1985
+    confidence: confirmed
+    direct:
+    - D3
+- person: thunderdark
+  role: author
+  claim:
+    value: Thunderdark
+    confidence: confirmed
+    direct:
+    - D6
+- person: gregoriust
+  role: author
+  claim:
+    value: GregoriusT
+    confidence: confirmed
+    direct:
+    - D6
+- person: drashian
+  role: author
+  claim:
+    value: Drashian
+    confidence: confirmed
+    direct:
+    - D6
 licensing:
   class: unknown
   claim:
@@ -171,6 +248,799 @@ releases:
       state: awaiting-approval
   research:
     status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.97-mc1.2.5
+  version:
+    value: '1.97'
+    confidence: confirmed
+    direct:
+    - B3
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-07-30
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 3702775001f6b09f8b5ec232f5b9c5ed65a60bbb60296bdbc2627b29d7836923
+    original_names:
+    - Industrial-Craft-2-v1.97-Bukkit-1.2.5.rar
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/ic2?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: bdcc67716099ecd73d3be0fc75a2ed0697876c621b2449583268f8f6927331e6
+    original_names:
+    - industrialcraft2-1.97-mcpc1.2.5-r7.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/ic2?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.95b
+  version:
+    value: 1.95b
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F2
+    note: MCArchive holds the same file as "industrialcraft-2-client_1.95b.jar".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-04-25
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 5346a2189af3c4c1c21fd1cb201db84e2a8661a7dd7c0c24a92a51d156a98f95
+    original_names:
+    - industrialcraft-2-client_1.95b.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ic2?gvsn=1.2.5
+      hash: sha256:5346a2189af3c4c1c21fd1cb201db84e2a8661a7dd7c0c24a92a51d156a98f95
+      checked: '2027-01-01'
+      note: Listed there as "industrialcraft-2-client_1.95b.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 1.103-mc1.2.5
+  version:
+    value: '1.103'
+    confidence: confirmed
+    direct:
+    - B5
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-08-09
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 578a3e8c7d780f46716c88665585a89f15aa736c52267dce22653291ab9d7cad
+    original_names:
+    - industrialcraft-2-server_1.103.jar
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ic2?gvsn=1.2.5
+      hash: sha256:578a3e8c7d780f46716c88665585a89f15aa736c52267dce22653291ab9d7cad
+      checked: '2027-01-01'
+      note: Listed there as "industrialcraft-2-server_1.103.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2-mc1.4.7
+  version:
+    value: '2'
+    confidence: conflicting
+    direct:
+    - D4
+    indirect:
+    - F2
+    alternatives:
+    - value: '2'
+      from: file name
+    - value: 1.115.231-lf
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-03-02
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: db0dacaf4b7d4a98c62c8b60cfa6bad0af6ff28fa7572f8533fae28eb9fee513
+    original_names:
+    - IC2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ic2?gvsn=1.4.7
+      hash: sha256:db0dacaf4b7d4a98c62c8b60cfa6bad0af6ff28fa7572f8533fae28eb9fee513
+      checked: '2027-01-01'
+      note: Listed there as "industrialcraft-2_1.115.231-lf.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2-1.115.348-mc1.5.2
+  version:
+    value: 2_1.115.348
+    confidence: conflicting
+    direct:
+    - D5
+    indirect:
+    - F2
+    alternatives:
+    - value: 2_1.115.348
+      from: file name
+    - value: 1.115.348-lf
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-06-10
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B8
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B8
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B8
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7d6c00433269d07522048634150c9bd56066a4ed8b19e103586676f7248784a2
+    original_names:
+    - industrialcraft-2_1.115.348-lf.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/ic2?gvsn=1.5.2
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2-2.0.397-mc1.6.4
+  version:
+    value: 2_2.0.397
+    confidence: conflicting
+    direct:
+    - D6
+    indirect:
+    - F2
+    alternatives:
+    - value: 2_2.0.397
+      from: file name
+    - value: 2.0.397-experimental
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2014-02-18
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B9
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B9
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B9
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 2fb73831900540187af5f63e0da23d2c099ea0491db1a165733207049578bfe0
+    original_names:
+    - industrialcraft-2_2.0.397-experimental.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ic2?gvsn=1.6.4
+      hash: sha256:2fb73831900540187af5f63e0da23d2c099ea0491db1a165733207049578bfe0
+      checked: '2027-01-01'
+      note: Listed there as "industrialcraft-2_2.0.397-experimental.jar". Compared by the first 10 characters of
+        the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.2.802-experimental-mc1.7.10
+  version:
+    value: 2.2.802-experimental
+    confidence: confirmed
+    direct:
+    - D7
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D7
+  released:
+    value: about 2015-11-29
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B10
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B10
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B10
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: b6de7c510aa7e4fdd171c79e2f1799bc6701060e8a4c9f788d95d3d30a7e7f22
+    original_names:
+    - industrialcraft-2-2.2.802-experimental.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/ic2?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.2.821-experimental-mc1.7.10
+  version:
+    value: 2.2.821-experimental
+    confidence: confirmed
+    direct:
+    - D8
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D8
+  released:
+    value: about 2016-04-18
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B11
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B11
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B11
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 2fc759afa5445617c9ce3c62e533f4914aca9a830c52b3e1a3228a346b6a9e8d
+    original_names:
+    - industrialcraft-2-2.2.821-experimental.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/ic2?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.2.823-experimental-mc1.7.10
+  version:
+    value: 2.2.823-experimental
+    confidence: confirmed
+    direct:
+    - D9
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D9
+  released:
+    value: about 2016-07-18
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B12
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B12
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B12
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 3f661d132061a1880310fa408e78c43407150ed5c89fb6a0fe02629f9c1b7582
+    original_names:
+    - industrialcraft-2-2.2.823-experimental.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/ic2?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.2.828-experimental-mc1.7.10
+  version:
+    value: 2.2.828-experimental
+    confidence: confirmed
+    direct:
+    - D10
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D10
+  released:
+    value: about 2017-06-19
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B13
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B13
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B13
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: de1d4597972be036eccd1c3b37e9980c3c9d9cdb92f52df2bf470971873893f6
+    original_names:
+    - industrialcraft-2-2.2.828-experimental.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ic2?gvsn=1.7.10
+      hash: sha256:de1d4597972be036eccd1c3b37e9980c3c9d9cdb92f52df2bf470971873893f6
+      checked: '2027-01-01'
+      note: Listed there as "industrialcraft-2-2.2.828-experimental.jar". Compared by the first 10 characters of
+        the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
     gaps:
     - Exact release date
     - Original terms

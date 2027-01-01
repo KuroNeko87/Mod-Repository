@@ -1,0 +1,67 @@
+schema: 2
+id: mobamputation
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.5.2.'
+  B1:
+    title: Static inspection of MobAmputation1.2.5v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f2f53f79a10fc8ab66ce8aa0a38ba64cbdfa0b048c04a90f8af3f8fc6396b2fc
+    notes: 'Version text: 1.2.5v1. Uses ModLoader.'
+  B2:
+    title: Static inspection of MobAmputation1.2.5v2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 27ce54ba0b33536d3c5cf9a0125fcd54d5c73373003d44e34d448a2a3728215f
+    notes: 'Version text: 1.2.5v2. Uses ModLoader.'
+  B3:
+    title: Static inspection of MobAmputation1.2.5v3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 21e23a8644d68772c760695debf789f4e57906de4e3c27d031b34f710a1bfec3
+    notes: 'Version text: 1.2.5v3. Uses ModLoader.'
+  B4:
+    title: Static inspection of MobAmputation1.5.2v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3578bfcb9b2cfa7ca0afe46bdb2dc4f30b8681b7136b03246e0fc0589d6feaf6
+    notes: 'Version text: 1.5.2v1. Uses ModLoader and Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

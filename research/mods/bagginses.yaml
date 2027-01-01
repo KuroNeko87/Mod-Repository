@@ -1,0 +1,43 @@
+schema: 2
+id: bagginses
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Bagginses-2.1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 10bf00303354a6c1a32cee02f64c089739f09b0d4889614cc60ac502bd299fe2
+    notes: 'Version in the code: 2.1.1. Mod ID: bagginses. Uses Forge.'
+  D1:
+    title: mcmod.info, from Bagginses-2.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9aaf2d604cd97da022877401426b0e3f80aa0d522a6fe087daeafe91614125aa
+    path: research/private/bundled/10bf00303354a6c1/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

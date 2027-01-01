@@ -1,0 +1,43 @@
+schema: 2
+id: better-boat
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BetterBoat-1.7.10-1.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f05be2c327f962411a764cfd4d0b260892dc908f1519c637cde4981b3b56943b
+    notes: 'Version in the code: 1.0.0. Mod ID: betterboat. Declares: required-after:sapmanpack@[2.4.1,). Uses Forge.'
+  D1:
+    title: mcmod.info, from BetterBoat-1.7.10-1.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5f787325019825cc40ebaa074a6939c9a47c5347fbd00a18f0f53eba91b104a1
+    path: research/private/bundled/f05be2c327f96241/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

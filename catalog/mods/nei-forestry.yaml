@@ -210,6 +210,82 @@ releases:
     - Exact release date
     - Original terms
     - Version stated by the author
+- id: 1.0.5.17
+  version:
+    value: 1.0.5.17
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F2
+    note: MCArchive holds the same file as "NEI_ForestryPlugin 1.0.5.17.zip".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-07-15
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7abcc9b88eb15ecd28afb8a556136ad56a9776ebb78448aa57c3c5362fb4d9e7
+    original_names:
+    - NEI_ForestryPlugin 1.0.5.17.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/nei-forestry?gvsn=1.2.5
+      hash: sha256:7abcc9b88eb15ecd28afb8a556136ad56a9776ebb78448aa57c3c5362fb4d9e7
+      checked: '2027-01-01'
+      note: Listed there as "NEI_ForestryPlugin 1.0.5.17.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
 categories:
 - Interface
 wanted:

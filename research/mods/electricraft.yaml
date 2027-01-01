@@ -1,0 +1,222 @@
+schema: 2
+id: electricraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of ElectriCraft 1.6 v23.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1024baa7dd5c5ea3fb2d30ec0d0dc00177859be9a0abbe7c7d3957ddfb240d05
+    notes: 'Version in the code: beta. Mod ID: ElectriCraft. Declares: required-after:DragonAPI;required-after:RotaryCraft.
+      Uses Forge.'
+  B2:
+    title: Static inspection of ElectriCraft 1.7.10 V12c.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 93b6b800fc82d195b41c54fdfcee342e90da8a2a5f47c0444611a9ebc69e1e07
+    notes: 'Mod ID: ElectriCraft. Declares: required-after:DragonAPI;required-after:RotaryCraft. Uses Forge.'
+  D1:
+    title: license.txt, from ElectriCraft 1.7.10 V12c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/93b6b800fc82d195/license.txt
+  D2:
+    title: mcmod.info, from ElectriCraft 1.7.10 V12c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5bda33343605cc7926b44044cb9a2f35ad7008f14e9587d9a741c91379844cee
+    path: research/private/bundled/93b6b800fc82d195/mcmod.info
+  D3:
+    title: License.txt, from ElectriCraft 1.7.10 V12c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/93b6b800fc82d195/Reika/ElectriCraft/License.txt
+  B3:
+    title: Static inspection of ElectriCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6c12d2ae1a246e11165a760efa97dea1b8fceee07fe71f30b1e8e3450812f8f7
+    notes: 'Mod ID: ElectriCraft. Declares: required-after:DragonAPI;required-after:RotaryCraft. Uses Forge.'
+  D4:
+    title: license.txt, from ElectriCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/6c12d2ae1a246e11/license.txt
+  D5:
+    title: mcmod.info, from ElectriCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d268045f36e73555c7dc46d30324bc915a9aaf90638c2252b4a6b082ea4238e
+    path: research/private/bundled/6c12d2ae1a246e11/mcmod.info
+  D6:
+    title: License.txt, from ElectriCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/6c12d2ae1a246e11/Reika/ElectriCraft/License.txt
+  B4:
+    title: Static inspection of ElectriCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a806ea2847c932192bc6c9536113ce0ef802b3a6410b2066418a7d519ce37e82
+    notes: 'Mod ID: ElectriCraft. Declares: required-after:DragonAPI;required-after:RotaryCraft. Uses Forge.'
+  D7:
+    title: license.txt, from ElectriCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/a806ea2847c93219/license.txt
+  D8:
+    title: mcmod.info, from ElectriCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f70e798ca727fc14e71ca45b91108ae91972a8c049b08a9eecc2c8da62ca185
+    path: research/private/bundled/a806ea2847c93219/mcmod.info
+  D9:
+    title: License.txt, from ElectriCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/a806ea2847c93219/Reika/ElectriCraft/License.txt
+  B5:
+    title: Static inspection of ElectriCraft 1.7.10 V33a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 606f82e960ed468e2d652402ef31b1d450cf51cd06bfb85740ad1666f707893e
+    notes: 'Version in the code: v33a. Mod ID: ElectriCraft. Declares: required-after:DragonAPI;required-after:RotaryCraft.
+      Uses Forge.'
+  D10:
+    title: license.txt, from ElectriCraft 1.7.10 V33a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/606f82e960ed468e/license.txt
+  D11:
+    title: mcmod.info, from ElectriCraft 1.7.10 V33a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b91e212b7763a6cdb27031ee7a02542005c0a98f69d76fbadc2bf0f013cdb6cb
+    path: research/private/bundled/606f82e960ed468e/mcmod.info
+  D12:
+    title: License.txt, from ElectriCraft 1.7.10 V33a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6bd1601928d62715374b0282c4d2bae6c96c0f70a568c8c8399bbe7e3816d1d5
+    path: research/private/bundled/606f82e960ed468e/Reika/ElectriCraft/License.txt
+  B6:
+    title: Static inspection of ElectriCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d72a82f52546ba6041112f1ac553f90d0ef46b0b435c0f9c37987af63041dfb5
+    notes: 'Mod ID: ElectriCraft. Declares: required-after:DragonAPI;required-after:RotaryCraft. Uses Forge.'
+  D13:
+    title: license.txt, from ElectriCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/d72a82f52546ba60/license.txt
+  D14:
+    title: mcmod.info, from ElectriCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 83562a61c4f657966917debf850deee4ba6f1516a2b66ded66940ae949573e55
+    path: research/private/bundled/d72a82f52546ba60/mcmod.info
+  D15:
+    title: License.txt, from ElectriCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/d72a82f52546ba60/Reika/ElectriCraft/License.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

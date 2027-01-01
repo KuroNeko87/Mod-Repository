@@ -1,0 +1,63 @@
+schema: 2
+id: buildcraft-additions
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BuildcraftAdditions-1.7.10-2.2.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4f0b816a8198f646ffb0696272680f782edf2951077c9b5a6ef5b7a607920db5
+    notes: 'Version in the code: 2.2.2. Mod ID: bcadditions. Declares: required-after:BuildCraft|Core;required-after:eureka;before:zCraftingManager;required-after:Forge@[10.13.2.1236,);.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from BuildcraftAdditions-1.7.10-2.2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2b921f44512822de0fc2221ed0a354a891358b6d3a09c4c3553264a64a9d5145
+    path: research/private/bundled/4f0b816a8198f646/mcmod.info
+  B2:
+    title: Static inspection of BuildcraftAdditions-1.7.10-2.2.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8d85b5bb248a31e5611c72cd871db4aa2419f8c289e834d485cfaef724b55a5a
+    notes: 'Version in the code: 2.2.5. Mod ID: bcadditions. Declares: required-after:BuildCraft|Core;required-after:eureka;before:zCraftingManager;required-after:Forge@[10.13.2.1236,);.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from BuildcraftAdditions-1.7.10-2.2.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6df5d42a38eb35c7ed8d27180b6cbdb82bbff783ea330d3a5880d472c55d7f61
+    path: research/private/bundled/8d85b5bb248a31e5/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

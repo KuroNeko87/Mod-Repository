@@ -1,0 +1,53 @@
+schema: 2
+id: stuffed-animals-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Stuffed Animals Mod Bukkit Installer.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c9b7abb279baba8dc52d6b25f411df3b8c926a01fcaaef05b2bb54fd1d4138a3
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of Stuffed Animals Mod Client Installer.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d6a0cc81e52a758ff2d14bd8a3d78d551fefde8821b6ad2f614fd9091582dd90
+    notes: No descriptive text found.
+  B3:
+    title: Static inspection of Stuffed Animals Mod Server Installer.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3c75366c9ca5d66824e6eaae17936beb4a759bf6b23e52fd03da26135c65f837
+    notes: No descriptive text found.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

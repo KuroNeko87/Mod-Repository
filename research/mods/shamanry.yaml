@@ -1,0 +1,43 @@
+schema: 2
+id: shamanry
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of shamanry-0.0.4.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dae5082e0ce4d56259c68266cd67847a1a5be81b518db7c74a5be52c560f4e0f
+    notes: 'Version in the code: 0.0.3.0. Mod ID: shamanry. Declares: required-after:Thaumcraft. Uses Forge.'
+  D1:
+    title: mcmod.info, from shamanry-0.0.4.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 430a1303aa3291f92b5fe09f07501630fffb4c4fb4e988d3beda2b5378a67c4a
+    path: research/private/bundled/dae5082e0ce4d562/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

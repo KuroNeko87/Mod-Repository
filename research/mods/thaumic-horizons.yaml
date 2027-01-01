@@ -1,0 +1,72 @@
+schema: 2
+id: thaumic-horizons
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of thaumichorizons-1.7.10-1.1.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2abfff2f5f103f1d5203d5e73445e2885d5d32170e8f0af259f5cf92b92273df
+    notes: 'Version in the code: 1.1.9. Mod ID: ThaumicHorizons. Declares: required-after:Forge@[10.13.2,);required-after:Thaumcraft@[4.2.3.4,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from thaumichorizons-1.7.10-1.1.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 90d6f43031845e5bb80e6f1f45c52b67821a07ec81d0efc79c03c766edd92989
+    path: research/private/bundled/2abfff2f5f103f1d/mcmod.info
+  B2:
+    title: Static inspection of ThaumicHorizons-1.8.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 501e755bd86835740e568e63e4963a3489355d937e03c24a46febd76e19455b3
+    notes: 'Version in the code: 1.8.4. Mod ID: ThaumicHorizons. Declares: required-after:Forge@[10.13.2,);required-after:Thaumcraft@[4.2.3.4,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from ThaumicHorizons-1.8.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6867211ab22181605d968cd37fd4a15b41fd3d2a25ade2e8bfa424ea414d3c78
+    path: research/private/bundled/501e755bd8683574/mcmod.info
+  mr:
+    title: 'Modrinth: Thaumic Horizons'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/thaumic-horizons
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

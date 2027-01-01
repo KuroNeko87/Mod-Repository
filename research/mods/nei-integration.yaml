@@ -1,0 +1,97 @@
+schema: 2
+id: nei-integration
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of NEIIntegration-MC1.7.10-1.0.11.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 781d2f38a2c85232823103c4f8ea1123c9b1f543e0f55289e95e4860b9693cef
+    notes: 'Mod ID: neiintegration. Declares: after:Forestry@[3.6.0,). Uses Forge.'
+  D1:
+    title: mcmod.info, from NEIIntegration-MC1.7.10-1.0.11.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 434717ef8331340ced42376a7ed3f5d20cc20e06a24b099e9085db05efe99198
+    path: research/private/bundled/781d2f38a2c85232/mcmod.info
+  B2:
+    title: Static inspection of NEIIntegration-MC1.7.10-1.0.12.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7ab4cd2e54d0f2a31e444fcb2405d29f23abaa7a6f4a24aad72e44fad3db2330
+    notes: 'Mod ID: neiintegration. Declares: after:Forestry@[3.6.0,). Uses Forge.'
+  D2:
+    title: mcmod.info, from NEIIntegration-MC1.7.10-1.0.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3de6a8e75782e4cba3c9bbe127a5a90c2aaf8a23413fa902040c49dae3316fb6
+    path: research/private/bundled/7ab4cd2e54d0f2a3/mcmod.info
+  B3:
+    title: Static inspection of NEIIntegration-MC1.7.10-1.1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8e321db51d95233784ad19ea592c9fb79ff3c01ccd091329a5bd70a47bec9c0f
+    notes: 'Version in the code: 1.1.0. Mod ID: neiintegration. Uses Forge.'
+  D3:
+    title: mcmod.info, from NEIIntegration-MC1.7.10-1.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 424943d018f1e5ca2fdf047c7c496284e6b5b3b155b08901e155ef938313cf89
+    path: research/private/bundled/8e321db51d952337/mcmod.info
+  B4:
+    title: Static inspection of NEIIntegration-MC1.7.10-1.1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 62d7c59e992f91ca3c6f26844e3dfa6b853db57d92f3b80cce0fb565ec07d1d2
+    notes: 'Version in the code: 1.1.2. Mod ID: neiintegration. Uses Forge.'
+  D4:
+    title: mcmod.info, from NEIIntegration-MC1.7.10-1.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 39199d1b31bc8808a326f08fe3d1a95891f03fd2e2bf7488727cc615bb56b0bd
+    path: research/private/bundled/62d7c59e992f91ca/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

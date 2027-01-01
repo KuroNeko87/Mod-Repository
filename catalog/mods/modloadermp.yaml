@@ -1,0 +1,278 @@
+schema: 2
+id: modloadermp
+record_level: full
+name:
+  value: ModLoaderMP
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: loader
+summary: Multiplayer support for ModLoader.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  modrinth:
+    slug: modloadermp
+    url: https://modrinth.com/mod/modloadermp
+  mcarchive:
+    slug: modloadermp
+    url: https://mcarchive.net/mods/modloadermp
+releases:
+- id: '1'
+  version:
+    value: '1'
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+    note: MCArchive holds the same file as "ModLoaderMP 1.2.5 v1.zip".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2012-04-04
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge includes a replacement for ModLoader.
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 493be83295687720978dda7ae449913e618605c711f3d1b508d3df4df2ec4962
+    original_names:
+    - ModLoaderMP 1.2.5 v1.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/modloadermp/version/UseKRn6l
+      hash: sha1:261e240d2aa2e467717ca2e0868578757a0f04f7
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/modloadermp?gvsn=1.2.5
+      hash: sha256:493be83295687720978dda7ae449913e618605c711f3d1b508d3df4df2ec4962
+      checked: '2027-01-01'
+      note: Listed there as "ModLoaderMP 1.2.5 v1.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 7cd89ee3d4839c03d621e2308a21bae0c824d1f408a055f16d1ce0cd7d6f198e
+    original_names:
+    - ModLoaderMP Server 1.2.5 v1.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/modloadermp/version/UseKRn6l
+      hash: sha1:6fd9623f262967a5379fd80af151bd14e4825bf2
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/modloadermp?gvsn=1.2.5
+      hash: sha256:7cd89ee3d4839c03d621e2308a21bae0c824d1f408a055f16d1ce0cd7d6f198e
+      checked: '2027-01-01'
+      note: Listed there as "ModLoaderMP Server 1.2.5 v1.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 1.2.5v1
+  version:
+    value: 1.2.5v1
+    confidence: probable
+    direct:
+    - B3
+    note: Text found in the code.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2012-04-04
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B3
+    note: Forge includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 14ad97cb621d72ce1fb060bebb0b47e3aea217d934890fbb831765c6c3261a77
+    original_names:
+    - modloadermp-1.2.5Client.rar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/modloadermp?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: unversioned
+  version:
+    value: null
+    confidence: unknown
+    note: No version text was found in the name or the file.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2012-04-04
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B4
+    note: Forge includes a replacement for ModLoader.
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: d54e86c401450784285888c6b3c7b2c383345d12ddd75b39e627194d9b1976ac
+    original_names:
+    - modloadermp-1.2.5Server.rar
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/modloadermp?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Library

@@ -28,10 +28,228 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/balkon-weaponmod?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of WeaponMod v8.6.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f476e5a010a13693274075727ee3734a09bea78a79c78f58e7c62ec6157aa1a4
+    notes: 'Version text: 1.2.5 v8.6.0. Uses ModLoader and Forge. Packed inside: Files for mods folder/WeaponMod.zip.'
+  D1:
+    title: readme.html, from WeaponMod v8.6.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5b52a9ef94a11d021ec60fe08db0c6e510ec99dfe8f4c309fbcc079f83317961
+    path: research/private/bundled/f476e5a010a13693/readme.html
+  B3:
+    title: Static inspection of WeaponMod v8.6.0 Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 501b4b4c9fd828ae87074a21a8a6ef7a75a38581abcf3b0b709495e0a5cd5db3
+    notes: 'Version text: 1.2.5 v8.6.0. Uses ModLoader and Forge. Packed inside: Files for mods folder/WeaponMod.zip.'
+  D2:
+    title: readme.html, from WeaponMod v8.6.0 Server.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 24d1ce6b9fef05a63c31ff0d107cf4d5d7535210fb0b3a4fbaaf5060858bf0f5
+    path: research/private/bundled/501b4b4c9fd828ae/readme.html
+  B4:
+    title: Static inspection of WeaponMod v1.10.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 55b0a3e4db6377e140c8885ab3825e2ca71502c8d165d73d3c526e9abbc22b20
+    notes: 'Version in the code: 1.4.6 v1.10.3. Mod ID: weaponmod. Uses Forge.'
+  D3:
+    title: mcmod.info, from WeaponMod v1.10.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c0dcbbbdb1ac5e1b902200dea1db49d203a6c2fc4c32ce1089083cd0343547cf
+    path: research/private/bundled/55b0a3e4db6377e1/mcmod.info
+  D4:
+    title: README.txt, from WeaponMod v1.10.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: df81b1180b900aa66975282663d0de651136dfce4c8905832a9992db4ed7706a
+    path: research/private/bundled/55b0a3e4db6377e1/README.txt
+  B5:
+    title: Static inspection of WeaponMod.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9800b1b5544cacde0cc743d8b1c8370171d06d8e97183582239c4b0838ec4647
+    notes: 'Version in the code: 1.5.2 v1.12.0. Mod ID: weaponmod. Uses Forge.'
+  D5:
+    title: mcmod.info, from WeaponMod.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3289cc64de7909f0f9ca122c21eb15973eb27214e870836919b6083ce10e611b
+    path: research/private/bundled/9800b1b5544cacde/mcmod.info
+  D6:
+    title: README.txt, from WeaponMod.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b6a907597d6069ac55b0ae6a64f6fc7f2e81f6dbb519a9452b61a1879a772d18
+    path: research/private/bundled/9800b1b5544cacde/README.txt
+  B6:
+    title: Static inspection of WeaponMod v1.13.6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 566230f9a4345a147bbd54272defb7180451208981e6d08796250674299ada8d
+    notes: 'Version in the code: 1.6.2 v1.13.6. Mod ID: weaponmod. Uses Forge.'
+  D7:
+    title: LICENCE.txt, from WeaponMod v1.13.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b6a907597d6069ac55b0ae6a64f6fc7f2e81f6dbb519a9452b61a1879a772d18
+    path: research/private/bundled/566230f9a4345a14/LICENCE.txt
+  D8:
+    title: mcmod.info, from WeaponMod v1.13.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3a8d5a4ad0e472d5a7fd9a97fbdf1662888d27c3129387fa3704eeb98a97034b
+    path: research/private/bundled/566230f9a4345a14/mcmod.info
+  B7:
+    title: Static inspection of weaponmod-1.14.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 30a231213f594d060f638d4ea4fb0b39da18e7cd97e3e8ef7f62011aa86a185c
+    notes: 'Version in the code: v1.14.3. Mod ID: weaponmod. Uses Forge.'
+  D9:
+    title: mcmod.info, from weaponmod-1.14.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a32087c472d37cc5bf1758096c3e9a0a2dd5c8b301143e8b13be53b1102d475a
+    path: research/private/bundled/30a231213f594d06/mcmod.info
+  B8:
+    title: Static inspection of weaponmod-forge-1.7.10-1.23.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d466f21df10ec9e523ee691d5b46a8a9837ed69f0501458464401fd0a2d31061
+    notes: 'Version in the code: 1.23.1. Mod ID: weaponmod. Uses Forge.'
+  D10:
+    title: LICENSE, from weaponmod-forge-1.7.10-1.23.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4d51af0d364a75149176eff9faa30ce49c04ce5496cc63a13faf4a3362e08146
+    path: research/private/bundled/d466f21df10ec9e5/LICENSE
+  D11:
+    title: asm-license.txt, from weaponmod-forge-1.7.10-1.23.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77c6be0f08b24e94c8310fe23bdf023c06c33c57c33d9f782514582077109e1b
+    path: research/private/bundled/d466f21df10ec9e5/asm-license.txt
+  D12:
+    title: mcmod.info, from weaponmod-forge-1.7.10-1.23.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3aacc0ce951a832b00d86b34930d720f2fd4fd2ac460d98fb9ee0740b84fb508
+    path: research/private/bundled/d466f21df10ec9e5/mcmod.info
+  mr:
+    title: 'Modrinth: Balkon''s WeaponMod: Legacy'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/balkons-weaponmod-legacy
+    group: modrinth
 searches:
 - where: MCArchive
   query: balkon-weaponmod, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions:

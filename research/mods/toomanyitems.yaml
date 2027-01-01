@@ -1,0 +1,44 @@
+schema: 2
+id: toomanyitems
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of TooManyItems2012_04_13_1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: eb2a56c22160cca7d5f1212e5ab2333bfe6b147256d58b6f3851597fd80cc4be
+    notes: 'Version text: 1.2.5 2012-04-13. Uses ModLoader. Contains Minecraft classes gb.'
+  mc:
+    title: 'MCArchive: toomanyitems'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/toomanyitems
+    group: mcarchive
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

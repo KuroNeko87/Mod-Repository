@@ -1,0 +1,45 @@
+schema: 2
+id: safety-valve
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of safetyvalve-universal-0.0.2.16.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0b2a320792be86150dd24e6afb74ee0c878e281106d3025c010a2d0bc342d073
+    notes: 'Version in the code: 0.0.2.16. Mod ID: SafetyValve. Declares: required-after:BuildCraft|Transport. Uses
+      Forge.'
+  D1:
+    title: LICENSE.txt, from safetyvalve-universal-0.0.2.16.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d41d0c4fddde60e69899880a592a843d57a287795977a2b19437b1dbac5fdcc
+    path: research/private/bundled/0b2a320792be8615/LICENSE.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

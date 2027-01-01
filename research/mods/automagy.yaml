@@ -1,0 +1,137 @@
+schema: 2
+id: automagy
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Automagy-1.7.10-0.26.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dc91861b525beb4d69c60db550002b543ca9a01c946c577c0ee1bc9ddc80a878
+    notes: 'Version in the code: 0.26.2. Mod ID: Automagy. Declares: required-after:Thaumcraft@[4.2.3.5,);after:Waila;after:MineFactoryReloaded;after:MineFactoryReloaded|CompatThaumcraft.
+      Uses Forge.'
+  D1:
+    title: changelog.txt, from Automagy-1.7.10-0.26.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2c2832f93b27bda5d24b6893d01cf4ad39927e8b6bebfcbfccd261ee37adaae
+    path: research/private/bundled/dc91861b525beb4d/changelog.txt
+  D2:
+    title: mcmod.info, from Automagy-1.7.10-0.26.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c830ffd39a54c2c72740d40ac2ebb64f53944a787c931abe6aaefde921cb738a
+    path: research/private/bundled/dc91861b525beb4d/mcmod.info
+  B2:
+    title: Static inspection of Automagy-1.7.10-0.26.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a58213c2abec92ec6ef9acf57b591afa195e2bfd6d4e4f5ebbc4a02e1eebe7a3
+    notes: 'Version in the code: 0.26.3. Mod ID: Automagy. Declares: required-after:Thaumcraft@[4.2.3.5,);after:Waila;after:MineFactoryReloaded;after:MineFactoryReloaded|CompatThaumcraft.
+      Uses Forge.'
+  D3:
+    title: changelog.txt, from Automagy-1.7.10-0.26.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 543b53559bb1be439cb9edc5b462997dc75f913ac108cc04e08e8efb477efb5b
+    path: research/private/bundled/a58213c2abec92ec/changelog.txt
+  D4:
+    title: mcmod.info, from Automagy-1.7.10-0.26.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 58415878cb43f04d73669b4a811fbc0bbfd41501456ea74d913acd0b3046fb2a
+    path: research/private/bundled/a58213c2abec92ec/mcmod.info
+  B3:
+    title: Static inspection of Automagy-1.7.10-0.27.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: eda562d228e32cd8e0ceaa0c1179efc134f3370d76c3d24e7c379c8d4efc7314
+    notes: 'Version in the code: 0.27.1. Mod ID: Automagy. Declares: required-after:Thaumcraft@[4.2.3.5,);after:Waila;after:MineFactoryReloaded;after:MineFactoryReloaded|CompatThaumcraft.
+      Uses Forge.'
+  D5:
+    title: changelog.txt, from Automagy-1.7.10-0.27.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f7629bba811cd28767e3a43c38a7d5274b66c765c35762719472d5b4208d6195
+    path: research/private/bundled/eda562d228e32cd8/changelog.txt
+  D6:
+    title: mcmod.info, from Automagy-1.7.10-0.27.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1306c2bc2afca17181e2326f12c5e628850b6c137c7567c29d7d605dacb169ba
+    path: research/private/bundled/eda562d228e32cd8/mcmod.info
+  B4:
+    title: Static inspection of Automagy-1.7.10-0.28.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4c1d78e0adee1754675d93ffbadc8c9fe205710cb77538b953e57810f9528efc
+    notes: 'Version in the code: 0.28.2. Mod ID: Automagy. Declares: required-after:Thaumcraft@[4.2.3.5,);after:Waila;after:MineFactoryReloaded;after:MineFactoryReloaded|CompatThaumcraft.
+      Uses Forge.'
+  D7:
+    title: changelog.txt, from Automagy-1.7.10-0.28.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 08be465a2458c07f2c5b104fd2399819b59cc2e87c999edc5d0472875ece5d1f
+    path: research/private/bundled/4c1d78e0adee1754/changelog.txt
+  D8:
+    title: mcmod.info, from Automagy-1.7.10-0.28.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9773aea8e67d49db7f7e728365521fa93f37a44fdf5cec2b0b41a0a3beaf27d8
+    path: research/private/bundled/4c1d78e0adee1754/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

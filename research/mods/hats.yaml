@@ -1,0 +1,43 @@
+schema: 2
+id: hats
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of Hats2.1.6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: afbcb2085ae64677965ac9dc2b2e2e7d4d3a82a68cc25d80ef34d757229d5a2e
+    notes: 'Version in the code: 2.1.6. Mod ID: Hats. Uses Forge. Packed inside: hats.zip.'
+  D1:
+    title: mcmod.info, from Hats2.1.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 78e17edb9e80fec4486f348b46e8aed83bb486053e50b8b0bedf1d80bb8220a3
+    path: research/private/bundled/afbcb2085ae64677/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

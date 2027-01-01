@@ -1,0 +1,43 @@
+schema: 2
+id: auracascade
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of AuraCascade-557.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 425a3aae7239c0e3dfbe4b8af3fe1202640b34c39e3f40cadc022d3da69fd271
+    notes: 'Version in the code: unspecified. Mod ID: Aura. Declares: required-after:Baubles. Uses Forge.'
+  D1:
+    title: mcmod.info, from AuraCascade-557.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e0e0f2eacab8b71143567f5816abc1e211e11ceba02ee21fc70b671783a84d0f
+    path: research/private/bundled/425a3aae7239c0e3/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

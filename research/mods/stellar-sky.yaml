@@ -1,0 +1,101 @@
+schema: 2
+id: stellar-sky
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Stellar Sky-0.1.3.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3847bd4a8dc198dc8dea719586dabb5e10d818865169cfb0efbc97733e0b3c90
+    notes: 'Version in the code: 0.1.3.5. Mod ID: stellarsky. Declares: required-after:StellarAPI@[0.1.1.4d, 0.1.2.0).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Stellar Sky-0.1.3.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e628eb1495ccb5bb7915987c93298868b894e81f4e2fb0de675f6ca14aed6277
+    path: research/private/bundled/3847bd4a8dc198dc/mcmod.info
+  B2:
+    title: Static inspection of Stellar Sky-0.1.5.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8229c25147500979df265c36396eab517a5a3ae2b902383f74049e7b264dc9e3
+    notes: 'Version in the code: 0.1.5.7. Mod ID: stellarsky. Declares: required-after:StellarAPI@[0.1.3.7, 0.1.4.0).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from Stellar Sky-0.1.5.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 860d7d94f18b11fd4f960107378d20da673d0778cccecc90efff19ad0f954c68
+    path: research/private/bundled/8229c25147500979/mcmod.info
+  B3:
+    title: Static inspection of Stellar Sky-0.5.5.1.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 341317f3f5c484913d40904d80fa331afaffeb9f6305023f09e968424306c713
+    notes: 'Version in the code: 0.5.5.1.7. Mod ID: stellarsky. Declares: required-after:StellarAPI@[0.5.4.1.0,
+      0.5.5.0.0). Uses Forge.'
+  D3:
+    title: mcmod.info, from Stellar Sky-0.5.5.1.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4c0fd3c29a7a26c5d23624972a14e8b77eb5d04dcda8b4b5f3023d2c5d1fe912
+    path: research/private/bundled/341317f3f5c48491/mcmod.info
+  B4:
+    title: Static inspection of Stellar Sky-v0.1.20[1.7.10].jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ec42500fd03a8fd78e8ee5c849581cc2f3450d17ae9ff4806c87543c91c7d64b
+    notes: 'Version in the code: 0.1.20. Mod ID: stellarsky. Declares: required-after:sciapi@[1.1.0.0,1.2.0.0);after:CalendarAPI@[1.1,2.0).
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from Stellar Sky-v0.1.20[1.7.10].jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4e948beb32db287ff671067efec41fec179928ba5d61a584088dfb63e89f4b80
+    path: research/private/bundled/ec42500fd03a8fd7/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

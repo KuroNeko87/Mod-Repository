@@ -10,6 +10,42 @@ sources:
     capture: none
     rights: private-research
     notes: Referred to by pilot mods.
-searches: []
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MineColonies-universal-1.7.10-0.0.14-alpha.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8c0ad9ebe3fc2df24a8f931952573a996286c379a450dda5ccc34d29165a0c8d
+    notes: 'Version in the code: 1.7.10-0.0.14. Mod ID: minecolonies. Uses Forge.'
+  D1:
+    title: mcmod.info, from MineColonies-universal-1.7.10-0.0.14-alpha.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d2511674d99257ee635df0e3bf2a01b22734155a9fba0cb88fc941ecf5cf9910
+    path: research/private/bundled/8c0ad9ebe3fc2df2/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
 questions: []
 next: Full research in the main campaign.

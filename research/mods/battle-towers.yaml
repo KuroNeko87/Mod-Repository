@@ -28,11 +28,48 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B2:
+    title: Static inspection of BattleTowers_1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 284e8ac3bd8d5e3e7c29a007b4214893e9f49d8f94400cacc758dfaa241f3f76
+    notes: 'Version in the code: 1.4.2. Mod ID: AS_BattleTowers. Uses Forge. Packed inside: setup/mods/BattleTowers_1.6.4.zip,
+      setup/mods/UpdateCheckerMod_1.6.4.zip.'
+  D1:
+    title: Installation & Credits.txt, from BattleTowers_1.6.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cf5a1abb40a4c04b246c086df5ee89eb449a07f787380c8a8d2301a514d0c8bc
+    path: research/private/bundled/284e8ac3bd8d5e3e/Installation & Credits.txt
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
   result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
   language: en
 questions: []
 next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

@@ -1,0 +1,84 @@
+schema: 2
+id: jstr
+record_level: full
+name:
+  value: JSTR
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: pack
+summary: Textures, models, sounds or other data for Minecraft. No description was found in the file.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '1.2'
+  version:
+    value: '1.2'
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2014-08-13
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: probable
+    direct:
+    - B1
+    note: No code inside.
+  side:
+    value: null
+    confidence: unknown
+  install:
+    value: null
+    confidence: unknown
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 68bae0e010c62496757cb564d867f38c03f44dc3793c5a18890a01136dd86e12
+    original_names:
+    - JSTR_Universal_1.2.x.zip
+    role: data
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author

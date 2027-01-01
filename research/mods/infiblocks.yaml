@@ -1,0 +1,44 @@
+schema: 2
+id: infiblocks
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of InfiBlocks-0.7.13.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 663ee98ecb67506880eddb5a1cca1e88883fb442220972e77b30de0c75630af0
+    notes: 'Version text: v0.7.13 Color Bricked. Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of InfiBlocks-0.7.13-Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a7cbf235af2f5935c069a6ccda500bbefd486336209d7a4a6547703d3f93e553
+    notes: 'Version text: v0.7.13 Color Bricked. Uses ModLoader and Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

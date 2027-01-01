@@ -1,0 +1,44 @@
+schema: 2
+id: modchu-multimodel
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of MultiModel_DefaultModelSet_v1_4_6~7-14d.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cd55c6d350c29834eb5241dfa41411cedc7abe92a1a7f85766a2272b25209ffc
+    notes: Uses ModLoader.
+  B2:
+    title: Static inspection of MultiModelSet_v1_4_6~7-14f.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 47a1d86392a608af587226aa2ee01b7a81d98a225fdc3d8f6633b64d90a3d2ef
+    notes: No descriptive text found.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

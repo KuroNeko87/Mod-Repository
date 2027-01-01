@@ -1,0 +1,36 @@
+schema: 2
+id: fossil
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of mod_Fossil6p3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e7c10a077ea1bdc862d7960db37b2b1d197b20f451f79db40c5429b56fae00ec
+    notes: 'Version text: Mod FOSSIL / ARCHEOLOGY v6.3 Engaged; Time Machine Add-on Engaged. Uses ModLoader and
+      Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

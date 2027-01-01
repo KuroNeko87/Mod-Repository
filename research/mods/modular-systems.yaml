@@ -1,0 +1,44 @@
+schema: 2
+id: modular-systems
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ModularSystems-1.7.10-2.2.1-B18.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 900e7adba4a2b82e8dd7cedbad7690499af0d20a25f9f614089d37de364c0d82
+    notes: 'Version in the code: 2.2.1. Mod ID: modularsystems. Declares: required-after:bookshelf@[1.2.0];required-after:NotEnoughItems.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ModularSystems-1.7.10-2.2.1-B18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2e6084be29e616a328c0749a73144fc3425409fd58358d6b82adaaae0018607
+    path: research/private/bundled/900e7adba4a2b82e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

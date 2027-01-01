@@ -73,10 +73,51 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/reiminimap?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4.'
+  B3:
+    title: Static inspection of [1.2.5]ReiMinimap_v3.0_04.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b5d6e016386f220bf06a38af543558979ef3b921ecf03cf11e6fdd04b9f1a953
+    notes: Uses ModLoader. Contains Minecraft classes aiy.
+  B4:
+    title: Static inspection of [1.6.4]ReiMinimap_v3.4_01.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fafd2fc0aafd37f43b0c843b0fa6933941cac8a8f6c6afb5f188d3978a91c944
+    notes: Uses ModLoader.
 searches:
 - where: MCArchive
   query: reiminimap, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

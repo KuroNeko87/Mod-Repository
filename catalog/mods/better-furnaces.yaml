@@ -20,6 +20,20 @@ people:
     - ftbw
     - bfr
     note: Based on descriptions of later versions of a mod with this name and these furnaces.
+- person: thefrogmc-froschi3b
+  role: author
+  claim:
+    value: TheFrogMC (froschi3b
+    confidence: confirmed
+    direct:
+    - D1
+- person: thefminecraft
+  role: author
+  claim:
+    value: TheFMinecraft)
+    confidence: confirmed
+    direct:
+    - D1
 licensing:
   class: unknown
   claim:
@@ -92,6 +106,83 @@ releases:
       result: not-found
       checked: '2026-12-27'
       note: Not in its full mod list on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 4.0.1-mc1.6.4
+  version:
+    value: 4.0.1
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F2
+    note: The file name gives the full number; the mod itself says 4.0.
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2014-02-23
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: cc9167340a72b29fc1ecb79ace64c9427020a654859a14a48d263388dea2fc7a
+    original_names:
+    - '[1.6.4]BetterFurnacesV4.0.1.zip'
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
     distribution:
       archive: included
       state: awaiting-approval

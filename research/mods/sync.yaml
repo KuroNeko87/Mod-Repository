@@ -1,0 +1,87 @@
+schema: 2
+id: sync
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Sync2.1.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2d6dfbffd4032561378a29119fb1fc412fb822b66b8d1fa9aa07398d7a4d0739
+    notes: 'Version in the code: 2.1.1. Mod ID: Sync. Declares: required-after:Forge@[9.11.1.945,);after:ThermalExpansion.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Sync2.1.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 08f9aeedf2e0e3933958b0d22b8350550ad3ecd863bdf1cc86a47f28b4e0cd18
+    path: research/private/bundled/2d6dfbffd4032561/mcmod.info
+  B2:
+    title: Static inspection of Sync2.2.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8bee3edd9488bad4ac56f02e719e8db9c081860acfebbf886f7a4aba35cef1fa
+    notes: 'Version in the code: 2.2.2. Mod ID: Sync. Declares: required-after:Forge@[9.11.1.945,);after:ThermalExpansion;after:Waila.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from Sync2.2.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eedcc203bac655b0200cc10eea4aff45a6e10443424e9ea98c722a0f810fbd3b
+    path: research/private/bundled/8bee3edd9488bad4/mcmod.info
+  B3:
+    title: Static inspection of Sync-4.0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 54beabc194104d1d0eb93283dfdcb598eccc7c2672595c7e167c0d52ce0bfd7e
+    notes: 'Version in the code: 4.0.1. Mod ID: Sync. Declares: required-after:iChunUtil@[4.0.0,);after:CoFHCore;after:Waila.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from Sync-4.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8260239079d3103adeba5de38f9d479def1c09bfb73c19f03a39853c07f0ce70
+    path: research/private/bundled/54beabc194104d1d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

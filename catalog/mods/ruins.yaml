@@ -18,6 +18,48 @@ people:
     confidence: probable
     direct:
     - ru
+- person: d00dv4d3r
+  role: author
+  claim:
+    value: d00dv4d3r
+    confidence: confirmed
+    direct:
+    - D2
+- person: kolt666
+  role: author
+  claim:
+    value: kolt666
+    confidence: confirmed
+    direct:
+    - D2
+- person: 4headtiger
+  role: author
+  claim:
+    value: 4HeadTiger
+    confidence: confirmed
+    direct:
+    - D2
+- person: blue001
+  role: author
+  claim:
+    value: Blue001
+    confidence: confirmed
+    direct:
+    - D2
+- person: jsmith
+  role: author
+  claim:
+    value: jsmith
+    confidence: confirmed
+    direct:
+    - D2
+- person: saeldur
+  role: author
+  claim:
+    value: Saeldur
+    confidence: confirmed
+    direct:
+    - D2
 licensing:
   class: unknown
   claim:
@@ -99,11 +141,157 @@ releases:
     - The templates folder, which this download does not contain
     - Exact release date
     - Original terms
+- id: unversioned
+  version:
+    value: null
+    confidence: unknown
+    note: No version text was found in the name or the file.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-04-04
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B2
+    note: Forge includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: dde49246c6981421b35940854e17d3df13c577d815d0ab0b95be517445d7dbee
+    original_names:
+    - Floating Ruins 1.2.5.c.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 13.8-mc1.7.10
+  version:
+    value: '13.8'
+    confidence: confirmed
+    direct:
+    - B3
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 30cb8e10104ffcf95350ec783b463b5332aaa9f1b7ee62ada63b531e637a4ae2
+    original_names:
+    - Ruins-1.7.10.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
 categories:
 - World generation
 links:
 - type: original-thread
   url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1282339-26-1-2-forge-and-neoforge-ruins-structure
   state: search-extract
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1113099-
+  state: not-opened
 wanted:
 - Template set for 7.4

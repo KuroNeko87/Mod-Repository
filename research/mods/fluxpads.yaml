@@ -1,0 +1,44 @@
+schema: 2
+id: fluxpads
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of FluxPads-1.7.10-1.1.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8f6a53f856910f22172565607c1afd836e6b3edfaf6cfcb8ede36a84e428ed63
+    notes: 'Version in the code: 1.1.0.0. Mod ID: fluxpads. Declares: required-after:Forge@[10.13.4.1448,);required-after:ThermalFoundation;.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from FluxPads-1.7.10-1.1.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1a8b74e80a8e3ee3ce95847af1f02358b5e881817d1fadd849395e3fdb076340
+    path: research/private/bundled/8f6a53f856910f22/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

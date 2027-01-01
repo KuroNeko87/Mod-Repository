@@ -1,0 +1,61 @@
+schema: 2
+id: ambience
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Ambience 1.0-2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 213595172d6b02f7df8ed89a47c83ea3d46f7ac4ef047396806b8f37eb9c0aa0
+    notes: 'Version in the code: GRADLE:VERSION-GRADLE:BUILD. Mod ID: Ambience. Uses Forge.'
+  D1:
+    title: mcmod.info, from Ambience 1.0-2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 86e87541accd43776a1fb55066382b699d1393afde246f0acf69047a2fb3da2e
+    path: research/private/bundled/213595172d6b02f7/mcmod.info
+  B2:
+    title: Static inspection of Ambience 1.0-3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 132f85c30dae46d75da73e56c6e56cf4694bb327c05045f876b146bd89c5afd3
+    notes: 'Version in the code: GRADLE:VERSION-GRADLE:BUILD. Mod ID: Ambience. Uses Forge.'
+  D2:
+    title: mcmod.info, from Ambience 1.0-3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7f0d9b3d9d0c9148db4bee0086254a284696ef162fcd829aa52c75ac8696d7f4
+    path: research/private/bundled/132f85c30dae46d7/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,36 @@
+schema: 2
+id: more-stairs-and-hidden-lights
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of More-Stairs-and-Hidden-Lights.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 168c2c6e258e71b888c911cd027c1d73ffba400cb0738e559ded914e0386443d
+    notes: 'Version text: 1.2.5. Uses ModLoader and Forge. Packed inside: Hidden light blocks v1.0.zip, More stairs
+      v1.0.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

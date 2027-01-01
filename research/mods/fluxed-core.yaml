@@ -1,0 +1,53 @@
+schema: 2
+id: fluxed-core
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Fluxed-Core-MC1710-1.0.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 60dffdeab9a35d44d538f780fdeb018616d06c836832f6ad5fd0afbd2d1c64a9
+    notes: 'Version in the code: 1.0.9. Mod ID: fluxedcore. Declares: after:NotEnoughItems;after:Waila;required-after:Forge@[10.13.3.1387,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Fluxed-Core-MC1710-1.0.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9e1a19dd700da3f46d6258668937057931819d622d84c78b4d4585164c4dadc7
+    path: research/private/bundled/60dffdeab9a35d44/mcmod.info
+  mr:
+    title: 'Modrinth: Fluxed-Core'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/fluxed-core
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

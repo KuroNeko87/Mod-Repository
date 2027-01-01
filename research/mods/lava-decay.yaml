@@ -1,0 +1,44 @@
+schema: 2
+id: lava-decay
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of LavaDecay125.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9449d22eb4782d6932d67b724cd3d3cebb78f6ec0022090b936028fb9d6af758
+    notes: Contains Minecraft classes kr.
+  B2:
+    title: Static inspection of Lavadecayserver125.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a50cde7e0bc50c67dfa2aa49f74fc5a694de96f2a02eb0d5e911479cb393971f
+    notes: Contains Minecraft classes pz.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

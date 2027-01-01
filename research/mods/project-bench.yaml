@@ -1,0 +1,43 @@
+schema: 2
+id: project-bench
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B1:
+    title: Static inspection of [1.5.2]ProjectBench-v1.7.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8dbed06e70fbebf054d7e20e46167871ffd94b63e0cb2deb915808e7aee9f049
+    notes: 'Version in the code: 1.7.4. Mod ID: bau5_ProjectBench. Uses Forge.'
+  D1:
+    title: mcmod.info, from [1.5.2]ProjectBench-v1.7.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f7baeb76ee3b28f5886636bcc1c3b9e31403e36028d4b7a194836c178fb2828c
+    path: research/private/bundled/8dbed06e70fbebf0/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

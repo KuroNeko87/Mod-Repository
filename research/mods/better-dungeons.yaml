@@ -44,10 +44,46 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B2:
+    title: Static inspection of BetterDungeons.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4ea63fab48efcd5a06cc45f49fa40963527c6184bd0feecedfb4e80dadc73452
+    notes: 'Version in the code: 1.8. Mod ID: BetterDungeons. Uses Forge.'
+  D1:
+    title: mcmod.info, from BetterDungeons.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b38a8d90f22177fae4c7af7dd1254717625ca392c9a9bb9a6bb3b9916a2ea83b
+    path: research/private/bundled/4ea63fab48efcd5a/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

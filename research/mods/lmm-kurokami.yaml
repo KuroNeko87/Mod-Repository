@@ -1,0 +1,44 @@
+schema: 2
+id: lmm-kurokami
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of littleMaidMobX-mdl_YN_kurokami_SA_v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cf02d4ae8e7b49646246287f274dabd4e923b3a2824e326846d70cc5d180bc91
+    notes: No code; images, sounds or data only.
+  D1:
+    title: readme.txt, from littleMaidMobX-mdl_YN_kurokami_SA_v1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f30982706c6e4ecf8ba9dd0d9ddb44a4731df5a7974237073d2ad0764bb2526b
+    path: research/private/bundled/cf02d4ae8e7b4964/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

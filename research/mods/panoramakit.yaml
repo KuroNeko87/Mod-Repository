@@ -1,0 +1,44 @@
+schema: 2
+id: panoramakit
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of panoramakit-1.2.5.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5dda88ee4f0cf41ec1a1301bd5424468f39c23841ec75ada8ef639091b877f2a
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of PanoramaKit-v2.2.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 87c9286398068e4804de5c45e5a746c52b591fd9c95766cd1a3d94f1c03d7f0a
+    notes: Contains Minecraft classes aka, gk.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

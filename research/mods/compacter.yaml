@@ -1,0 +1,61 @@
+schema: 2
+id: compacter
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of compacter-1.2.0.14-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 973877e043e77981daefa63784e817e7fd41514e9662c2a1286e4cc324b40632
+    notes: 'Version in the code: 1.2.0.14. Mod ID: compacter. Declares: required-after:bdlib. Uses Forge.'
+  D1:
+    title: mcmod.info, from compacter-1.2.0.14-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fd8720617a5c3d888c734ab8a37ea8380b67b01c4f92ac068dbe91c7d7023132
+    path: research/private/bundled/973877e043e77981/mcmod.info
+  B2:
+    title: Static inspection of compacter-1.2.1.15-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2b8adeb6dfc40e39290bdc6703318c2d4ba26dad39ee4a9ff748519ab2b720df
+    notes: 'Version in the code: 1.2.1.15. Mod ID: compacter. Declares: required-after:bdlib. Uses Forge.'
+  D2:
+    title: mcmod.info, from compacter-1.2.1.15-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70549235e8fd8ade89910c5ff49031801aae113cad8d2a20d4be7f08a2098f5b
+    path: research/private/bundled/2b8adeb6dfc40e39/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

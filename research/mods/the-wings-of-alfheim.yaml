@@ -1,0 +1,44 @@
+schema: 2
+id: the-wings-of-alfheim
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of The Wings of Alfheim-1.7.10-30.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3fb5affccce3fdc5cd6c804aac9a18cb97aa569d11dcc4caa4fd6e97653e5003
+    notes: 'Version in the code: 30. Mod ID: alfheimwings. Declares: required-after:Forge@[10.13.4.1448,);required-after:Baubles@[1.0.1.10,);after:Botania;after:ExtraUtilities.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from The Wings of Alfheim-1.7.10-30.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b263e82b3d9cb944ee166a1c48d22aa3de0b6ce6e5ba54042dbd61bde597bf9a
+    path: research/private/bundled/3fb5affccce3fdc5/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

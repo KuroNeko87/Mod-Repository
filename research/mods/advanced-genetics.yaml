@@ -1,0 +1,61 @@
+schema: 2
+id: advanced-genetics
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of advancedgenetics-1.4.3-1.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9cc447d14830ef299569369430f14b2f8dbaefd43d8e7fac9dfa2ab8b72f6b35
+    notes: 'Version in the code: v1.4.3. Mod ID: advancedgenetics. Uses Forge.'
+  D1:
+    title: license.txt, from advancedgenetics-1.4.3-1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 755f529fbaa8d842468b604d8cd97df9a755e904bbe5b55ef0d6d4b86dbd3d40
+    path: research/private/bundled/9cc447d14830ef29/license.txt
+  D2:
+    title: mcmod.info, from advancedgenetics-1.4.3-1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6c7178555166d1ae65b549337a768c06c422b678ccef9aece35499649e9577a2
+    path: research/private/bundled/9cc447d14830ef29/mcmod.info
+  D3:
+    title: README.md, from advancedgenetics-1.4.3-1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ddc11fbce12ed11f14b4c8c7e250d7161a2fed969c72e13f1dd17b0fa15dac8d
+    path: research/private/bundled/9cc447d14830ef29/README.md
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

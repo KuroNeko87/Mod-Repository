@@ -1,0 +1,61 @@
+schema: 2
+id: weaponcaseloot
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of weaponcaseloot-1.0.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d3beddcf3153d4961414cecda0dd6971133e7f7575b118a979e60c6f4f567a7e
+    notes: 'Version in the code: 1.0.6. Mod ID: weaponcaseloot. Uses Forge.'
+  D1:
+    title: mcmod.info, from weaponcaseloot-1.0.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66e277f244124c2580ce84acc7303887d417d373620ffe052fe21e429b9a51ce
+    path: research/private/bundled/d3beddcf3153d496/mcmod.info
+  B2:
+    title: Static inspection of weaponcaseloot-1.2.12.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6f223211dfdadad1727e72baa293ec3e77620f4ae3f224415481b469c239362f
+    notes: 'Version in the code: 1.2.12. Mod ID: weaponcaseloot. Uses Forge.'
+  D2:
+    title: mcmod.info, from weaponcaseloot-1.2.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1ef2b81a09af57904d13d2123d0971e4c1b97e612bbf3b17dc5d5dbf162a0f26
+    path: research/private/bundled/6f223211dfdadad1/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

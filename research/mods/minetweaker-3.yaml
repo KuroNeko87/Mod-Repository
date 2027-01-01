@@ -1,0 +1,106 @@
+schema: 2
+id: minetweaker-3
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CraftTweaker-1.7.10-3.0.13.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 169497a3e4be18c53e2a7c7ad1d282e1e4db82d021ea3c3e4332c7015e2041bd
+    notes: 'Version in the code: 3.0.13. Mod ID: MineTweaker3. Uses Forge.'
+  D1:
+    title: mcmod.info, from CraftTweaker-1.7.10-3.0.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 05bde72d666f25d40374f1359749d76ceafb822015403f9d052ec2449dd5f67b
+    path: research/private/bundled/169497a3e4be18c5/mcmod.info
+  B2:
+    title: Static inspection of CraftTweaker-1.7.10-3.1.0-legacy.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4eacf3356cee806bfc8085665a02d17191ab9a5199d517305c1e35205ba499b6
+    notes: 'Version in the code: 3.1.0. Mod ID: MineTweaker3. Uses Forge.'
+  D2:
+    title: mcmod.info, from CraftTweaker-1.7.10-3.1.0-legacy.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d067d4217fb72b932db771f9fa58727727f89e2657a9daf6f353d2f168da326c
+    path: research/private/bundled/4eacf3356cee806b/mcmod.info
+  B3:
+    title: Static inspection of MineTweaker3-1.7.10-3.0.10B.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6756b33668f0c63fd4a4b05ccbbd70e365f5e753b56cf07cc39d564e6e4fdced
+    notes: 'Version in the code: 3.0.10. Mod ID: MineTweaker3. Uses Forge.'
+  D3:
+    title: mcmod.info, from MineTweaker3-1.7.10-3.0.10B.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ca8fc679caf9ad711feb213e1c78310d6283417a53803a7313b02e43b0668db
+    path: research/private/bundled/6756b33668f0c63f/mcmod.info
+  B4:
+    title: Static inspection of MineTweaker3-1.7.10-3.0.9C.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9ccd59de718ed1026e378049e946202e6f8bf73a2d950246b0f23184182c4738
+    notes: 'Version in the code: 3.0.9B. Mod ID: MineTweaker3. Uses Forge.'
+  D4:
+    title: mcmod.info, from MineTweaker3-1.7.10-3.0.9C.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e3775ac64cfaede726852b27bd1cbf49857e8564142a958f7b69aab57f58bd
+    path: research/private/bundled/9ccd59de718ed102/mcmod.info
+  mr:
+    title: 'Modrinth: CraftTweaker'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/crafttweaker
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

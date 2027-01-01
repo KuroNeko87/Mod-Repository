@@ -1,0 +1,88 @@
+schema: 2
+id: elementalcreepers
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of ElementalCreepers-v2.3-mcpc1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1966dda87c4925ab6bccdd5833fc1af0a2707dcaf5476cbf0a3c3575f87fca98
+    notes: 'Version text: 1.2.5. Uses Forge. Contains Minecraft classes net/minecraft/server/EC_EntityAIFriendlyCreeperSwell,
+      net/minecraft/server/EC_EntityCookieCreeper, net/minecraft/server/EC_EntityDarkCreeper, net/minecraft/server/EC_EntityEarthCreeper,
+      net/minecraft/server/EC_EntityElectricCreeper, net/minecraft/server/EC_EntityElementalCreeper, net/minecraft/server/EC_EntityFakeIllusionCreeper,
+      net/minecraft/server/EC_EntityFireCreeper, net/minecraft/server/EC_EntityFriendlyCreeper, net/minecraft/server/EC_EntityGhostCreeper,
+      net/minecraft/server/EC_EntityIceCreeper, net/minecraft/server/EC_EntityIllusionCreeper and 9 more.'
+  B2:
+    title: Static inspection of ElementalCreepers-v2.3-mcpc1.2.5-r2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 596467e44b87feaaa9bf9c2fc77d8dadf4d6739b3d494dc1e64c03a116c75b84
+    notes: 'Version text: 1.2.5. Uses Forge. Contains Minecraft classes net/minecraft/server/EC_EntityAIFriendlyCreeperSwell,
+      net/minecraft/server/EC_EntityCookieCreeper, net/minecraft/server/EC_EntityDarkCreeper, net/minecraft/server/EC_EntityEarthCreeper,
+      net/minecraft/server/EC_EntityElectricCreeper, net/minecraft/server/EC_EntityElementalCreeper, net/minecraft/server/EC_EntityFakeIllusionCreeper,
+      net/minecraft/server/EC_EntityFireCreeper, net/minecraft/server/EC_EntityFriendlyCreeper, net/minecraft/server/EC_EntityGhostCreeper,
+      net/minecraft/server/EC_EntityIceCreeper, net/minecraft/server/EC_EntityIllusionCreeper and 9 more.'
+  B3:
+    title: Static inspection of ElementalCreepers_v2.3_server_MC1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 25085554a4ca6db69f30180705aa34cef409c6c47edd557b3352ef6e46ebe180
+    notes: 'Version text: 1.2.5. Uses ModLoader.'
+  B4:
+    title: Static inspection of ElementalCreepers_v2.3_sp_MC1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 72e1a07dbf15628582c2929b89da7d5e750414cd5c0e111c369283812456e6d7
+    notes: 'Version text: 1.2.5. Uses ModLoader.'
+  B5:
+    title: Static inspection of ElementalCreepers_v2.3r2_mp_MC1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c06b47860e6e313c4fc09b10e675cc863ace82271c5e362fc7fbf4d7315c9f92
+    notes: 'Version text: 1.2.5. Uses ModLoader.'
+  mc:
+    title: 'MCArchive: elemental-creepers'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/elemental-creepers
+    group: mcarchive
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

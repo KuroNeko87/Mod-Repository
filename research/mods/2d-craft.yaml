@@ -1,0 +1,36 @@
+schema: 2
+id: 2d-craft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of 2D-Craft 1.3.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c672a9541e83e86a6a22b9760c6f7ee1083dc5fffbe34f9c3ea9a31e35b94d41
+    notes: Contains Minecraft classes acq, aiy, aka, akf, alb, ii, ij, lr, net/minecraft/client/Minecraft, nn, vx,
+      xd and 1 more.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

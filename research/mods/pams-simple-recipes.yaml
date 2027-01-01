@@ -37,10 +37,97 @@ sources:
     rights: private-research
     url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1274678-pams-mods
     notes: Later state of the thread.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of Pam's Simple Recipes 1.8.1 (MC 1.4.6).zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e4a6bfa57534057b54477e0ec1c76bf1d0e0786ddf4f656b457895837d68cbaf
+    notes: 'Version in the code: 1.6. Mod ID: SimpleRecipes.'
+  B3:
+    title: Static inspection of Pam's Simple Recipes 1.5.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 689d7710c67c3fb7f6b0fe600e82962edb4aef13d275bce032b9bac1e0423e05
+    notes: 'Version in the code: 1.9. Mod ID: SimpleRecipes.'
+  B4:
+    title: Static inspection of Pam's Simple Recipes 1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3a1a81b9b751ce76e057e4d0228320d13e90afb5bd0c96f507f9ae5052add34b
+    notes: 'Version in the code: 1.9. Mod ID: SimpleRecipes.'
+  B5:
+    title: Static inspection of Pam's Simple Recipes 1.7.10a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 217e6de4761a2157a699dddd24a23855b9f38df56dfbd44a98b35510e687dcb8
+    notes: 'Version in the code: 1.7.10a. Mod ID: simplerecipes. Uses Forge.'
+  D1:
+    title: mcmod.info, from Pam's Simple Recipes 1.7.10a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 19a41835352d6d6031654631347c5505dded8f12511d71e7c9dc57b31282a258
+    path: research/private/bundled/217e6de4761a2157/mcmod.info
+  D2:
+    title: Pam's Simple Recipes 1.7.10 Changelog.txt, from Pam's Simple Recipes 1.7.10a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 150d61d8ac7ae86f99309ee287e98827d4c39c4624c7f93e0c2edbf9a4ccaa33
+    path: research/private/bundled/217e6de4761a2157/Pam's Simple Recipes 1.7.10 Changelog.txt
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

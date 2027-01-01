@@ -1,0 +1,43 @@
+schema: 2
+id: eureka
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Eureka-1.7.10-3.0.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 997747c91a691f143ac7a6ccf978eb07ffc4f8a9c4b42c8bec9d363506006cd4
+    notes: 'Version in the code: 3.0.2. Mod ID: eureka. Uses Forge.'
+  D1:
+    title: mcmod.info, from Eureka-1.7.10-3.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 210b9a9641fd01caafce81348b7b0c845706d754f11ebc45573697d36cbd0a43
+    path: research/private/bundled/997747c91a691f14/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

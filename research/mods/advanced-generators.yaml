@@ -1,0 +1,82 @@
+schema: 2
+id: advanced-generators
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of generators-0.9.18.116-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 44d4074d4cc7c462594cac42fb32188274142dbf50db894aef39403dafbeab32
+    notes: 'Version in the code: 0.9.18.116. Mod ID: advgenerators. Declares: after:pressure;after:BuildCraft|energy;after:BuildCraft|Silicon;after:IC2;after:CoFHCore;after:ThermalExpansion;after:eng_toolbox;after:minechem;required-after:bdlib.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from generators-0.9.18.116-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7c1ba6ed736a90fd5ae29c91841d1797c5bec357dcf54a1684ead2707540c485
+    path: research/private/bundled/44d4074d4cc7c462/mcmod.info
+  B2:
+    title: Static inspection of generators-0.9.19.120-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d13be5786c8cedf2a1fa179cf9074a9ca40ade83e950ee2cff7be7edfd108d6c
+    notes: 'Version in the code: 0.9.19.120. Mod ID: advgenerators. Declares: after:pressure;after:BuildCraft|energy;after:BuildCraft|Silicon;after:IC2;after:CoFHCore;after:ThermalExpansion;after:eng_toolbox;after:minechem;required-after:bdlib.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from generators-0.9.19.120-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cb2ea5c550f53d749e60edccd9ddf02c5b20e7087a5c51a5e846ac5ef480a498
+    path: research/private/bundled/d13be5786c8cedf2/mcmod.info
+  B3:
+    title: Static inspection of generators-0.9.20.123-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6dc1316600b112143d19a4e3f59ec42f93826c46a3d3a73b984ac5bb2fa7f5ad
+    notes: 'Version in the code: 0.9.20.123. Mod ID: advgenerators. Declares: after:pressure;after:BuildCraft|energy;after:BuildCraft|Silicon;after:IC2;after:CoFHCore;after:ThermalExpansion;after:eng_toolbox;after:minechem;required-after:bdlib.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from generators-0.9.20.123-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 84398392ae3b536dd3a56fbffda79e354eb8ea8c755e9f7b56c6656e1292e117
+    path: research/private/bundled/6dc1316600b11214/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

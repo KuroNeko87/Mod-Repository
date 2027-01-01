@@ -1,0 +1,106 @@
+schema: 2
+id: tinkers-steelworks
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of TSteelworks-mc1.6.4_0.0.4.2-fix2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6b0348ba19508e4fd9f2e7045b81958491a192d4ec0207106d30ef27cb578eb8
+    notes: 'Version in the code: 1.6.4-0.0.4.2-fix2. Mod ID: TSteelworks. Declares: required-after:TConstruct. Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from TSteelworks-mc1.6.4_0.0.4.2-fix2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e0649079244359936787db1b0c02c9884ddb26e7c793ba2ea6d0156430e56527
+    path: research/private/bundled/6b0348ba19508e4f/mcmod.info
+  B2:
+    title: Static inspection of TSteelworks-1.7.10-1.1.1-17.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5b40c8a100de9ba6915de2ee342443948b8ee8a6f4aeb31380284c90ce27be8a
+    notes: 'Version in the code: 1.7.10-1.1.1. Mod ID: TSteelworks. Declares: required-after:Forge@[10.13.4.1448,);required-after:cookiecore@[1.4.0,);required-after:TConstruct;after:CoFHCore;after:NotEnoughItems;after:ExtraTic;after:MineTweaker3;after:ThermalExpansion.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from TSteelworks-1.7.10-1.1.1-17.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 933064b3241989c73aab96d694e0ce1e7abafadca4f251ccd6e613108190fcd3
+    path: research/private/bundled/5b40c8a100de9ba6/mcmod.info
+  B3:
+    title: Static inspection of TSteelworks-1.7.10-1.1.2-19.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bc79e48f40f6357b7c64717e536055cdd0294210a3d4e390e40b9e21a9b4f24c
+    notes: 'Version in the code: 1.7.10-1.1.2. Mod ID: TSteelworks. Declares: required-after:Forge@[10.13.4.1448,);required-after:cookiecore@[1.4.0,);required-after:TConstruct;after:CoFHCore;after:NotEnoughItems;after:ExtraTic;after:MineTweaker3;after:ThermalExpansion.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from TSteelworks-1.7.10-1.1.2-19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a04fc31f615445a3a7883d13a90029ce5a0a351499a209f6279d54fcfac50705
+    path: research/private/bundled/bc79e48f40f6357b/mcmod.info
+  B4:
+    title: Static inspection of TSteelworks-1.7.10-1.1.2-20.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4fdfc4e0988bfb33d4f0332339f8566eafb377e0692f2f729e1eae43b7cc39cf
+    notes: 'Version in the code: 1.7.10-1.1.2. Mod ID: TSteelworks. Declares: required-after:Forge@[10.13.4.1448,);required-after:cookiecore@[1.4.0,);required-after:TConstruct;after:CoFHCore;after:NotEnoughItems;after:ExtraTic;after:MineTweaker3;after:ThermalExpansion.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from TSteelworks-1.7.10-1.1.2-20.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0bf7f18013280562621a2a926e77251a69bcd344527d822a972f096fc03ce09b
+    path: research/private/bundled/4fdfc4e0988bfb33/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

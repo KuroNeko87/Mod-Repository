@@ -46,10 +46,133 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.5.2, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of Flora-Soma-0.3.11-Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8aa2b4d8b14969fdfff135c990a45e36a56a538a69ec101eae8aaa19ccd1f48e
+    notes: 'Version text: 0.3.11 Height. Uses ModLoader and Forge.'
+  B3:
+    title: Static inspection of Flora-Soma-0.3.12.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a4f7a7cfae900701201ee0747a6bb4fdea91af88bb11dbac0379254fa98a0f53
+    notes: 'Version text: 0.3.12 Height. Uses ModLoader and Forge.'
+  B4:
+    title: Static inspection of Natura_2.1.rc2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ac9553db8493667694891699c9ece1cb91b1213b6044b309643202c605010237
+    notes: 'Version in the code: 1.5.1_2.1.RC2. Mod ID: Natura. Uses Forge.'
+  D1:
+    title: mcmod.info, from Natura_2.1.rc2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f24d942c34e329170248f110d8eab7d694ac5b1e65f039c798eebb292dd05434
+    path: research/private/bundled/ac9553db84936676/mcmod.info
+  B5:
+    title: Static inspection of Natura_mc1.6.X_2.1.14.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b4c7f6ce89e36bbef9d0f0505e51204f01ecb9192556bad1ebe9e563524ac922
+    notes: 'Version in the code: 2.1.14. Mod ID: Natura. Uses Forge.'
+  D2:
+    title: mcmod.info, from Natura_mc1.6.X_2.1.14.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f67644cd72ec34b09f409f0c3c44836070d39bc4da530da999b76377ccc3403d
+    path: research/private/bundled/b4c7f6ce89e36bbe/mcmod.info
+  B6:
+    title: Static inspection of natura-1.7.10-2.2.0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c5f93519168f95e78bceaafbc8cd5a9a083e0d70d5ece07289f32941a6295017
+    notes: 'Version in the code: 2.2.0. Mod ID: Natura. Declares: required-after:Mantle. Uses Forge.'
+  D3:
+    title: mcmod.info, from natura-1.7.10-2.2.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 870b68364f4254b0723490f4e6b3db1e10bd60134937341fe5da19669551bf1e
+    path: research/private/bundled/c5f93519168f95e7/mcmod.info
+  B7:
+    title: Static inspection of natura-1.7.10-2.2.1a2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 89fb51cf176e5460f8fdd5076655ee620f76b17da1f7f3a15d12e4bd9778817e
+    notes: 'Version in the code: 2.2.0. Mod ID: Natura. Declares: required-after:Mantle. Uses Forge.'
+  D4:
+    title: mcmod.info, from natura-1.7.10-2.2.1a2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dfc0abed3b817fb5d47944dc0e803ac8a39a11fee62dc0caffd73335d1a580b6
+    path: research/private/bundled/89fb51cf176e5460/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

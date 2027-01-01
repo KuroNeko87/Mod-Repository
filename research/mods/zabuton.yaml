@@ -1,0 +1,44 @@
+schema: 2
+id: zabuton
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of Zabuton-1_4_7-2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2b825fdb8333680458d00a6b109f1da3aa626821846f25feb439d62d4ffa8d57
+    notes: 'Version text: 1.4.7-2. Uses ModLoader.'
+  D1:
+    title: readme.txt, from Zabuton-1_4_7-2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 860645248d719a825c00126e3a456311e6a8534810bf9920497378e13b9e4d9b
+    path: research/private/bundled/2b825fdb83336804/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,61 @@
+schema: 2
+id: immibiss-microblocks
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B1:
+    title: Static inspection of immibis-microblocks-55.0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a3397770f7fcb121442ea2244629f8530b2b3f081c2e106bd5115f830f0b255e
+    notes: 'Version in the code: 55.0.1. Mod ID: ImmibisMicroblocks. Uses Forge.'
+  D1:
+    title: changelog.txt, from immibis-microblocks-55.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 792705e1b601dad352a86be219fec36736e64880a5ab34aac006b1e78031a937
+    path: research/private/bundled/a3397770f7fcb121/mods/immibis/microblocks/changelog.txt
+  D2:
+    title: mcmod.info, from immibis-microblocks-55.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0866b30a4a731eac6452a5135b80e082397239e9ef4829606749c0d237e0b1e7
+    path: research/private/bundled/a3397770f7fcb121/mcmod.info
+  mr:
+    title: 'Modrinth: Immibis''s Microblocks'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/immibis-microblocks
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

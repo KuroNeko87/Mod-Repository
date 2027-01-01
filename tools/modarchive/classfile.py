@@ -37,6 +37,9 @@ class ClassFile:
             elif t == 7: cp[i] = ("class", struct.unpack(">H", d[p+1:p+3])[0]); p += 3
             elif t == 8: cp[i] = ("str", struct.unpack(">H", d[p+1:p+3])[0]); p += 3
             elif t in (9, 10, 11, 12): cp[i] = ({9:"field",10:"meth",11:"imeth",12:"nt"}[t],)+struct.unpack(">HH", d[p+1:p+5]); p += 5
+            elif t == 15: cp[i] = ("handle", None); p += 4          # Java 7+ constants: lengths matter, contents are not used
+            elif t in (16, 19, 20): cp[i] = ("other", None); p += 3
+            elif t in (17, 18): cp[i] = ("dynamic", None); p += 5
             else: raise ClassError("constant tag %d" % t)
             i += 1
         self.access, this, sup, ni = struct.unpack(">HHHH", d[p:p+8]); p += 8

@@ -1,0 +1,70 @@
+schema: 2
+id: floocraft
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Floocraft-1.7.10-1.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a264115f910d60e14f902e9ff618992dadd22053bef2b112c963681771b37cc9
+    notes: 'Version in the code: 1.7.10-1.5. Mod ID: ftfloocraft.'
+  D1:
+    title: mcmod.info, from Floocraft-1.7.10-1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e89c1a8a1676ebf8561631ae502f5e2d2e8b98b4a8745e235d09b545e72b55ca
+    path: research/private/bundled/a264115f910d60e1/mcmod.info
+  B2:
+    title: Static inspection of Floocraft-1.7.10-1.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b6652f5bbad569ea8fa2896016a49f60dc18a79b0d2c9fea136b23596be9ba01
+    notes: 'Version in the code: 1.7.10-1.7. Mod ID: ftfloocraft.'
+  D2:
+    title: mcmod.info, from Floocraft-1.7.10-1.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6a4a06665608470ea200ee59f60870ad1a4e7182afdb20500da5905a33e90a81
+    path: research/private/bundled/b6652f5bbad569ea/mcmod.info
+  mr:
+    title: 'Modrinth: Floocraft'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/floocraft
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

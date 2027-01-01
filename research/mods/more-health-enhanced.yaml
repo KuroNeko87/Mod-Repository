@@ -1,0 +1,44 @@
+schema: 2
+id: more-health-enhanced
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of More-Health-Enhanced-1.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e3968bf8607bcdfb875d6532f606c8d27899f0688c7f9d8d247907e5201db7bc
+    notes: 'Version text: V2.2 MC 1.2.4. Uses ModLoader.'
+  D1:
+    title: Readme.txt, from More-Health-Enhanced-1.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee2ae0d5e683434382e6a4ef650a3b16b8ef47b4b592a681622c9f60b80d2b38
+    path: research/private/bundled/e3968bf8607bcdfb/More Health Enhanced 1.0/Readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

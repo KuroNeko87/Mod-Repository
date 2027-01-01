@@ -1,0 +1,283 @@
+schema: 2
+id: highlands
+record_level: full
+name:
+  value: Highlands
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Highlands is a mod that adds more biomes to Minecraft. Over 40 new biomes…"'
+people:
+- person: sdj64
+  role: author
+  claim:
+    value: sdj64
+    confidence: confirmed
+    direct:
+    - D1
+- person: fabricator77
+  role: author
+  claim:
+    value: fabricator77
+    confidence: confirmed
+    direct:
+    - D5
+- person: jpresent
+  role: author
+  claim:
+    value: Jpresent
+    confidence: confirmed
+    direct:
+    - D5
+licensing:
+  class: restrictive
+  claim:
+    value: The bundled terms include the wording "do not redistribute".
+    confidence: confirmed
+    direct:
+    - D2
+relations: []
+external_ids: {}
+releases:
+- id: 1.2.3
+  version:
+    value: 1.2.3-
+    confidence: conflicting
+    direct:
+    - B1
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.2.3-
+      from: file name
+    - value: 1.2.2
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: about 2013-03-16
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: restrictive
+    claim:
+      value: The bundled terms include the wording "do not redistribute".
+      confidence: confirmed
+      direct:
+      - D2
+  files:
+  - sha256: b70596dc4eb2606b16dd0c817573219f3966146404013e364e5fd878cc6907fc
+    original_names:
+    - Highlands1.2.3-MC1.4.7.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 2.1.7a
+  version:
+    value: 2.1.7a
+    confidence: probable
+    direct:
+    - D3
+    indirect:
+    - F1
+    note: The file name gives the full number; the mod itself says 2.1.7.
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  released:
+    value: about 2014-01-27
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: afdba366eab2780d4ca9b1aa42311e94260ac001fe7d14cda9f2855a03351af2
+    original_names:
+    - Highlands2.1.7a_MC1.6.4.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 2.2.3
+  version:
+    value: 2.2.3
+    confidence: confirmed
+    direct:
+    - D5
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.2
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name. Kept in the 1.7.10 folder.
+  released:
+    value: about 2015-02-20
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: f43d55162770e644609f4054801321ff6b83773963293a8f6e11912e6f05b514
+    original_names:
+    - Highlands-1.7.2-v-2.2.3.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1602064-147146-forge-highlands-new-biomes-trees-and-more/
+  state: not-opened

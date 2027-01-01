@@ -1,0 +1,44 @@
+schema: 2
+id: allwillfall
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of allwillfall_SMP_2_2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8ea4b632b015e5c43478507a5fd065642dab7c35aec611cd07145cb7c2b033e1
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of allwillfall_SP_2_2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 01c6e8834350efb8cbc8b4cb50279ff4b1bbf3196b311eccd3fe8d6479d711da
+    notes: 'Version text: Version 1.1.0. Uses ModLoader.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,121 @@
+schema: 2
+id: redlogic
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of redlogic-57.3.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 497cf94200211a816c2d4db2a39450d11d8de5259324cb0fda08df55ddb048ca
+    notes: 'Version in the code: 57.3.1. Mod ID: RedLogic. Declares: required-after:ImmibisCore. Uses Forge.'
+  D1:
+    title: LICENSE.TXT, from redlogic-57.3.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/497cf94200211a81/mods/immibis/LICENSE.TXT
+  D2:
+    title: changelog.txt, from redlogic-57.3.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 717dec3d42a98ad147c31dde3cbb37b7f7a947a23f1b4111b28f865fea12a9bc
+    path: research/private/bundled/497cf94200211a81/mods/immibis/redlogic/changelog.txt
+  D3:
+    title: LICENSE.TXT, from redlogic-57.3.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/497cf94200211a81/src/mods/immibis/LICENSE.TXT
+  D4:
+    title: mcmod.info, from redlogic-57.3.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 994fe9ac296b9ee631163709ea76d8e4fb7a4596e73447658a376a30f0c8e42e
+    path: research/private/bundled/497cf94200211a81/mcmod.info
+  B2:
+    title: Static inspection of redlogic-59.1.13.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: aab979b90697f6be116f5cbc89f029940f1a389bc8971360421331e606bba4e0
+    notes: 'Version in the code: 59.1.13. Mod ID: RedLogic. Declares: required-after:ImmibisCore@[59.1.0,]. Uses
+      Forge.'
+  D5:
+    title: changelog.txt, from redlogic-59.1.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 197b542d896013240cc035ee1edf56bbd694e6a2395202c94382ad7aafc96bfb
+    path: research/private/bundled/aab979b90697f6be/mods/immibis/redlogic/changelog.txt
+  D6:
+    title: mcmod.info, from redlogic-59.1.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e4b368bc401f996f433325ef5aa87c24a3ba93442c793ab34e48fdac816da814
+    path: research/private/bundled/aab979b90697f6be/mcmod.info
+  D7:
+    title: LICENSE.TXT, from redlogic-59.1.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ffd255dd0136a5d0c5df3ea40658bd15678a175a50aaa8208a63cc3d0f66f70b
+    path: research/private/bundled/aab979b90697f6be/LICENSE.TXT
+  mr:
+    title: 'Modrinth: RedLogic'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/redlogic
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

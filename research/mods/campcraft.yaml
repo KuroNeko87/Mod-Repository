@@ -1,0 +1,53 @@
+schema: 2
+id: campcraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of campcraft-v3.2Bukkit.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1e351d12d44d1daacccc6494d4dff20d0444d5602b53e17445dadb47f3f3e2fc
+    notes: 'Version text: 1.2.5. Uses Forge. Contains Minecraft classes net/minecraft/server/mod_CampPack.'
+  B2:
+    title: Static inspection of campcraft-v3.2Client.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2bf6536440084e24656b8792528100d30f434bdd190edc8239d43faadf59ff18
+    notes: 'Version text: 1.2.5. Uses ModLoader and Forge.'
+  B3:
+    title: Static inspection of campcraft-v3.2Server.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0b968f38b77bad1225f42a58c59506d38ea6b137fb45b89741a6ec38031d4c1a
+    notes: 'Version text: 1.2.5. Uses ModLoader and Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

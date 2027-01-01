@@ -1,0 +1,61 @@
+schema: 2
+id: chunk-pregenerator
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Chunk-Pregenerator-1.7.10-4.4.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6050d5ba0f73814fd1582e6b284bc0996a8a6753d1f7742f595e5a9611ac461e
+    notes: 'Version in the code: 4.4.8. Mod ID: chunkpregenerator. Uses Forge.'
+  D1:
+    title: mcmod.info, from Chunk-Pregenerator-1.7.10-4.4.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6771d0e24c43a0e3e495e6c392e866bef7267bc4f4c12e4691b9c8841f86e125
+    path: research/private/bundled/6050d5ba0f73814f/mcmod.info
+  B2:
+    title: Static inspection of Chunk-Pregenerator-1.7.10-4.4.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8672fa510601f892da05e97555a0d432878976fd57e6de94bf6f6ae8a213dfe7
+    notes: 'Version in the code: 4.4.9. Mod ID: chunkpregenerator. Declares: required-after:carbonconfig. Uses Forge.'
+  D2:
+    title: mcmod.info, from Chunk-Pregenerator-1.7.10-4.4.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d4177e1f9c9e3b5b8aeb0d2c4dea29ab93bf2c49042d4e42f6ded5db4fae6203
+    path: research/private/bundled/8672fa510601f892/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

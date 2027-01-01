@@ -1,0 +1,43 @@
+schema: 2
+id: wtp
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of WTP-1.7.10-1.0.29.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ec8858a7df5eb65c54adbc6c51aee58a5c2174ff753cbff3c068b5cb5f55e1a3
+    notes: 'Version in the code: 1.7.10-1.0.29. Mod ID: WhatsThisPack. Uses Forge.'
+  D1:
+    title: mcmod.info, from WTP-1.7.10-1.0.29.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 449d900bb408530654140251e6ac084345facc1674b7d015deef79d91758b1b5
+    path: research/private/bundled/ec8858a7df5eb65c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

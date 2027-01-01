@@ -1,6 +1,6 @@
 schema: 2
 id: lmm-mahoro
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -37,10 +37,51 @@ sources:
     rights: private-research
     url: https://w.atwiki.jp/littlemaidmob/pages/16.html
     group: lmwiki
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.7.10.'
+  B2:
+    title: Static inspection of littleMaidMob-1_5_2-Mahoro_mdl+mdltex_v3a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6742fb9d5319ece44a4e177625737a27b51b95205d60f0df0778713ec8728bf3
+    notes: No descriptive text found.
+  B3:
+    title: Static inspection of littleMaidMob-1_6_2-Mahoro_mdl+mdltex_v3a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0bbe86f519dd7cde0ea1d7c4416e7cca70782a25f88a2c6fd433caa203d9beab
+    notes: No descriptive text found.
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

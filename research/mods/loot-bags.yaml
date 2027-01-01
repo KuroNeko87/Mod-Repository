@@ -1,0 +1,106 @@
+schema: 2
+id: loot-bags
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of LootBags-1.7.10-1.8.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 68f5aa52e7b27cc0234821d3d743223e150ee85b33e94deae4ea855537af14de
+    notes: 'Version in the code: 1.8.1. Mod ID: lootbags. Uses Forge.'
+  D1:
+    title: license.txt, from LootBags-1.7.10-1.8.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 527945e6a74bdb536e115f85ae38a998a94be935259355c0055a76663bd18415
+    path: research/private/bundled/68f5aa52e7b27cc0/license.txt
+  D2:
+    title: mcmod.info, from LootBags-1.7.10-1.8.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6e9bc4c6ea9aaf30396a027d94214b392ee82735f85c4b32a879c2466ceddf45
+    path: research/private/bundled/68f5aa52e7b27cc0/mcmod.info
+  B2:
+    title: Static inspection of LootBags-1.7.10-2.0.16.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9c15e7b51f2c4ad717ba7283f07fc282b68255ef00a840ddbce52e61a3dd79a7
+    notes: 'Version in the code: 2.0.16. Mod ID: lootbags. Uses Forge.'
+  D3:
+    title: license.txt, from LootBags-1.7.10-2.0.16.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 527945e6a74bdb536e115f85ae38a998a94be935259355c0055a76663bd18415
+    path: research/private/bundled/9c15e7b51f2c4ad7/license.txt
+  D4:
+    title: mcmod.info, from LootBags-1.7.10-2.0.16.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dfc0aad9d719eec872f93d1b3c671b4e983d775e6b111539fa9fa06365e9e90f
+    path: research/private/bundled/9c15e7b51f2c4ad7/mcmod.info
+  B3:
+    title: Static inspection of LootBags-1.7.10-2.0.17.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2771a4eea995d776ef7cfe033eb7efb68143013156de9b7506c30b26b73727a4
+    notes: 'Version in the code: 2.0.17. Mod ID: lootbags. Uses Forge.'
+  D5:
+    title: license.txt, from LootBags-1.7.10-2.0.17.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 527945e6a74bdb536e115f85ae38a998a94be935259355c0055a76663bd18415
+    path: research/private/bundled/2771a4eea995d776/license.txt
+  D6:
+    title: mcmod.info, from LootBags-1.7.10-2.0.17.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9757ae5c56ebb8e1a9aeb4841c5b54b738858054b00794f4e4ea09568f503023
+    path: research/private/bundled/2771a4eea995d776/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

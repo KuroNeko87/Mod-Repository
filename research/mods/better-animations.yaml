@@ -1,0 +1,35 @@
+schema: 2
+id: better-animations
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of Better Animations 1.4.6 and 1.4.7.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3ec350d5c2c5a6159deb1e5b4a695c7c51763099eb3a0feb99a91e68a001845e
+    notes: Contains Minecraft classes aws, awt, awu, awv, aww, awy, axb, axf, axg, axm, axo, axp and 1 more.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

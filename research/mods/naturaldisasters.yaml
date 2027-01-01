@@ -1,0 +1,35 @@
+schema: 2
+id: naturaldisasters
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of NaturalDisasters1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 42c98458d69ad940e82d01f8f05315855b1c9e77c4a65bc92346e76bd9485a8d
+    notes: 'Version text: Natural Disaster Mod V1.2_1: by Jokiboy. Uses ModLoader. Packed inside: ND.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

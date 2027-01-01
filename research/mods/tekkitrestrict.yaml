@@ -1,0 +1,53 @@
+schema: 2
+id: tekkitrestrict
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of TekkitRestrict.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ef46d82b8a55e3661cb8814de555adfbc590b499a1d5a64bcf824cf79dc3ccff
+    notes: 'Uses Forge. Packed inside: miglayout-src.zip, forms-1.3.0-src.zip.'
+  D1:
+    title: MicroPermissions.config.yml, from TekkitRestrict.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a9b490d3f4fd52bbe6ff25e0cbcec3db1fa7c993b82be44a4c8961d14130dd24
+    path: research/private/bundled/ef46d82b8a55e366/MicroPermissions.config.yml
+  D2:
+    title: README.md, from TekkitRestrict.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b80f4a0b1b8dbcbd02eadf864fdbe129f41404c1bc599f27891c236af43429c7
+    path: research/private/bundled/ef46d82b8a55e366/README.md
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,187 @@
+schema: 2
+id: craftpresence
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of CraftPresence-1.2.5-1.5.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 131dd46aff4853fd611284ed9e7772ef80d6f327c78cc17ee6eafbdff38477b9
+    notes: 'Version text: v1.5.3. Mod ID: mod_CraftPresence. Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of CraftPresence-1.2.5-1.5.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9af34df23f246841dc68831da93afc78d40ab5743938f6dc53014c833620511a
+    notes: 'Version text: v1.5.5. Mod ID: mod_CraftPresence. Uses ModLoader and Forge.'
+  B3:
+    title: Static inspection of CraftPresence-1.2.5-1.6.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3f9af2ab96e616531676e7b5d5dcf209541f0c630e1741e86404812d19237325
+    notes: 'Version text: v1.6.0. Mod ID: mod_CraftPresence. Uses ModLoader and Forge.'
+  B4:
+    title: Static inspection of CraftPresence-Forge-1.2.5-Release-1.8.12.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5927f4904af8fb4ccd26fa6dc831e17fcbcd28e4df4f70b3ffc8dc924e346509
+    notes: 'Mod ID: mod_CraftPresence. Uses ModLoader and Forge.'
+  D1:
+    title: LICENSE.txt, from CraftPresence-Forge-1.2.5-Release-1.8.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    path: research/private/bundled/5927f4904af8fb4c/META-INF/LICENSE.txt
+  D2:
+    title: mcmod.info, from CraftPresence-Forge-1.2.5-Release-1.8.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0754636f204a1c996928548cb169ba796c8b6d1f77773ca69be3eb0654a8b01c
+    path: research/private/bundled/5927f4904af8fb4c/mcmod.info
+  B5:
+    title: Static inspection of CraftPresence-Forge-1.2.5-Release-1.8.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 02b0763eecccd16956cfc64bc44555d4bf83fbbf69365af4936451cf9e89d3bf
+    notes: 'Mod ID: mod_CraftPresence. Uses ModLoader and Forge.'
+  B6:
+    title: Static inspection of CraftPresence-Forge-1.2.5-Release-1.8.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 540b22242f188779e9dced171eaedced8f27a164c69f93bd72c5df1b508d1d9f
+    notes: 'Mod ID: mod_CraftPresence. Uses ModLoader and Forge.'
+  B7:
+    title: Static inspection of CraftPresence-Forge-1.2.5-Release-1.9.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 56290d3679aa0316a05507ae99753829f919a35a8319b433a16a83fad10ad6af
+    notes: 'Mod ID: mod_CraftPresence. Uses ModLoader and Forge.'
+  D3:
+    title: LICENSE.txt, from CraftPresence-Forge-1.2.5-Release-1.9.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    path: research/private/bundled/56290d3679aa0316/META-INF/LICENSE.txt
+  D4:
+    title: mcmod.info, from CraftPresence-Forge-1.2.5-Release-1.9.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ea041170f2d2ddfe1bbe942d70a54da5ac183d207a50ceaad66a42ece6c19cf4
+    path: research/private/bundled/56290d3679aa0316/mcmod.info
+  B8:
+    title: Static inspection of CraftPresence-Forge-1.2.5-Release-1.9.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 842d4ba3d0c1f6941a8c555eff221feb1738c8b0a85ce492a87ece3060ad1961
+    notes: 'Mod ID: mod_CraftPresence. Uses ModLoader and Forge.'
+  D5:
+    title: LICENSE.txt, from CraftPresence-Forge-1.2.5-Release-1.9.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    path: research/private/bundled/842d4ba3d0c1f694/META-INF/LICENSE.txt
+  D6:
+    title: mcmod.info, from CraftPresence-Forge-1.2.5-Release-1.9.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b60c73fc6c6a4aa4d5662c720e1d82b60ba4de86b937e2447e6b7fef197612e0
+    path: research/private/bundled/842d4ba3d0c1f694/mcmod.info
+  B9:
+    title: Static inspection of CraftPresence-Forge-1.2.5-Release-1.9.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 52ff3f9383249c3b40d167134210e8b3673b72ffd82661e9c37b7732777a2ee9
+    notes: 'Mod ID: mod_CraftPresence. Uses ModLoader and Forge.'
+  D7:
+    title: LICENSE.txt, from CraftPresence-Forge-1.2.5-Release-1.9.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    path: research/private/bundled/52ff3f9383249c3b/META-INF/LICENSE.txt
+  D8:
+    title: mcmod.info, from CraftPresence-Forge-1.2.5-Release-1.9.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e9849f5379454d2408ddbb11e0a8ed6dca5222cdcda887d383706186b64adbf3
+    path: research/private/bundled/52ff3f9383249c3b/mcmod.info
+  mr:
+    title: 'Modrinth: CraftPresence'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/craftpresence
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

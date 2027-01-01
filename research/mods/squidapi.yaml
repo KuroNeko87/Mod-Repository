@@ -1,0 +1,44 @@
+schema: 2
+id: squidapi
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SquidAPI-1.1.15.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6793ab51f489e17d66ebdb85df9a3d11a63ae3acbd1a6b1f2cacf1510ec5e353
+    notes: 'Version in the code: 1.1.14. Mod ID: SquidAPI. Declares: after:ThermalExpansion;after:Botania;after:RotaryCraft;after:appliedenergistics2;after:WayOfTime;after:ThaumCraft;after:RailCraft;after:uptodate.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from SquidAPI-1.1.15.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ad6aa7cda6c3e3e3e0d57356d6c737c36c5e2290fc277d87305dcffc91cd0ef6
+    path: research/private/bundled/6793ab51f489e17d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

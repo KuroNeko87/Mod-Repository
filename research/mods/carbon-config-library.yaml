@@ -1,0 +1,52 @@
+schema: 2
+id: carbon-config-library
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CarbonConfig-1.7.10-1.2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c441715a2a2e37bde2a6083694128599078de97532295eecd8678e9df7373c90
+    notes: 'Version in the code: 1.1.3. Mod ID: carbonconfig. Uses Forge.'
+  D1:
+    title: mcmod.info, from CarbonConfig-1.7.10-1.2.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bcdd9706a58561b4d7d702352f9c7e945004c708e5f96897ce6970db8adf648c
+    path: research/private/bundled/c441715a2a2e37bd/mcmod.info
+  mr:
+    title: 'Modrinth: Carbon Config'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/carbon-config
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

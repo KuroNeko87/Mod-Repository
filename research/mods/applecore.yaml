@@ -1,0 +1,70 @@
+schema: 2
+id: applecore
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of AppleCore-3.3.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c4f611f48444da713c2e90bb60120da12f649b5085467e269508276cbd7b7486
+    notes: 'Version in the code: 3.3.7. Mod ID: AppleCore. Uses Forge.'
+  D1:
+    title: mcmod.info, from AppleCore-3.3.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9154b6051040e3a912866cebc0bf8a6b13c87958267097d99f32f5fdec3b6638
+    path: research/private/bundled/c4f611f48444da71/mcmod.info
+  B2:
+    title: Static inspection of AppleCore-mc1.7.10-1.1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3b718ba0e5faaa786329498c3ddd1f31a39d40916c4917291e6acfd58167182e
+    notes: 'Version in the code: 1.1.0. Mod ID: AppleCore. Uses Forge.'
+  B3:
+    title: Static inspection of AppleCore-mc1.7.10-1.3.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5e108efd78790b644a631e72362657acf8c16bfda5b0ba23e8553e418d1fd92e
+    notes: 'Version in the code: 1.3.2. Mod ID: AppleCore. Uses Forge.'
+  mr:
+    title: 'Modrinth: AppleCore Unofficial 1.7.10'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/applecore-unofficial
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

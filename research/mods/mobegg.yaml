@@ -37,10 +37,46 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B2:
+    title: Static inspection of mobEgg-1_4_7-3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: eebf2fee029e3f3e874d15c1de095ef475fb71b3b410acbd7afccaf4e220f8d4
+    notes: 'Version text: 1.4.7-3. Uses ModLoader.'
+  D2:
+    title: readme.txt, from mobEgg-1_4_7-3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 309463361d241d0c2e544479a87ba552fa866e24ddfdc23e2644b98cf79cc1ea
+    path: research/private/bundled/eebf2fee029e3f3e/readme.txt
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
   result: nothing
   language: en
 questions:

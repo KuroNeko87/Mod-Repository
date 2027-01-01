@@ -1,0 +1,286 @@
+schema: 2
+id: grimoire-of-gaia-2
+record_level: full
+name:
+  value: Grimoire of Gaia 2
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Adds mobs, monsters and monster girls."'
+people:
+- person: silentine
+  role: author
+  claim:
+    value: Silentine
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: restrictive
+  claim:
+    value: All rights reserved
+    confidence: probable
+    direct:
+    - mr
+    note: As shown on Modrinth today.
+relations: []
+external_ids:
+  modrinth:
+    slug: grimoire-of-gaia
+    url: https://modrinth.com/mod/grimoire-of-gaia
+releases:
+- id: 1.1.0
+  version:
+    value: 1.1.0
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-02-09
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: c5bafef3eee4557252cdd26aa1c6cf2686cab0108f6678d2da4aeafe9fea5080
+    original_names:
+    - GrimoireOfGaia2 1.1.0.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: '2'
+  version:
+    value: '2'
+    confidence: conflicting
+    direct:
+    - B2
+    indirect:
+    - F1
+    alternatives:
+    - value: '2'
+      from: file name
+    - value: 1.2.0
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  released:
+    value: about 2013-06-25
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: restrictive
+    claim:
+      value: All rights reserved
+      confidence: probable
+      direct:
+      - mr
+      note: As shown on Modrinth today.
+  files:
+  - sha256: bfa4e5e0754b9b48b1538a2961b9dd52fd77bf77adc49210599a6e865b792a20
+    original_names:
+    - '[1.5.2]GrimoireofGaia2 1.5.2.zip'
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/grimoire-of-gaia/version/eimQZBnS
+      hash: sha1:b2133f81f9edeba46440808c855100f705f2cbc2
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 1.8.2c
+  version:
+    value: 1.8.2c
+    confidence: conflicting
+    direct:
+    - D3
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.8.2c
+      from: file name
+    - value: 1.8.2
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  released:
+    value: about 2014-03-20
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: restrictive
+    claim:
+      value: All rights reserved
+      confidence: probable
+      direct:
+      - mr
+      note: As shown on Modrinth today.
+  files:
+  - sha256: 328442074fa2a90e363cd1e8d6eb50fef48a1fb298d57faf7043b3771004b35d
+    original_names:
+    - '[1.6.4]GrimoireofGaia2(1.8.2c).zip'
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/grimoire-of-gaia/version/AqpDn3Lu
+      hash: sha1:4459eb3f329e6afdddeca767d02b4941d259b705
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Mobs
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1355291-
+  state: not-opened
+- type: source-code
+  url: https://github.com/Silentine/GrimoireOfGaia
+  state: not-opened

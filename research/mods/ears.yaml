@@ -1,0 +1,196 @@
+schema: 2
+id: ears
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of ears-forge-1.2-1.2.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 491824ed479ab293fa782c77c95e2d1a66a9bd722383f93de03d4c1455610aa3
+    notes: 'Version text: 1.2.3. Mod ID: ears. Uses ModLoader and Forge. Contains Minecraft classes hj.'
+  D1:
+    title: mcmod.info, from ears-forge-1.2-1.2.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2c1d280f27e31daac7465f30710b6e0b7ddecc6a66af6fe2ddce6e144b677e68
+    path: research/private/bundled/491824ed479ab293/mcmod.info
+  B2:
+    title: Static inspection of ears-forge-1.2-1.2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bb44182179def84c9b4640ed9d4d233ef2443445d176f1578f82a556125410e2
+    notes: 'Version text: 1.2.4. Mod ID: ears. Uses ModLoader and Forge. Contains Minecraft classes hj.'
+  D2:
+    title: mcmod.info, from ears-forge-1.2-1.2.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bfc684276cf09582579f146302241d322a10ad9e0ed7bbe835a17681772852d8
+    path: research/private/bundled/bb44182179def84c/mcmod.info
+  B3:
+    title: Static inspection of ears-forge-1.2-1.3.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5583c650428c3585b4b9057e11ec64274255ef0b535fc88652d5527e13d13e90
+    notes: 'Version text: 1.3.0. Mod ID: ears. Uses ModLoader and Forge. Contains Minecraft classes hj.'
+  D3:
+    title: mcmod.info, from ears-forge-1.2-1.3.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 23b88579c86e62124375114f8fbe50312d2fa9895851e5e10c58fd420fd5c662
+    path: research/private/bundled/5583c650428c3585/mcmod.info
+  B4:
+    title: Static inspection of ears-forge-1.2-1.4.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 130667ccb20e4b487fb116cef499018657e47c0691bc6024d25260b58cd00505
+    notes: 'Version text: 1.4.0. Mod ID: ears. Uses ModLoader and Forge. Contains Minecraft classes hj.'
+  D4:
+    title: mcmod.info, from ears-forge-1.2-1.4.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 57bf0b07d8de727605316de56652b47aaefb822d311c5f92518c13993c2d33b9
+    path: research/private/bundled/130667ccb20e4b48/mcmod.info
+  B5:
+    title: Static inspection of ears-forge-1.2-1.4.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d8a24ebef93ef358c814c23a852c75483a6c23d5a9991138a14a319e7c207160
+    notes: 'Version text: 1.4.1. Mod ID: ears. Uses ModLoader and Forge. Contains Minecraft classes hj.'
+  D5:
+    title: mcmod.info, from ears-forge-1.2-1.4.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b94200a39481d42a535ddfb38d943303042a8431837c06f6790980a56df2d9dc
+    path: research/private/bundled/d8a24ebef93ef358/mcmod.info
+  B6:
+    title: Static inspection of ears-forge-1.2-1.4.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3b6d79e83e954dc010173515071a78698e4c17375141ba95a376ceb1dd542000
+    notes: 'Version text: 1.4.2. Mod ID: ears. Uses ModLoader and Forge. Contains Minecraft classes hj.'
+  D6:
+    title: mcmod.info, from ears-forge-1.2-1.4.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1cbdbd80d8f6a6d5ba0209966b1554be42e21fcefad97edaffb638208e23553a
+    path: research/private/bundled/3b6d79e83e954dc0/mcmod.info
+  B7:
+    title: Static inspection of ears-forge-1.2-1.4.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 405788f0adf1146fcf9a6eca0e5ed286d0236cfc5838098ade8bd66b10cafe47
+    notes: 'Version text: 1.4.3. Mod ID: ears. Uses ModLoader and Forge. Contains Minecraft classes hj.'
+  D7:
+    title: mcmod.info, from ears-forge-1.2-1.4.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2e72c9a7a38884e94eb957a39ec946ac3839223a32210cbf321ae0936ad60761
+    path: research/private/bundled/405788f0adf1146f/mcmod.info
+  B8:
+    title: Static inspection of ears-forge-1.2-1.4.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4275b3de3314ca7823467ec13a047b98d1f22f1fa945b8e4ca482f2ef10e7605
+    notes: 'Version text: 1.4.4. Mod ID: ears. Uses ModLoader and Forge. Contains Minecraft classes hj.'
+  D8:
+    title: mcmod.info, from ears-forge-1.2-1.4.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 570aca8ec53149d9cccf19274228d5f967f43f787f842a19c3cf24277bf619b4
+    path: research/private/bundled/4275b3de3314ca78/mcmod.info
+  B9:
+    title: Static inspection of ears-forge-1.2-1.4.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 58635352f2c090c370d3a5f9a8a7e19e4dbdfa467ec62edd0babf86056a1c0b4
+    notes: 'Version text: 1.4.5. Mod ID: ears. Uses ModLoader and Forge. Contains Minecraft classes hj.'
+  D9:
+    title: mcmod.info, from ears-forge-1.2-1.4.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6cf3f5e5f8012485ce2abab8d2c09a4d3d6259ed6d14de894805f2d44f6eaf29
+    path: research/private/bundled/58635352f2c090c3/mcmod.info
+  mr:
+    title: 'Modrinth: Ears'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/ears
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

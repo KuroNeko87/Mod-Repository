@@ -1,0 +1,53 @@
+schema: 2
+id: contenttweaker
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ContentTweaker-1.0.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6d0fc7d96ce45ee9152c3f38a81afe9957f637345b6a788e763a4170359e92ce
+    notes: 'Version in the code: 1.0.5. Mod ID: contenttweaker. Declares: required-after:MineTweaker3; after:TConstruct;required-after:fluxedcore;.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ContentTweaker-1.0.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 07be23aa16c7b5dfeefafa8aba1862d952fa9f5c86ebd5a7ba9c96d94cfcfcfb
+    path: research/private/bundled/6d0fc7d96ce45ee9/mcmod.info
+  mr:
+    title: 'Modrinth: ContentTweaker'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/contenttweaker
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

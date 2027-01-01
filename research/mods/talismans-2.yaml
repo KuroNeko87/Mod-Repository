@@ -1,0 +1,43 @@
+schema: 2
+id: talismans-2
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Talismans2-1.7.10-1.1.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9ac38912a2cee555fc9df33172522e3b617cfb4ae8d1dd33ef1019ca92b3abd2
+    notes: 'Version in the code: 1.1.6. Mod ID: Talismans 2. Declares: required-after:Baubles@:. Uses Forge.'
+  D1:
+    title: mcmod.info, from Talismans2-1.7.10-1.1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3857d28f06f0b54a606d46be4e2b371c532a8d7ce28605999d3efd7c3101cb97
+    path: research/private/bundled/9ac38912a2cee555/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

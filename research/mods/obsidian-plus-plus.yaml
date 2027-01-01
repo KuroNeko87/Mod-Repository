@@ -1,0 +1,44 @@
+schema: 2
+id: obsidian-plus-plus
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Obsidian-v7Client.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9e2fdcfde59282bf0173175311e61e361ad72bb944cce1b06a1665d7bbc06d58
+    notes: 'Version text: 1.2.5 v1.3. Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of Obsidian-v7Server.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 05771c2f99aadee07f9294f407620ea839456789ef29db49536c497fb1e90e9e
+    notes: 'Version text: 1.2.5 v1.3. Uses ModLoader and Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

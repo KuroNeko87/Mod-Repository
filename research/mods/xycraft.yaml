@@ -1,0 +1,43 @@
+schema: 2
+id: xycraft
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of xycraft.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ed07abe0c990d38bff58f21d383acb448f3938a93da49df74e17a90313ec0157
+    notes: 'Mod ID: XyCraft. Declares: required-after:Forge@[6.6.2.534,). Uses Forge.'
+  D1:
+    title: mcmod.info, from xycraft.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2bbdd28cbf2c40052f88690c681cb96a1e6a5913704fa5feec6936818791c95f
+    path: research/private/bundled/ed07abe0c990d38b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

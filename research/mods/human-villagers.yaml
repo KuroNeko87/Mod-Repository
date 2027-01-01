@@ -1,0 +1,44 @@
+schema: 2
+id: human-villagers
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Human-Villagers-v1.5-Pigmen.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 98e4817e7a5fe385c3ebd486ac3d3bde7674ad99fa914bdf72cc7910eb1a8ac6
+    notes: Contains Minecraft classes ed, vb.
+  B2:
+    title: Static inspection of Human-Villagers-v1.5-Steves.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fa9c8e54cdadb318b026e64b8e0e92c407e56aac7be2ccfe01278cdad3e40c5f
+    notes: Contains Minecraft classes ed, vb.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

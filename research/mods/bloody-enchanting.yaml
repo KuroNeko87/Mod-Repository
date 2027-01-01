@@ -1,0 +1,43 @@
+schema: 2
+id: bloody-enchanting
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of cursedenchanting-1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7898afe4eb22d9f85c21286212a59dd62385b8421c3c7fc0db3ec6c400a3f72a
+    notes: 'Version in the code: 1.0. Mod ID: Cursed Enchanting.'
+  D1:
+    title: mcmod.info, from cursedenchanting-1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1375082aacdc89848f59a2cba1e674c18a1d3a4239cfc8e0e3176404391c29e9
+    path: research/private/bundled/7898afe4eb22d9f8/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,79 @@
+schema: 2
+id: the-kitchen-mod
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of TheKitchenMod-1.3.20-1.7.2-10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 779ade67398a09755144a1e54521d30a2a0b9a903377e51daf9da73c7178d39b
+    notes: 'Version in the code: 1.3.20. Mod ID: kitchen. Uses Forge.'
+  D1:
+    title: mcmod.info, from TheKitchenMod-1.3.20-1.7.2-10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 72e2ac1e9937dfbf6223751d2f8625796ab37f0da54d5bf9796046fcbee6615b
+    path: research/private/bundled/779ade67398a0975/mcmod.info
+  B2:
+    title: Static inspection of TheKitchenMod-1.3.21-1.7.2-10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5a7ee3038286455cddd450f1aed1b0dabfe51f967375aa4947b05f8f5b4eba86
+    notes: 'Version in the code: 1.3.21. Mod ID: kitchen. Uses Forge.'
+  D2:
+    title: mcmod.info, from TheKitchenMod-1.3.21-1.7.2-10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 41cf3fa82d93e120c621e13abe5bdc9cbd53a9bcf1e8f3bf55d5c29e64b4213f
+    path: research/private/bundled/5a7ee3038286455c/mcmod.info
+  B3:
+    title: Static inspection of TheKitchenMod-1.3.23-1.7.2-10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2513c23b6858d0d993f2dcb5b5a03678497273a2470b87d6059807cb6068986b
+    notes: 'Version in the code: 1.3.23. Mod ID: kitchen. Uses Forge.'
+  D3:
+    title: mcmod.info, from TheKitchenMod-1.3.23-1.7.2-10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9ad01faee7234f9a6002fca43a9c16826c1551c00a1938548b89928098f2e3b0
+    path: research/private/bundled/2513c23b6858d0d9/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

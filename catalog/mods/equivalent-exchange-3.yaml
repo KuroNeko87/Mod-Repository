@@ -1,0 +1,203 @@
+schema: 2
+id: equivalent-exchange-3
+record_level: full
+name:
+  value: Equivalent Exchange 3
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Pahimar's rewrite of Equivalent Exchange, built around alchemy and the Minium Stone.
+people:
+- person: pahimar
+  role: author
+  claim:
+    value: pahimar
+    confidence: confirmed
+    direct:
+    - D1
+- person: x3n0ph0b3
+  role: author
+  claim:
+    value: x3n0ph0b3
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: ee3
+    url: https://mcarchive.net/mods/ee3
+releases:
+- id: '3'
+  version:
+    value: '3'
+    confidence: conflicting
+    direct:
+    - D1
+    indirect:
+    - F1
+    alternatives:
+    - value: '3'
+      from: file name
+    - value: pre1f
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-12-31
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a047d8033e76badac909fb9a80171742dd065e1056342e3dfb5fce6488cba2c9
+    original_names:
+    - ee3.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ee3?gvsn=1.4.7
+      hash: sha256:a047d8033e76badac909fb9a80171742dd065e1056342e3dfb5fce6488cba2c9
+      checked: '2027-01-01'
+      note: Listed there as "ee3-universal-pre1f.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: pre1h
+  version:
+    value: pre1h
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-05-27
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 8fe726396b42c16709d0ca4efae0d62fb5ae0253ce3bcfdb7045bde6f2a769ee
+    original_names:
+    - ee3-universal-pre1h-16.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ee3?gvsn=1.5.2
+      hash: sha256:8fe726396b42c16709d0ca4efae0d62fb5ae0253ce3bcfdb7045bde6f2a769ee
+      checked: '2027-01-01'
+      note: Listed there as "EquivalentExchange3-1.5.2-0.0.16.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1106178-
+  state: not-opened

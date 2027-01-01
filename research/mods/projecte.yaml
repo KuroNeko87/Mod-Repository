@@ -1,0 +1,79 @@
+schema: 2
+id: projecte
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ProjectE-1.7.10-PE1.10.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0630609629a0ecc18e30e93ab4604df5219b7f0808161fd1965bd466c82e941c
+    notes: 'Version in the code: 1.7.10-PE1.10.0. Mod ID: ProjectE. Uses Forge.'
+  D1:
+    title: mcmod.info, from ProjectE-1.7.10-PE1.10.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6f973c864d1bd97bb1d2049f3f34199dae08491c7f05f278c831ddaced4bed81
+    path: research/private/bundled/0630609629a0ecc1/mcmod.info
+  B2:
+    title: Static inspection of ProjectE-1.7.10-PE1.10.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a9000e69ca7756cfc5b32cfb95040fffd5a146037b4269569837db84a021d5f9
+    notes: 'Version in the code: 1.7.10-PE1.10.1. Mod ID: ProjectE. Uses Forge.'
+  D2:
+    title: mcmod.info, from ProjectE-1.7.10-PE1.10.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4adac45871c1ca7967b14636ec58ccc09265dc5e81bdab974f43794a58c04156
+    path: research/private/bundled/a9000e69ca7756cf/mcmod.info
+  B3:
+    title: Static inspection of ProjectE-1.7.10-PE1.9.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ba0d43cd4490bbe3a0e4fd5935eab188d6349ef9d5e5eca8d1b017accc4ed6f2
+    notes: 'Version in the code: 1.7.10-PE1.9.4. Mod ID: ProjectE. Uses Forge.'
+  D3:
+    title: mcmod.info, from ProjectE-1.7.10-PE1.9.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b6e32b27a7c2b6e32142c2fe158152be6abcc8ed7863976ac508b83eab501c81
+    path: research/private/bundled/ba0d43cd4490bbe3/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

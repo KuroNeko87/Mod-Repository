@@ -1,0 +1,133 @@
+schema: 2
+id: just-another-spawner
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of JustAnotherSpawner-0.17.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 312dc8229d9058280aeba4c0a0e688c61f800f94d97b08850b36cca9cc46ec41
+    notes: 'Mod ID: JustAnotherSpawner. Declares: after:*. Uses Forge.'
+  D1:
+    title: CHANGELOG.md, from JustAnotherSpawner-0.17.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: df39e0d5da138fa03d7481a895f8426ecc2d12610acaf2feaaf641b634082bdf
+    path: research/private/bundled/312dc8229d905828/CHANGELOG.md
+  D2:
+    title: mcmod.info, from JustAnotherSpawner-0.17.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bf3968d777ff34af64e7770ddd3397d16a36690d93f73b86578e2a71fad8e1e9
+    path: research/private/bundled/312dc8229d905828/mcmod.info
+  D3:
+    title: README.md, from JustAnotherSpawner-0.17.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e9855bb2a2e1e8d37a92e61dd2ba1968db78f59baa8b0fa5acf69309f9d67360
+    path: research/private/bundled/312dc8229d905828/README.md
+  B2:
+    title: Static inspection of JustAnotherSpawner-0.17.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0314794a13dc82bb1e3407e18e0026e8d112c23828552664cc1acd31927efea6
+    notes: 'Mod ID: JustAnotherSpawner. Declares: after:*. Uses Forge.'
+  D4:
+    title: CHANGELOG.md, from JustAnotherSpawner-0.17.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 109ecdc4515a3a61bef89abcfed393a150c7d3ef23ca1b9c50db986c2840eab3
+    path: research/private/bundled/0314794a13dc82bb/CHANGELOG.md
+  D5:
+    title: mcmod.info, from JustAnotherSpawner-0.17.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0ebbe88a5f8be2cb6eb8aba3b9379aaff2e8f6a9d0fccb75d3a6d4cccd6089e0
+    path: research/private/bundled/0314794a13dc82bb/mcmod.info
+  D6:
+    title: README.md, from JustAnotherSpawner-0.17.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e9855bb2a2e1e8d37a92e61dd2ba1968db78f59baa8b0fa5acf69309f9d67360
+    path: research/private/bundled/0314794a13dc82bb/README.md
+  B3:
+    title: Static inspection of JustAnotherSpawner-0.17.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: affc740db531095c6a027f47002006aeb6f6181a70f1af3cf0e5e182254f59ee
+    notes: 'Mod ID: JustAnotherSpawner. Declares: after:*. Uses Forge.'
+  D7:
+    title: CHANGELOG.md, from JustAnotherSpawner-0.17.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 864ea20a69fba4e83485900942f2f98813da83c9a330a00c92f52e5aa061910d
+    path: research/private/bundled/affc740db531095c/CHANGELOG.md
+  D8:
+    title: mcmod.info, from JustAnotherSpawner-0.17.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6aff8f0f72970c0b48c46ea3f51b4599bd8094810e96b65454e07a0c28468970
+    path: research/private/bundled/affc740db531095c/mcmod.info
+  D9:
+    title: README.md, from JustAnotherSpawner-0.17.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e9855bb2a2e1e8d37a92e61dd2ba1968db78f59baa8b0fa5acf69309f9d67360
+    path: research/private/bundled/affc740db531095c/README.md
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

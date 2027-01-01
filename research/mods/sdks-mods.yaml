@@ -1,0 +1,53 @@
+schema: 2
+id: sdks-mods
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of SDKs Mods 1.2.5 v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ba58111410ae760dff424b2875ff2349a8e7aa0af10538c19f3f551977bbfe8a
+    notes: 'Version text: 1.2.3v1. Uses ModLoader and Forge.'
+  D1:
+    title: readme.txt, from SDKs Mods 1.2.5 v1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5505241983b49092358e611bc49956e721cdf9f2968730c35970467c771d8572
+    path: research/private/bundled/ba58111410ae760d/readme.txt
+  mc:
+    title: 'MCArchive: sdkgun'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/sdkgun
+    group: mcarchive
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

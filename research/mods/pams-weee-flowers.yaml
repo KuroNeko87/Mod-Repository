@@ -1,0 +1,58 @@
+schema: 2
+id: pams-weee-flowers
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.7.10.'
+  B1:
+    title: Static inspection of Pam_s Weee! Flowers 2.0 (MC 1.2.4).zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5daa58ff3dcba2e8045981d7d180283ee6b2b13a8e455b7d7a200bbeb5d99639
+    notes: 'Version text: 1.2.3. Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of Pam's WeeeFlowers 1.7.2b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: aee6e4efc95ceba81a3772e1880e72122f523a532f14195d27edf450c5d810ce
+    notes: 'Version in the code: 1.7.2b. Mod ID: weeeflowers. Uses Forge.'
+  D1:
+    title: WeeeFlowers 1.7.2 Changelog.txt, from Pam's WeeeFlowers 1.7.2b.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e62ac860d726950acd3e5f268ba75b7f26595648bbb0ff53c8d3a8cae851fc75
+    path: research/private/bundled/aee6e4efc95ceba8/WeeeFlowers 1.7.2 Changelog.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

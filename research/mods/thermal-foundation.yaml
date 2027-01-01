@@ -1,0 +1,120 @@
+schema: 2
+id: thermal-foundation
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ThermalFoundation-[1.7.10]1.0.0RC4-58.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2e4449a699c51cd451e9309bfa9ba7ee572c6646f7b8e46767651e9db5bca703
+    notes: 'Version in the code: 1.7.10R1.0.0RC4. Mod ID: ThermalFoundation. Declares: required-after:CoFHCore@[1.7.10R3.0.0RC3,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ThermalFoundation-[1.7.10]1.0.0RC4-58.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0064674c9e1746c41a8b310f8d46ce71522ed70d3743df31b55ef48b08fe6a28
+    path: research/private/bundled/2e4449a699c51cd4/mcmod.info
+  B2:
+    title: Static inspection of ThermalFoundation-[1.7.10]1.2.0-102.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: caeea37365bca587a643a738ee4e99b708c8ac8cb56a3a5eca622b6bbcd12ff5
+    notes: 'Version in the code: 1.7.10R1.2.0. Mod ID: ThermalFoundation. Declares: required-after:CoFHCore@[1.7.10R3.0.3,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from ThermalFoundation-[1.7.10]1.2.0-102.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4aaff55ca7c43db4a35b92d8e366f55e96765940a58e4a14702a2f36c4ca0c1d
+    path: research/private/bundled/caeea37365bca587/mcmod.info
+  B3:
+    title: Static inspection of ThermalFoundation-[1.7.10]1.2.2-111.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cdfd77bff10fd981d204ed091cd91cef9c220ea6a01220ed347e317542a5f116
+    notes: 'Version in the code: 1.7.10R1.2.2. Mod ID: ThermalFoundation. Declares: required-after:CoFHCore@[1.7.10R3.1.0,1.7.10R3.2.0);.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from ThermalFoundation-[1.7.10]1.2.2-111.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 62d1c7a7386f9d6a91a5a94fe0aa7cf5c01910d0140e6c7a1defbfc7fc5229b6
+    path: research/private/bundled/cdfd77bff10fd981/mcmod.info
+  B4:
+    title: Static inspection of ThermalFoundation-[1.7.10]1.2.5-115.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: df7544a4791876d0c6bd19930f7cdae71ad72ee22e7c95d6addfaeb58479052f
+    notes: 'Version in the code: 1.7.10R1.2.5. Mod ID: ThermalFoundation. Declares: required-after:CoFHCore@[1.7.10R3.1.3,1.7.10R3.2.0);.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from ThermalFoundation-[1.7.10]1.2.5-115.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 85bd68b8c3802ec82bb022996899f4d6962bd235a76906c1b9857b42a51f93e4
+    path: research/private/bundled/df7544a4791876d0/mcmod.info
+  B5:
+    title: Static inspection of ThermalFoundation-[1.7.10]1.2.6-118.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2e78538d2db2e924b9455e6521c89b6633f2c3f171a3b5b8f1208ce4eaca4206
+    notes: 'Version in the code: 1.7.10R1.2.6. Mod ID: ThermalFoundation. Declares: required-after:CoFHCore@[1.7.10R3.1.4,1.7.10R3.2.0);.
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from ThermalFoundation-[1.7.10]1.2.6-118.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 276bd3b551ced1cee997351930747677c2a98a4687d0f7823b620e4e610bc91b
+    path: research/private/bundled/2e78538d2db2e924/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

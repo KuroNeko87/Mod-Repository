@@ -1,0 +1,177 @@
+schema: 2
+id: resonant-induction
+record_level: full
+name:
+  value: Resonant Induction
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: Energy transfer, multimeters and machines in the Universal Electricity family of mods.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 0.3.1.369
+  version:
+    value: 0.3.1.369
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: The file name gives the full number; the mod itself says 0.3.1.
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: resonantengine
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: forge-multipart
+    claim:
+      value: Required ([1.0.0.244,))
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: f8469389f3676bd149c86d6896ec57fa7dde28065446278f5bded990d4bceeea
+    original_names:
+    - Resonant-Induction-0.3.1.369-archaic.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 4c89e57021e50a76ed76c3c073706951cbd2cdad8733bf026592cd3a0e182a44
+    original_names:
+    - Resonant-Induction-0.3.1.369-atomic.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: d4db955714980c1bc4c67d4f9e796f26526bfd7446767652792fc45a14143ee3
+    original_names:
+    - Resonant-Induction-0.3.1.369-electrical.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: d7077599e6f4ca62b9e4bff60a01a13c0c263129c7443dd17f83cf006f7068e8
+    original_names:
+    - Resonant-Induction-0.3.1.369-mechanical.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 4bdd4fd02fe2bf540287860583fce5f28f77748491607c207ea86010aec78d71
+    original_names:
+    - Resonant-Induction-0.3.1.369-Resonant-Induction Core.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+aliases:
+- Resonant Induction Archaic
+- Resonant Induction Atomic
+- Resonant Induction Electrical
+- Resonant Induction Mechanical

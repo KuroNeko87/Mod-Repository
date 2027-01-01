@@ -1,0 +1,43 @@
+schema: 2
+id: labstuff
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of labstuff-2.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fdc91a2c094f72ad7efbd4b0faa76b76bb6f2986386bc82ddd57d7d90e923f39
+    notes: 'Version in the code: 2.5. Mod ID: labstuff. Uses Forge.'
+  D1:
+    title: mcmod.info, from labstuff-2.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 54e76ba6fe0e8bf62d8b369a54dd53f078ce75818d81ed2cf6f251b20274fe67
+    path: research/private/bundled/fdc91a2c094f72ad/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,36 @@
+schema: 2
+id: thaumcraft3-essence-addons
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of (v2.3.2b) KBI TC3 Addon - Essentia Everything.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4e5b63cc9f30839ec843919528f9051f9e6684e1bf233640ddebf6b16dd5ccc8
+    notes: 'Version in the code: 2.3.2. Mod ID: KBITC3EssenceAddon. Declares: required-after:Thaumcraft@[3.0.1,);after:MetallurgyBase;after:MetallurgyNether;after:MetallurgyFantasy;after:MetallurgyEnder;after:Condensed
+      Block;after:CameraCraft;after:CCTurtle;after:DustMod;after:. Uses Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,70 @@
+schema: 2
+id: jaopca
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of JAOPCA-1.7.10-W.0.6.27.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: db83028c4154f96e4d6e7f1b50453cf87d9bad53a8a11d2c6e1fdaba83d4ae40
+    notes: 'Version in the code: 1.7.10-W.0.6.27. Mod ID: jaopca. Declares: after:*. Uses Forge.'
+  D1:
+    title: mcmod.info, from JAOPCA-1.7.10-W.0.6.27.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 393e939ec7d62eae1ac4ca206ca9ba653b55caf7d76742bf7e848a03105f2006
+    path: research/private/bundled/db83028c4154f96e/mcmod.info
+  B2:
+    title: Static inspection of JAOPCA-1.7.10-W.0.8.31.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d45dc09fa6b8be85267ce8813de4c806f01e288ecef3b66c2d5854e934ade3ef
+    notes: 'Version in the code: 1.7.10-W.0.8.31. Mod ID: jaopca. Declares: after:*. Uses Forge.'
+  D2:
+    title: mcmod.info, from JAOPCA-1.7.10-W.0.8.31.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 305fdf1c93076f432fdfc7ae43e7102a0c511c46f002832d4952441a0f3c8fb6
+    path: research/private/bundled/d45dc09fa6b8be85/mcmod.info
+  mr:
+    title: 'Modrinth: JAOPCA'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/jaopca
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

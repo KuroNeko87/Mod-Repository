@@ -73,10 +73,312 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of tubestuff_49.1.2_for_1.2.5-bukkit.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7b5812fed79ff3eea0381fc6f19a4d3c1f6eccaa76384e0be854286a003d750a
+    notes: 'Version text: /immibis/mod_TubeStuff.info.txt; version. Uses Forge. Contains Minecraft classes net/minecraft/server/mod_TubeStuff,
+      net/minecraft/server/mod_TubeStuff$1.'
+  D6:
+    title: LICENSE.TXT, from tubestuff_49.1.2_for_1.2.5-bukkit.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/7b5812fed79ff3ee/immibis/LICENSE.TXT
+  B3:
+    title: Static inspection of tubestuff_49.3.0_for_1.2.5-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 39f3633a435498ac432d7c741d86ac850f0c118f59697ad845572f5190f2fbde
+    notes: 'Version text: /immibis/tubestuff/mod_TubeStuff.info.txt; version. Mod ID: mod_TubeStuff. Uses ModLoader
+      and Forge.'
+  D7:
+    title: mcmod.info, from tubestuff_49.3.0_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0acc728a86dc9c3b30f50754633fa16b81ed55c472b940b04f56c2dc2595944c
+    path: research/private/bundled/39f3633a435498ac/mcmod.info
+  D8:
+    title: LICENSE.TXT, from tubestuff_49.3.0_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/39f3633a435498ac/immibis/LICENSE.TXT
+  D9:
+    title: changelog.txt, from tubestuff_49.3.0_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 697f249c14e34cc6ceec511b20404c5eae5818dc0ecd0bc1d168ab55b400d06b
+    path: research/private/bundled/39f3633a435498ac/immibis/tubestuff/changelog.txt
+  D10:
+    title: LICENSE.TXT, from tubestuff_49.3.0_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/39f3633a435498ac/mod_shared/immibis/LICENSE.TXT
+  D11:
+    title: changelog.txt, from tubestuff_49.3.0_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 697f249c14e34cc6ceec511b20404c5eae5818dc0ecd0bc1d168ab55b400d06b
+    path: research/private/bundled/39f3633a435498ac/mod_shared/immibis/tubestuff/changelog.txt
+  B4:
+    title: Static inspection of tubestuff.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6df3cbb2087823a5fab1af51354a0894e6b900a8a1dec5ea00b218ced324952c
+    notes: 'Version in the code: 52.3.1. Mod ID: Tubestuff. Declares: required-after:ImmibisCore. Uses ModLoader
+      and Forge.'
+  D12:
+    title: LICENSE.TXT, from tubestuff.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/6df3cbb2087823a5/immibis/LICENSE.TXT
+  D13:
+    title: changelog.txt, from tubestuff.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 19c6be06a0ff4f6230f073973e649d79b7b315954c8a1db936a6d75a490e1eb5
+    path: research/private/bundled/6df3cbb2087823a5/immibis/tubestuff/changelog.txt
+  D14:
+    title: LICENSE.TXT, from tubestuff.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/6df3cbb2087823a5/src/immibis/LICENSE.TXT
+  D15:
+    title: changelog.txt, from tubestuff.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 19c6be06a0ff4f6230f073973e649d79b7b315954c8a1db936a6d75a490e1eb5
+    path: research/private/bundled/6df3cbb2087823a5/src/immibis/tubestuff/changelog.txt
+  D16:
+    title: mcmod.info, from tubestuff.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9697a8da5bee5323df13893e8e5af7b4713666de00281670008725e7aafe5764
+    path: research/private/bundled/6df3cbb2087823a5/mcmod.info
+  B5:
+    title: Static inspection of tubestuff-55.0.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 04ae4fae3255d2515445b0fbee15386ad9eb436b5ba8ccf59eb3e474b1c809c1
+    notes: 'Version in the code: 55.0.2. Mod ID: Tubestuff. Declares: required-after:ImmibisCore. Uses Forge.'
+  D17:
+    title: LICENSE.TXT, from tubestuff-55.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/04ae4fae3255d251/mods/immibis/LICENSE.TXT
+  D18:
+    title: changelog.txt, from tubestuff-55.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3edee59e8cd835475126efe0a9a6bd4dd21263aa5b394dd93692bfb269eeea04
+    path: research/private/bundled/04ae4fae3255d251/mods/immibis/tubestuff/changelog.txt
+  D19:
+    title: LICENSE.TXT, from tubestuff-55.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/04ae4fae3255d251/src/mods/immibis/LICENSE.TXT
+  D20:
+    title: mcmod.info, from tubestuff-55.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d3f82b755d4d84b64366d601155ad05fbdeb44ade2fb6657a18caf67504e300a
+    path: research/private/bundled/04ae4fae3255d251/mcmod.info
+  B6:
+    title: Static inspection of tubestuff-57.1.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c7a5c4856f50fb477f36108b39cd146569f14ac79461adf9a17764e79ddd350f
+    notes: 'Version in the code: 57.1.3. Mod ID: Tubestuff. Declares: required-after:ImmibisCore. Uses Forge.'
+  D21:
+    title: LICENSE.TXT, from tubestuff-57.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/c7a5c4856f50fb47/mods/immibis/LICENSE.TXT
+  D22:
+    title: changelog.txt, from tubestuff-57.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9cc4d37998256b43eae73239b69c88832c8185b54be6af5df2a22b2b2bc59b56
+    path: research/private/bundled/c7a5c4856f50fb47/mods/immibis/tubestuff/changelog.txt
+  D23:
+    title: LICENSE.TXT, from tubestuff-57.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/c7a5c4856f50fb47/src/mods/immibis/LICENSE.TXT
+  D24:
+    title: mcmod.info, from tubestuff-57.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e6e5da3fce6a5a3a04b43bf4042e25c6e993c11da5902bcda5af73f243e775b9
+    path: research/private/bundled/c7a5c4856f50fb47/mcmod.info
+  B7:
+    title: Static inspection of tubestuff-59.0.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 824091c2a2335c57ee8ac32456a8965c36e86a127460ef8556b63d81c8c79b58
+    notes: 'Version in the code: 59.0.4. Mod ID: Tubestuff. Declares: required-after:ImmibisCore. Uses Forge.'
+  D25:
+    title: changelog.txt, from tubestuff-59.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d72e6785e8dac10e8fef39492f4fbcc4ba1419fe8cad3dc933aee05d4ddc3997
+    path: research/private/bundled/824091c2a2335c57/mods/immibis/tubestuff/changelog.txt
+  D26:
+    title: mcmod.info, from tubestuff-59.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4775dd51b8497cc71a7e6d7dc06a59eee988a30598c5694419853291e8a8d8aa
+    path: research/private/bundled/824091c2a2335c57/mcmod.info
+  D27:
+    title: LICENSE.TXT, from tubestuff-59.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ffd255dd0136a5d0c5df3ea40658bd15678a175a50aaa8208a63cc3d0f66f70b
+    path: research/private/bundled/824091c2a2335c57/LICENSE.TXT
+  mr:
+    title: 'Modrinth: TubeStuff'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/tubestuff
+    group: modrinth
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

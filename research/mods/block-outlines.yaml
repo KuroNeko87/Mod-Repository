@@ -1,0 +1,44 @@
+schema: 2
+id: block-outlines
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Block-Outlines.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 74b84b32b69fcc9b426a01aa9f4ee974ae86633cab64dbccb70603bfac5a0ad9
+    notes: Contains Minecraft classes cd, hu, jy, l, zq.
+  D1:
+    title: READMEtxt.txt, from Block-Outlines.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b83bd91850268ed1515706b9a3aa64d6438f85c9e7ff9394099f1104633e9053
+    path: research/private/bundled/74b84b32b69fcc9b/READMEtxt.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

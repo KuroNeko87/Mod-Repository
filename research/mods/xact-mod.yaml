@@ -1,0 +1,43 @@
+schema: 2
+id: xact-mod
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B1:
+    title: Static inspection of XACT v0.3.4b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7f3ef0a06ad891c0b331a9b51c3d17378fc998a4565db8e338b98b8ea72645dd
+    notes: 'Version in the code: 0.3.4b. Mod ID: xact. Uses Forge.'
+  D1:
+    title: mcmod.info, from XACT v0.3.4b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 69735dba3df8f1ed5a76f4b877551c6fa1efba94d5316e02c02fdfa4d37255f3
+    path: research/private/bundled/7f3ef0a06ad891c0/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

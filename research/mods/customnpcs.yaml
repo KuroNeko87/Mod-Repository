@@ -1,0 +1,143 @@
+schema: 2
+id: customnpcs
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of customnpcs-0.11.10.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a30baadc3c681d9edbf232f1e52e1005d886228a9ce3bb86f73c49ee21d8b04c
+    notes: 'Version text: Custom NPCs 0.11.0. Uses ModLoader.'
+  B2:
+    title: Static inspection of CustomNPCs_1.2.5_ML.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bd299a10aa11b139c74c6e79637ee0a00a8310265a6350f0635318df48a88d69
+    notes: 'Version text: Custom NPCs 0.13.3. Uses ModLoader.'
+  B3:
+    title: Static inspection of CustomNPCs_1.6.2-1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fd795ca929adc14fd525b50f079b12aabd5d17d55e7330bcef5f702947be24bf
+    notes: 'Version in the code: 1.6.4. Mod ID: customnpcs. Uses Forge.'
+  D1:
+    title: mcmod.info, from CustomNPCs_1.6.2-1.6.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a911cf571b66c63dcdd3882e9c8801809e54315f6000dde6a485cc5e7bc4b096
+    path: research/private/bundled/fd795ca929adc14f/mcmod.info
+  B4:
+    title: Static inspection of CustomNPCs_1.7.10c.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8746a72b7fd9b1dbb7e167293cf1d823059c1803566ea73d7941693c8331dc53
+    notes: 'Version in the code: 1.7.10c. Mod ID: customnpcs. Uses Forge.'
+  D2:
+    title: mcmod.info, from CustomNPCs_1.7.10c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c34633829b0c59ea00aeb30b6fb9dc744d00ab6d94828e502fb3de55284458b3
+    path: research/private/bundled/8746a72b7fd9b1db/mcmod.info
+  B5:
+    title: Static inspection of CustomNPCs_1.7.10d.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8582d7f0ffe6087912bbd9d32f5a6c29fc088e0696dcb5e9167e93b7fecd1afb
+    notes: 'Version in the code: 1.7.10d. Mod ID: customnpcs. Uses Forge.'
+  D3:
+    title: mcmod.info, from CustomNPCs_1.7.10d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c34633829b0c59ea00aeb30b6fb9dc744d00ab6d94828e502fb3de55284458b3
+    path: research/private/bundled/8582d7f0ffe60879/mcmod.info
+  B6:
+    title: Static inspection of CustomNPCs_1.7.10d(21feb16).jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a38946c3cd05feac85fd94ca02ade62f83f980b6c0ade6ad078b5222e1ef79a1
+    notes: 'Version in the code: 1.7.10d. Mod ID: customnpcs. Uses Forge.'
+  D4:
+    title: mcmod.info, from CustomNPCs_1.7.10d(21feb16).jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c34633829b0c59ea00aeb30b6fb9dc744d00ab6d94828e502fb3de55284458b3
+    path: research/private/bundled/a38946c3cd05feac/mcmod.info
+  B7:
+    title: Static inspection of CustomNPCs_1.7.10d(29oct17).jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c4c4d34731a02dfc071580d9e25b54ecb656e4526cfd07f48818dea9a22246d4
+    notes: 'Version in the code: 1.7.10d. Mod ID: customnpcs. Uses Forge.'
+  D5:
+    title: mcmod.info, from CustomNPCs_1.7.10d(29oct17).jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c34633829b0c59ea00aeb30b6fb9dc744d00ab6d94828e502fb3de55284458b3
+    path: research/private/bundled/c4c4d34731a02dfc/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: ars-magica
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B1:
+    title: Static inspection of ArsMagica_5.52.013.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 892214b9117dc1d16c3f0b96909221dc0335efe821d707ac96eb8ba33d9d2c9b
+    notes: 'Version in the code: 5.52.013. Mod ID: ArsMagica. Uses Forge.'
+  D1:
+    title: mcmod.info, from ArsMagica_5.52.013.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ded44c4f2a26c32cd3a2580df221e61b3e7d7fb0798173e39d8ea6805231b7b9
+    path: research/private/bundled/892214b9117dc1d1/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,67 @@
+schema: 2
+id: artifice
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.7.10.'
+  B1:
+    title: Static inspection of Artifice-1.1.2-182.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a662ce5c15674a9f42e2af68a7705ed80bb88b91b2a7e137924ea8089c5bdecb
+    notes: 'Version in the code: 1.5.2R1.1.2. Mod ID: Artifice. Uses Forge.'
+  D1:
+    title: mcmod.info, from Artifice-1.1.2-182.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4b7dbf60d1c8aeb94c755888ef98e667d79c3e638bdd0fc9e4981793d3f12a06
+    path: research/private/bundled/a662ce5c15674a9f/mcmod.info
+  B2:
+    title: Static inspection of Artifice-1.7.10-1.1.5R-399.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d71218c42713e07e5359721491fa1b3f4ff4b8759b97ff3b57362e570731d388
+    notes: 'Version in the code: 1.7.10R1.1.4. Mod ID: Artifice. Declares: required-after:CoFHCore;after:BuildCraft|Core;after:EE3;after:Forestry;after:MineFactoryReloaded;after:Thaumcraft;after:Railcraft.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from Artifice-1.7.10-1.1.5R-399.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8c25ec49d6fe0e7d553b5811cd436e881b8d9f9ced424187e2fa3ff1df8f6c5f
+    path: research/private/bundled/d71218c42713e07e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

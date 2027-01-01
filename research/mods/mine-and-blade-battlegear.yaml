@@ -1,6 +1,6 @@
 schema: 2
 id: mine-and-blade-battlegear
-status: complete
+status: active
 sources:
   F1:
     title: File name, folder and stored dates
@@ -39,6 +39,167 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of 1.2.5-battlegear-2.6.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 777d2930bd01ff4cb47c937e2a0607a09466aa0c1dc78570e3b7195c6b8435bf
+    notes: 'Version text: 0.1.6.1; 1.2.5; Battlegear; Mine & Blade: Battlegear. Uses ModLoader and Forge.'
+  B3:
+    title: Static inspection of 1.2.5-Mine-Blade-Battlegear-2.7.8.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9f64d0c6114f20ed7c6351d25e41c14581be92210d0130dca93a575962f41a15
+    notes: 'Version text: 2.7.8.2; by Vazkii. Version 1.2.2. Mod ID: mod_MineAndBlade. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from 1.2.5-Mine-Blade-Battlegear-2.7.8.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 857ee3c7a93710d7a260821220051d119964962e9909ae69d005afee19a55314
+    path: research/private/bundled/9f64d0c6114f20ed/mcmod.info
+  B4:
+    title: Static inspection of 1.2.5-Mine-Blade-Battlegear-2.8.0.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 038e06836c74bc8665836d8ec6eaac2c89dcb897fce56bb079479d2a97f2cd27
+    notes: 'Version text: 2.8.0.1; by Vazkii. Version 1.2.2. Mod ID: mod_MineAndBlade. Uses ModLoader and Forge.'
+  D2:
+    title: mcmod.info, from 1.2.5-Mine-Blade-Battlegear-2.8.0.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 81b595e1cf96ac4de2fbe8bf6b3eda6e639e30c5b1cd27f27ca30f3f88ff703c
+    path: research/private/bundled/038e06836c74bc86/mcmod.info
+  B5:
+    title: Static inspection of 1.6.4-MB_Battlegear2-Bullseye-1.0.5.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7487f2a1ed4f41d6a4175e8386c023fa3d3f77070cb2d1df1e72e9190a268d23
+    notes: 'Mod ID: battlegear2. Uses Forge.'
+  D3:
+    title: LICENCE, from 1.6.4-MB_Battlegear2-Bullseye-1.0.5.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89dd90f5e6d6620507dcd0ad249a70e254e3939fccb84bf20cfb256c568ac321
+    path: research/private/bundled/7487f2a1ed4f41d6/LICENCE
+  D4:
+    title: mcmod.info, from 1.6.4-MB_Battlegear2-Bullseye-1.0.5.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 28e1a7c37cbeb6ff0c50561a80fdba8a6f27aa8dc76ac4966f985ab657ac8e0d
+    path: research/private/bundled/7487f2a1ed4f41d6/mcmod.info
+  D5:
+    title: README.md, from 1.6.4-MB_Battlegear2-Bullseye-1.0.5.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bbace96c6475688e4ec6ca8fefd7ba1a4409863df727a813d5615d4c4e8ec1f5
+    path: research/private/bundled/7487f2a1ed4f41d6/README.md
+  B6:
+    title: Static inspection of 1.7.10-MB_Battlegear2-Bullseye-1.0.8.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 67d720ab63e2d1f3687ea6b74a5033e76f997c0646301cdef6dc0d867ea7c719
+    notes: 'Version in the code: 1.7.10. Mod ID: battlegear2. Uses Forge.'
+  D6:
+    title: LICENCE, from 1.7.10-MB_Battlegear2-Bullseye-1.0.8.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89dd90f5e6d6620507dcd0ad249a70e254e3939fccb84bf20cfb256c568ac321
+    path: research/private/bundled/67d720ab63e2d1f3/LICENCE
+  D7:
+    title: mcmod.info, from 1.7.10-MB_Battlegear2-Bullseye-1.0.8.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a1b74d04a3d0d0d61515634fdc4f8b419bde3cafe98f2b1a4000c6ff9ae87d06
+    path: research/private/bundled/67d720ab63e2d1f3/mcmod.info
+  D8:
+    title: README.md, from 1.7.10-MB_Battlegear2-Bullseye-1.0.8.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f60c155de33aeb7e9f458bdea9d0432f86acd7b830a451c8d95053321105587
+    path: research/private/bundled/67d720ab63e2d1f3/README.md
+  B7:
+    title: Static inspection of 1.7.10-MB_Battlegear2-Bullseye-1.0.8.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 99cfba97ff9eb7d7290f59390ba9b6e34ae06586e2fcc9c67e41ffa87aeb1cba
+    notes: 'Version in the code: 1.7.10. Mod ID: battlegear2. Uses Forge.'
+  D9:
+    title: LICENCE, from 1.7.10-MB_Battlegear2-Bullseye-1.0.8.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89dd90f5e6d6620507dcd0ad249a70e254e3939fccb84bf20cfb256c568ac321
+    path: research/private/bundled/99cfba97ff9eb7d7/LICENCE
+  D10:
+    title: mcmod.info, from 1.7.10-MB_Battlegear2-Bullseye-1.0.8.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a1b74d04a3d0d0d61515634fdc4f8b419bde3cafe98f2b1a4000c6ff9ae87d06
+    path: research/private/bundled/99cfba97ff9eb7d7/mcmod.info
+  D11:
+    title: README.md, from 1.7.10-MB_Battlegear2-Bullseye-1.0.8.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f60c155de33aeb7e9f458bdea9d0432f86acd7b830a451c8d95053321105587
+    path: research/private/bundled/99cfba97ff9eb7d7/README.md
 searches:
 - where: Web search
   query: '[1.2.5] Mine & Blade Battlegear 2.7.5 Nerd-Boy minecraft forum'
@@ -54,6 +215,26 @@ searches:
   query: Full mod list
   date: '2026-12-27'
   result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
   language: en
 questions:
 - Was RenderPlayerAPI already needed for 2.7.5?

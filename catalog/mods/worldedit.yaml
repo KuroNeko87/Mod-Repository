@@ -1,0 +1,286 @@
+schema: 2
+id: worldedit
+record_level: full
+name:
+  value: WorldEdit
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "WorldEdit is an easy-to-use in-game world editor for Minecraft, supporting both
+  single player and…"'
+people:
+- person: sk89q
+  role: author
+  claim:
+    value: sk89q
+    confidence: confirmed
+    direct:
+    - D1
+- person: wizjany
+  role: author
+  claim:
+    value: wizjany
+    confidence: confirmed
+    direct:
+    - D1
+- person: tomylobo
+  role: author
+  claim:
+    value: TomyLobo
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: open-source
+  claim:
+    value: GNU LGPL
+    confidence: confirmed
+    direct:
+    - D2
+relations: []
+external_ids:
+  modrinth:
+    slug: worldedit
+    url: https://modrinth.com/mod/worldedit
+releases:
+- id: 6.0-alpha-01
+  version:
+    value: 6.0-alpha-01
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: about 2015-05-28
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: GNU LGPL
+      confidence: confirmed
+      direct:
+      - D2
+  files:
+  - sha256: 81ead9a574665a66a4bf348b95975bca1f7831c67d8bfa21497acdeb75f98216
+    original_names:
+    - worldedit-forge-mc1.6.4-6.0-alpha-01.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/worldedit/version/9SnkhqdV
+      hash: sha1:cbc9822825430a30ecae0c48105f28cdd0db3fc2
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 6.0-beta-01
+  version:
+    value: 6.0-beta-01
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: open-source
+    claim:
+      value: GPL-3.0-only
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 5f1b1cacdff557f9185573b436a88ec19f2126fe667f9e1c3b83124dd90d2ff7
+    original_names:
+    - worldedit-forge-mc1.7.10-6.0-beta-01.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/worldedit/version/1TfwProW
+      hash: sha1:5c67c77903389218f990ea2448bf98b8d6e6ae4a
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 6.1.1-no-git-id
+  version:
+    value: 6.1.1;no_git_id
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: open-source
+    claim:
+      value: GPL-3.0-only
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 46b57c105fadbf781b2bd86d7ad8d1fc9040e78086a012126dda9a97e576a49b
+    original_names:
+    - worldedit-forge-mc1.7.10-6.1.1-dist.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/worldedit/version/CW7JWsgU
+      hash: sha1:4f4df9706630906b3e2cdd55f1616f0a31f76049
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Library
+- Management
+- Utility
+links:
+- type: link-in-the-file
+  url: http://wiki.sk89q.com/wiki/WorldEdit
+  state: not-opened
+- type: source-code
+  url: https://github.com/EngineHub/WorldEdit/
+  state: not-opened

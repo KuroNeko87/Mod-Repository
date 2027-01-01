@@ -18,6 +18,13 @@ people:
     direct:
     - T1
     - A1
+- person: mitchej123
+  role: author
+  claim:
+    value: mitchej123
+    confidence: confirmed
+    direct:
+    - D4
 licensing:
   class: unknown
   claim:
@@ -39,12 +46,24 @@ external_ids:
     url: https://mcarchive.net/mods/nei
   curseforge:
     file: 2233263
+  modrinth:
+    slug: nei
+    url: https://modrinth.com/mod/nei
 aliases:
 - NEI
 links:
 - type: download-page
   url: http://chickenbones.net/Files/Old_Versions/
   state: search-extract
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/909223
+  state: not-opened
+- type: link-in-the-file
+  url: https://github.com/GTNewHorizons/NotEnoughItems
+  state: not-opened
+- type: source-code
+  url: https://github.com/TheCBProject/NotEnoughItems
+  state: not-opened
 categories:
 - Interface
 - Utility
@@ -194,3 +213,785 @@ releases:
     gaps:
     - Original file name (the launcher replaced it)
     - Comparison with an official copy
+- id: '1.3'
+  version:
+    value: '1.3'
+    confidence: confirmed
+    direct:
+    - B3
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-07-30
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 8156eafd2aac91a308de6e8d2c9379a7e640aa959b40648f11cc46e61e229903
+    original_names:
+    - NotEnoughItems-Client 1.3.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/nei?gvsn=1.2.5
+      hash: sha256:8156eafd2aac91a308de6e8d2c9379a7e640aa959b40648f11cc46e61e229903
+      checked: '2027-01-01'
+      note: Listed there as "NotEnoughItems-Client 1.3.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: d695baca90aad9ebf3f3b70d024eb0bd58390de749f458a978ff21ab288c0702
+    original_names:
+    - NotEnoughItems-Server+1.3.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/nei/version/a27uw6dt
+      hash: sha1:a3788ba2a7cf08a4788b79795c3fe5f1e468d449
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/nei?gvsn=1.2.5
+      hash: sha256:d695baca90aad9ebf3f3b70d024eb0bd58390de749f458a978ff21ab288c0702
+      checked: '2027-01-01'
+      note: Listed there as "NotEnoughItems-Server 1.3.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.2.2.3
+  version:
+    value: 1.2.2.3
+    confidence: confirmed
+    direct:
+    - B5
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-06-27
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B5
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: da31e8d4c4202eb2b381ac567057efe9a8b04a167e667dc1a0ad8c30731f4e51
+    original_names:
+    - notenoughitems-server-1.2.2.3-bukkit-mcpc-1.2.5-r3.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/nei?gvsn=1.2.5
+      hash: sha256:da31e8d4c4202eb2b381ac567057efe9a8b04a167e667dc1a0ad8c30731f4e51
+      checked: '2027-01-01'
+      note: Listed there as "NotEnoughItems-Bukkit 1.2.2.3r3.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.4.7.4-mc1.4.7
+  version:
+    value: 1.4.7.4
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2013-04-08
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B6
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B6
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: coremods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the core mods in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B6
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 3395d9d9721eb6116ac45ea10db97237860c61ae6b1e05dab7b03429bcd096dc
+    original_names:
+    - NotEnoughItems 1.4.7.4.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/nei/version/vqhwlzMQ
+      hash: sha1:ea43f00cb9b452f2b46bdd248b9d7808071ef4e1
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/nei?gvsn=1.4.7
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 1.5.2.28-mc1.5.2
+  version:
+    value: 1.5.2.28
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F2
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2013-06-12
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: coremods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the core mods in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 605aa7a6243ce22f7a6c4d7633d63b52201d8b40f1fc69a70423673368577672
+    original_names:
+    - NotEnoughItems 1.5.2.28.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/nei/version/MnXBfImW
+      hash: sha1:e605ff22fb9f937b8189f61cb1045b03d41a6bca
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/nei?gvsn=1.5.2
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 9-mc1.6.4
+  version:
+    value: '9'
+    confidence: conflicting
+    direct:
+    - D3
+    indirect:
+    - F2
+    alternatives:
+    - value: '9'
+      from: file name
+    - value: 1.6.1.9
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2014-03-02
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B8
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B8
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B8
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 0b93216b7c94f7e797875ed3382f59123e275403d8bc828d5a889090ab9920bb
+    original_names:
+    - NotEnoughItems-1.6.4-1.6.1.9-universal.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/nei/version/S5OfhxLq
+      hash: sha1:548dcc9ad0de2c496f31f716c293d8596e55c8a5
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.0.4.107-mc1.7.10
+  version:
+    value: 1.0.4.107
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - B9
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B9
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B9
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B9
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D5
+  files:
+  - sha256: 664e4e72dd046fb87400a5f357e5d46c409b812cbb73f237cdb337fd9c13a132
+    original_names:
+    - NotEnoughItems-1.7.10-1.0.4.107-universal.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/nei/version/5dLfxoEg
+      hash: sha1:5284a57b04a922b17de7f49a75b87c107c95c29e
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+- id: 1.0.5.111-mc1.7.10
+  version:
+    value: 1.0.5.111
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - B10
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B10
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B10
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B10
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D5
+  files:
+  - sha256: 5f9e53894206f96568decbf765c5f966471a18867721690729b3fb0796791d15
+    original_names:
+    - NotEnoughItems-1.7.10-1.0.5.111-universal.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+- id: 1.0.5.118-mc1.7.10
+  version:
+    value: 1.0.5.118
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - B11
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B11
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B11
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B11
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D5
+  files:
+  - sha256: e79ac392c04f26f603ec2c39c244cc3d60ad722c5b9015f91b029a39e510d9b9
+    original_names:
+    - NotEnoughItems-1.7.10-1.0.5.118-universal.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/nei/version/rNe1vVt3
+      hash: sha1:d674829fbd76d7dad8a95a37de686f74c8dd2fbb
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+- id: 1.0.5.120-mc1.7.10
+  version:
+    value: 1.0.5.120
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - B12
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B12
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B12
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B12
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D5
+  files:
+  - sha256: 3ebbc2f82b61812aa158375005a47da4d450bec870860fcbf015a64de74cde1c
+    original_names:
+    - NotEnoughItems-1.7.10-1.0.5.120-universal.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/nei/version/4ZISyGrt
+      hash: sha1:a7587d48f19b6e9e8791c0e3d2e9aca3b36882c7
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+- id: 2.8.15-gtnh-mc1.7.10
+  version:
+    value: 2.8.15-GTNH
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D4
+  released:
+    value: about 2025-10-14
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B13
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B13
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B13
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D5
+  files:
+  - sha256: 5a8895c39312a1ff168c93c86a50e87402153644f7eb11c41fa9002ee6024bf1
+    original_names:
+    - NotEnoughItems-2.8.15-GTNH.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/notenoughitems-unofficial/version/OIR3dfHb
+      hash: sha1:b72f1e3fe9591d147996a7545005f8581f483e11
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date

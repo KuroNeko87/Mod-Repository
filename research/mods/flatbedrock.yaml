@@ -1,0 +1,43 @@
+schema: 2
+id: flatbedrock
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of FlatBedrock.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bbd79e319f351b922a0771700c274c0cecf06844859c05701a161447ca1034fe
+    notes: 'Version in the code: 1.4.6R1.0.3. Mod ID: FlatBedrock. Declares: required-after:PowerCrystalsCore.'
+  D1:
+    title: mcmod.info, from FlatBedrock.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16874c67d67b98d91ac52759df5a677a0645ff2810732152c64cb8f19be8ee25
+    path: research/private/bundled/bbd79e319f351b92/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

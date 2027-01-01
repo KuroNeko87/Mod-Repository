@@ -1,0 +1,52 @@
+schema: 2
+id: dragon-mounts-forge-wip
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B1:
+    title: Static inspection of dragonmount_v0.99.2_mc1.5.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7e8abf2161093f8c29ba5bc0db1ff4986e6896518d81f99224685e957555aac6
+    notes: 'Version in the code: 0.99.2. Mod ID: DragonMounts. Uses Forge.'
+  D1:
+    title: mcmod.info, from dragonmount_v0.99.2_mc1.5.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 52bc59bad77dea4b548409b639c9bdc3cffc3f86c57f69f9b6cbece43c8e3381
+    path: research/private/bundled/7e8abf2161093f8c/mcmod.info
+  mr:
+    title: 'Modrinth: Dragon Mounts'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/dragon-mounts
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,152 @@
+schema: 2
+id: botania
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Botania beta-16.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2e292e04e709e4495e402c770812a0f5b51669e13219d6f192d640219ab19daa
+    notes: 'Version in the code: beta-16. Mod ID: Botania. Uses Forge.'
+  D1:
+    title: mcmod.info, from Botania beta-16.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cfc7069d2972ce37f1642ad946e1289c8d147ad5be5d5abc5685d805d39448ac
+    path: research/private/bundled/2e292e04e709e449/mcmod.info
+  B2:
+    title: Static inspection of Botania r1.7-201.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f9900cbb276e6a281107652504204370145bba759c282d2b843b9a0c374037cf
+    notes: 'Version in the code: r1.7-201. Mod ID: Botania. Declares: required-after:Baubles;after:Thaumcraft. Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from Botania r1.7-201.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 08103fe99a9177cf52a6902ffe18aa4099103bdf5ea78c4736d630ea1b10e5c9
+    path: research/private/bundled/f9900cbb276e6a28/mcmod.info
+  B3:
+    title: Static inspection of Botania r1.7-228.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 826906cb7ac99518246c4368fd62fafe4b6e73a5eca79735e4ad26de8aa3871b
+    notes: 'Version in the code: r1.7-228. Mod ID: Botania. Declares: required-after:Baubles;after:Thaumcraft. Uses
+      Forge.'
+  D3:
+    title: mcmod.info, from Botania r1.7-228.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a3a03df8368728f52a8a542062f29531b702117a4c420fd915f3c27510cadb7c
+    path: research/private/bundled/826906cb7ac99518/mcmod.info
+  B4:
+    title: Static inspection of Botania r1.8-245.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c176e55213c9415c45dbd4c1a4bd9466dd8e25930af538624459ea4a41038498
+    notes: 'Version in the code: r1.8-245. Mod ID: Botania. Declares: required-after:Baubles;after:Thaumcraft. Uses
+      Forge.'
+  D4:
+    title: mcmod.info, from Botania r1.8-245.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 796090910bce800da1608e9ab4123392475afd43a5a52118ae015a3f9ae3e5cf
+    path: research/private/bundled/c176e55213c9415c/mcmod.info
+  B5:
+    title: Static inspection of Botania r1.8-248.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 157f86f40a4fd0f39b9f2603462dafe6b05bb3c4a1645d3fc2d520afeddb8180
+    notes: 'Version in the code: r1.8-248. Mod ID: Botania. Declares: required-after:Baubles;after:Thaumcraft. Uses
+      Forge.'
+  D5:
+    title: mcmod.info, from Botania r1.8-248.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c0564894d794855f15a5bbd721aa27a993dc3ece79d4f05a5a921a843feabe80
+    path: research/private/bundled/157f86f40a4fd0f3/mcmod.info
+  B6:
+    title: Static inspection of Botania r1.8-249.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 056aef1c2971c783d7553b1b33ba411467dd2a263476b76c1325038e7ed5d079
+    notes: 'Version in the code: r1.8-249. Mod ID: Botania. Declares: required-after:Baubles;after:Thaumcraft. Uses
+      Forge.'
+  D6:
+    title: mcmod.info, from Botania r1.8-249.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f7a324be0907dd241d4b2c85621a633e75dd749bb6908266f5cf0efcc7497cec
+    path: research/private/bundled/056aef1c2971c783/mcmod.info
+  mr:
+    title: 'Modrinth: Botania'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/botania
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

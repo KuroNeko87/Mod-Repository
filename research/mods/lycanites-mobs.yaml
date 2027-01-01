@@ -1,0 +1,43 @@
+schema: 2
+id: lycanites-mobs
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of LycanitesMobsComplete 1.5.1c [1.6.4].jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1683de4f048a062ec61adfd3f492662f30032cb3913aa15c6973a7d29cfe62cf
+    notes: 'Version in the code: 1.5.1c - MC 1.6.4. Mod ID: LycanitesMobs. Uses Forge.'
+  D1:
+    title: mcmod.info, from LycanitesMobsComplete 1.5.1c [1.6.4].jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e377ce8df1574f4b1dc280769b6998e8ee6b25ed88bf3bb5b6e7f7d9abf9ec17
+    path: research/private/bundled/1683de4f048a062e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

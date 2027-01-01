@@ -1,0 +1,52 @@
+schema: 2
+id: pistronics-2
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of 1.7.10-Pistronics2-v0.5.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7fc7c2b5c23f6acf7dce436af825eb902700b4c972978e6266186a7a6901cbb0
+    notes: 'Version in the code: 0.5.1. Mod ID: Pistronics2. Uses Forge.'
+  D1:
+    title: mcmod.info, from 1.7.10-Pistronics2-v0.5.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 38df70ecda294017b9cf290014d2f6731f911b2a5fa7496dc02c6d12418069d9
+    path: research/private/bundled/7fc7c2b5c23f6acf/mcmod.info
+  D2:
+    title: readMe.txt, from 1.7.10-Pistronics2-v0.5.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 74e836c6265a693b3f7988aafaac9455e675f8a340e61ad5f47fada6c943a639
+    path: research/private/bundled/7fc7c2b5c23f6acf/readMe.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

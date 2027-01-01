@@ -36,6 +36,9 @@ external_ids:
   mcarchive:
     slug: ee2
     url: https://mcarchive.net/mods/ee2
+  modrinth:
+    slug: ee2
+    url: https://modrinth.com/mod/ee2
 releases:
 - id: 1.4.6.7
   version:
@@ -116,6 +119,322 @@ releases:
     gaps:
     - Exact release date
     - Original terms
+- id: '5'
+  version:
+    value: '5'
+    confidence: conflicting
+    direct:
+    - D2
+    indirect:
+    - F2
+    alternatives:
+    - value: '5'
+      from: file name
+    - value: v1.4.6.0
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F2
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2012-06-20
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: restrictive
+    claim:
+      value: All rights reserved
+      confidence: probable
+      direct:
+      - mr
+      note: As shown on Modrinth today.
+  files:
+  - sha256: 0fbd1de0a62fc8ab3ca7c80802b9184cbb548fba77dd2d4920244d2c1ccd31d3
+    original_names:
+    - EE2ClientV1.4.6.5.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/ee2/version/PQmLg6mN
+      hash: sha1:52441439e8dff1162643ed250e6e88181fa1a820
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ee2?gvsn=1.2.5
+      hash: sha256:0fbd1de0a62fc8ab3ca7c80802b9184cbb548fba77dd2d4920244d2c1ccd31d3
+      checked: '2027-01-01'
+      note: Listed there as "EE2ClientV1.4.6.5.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.4.3.1
+  version:
+    value: 1.4.3.1
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-04-13
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 422ddebd04c9326584eb2168690af8e821e9d58e284499157cd54f32f7fb72dc
+    original_names:
+    - EE2ModV1.4.3.1.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/ee2?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: r5
+  version:
+    value: r5
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F2
+    note: MCArchive holds the same file as "EE2ServerV1.4.6.5-bukkit-mcpc-1.2.5-r5.zip".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-06-27
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B4
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: d7ee1a045bd747683fbc29ece2c924a6fea4053b986d077866729c49a8d94fcc
+    original_names:
+    - EE2ServerV1.4.6.5-bukkit-mcpc-1.2.5-r5.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ee2?gvsn=1.2.5
+      hash: sha256:d7ee1a045bd747683fbc29ece2c924a6fea4053b986d077866729c49a8d94fcc
+      checked: '2027-01-01'
+      note: Listed there as "EE2ServerV1.4.6.5-bukkit-mcpc-1.2.5-r5.zip". Compared by the first 10 characters of
+        the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: '7'
+  version:
+    value: '7'
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F2
+    note: MCArchive holds the same file as "EE2ServerV1.4.6.7.jar".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F2
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2012-07-25
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: restrictive
+    claim:
+      value: All rights reserved
+      confidence: probable
+      direct:
+      - mr
+      note: As shown on Modrinth today.
+  files:
+  - sha256: e0826c53ff07951dc5bd77961a328812e7da475edc270fd1782bf48ff165c1f9
+    original_names:
+    - EE2ServerV1.4.6.7.jar
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/ee2/version/PqhlxyfZ
+      hash: sha1:72f75c2a7b3911427f77d2d3ce806f5700b08ba1
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ee2?gvsn=1.2.5
+      hash: sha256:e0826c53ff07951dc5bd77961a328812e7da475edc270fd1782bf48ff165c1f9
+      checked: '2027-01-01'
+      note: Listed there as "EE2ServerV1.4.6.7.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
 categories:
 - Magic
 - Technology
@@ -123,5 +442,8 @@ links:
 - type: original-thread
   url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1282288-1-2-5-equivalent-exchange-2-v1-4-6-7
   state: search-extract
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1106178-
+  state: not-opened
 wanted:
 - 1.4.6.0 to 1.4.6.6 (on MCArchive; 1.4.6.6 is also named in Mods.txt)

@@ -1,0 +1,67 @@
+schema: 2
+id: more-swords-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of More Swords Mod 2.4.4 For 1.5.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 308000bf3e079991ffbd75c00f6a9bf67a6e0d7f433ed9c9d6458c992ffb5390
+    notes: 'Version in the code: 2.4.2. Mod ID: MoreSwordsMod. Uses Forge.'
+  B2:
+    title: Static inspection of More Swords Mod 2.5.5. For 1.6.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ffa362b945d2afa4a847b1742384473efaab514b084b18368f1dbd18ca00a134
+    notes: 'Version in the code: 2.5.5. Mod ID: MoreSwordsMod. Uses Forge.'
+  B3:
+    title: Static inspection of More Swords Mod 2.6.0 For 1.6.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7ed90aecf07bf2a52a5026fe7cd809fce8b8b7e779faa2e1c4525593df95e138
+    notes: 'Version in the code: 2.6.0. Mod ID: MoreSwordsMod. Uses Forge.'
+  mr:
+    title: 'Modrinth: More Swords Mod'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/more-swords-mod
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

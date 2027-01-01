@@ -14,8 +14,10 @@ def installed_together(mods, inv):
 
 def conflicts(mods, inv):
     recs = installed_together(mods, inv)
-    same = {frozenset((a, b)) for a in recs for b in recs if a != b and a.split()[0] == b.split()[0]}
-    return [f for f in findings(recs, same)]
+    by = {}
+    for a in recs: by.setdefault(a.split()[0], []).append(a)
+    same = {frozenset((a, b)) for g in by.values() for a in g for b in g if a != b}
+    return findings(recs, same, {k + " " + r["id"]: r["minecraft"]["value"] for k, m in mods.items() for r in m["releases"]})
 
 def duplicates(inv):
     g = {}

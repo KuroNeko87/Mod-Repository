@@ -1,6 +1,6 @@
 schema: 2
 id: armorstatushud
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -28,10 +28,69 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.6.4.'
+  B2:
+    title: Static inspection of [1.4.6]ArmorStatusHUDv1.6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8a1c95b091c6e5355d8a5c7947ef5b9c5c9a169cf3cadaca1b9c5491149a999a
+    notes: 'Version text: v1.6(1.4.6). Uses ModLoader.'
+  B3:
+    title: Static inspection of [1.6.4]ArmorStatusHUDv1.15.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c5c4ad134dde175ab201f3a33ebe2a5f064ff20687409102865ea4de1c8737f0
+    notes: 'Version in the code: v1.15(1.6.4). Mod ID: mod_ArmorStatusHUD. Declares: required-after:bspkrsCore.'
+  D1:
+    title: LICENSE, from [1.6.4]ArmorStatusHUDv1.15.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de93cbda4d52dfe4b443634dcbaa41bb0782f8d8d17c2fb5e6565069df8dd8a0
+    path: research/private/bundled/c5c4ad134dde175a/LICENSE
+  D2:
+    title: mcmod.info, from [1.6.4]ArmorStatusHUDv1.15.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da958f40def3c5f8aeaca5c6346a7f4e9c2283bb123f0bc203d4f471aebf50a6
+    path: research/private/bundled/c5c4ad134dde175a/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

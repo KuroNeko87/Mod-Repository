@@ -25,7 +25,10 @@ licensing:
     confidence: unknown
     note: No terms were found in the file or in the sources read so far.
 relations: []
-external_ids: {}
+external_ids:
+  modrinth:
+    slug: chicken-chunks
+    url: https://modrinth.com/mod/chicken-chunks
 releases:
 - id: 1.0.1
   version:
@@ -103,6 +106,318 @@ releases:
     - Exact release date
     - Original terms
     - Version stated by the author
+- id: unversioned
+  version:
+    value: null
+    confidence: unknown
+    note: No version text was found in the name or the file.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-08-08
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 805f099190429c3ef89838ab8dc7899f75a27f713bd6437239f497ed83c76441
+    original_names:
+    - chickenchunks-mcpc1.2.5.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 1.3.1.2-mc1.4.7
+  version:
+    value: 1.3.1.2
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: confirmed
+    direct:
+    - D2
+  released:
+    value: about 2013-04-08
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 2764e24528291b25b00c4e56cb171703f93c36f150673facd1e4feb46a25b973
+    original_names:
+    - ChickenChunks 1.3.1.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/chicken-chunks/version/uW8FFNi1
+      hash: sha1:b49c6ca4a340f8f5fffbede0e56d0441ab366499
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 1.3.3.4-mc1.6.4
+  version:
+    value: 1.3.3.4
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2014-03-02
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B4
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  - mod: codechickencore
+    claim:
+      value: Required ([0.9.0.8,))
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 8da5756f7027550791ac940fd79b6928070353a0802b12eb3864325954f16714
+    original_names:
+    - ChickenChunks-1.6.4-1.3.3.4-universal.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/chicken-chunks/version/88sRynwb
+      hash: sha1:3800eae0663b50a658d51e57d3fb79dbe974ec81
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.3.4.19-mc1.7.10
+  version:
+    value: 1.3.4.19
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B5
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  - mod: codechickencore
+    claim:
+      value: Required ([1.0.3,))
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 4bf193e3b9a91bceef65e82f6a27ee5c050d29552ef7e1606f222a79571fc44e
+    original_names:
+    - ChickenChunks-1.7.10-1.3.4.19-universal.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/chicken-chunks/version/2oZouxrJ
+      hash: sha1:45cd34a3d7a3a6d9d2dd7bfd91bbadb5bf1bf893
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
 categories:
 - Utility
 links:
@@ -111,4 +426,10 @@ links:
   state: unavailable
 - type: original-thread
   url: http://www.minecraftforum.net/topic/909223-125-smp-chickenbones-mods/
+  state: not-opened
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/909223
+  state: not-opened
+- type: source-code
+  url: https://github.com/TheCBProject/ChickenChunks
   state: not-opened

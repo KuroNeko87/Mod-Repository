@@ -24,7 +24,9 @@ class Site:
         s.cap = {}; [s.cap.setdefault(c["mod"], []).append(c) for c in lines("research", "private", "web", "index.jsonl")]
         v = os.path.join(root, "inventory", "variants.json") if root else ""; s.var = {}
         [s.var.setdefault(x["mod"], []).append(x) for x in (json.load(open(v, encoding="utf-8")) if os.path.exists(v) else [])]
-        s.by = {r["sha256"]: r for r in inv}; s.conf = report.conflicts(mods, inv); s.n = 0
+        s.by = {r["sha256"]: r for r in inv}; s.conf = report.conflicts(mods, inv); s.n = 0; s.cx = {}
+        for c in s.conf:
+            for k in c["releases"]: s.cx.setdefault(k, []).append(c)
     def nm(s, k): return s.m[k]["name"]["value"] if k in s.m else k
     def tag(s, c): return '<span class="c c-%s">%s</span>' % (c, CONF[c])
     def val(s, v): return E(", ".join(map(str, v)) if isinstance(v, list) else v if v is not None else "Not known")
@@ -64,16 +66,17 @@ class Site:
         for f in r["files"]:
             for i in effective(s.by[f["sha256"]])["ids"]: ids.setdefault(i["kind"], set()).add(i["value"])
         cl = sorted({c for f in r["files"] for c in effective(s.by[f["sha256"]])["vanilla"]})
-        lab = mid + " " + r["id"]; mine = [c for c in s.conf if lab in c["releases"]]
+        lab = mid + " " + r["id"]; mine = s.cx.get(lab, [])
         comp = "".join("<div><dt>Default %s IDs</dt><dd>%s</dd></div>" % (k, _ranges(v)) for k, v in sorted(ids.items()))
         if cl: comp += "<div><dt>Minecraft classes included</dt><dd>%s</dd></div>" % (E(", ".join(cl)) if len(cl) < 20 else "%d classes" % len(cl))
         if comp: h += "<h4>Compatibility facts read from the files</h4><dl>%s</dl>" % comp
         if mine or r.get("conflicts"):
             h += '<h4>Conflicts</h4><ul class="conf">'
             for c in r.get("conflicts", []): h += "<li><b>%s.</b> %s <i>%s</i></li>" % (E(c["with"]), s.claim(mid, c["claim"]), BASIS[c["basis"]])
-            for c in mine:
+            for c in mine[:30]:
                 o = [x for x in c["releases"] if x != lab]
                 h += "<li>%s%s. <i>%s</i></li>" % ('<a href="%s.html">%s %s</a>: ' % (o[0].split()[0], E(s.nm(o[0].split()[0])), E(o[0].split(" ", 1)[1])) if o else "", E(c["text"]), BASIS[c["basis"]])
+            if len(mine) > 30: h += "<li>And %d more. The full list is in <a href=\"../compatibility.json\">compatibility.json</a>.</li>" % (len(mine) - 30)
             h += "</ul>"
         if r["research"]["gaps"]: h += "<h4>Still missing</h4><ul>%s</ul>" % "".join("<li>%s</li>" % E(g) for g in r["research"]["gaps"])
         return h + "</section>"
@@ -110,14 +113,14 @@ class Site:
         group = lambda k: LMM if any(r["type"] == "addon-of" and r["mod"] == "littlemaidmob" for r in s.m[k]["relations"]) else {"mod": "Mods", "addon": "Add-ons", "library": "Libraries and loaders", "loader": "Libraries and loaders", "patch": "Patches", "unidentified": "Unidentified", "pack": "Packs"}[s.m[k]["kind"]]
         rows = ""
         for k in order:
-            m = s.m[k]; mc = sorted({v for r in m["releases"] for v in (r["minecraft"]["value"] or [])}); lo = " ".join(str(r["loader"]["value"] or "") for r in m["releases"]); lt = [t for t in ("Forge", "ModLoader") if t in lo] or (["Other"] if m["releases"] else [])
+            m = s.m[k]; mc = sorted({v for r in m["releases"] for v in (r["minecraft"]["value"] or [])}); lo = " ".join(str(r["loader"]["value"] or "") for r in m["releases"]); lt = [t for t in ("Forge", "ModLoader", "LiteLoader", "Fabric") if t in lo] or (["Other"] if m["releases"] else [])
             text = " ".join([s.nm(k), k, m["summary"], m.get("original_title", ""), *m.get("aliases", []), *m.get("categories", []), *(" ".join([s.p[p["person"]]["name"], *s.p[p["person"]].get("aliases", [])]) for p in m["people"]), *(n for r in m["releases"] for f in r["files"] for n in f["original_names"]), *(f["sha256"] for r in m["releases"] for f in r["files"])]).lower()
             by = ", ".join(s.p[p["person"]]["name"] for p in m["people"] if any(w in p["role"] for w in ("author", "developer", "maintainer"))) or "Not known"
             rows += '<tr data-t="%s" data-mc="%s" data-lo="%s" data-k="%s" data-c="%s"><td><a href="mods/%s.html">%s</a><p>%s</p></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (E(text), E("|".join(mc)), E("|".join(lt)), E(group(k)), E("|".join(m.get("categories", []))), k, E(s.nm(k)), E(m["summary"]), E(by), E(", ".join(mc) or "-"), len(m["releases"]) or "None here", LIC[m["licensing"]["class"]] + (" (other releases)" if m["licensing"].get("applies_to") == "other-releases" else ""))
-        mcs = sorted({v for m in s.m.values() for r in m["releases"] for v in (r["minecraft"]["value"] or [])}); cats = sorted({c for m in s.m.values() for c in m.get("categories", [])}); G = Counter(map(group, s.m))
+        mcs = sorted({v for m in s.m.values() for r in m["releases"] for v in (r["minecraft"]["value"] or [])}, key=lambda v: [int(x) for x in v.split(".")]); cats = sorted({c for m in s.m.values() for c in m.get("categories", [])}); G = Counter(map(group, s.m))
         opt = lambda v: "".join('<option value="%s">%s</option>' % (E(x), E(x)) for x in v)
         fs = [(k, r, f) for k in full for r in s.m[k]["releases"] for f in r["files"]]
-        s.page("index.html", "Legacy Mod Archive", '<h1>Minecraft mods from the 1.2.5 era</h1><p class="lead">%d mods, add-ons and packs, kept as they were first released. Each page says who made it, how to install it and where every fact comes from.</p><form class="f" role="search" onsubmit="return false"><label>Search<input id="q" type="search" placeholder="Name, author, file name or SHA-256"></label><label>Kind<select id="k"><option value="">Any</option>%s</select></label><label>Category<select id="c"><option value="">Any</option>%s</select></label><label>Loader<select id="lo"><option value="">Any</option>%s</select></label><label>Minecraft<select id="mc"><option value="">Any</option>%s</select></label></form><p id="n" class="meta" aria-live="polite"></p><div class="tw"><table id="t"><thead><tr><th>Mod</th><th>Author</th><th>Minecraft</th><th>Releases</th><th>Terms</th></tr></thead><tbody>%s</tbody></table></div><p id="none" hidden>No mod matches. Try fewer words or clear a filter.</p><h2>Check a file you have</h2><p>Pick a file to see if this catalog knows it. The check runs in your browser and nothing is uploaded.</p><input type="file" id="file" aria-label="File to check"><p id="fr" aria-live="polite"></p><script src="search.js"></script>' % (len(full), opt([g for g, _ in G.most_common()]), opt(cats), opt(["Forge", "ModLoader", "Other"]), opt(mcs), rows), "index.html")
+        s.page("index.html", "Legacy Mod Archive", '<h1>Minecraft mods from 1.2.5 to 1.7.10</h1><p class="lead">%d mods, add-ons and packs, kept as they were first released. Each page says who made it, how to install it and where every fact comes from.</p><form class="f" role="search" onsubmit="return false"><label>Search<input id="q" type="search" placeholder="Name, author, file name or SHA-256"></label><label>Kind<select id="k"><option value="">Any</option>%s</select></label><label>Category<select id="c"><option value="">Any</option>%s</select></label><label>Loader<select id="lo"><option value="">Any</option>%s</select></label><label>Minecraft<select id="mc"><option value="">Any</option>%s</select></label></form><p id="n" class="meta" aria-live="polite"></p><div class="tw"><table id="t"><thead><tr><th>Mod</th><th>Author</th><th>Minecraft</th><th>Releases</th><th>Terms</th></tr></thead><tbody>%s</tbody></table></div><p id="none" hidden>No mod matches. Try fewer words or clear a filter.</p><h2>Check a file you have</h2><p>Pick a file to see if this catalog knows it. The check runs in your browser and nothing is uploaded.</p><input type="file" id="file" aria-label="File to check"><p id="fr" aria-live="polite"></p><script src="search.js"></script>' % (len(full), opt([g for g, _ in G.most_common()]), opt(cats), opt(["Forge", "ModLoader", "LiteLoader", "Fabric", "Other"]), opt(mcs), rows), "index.html")
         for k in s.m: s.mod(k)
         works = {}; [works.setdefault(x["person"], []).append((k, x)) for k in order for x in s.m[k]["people"]]
         ps = sorted(s.p, key=lambda i: s.p[i]["name"].lower()); b = '<h1>Authors</h1><p class="lead">%d people and teams credited in the catalog.</p><ul class="cols">%s</ul>' % (len(ps), "".join('<li><a href="people/%s.html">%s</a> <span class="meta">%d</span></li>' % (i, E(s.p[i]["name"]), len({k for k, _ in works.get(i, [])})) for i in ps))
@@ -127,12 +130,12 @@ class Site:
             s.page("people/%s.html" % i, "%s | Legacy Mod Archive" % p["name"], b)
         T = {"block-id-vanilla": "Default block IDs already used by Minecraft", "class-replacement": "Same Minecraft class included", "block-id": "Shared block IDs", "item-id": "Shared item IDs", "entity-id": "Shared entity IDs", "vanilla-block-replaced": "Minecraft blocks replaced by a mod", "on-top-of-forge": "Installed over Forge's own classes"}
         lk = lambda x: '<a href="mods/%s.html">%s %s</a>' % (x.split()[0], E(s.nm(x.split()[0])), E(x.split(" ", 1)[1]))
-        b = '<h1>Compatibility</h1><p class="lead">Mods of this era used fixed numbers for blocks and items, and some replaced parts of the game itself.</p><p>The lists below come from reading the files, not from running them. Most ID clashes can be fixed in a mod\'s config file. A pair that is not listed is not proven to work together.</p>'
+        b = '<h1>Compatibility</h1><p class="lead">Up to Minecraft 1.6, mods used fixed numbers for blocks and items, and some replaced parts of the game itself. Minecraft 1.7 hands out the numbers itself.</p><p>The lists below come from reading the files, not from running them. Most ID clashes can be fixed in a mod\'s config file. A pair that is not listed is not proven to work together.</p>'
         doc = [(k, r, c) for k in order for r in s.m[k]["releases"] for c in r.get("conflicts", [])]
         b += "<h2>Reported by authors at the time</h2><ul>%s</ul><h2>Confirmed by running the mods</h2><p>None yet. No mod has been run for this archive.</p>" % "".join("<li>%s and %s: %s</li>" % (lk(k + " " + r["id"]), E(c["with"]), E(c["claim"]["value"])) for k, r, c in doc)
         for t in T:
             g = [c for c in s.conf if c["type"] == t]
-            if g: b += "<h2>%s</h2><details%s><summary>%d %s</summary><ul>%s</ul></details>" % (T[t], " open" if len(g) < 12 else "", len(g), "entry" if len(g) == 1 else "entries", "".join("<li>%s: %s</li>" % (" and ".join(map(lk, c["releases"])), E(c["text"])) for c in g))
+            if g: b += "<h2>%s</h2><details%s><summary>%d %s</summary><ul>%s</ul></details>" % (T[t], " open" if len(g) < 12 else "", len(g), "entry" if len(g) == 1 else "entries", "".join("<li>%s: %s</li>" % (" and ".join(map(lk, c["releases"])), E(c["text"])) for c in g[:300]) + ('<li>And %d more in <a href="compatibility.json">compatibility.json</a>.</li>' % (len(g) - 300) if len(g) > 300 else ""))
         s.page("conflicts.html", "Compatibility | Legacy Mod Archive", b, "conflicts.html")
         li = lambda ks: "<ul>%s</ul>" % "".join('<li><a href="mods/%s.html">%s</a>: %s</li>' % (k, E(s.nm(k)), E(t)) for k, t in ks)
         un = [(k, s.m[k]["summary"]) for k in order if s.m[k]["kind"] == "unidentified" or (s.r[k]["status"] == "needs-review")]
@@ -150,7 +153,7 @@ class Site:
         ex = sum(any(c["result"] == "exact-match" for c in f["comparison"]) for _, _, f in fs); nf = sum(all(c["result"] == "not-found" for c in f["comparison"]) and bool(f["comparison"]) for _, _, f in fs)
         cc = Counter(c["confidence"] for k in full for _, c in claims(s.m[k])); lc = Counter(s.m[k]["licensing"]["class"] for k in full); tot = sum(cc.values()); rs = Counter(s.r[k]["status"] for k in full)
         bar = lambda d, names: '<dl class="bars">%s</dl>' % "".join('<div><dt>%s</dt><dd><span class="bar" style="width:%d%%"></span> %d</dd></div>' % (E(names.get(k, k)), max(1, round(70 * v / max(d.values()))), v) for k, v in d.most_common())
-        s.page("stats.html", "Statistics | Legacy Mod Archive", '<h1>Statistics</h1><p class="lead">%d records, %d releases and %d distinct files, %.0f MB in total.</p><p>%d files match a copy held by another archive or the official source. %d belong to mods that MCArchive did not list on 27 December 2026. Other archives may still hold them.</p><h2>What is here</h2>%s<h2>Research progress</h2>%s<h2>How sure each recorded fact is</h2>%s<p>%s facts in total. Unknown means nobody has established it yet, not that it cannot be found.</p><h2>Terms by record</h2>%s' % (len(full), sum(len(s.m[k]["releases"]) for k in full), len(fs), sum(s.by[f["sha256"]]["size"] for _, _, f in fs) / 1e6, ex, nf, bar(Counter(group(k) for k in full), {}), bar(rs, STATUS), bar(cc, CONF), format(tot, ","), bar(lc, LIC)), "stats.html")
+        s.page("stats.html", "Statistics | Legacy Mod Archive", '<h1>Statistics</h1><p class="lead">%d records, %d releases and %d distinct files, %.0f MB in total.</p><p>%d files match a copy held by another archive or the official source. %d were not found in any archive that was checked. Other archives may still hold them.</p><h2>What is here</h2>%s<h2>Research progress</h2>%s<h2>How sure each recorded fact is</h2>%s<p>%s facts in total. Unknown means nobody has established it yet, not that it cannot be found.</p><h2>Terms by record</h2>%s' % (len(full), sum(len(s.m[k]["releases"]) for k in full), len(fs), sum(s.by[f["sha256"]]["size"] for _, _, f in fs) / 1e6, ex, nf, bar(Counter(group(k) for k in full), {}), bar(rs, STATUS), bar(cc, CONF), format(tot, ","), bar(lc, LIC)), "stats.html")
         s.page("policy.html", "Policy | Legacy Mod Archive", POLICY, "policy.html")
         s.page("404.html", "Page not found | Legacy Mod Archive", '<h1>Page not found</h1><p>The address may have changed. Try the <a href="index.html">list of mods</a>.</p>')
         open(os.path.join(s.out, "style.css"), "w", encoding="utf-8").write(CSS); open(os.path.join(s.out, "search.js"), "w", encoding="utf-8").write(JS); open(os.path.join(s.out, ".nojekyll"), "w").close()
@@ -164,10 +167,10 @@ def build(mods, res, ppl, inv, out, root=None):
         for d in ("mods", "people"): shutil.rmtree(os.path.join(out, d), ignore_errors=True)
     os.makedirs(out, exist_ok=True); return Site(mods, res, ppl, inv, out, root).build()
 
-INSTALL = """<h1>Installing old mods</h1><p class="lead">Mods for Minecraft 1.2.5 went into one of two places. Each release page says which.</p>
+INSTALL = """<h1>Installing old mods</h1><p class="lead">Mods for Minecraft 1.2.5 went into one of two places. From 1.6 on, almost everything goes in the mods folder. Each release page says which.</p>
 <h2>Before you start</h2><ul><li>Use a launcher that keeps separate game folders, such as Prism Launcher, and make one just for this.</li><li>Back up any world you care about.</li><li>Use Java 8. Newer versions often stop these mods from starting.</li></ul>
 <h2>Files for minecraft.jar</h2><p>These replace parts of the game. In Prism Launcher, open the instance, choose Version and add them as jar mods, which leaves the original game file untouched.</p><ol><li>Add the loader first: Minecraft Forge, or ModLoader for the few mods that need the original. Do not add both, because Forge for 1.2.5 already includes a replacement for ModLoader.</li><li>Add libraries next, such as Player API, GuiAPI and CodeChickenCore.</li><li>Add the other jar mods last. When two contain the same class, the later one wins.</li></ol><p>When editing minecraft.jar by hand, also remove its META-INF folder, or the game will not start.</p>
-<h2>Files for the mods folder</h2><p>Put the ZIP or JAR file into the mods folder without unpacking it, unless the release page says otherwise.</p>
+<h2>Files for the coremods folder</h2><p>Forge for Minecraft 1.3 to 1.5 has a separate coremods folder for mods that change the game while it loads. From 1.6 on these go in the mods folder too.</p><h2>Files for the mods folder</h2><p>Put the ZIP or JAR file into the mods folder without unpacking it, unless the release page says otherwise.</p>
 <h2>When the game does not start</h2><ul><li>An "ID conflict" message means two mods want the same number. Change one of them in its file in the config folder, or use ID Resolver.</li><li>Check that every item under Requires is installed, in a version from the same period.</li><li>Take out half of the mods and try again to find the one that causes the crash.</li></ul><p>This is general guidance from the period. No combination of mods has been run for this archive.</p>
 <h2>Check a download</h2><p>Every file has a SHA-256 value on its page. The checker on the <a href="index.html">front page</a> compares a file on your computer with the catalog without uploading it.</p>"""
 

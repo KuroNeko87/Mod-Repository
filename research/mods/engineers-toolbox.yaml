@@ -1,0 +1,44 @@
+schema: 2
+id: engineers-toolbox
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of EngineersToolbox-1.1.8.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e5e0dbe6934f9fc7bade3af6321f82a3d12474009eab94f44fb85e5e94729c2f
+    notes: 'Version in the code: 1.1.8.3. Mod ID: eng_toolbox. Declares: required-after:emashercore. Uses Forge.'
+  B2:
+    title: Static inspection of EngineersToolbox-1.1.8.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b5e654fb182f89370cdc148a75fb0e14ce888e4255e4ea07d2ae3a51c2ac12b1
+    notes: 'Version in the code: 1.1.8.3. Mod ID: eng_toolbox. Declares: required-after:emashercore. Uses Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

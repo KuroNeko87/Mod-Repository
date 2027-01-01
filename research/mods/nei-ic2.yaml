@@ -28,10 +28,46 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/nei-industrialcraft%C2%B2?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B2:
+    title: Static inspection of NEI_ic2_charge_1.0.0.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 324f5c2c17b7d421ff040c9786fa70e6698317e6c472ebd617dc29bac0b59a0c
+    notes: No descriptive text found.
+  B3:
+    title: Static inspection of NEI_IC2Plugin 1.0.3.11.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: aa190ef14dba6ed8df216143a46b7a31e6e6c8658dd32253447e279a8a7ba776
+    notes: Uses ModLoader.
 searches:
 - where: MCArchive
   query: nei-industrialcraft%C2%B2, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

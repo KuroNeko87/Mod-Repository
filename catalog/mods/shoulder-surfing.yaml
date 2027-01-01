@@ -1,0 +1,130 @@
+schema: 2
+id: shoulder-surfing
+record_level: full
+name:
+  value: Shoulder Surfing
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Changes the vanilla third person camera to an over-the-shoulder camera, as made
+  popular by…"'
+people:
+- person: sabar
+  role: author
+  claim:
+    value: Sabar
+    confidence: confirmed
+    direct:
+    - D1
+- person: exopandora
+  role: author
+  claim:
+    value: Exopandora
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: open-source
+  claim:
+    value: MIT
+    confidence: probable
+    direct:
+    - mr
+    note: License shown on Modrinth today; the terms at the time of release may have differed.
+relations: []
+external_ids:
+  modrinth:
+    slug: shoulder-surfing-reloaded
+    url: https://modrinth.com/mod/shoulder-surfing-reloaded
+releases:
+- id: 2.4.1
+  version:
+    value: 2.4.1
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: about 2023-07-10
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 75ab193022070c547a31eccf2de3f58459403bff218888f8f4216c7d585765d6
+    original_names:
+    - ShoulderSurfing-1.7.10-2.4.1.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/shoulder-surfing-reloaded/version/dfgKdx9y
+      hash: sha1:1f338e5299c63ec9a8f210528ddf0fd9e8a9dc2e
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Adventure
+- Utility
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287308-shoulder-surfing-modded-third-person-camera
+  state: not-opened
+- type: source-code
+  url: https://github.com/Exopandora/ShoulderSurfing
+  state: not-opened

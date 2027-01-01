@@ -1,0 +1,52 @@
+schema: 2
+id: gtnh-lib
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of gtnhlib-0.7.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4ff92a721d585a295ff6e892c58d8e30aea8c3b66ebfa00460bded9f2bfa45d7
+    notes: 'Version in the code: 0.7.0. Mod ID: gtnhlib. Uses Forge.'
+  D1:
+    title: mcmod.info, from gtnhlib-0.7.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 29b0240f3233d2852e240bff972d257dc30ef6823c276c596bdf92cfaffe45a2
+    path: research/private/bundled/4ff92a721d585a29/mcmod.info
+  mr:
+    title: 'Modrinth: GTNH Lib'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/gtnhlib
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

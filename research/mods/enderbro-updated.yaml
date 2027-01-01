@@ -1,0 +1,45 @@
+schema: 2
+id: enderbro-updated
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of enderbro-updated.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 85d6c527422d2c82f5bb31847e7cc6b328af3a0d7d758de98afa33e7a2d45a40
+    notes: 'Version text: Enderbro+ Mod - Minecraft 1.2.5. Uses ModLoader and Forge. Contains Minecraft classes
+      aad, oh, qk, yw.'
+  D1:
+    title: README-INSTALL.txt, from enderbro-updated.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 47fe4d2e05fc8a44ff3f5f9112ebd66b57de37366a366ff0adb39d75e6d876ee
+    path: research/private/bundled/85d6c527422d2c82/README-INSTALL.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

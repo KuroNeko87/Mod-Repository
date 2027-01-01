@@ -1,0 +1,34 @@
+schema: 2
+id: star-wars-alpha
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of StarWars_Alpha-0.2.21.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6b30ab3750c74d4b74bd6239fa2db6a9fd8a1411705c86963396ef43146b04c0
+    notes: 'Mod ID: mod_MinecraftForge. Uses ModLoader and Forge. Packed inside: StarWars_Alpha 0.2.2.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

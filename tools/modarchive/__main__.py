@@ -42,12 +42,15 @@ def main(argv=None):
         out = x.out or os.path.join(root, "inventory", "new-scan.json"); outside(out, x.folder); r = scan.scan_tree(x.folder); wr(out, r)
         print(len(r), "files scanned,", sum(bool(i.get("errors")) for i in r), "with read errors. Saved to", out); return 0
     inv = rd(root, "inventory", "collection.json", default=[])
+    tops = sorted({r["path"].split("/")[0] for r in inv if "/" in r["path"]})
+    if getattr(x, "folder", None) and os.path.basename(os.path.normpath(x.folder)) in tops and not os.path.isdir(os.path.join(x.folder, os.path.basename(os.path.normpath(x.folder)))):
+        x.folder = os.path.dirname(os.path.normpath(x.folder)); print("Using", x.folder, "because the catalog covers:", ", ".join(tops))   # older settings point at one version folder
     if x.cmd in ("verify", "new"):
-        now = scan.hash_tree(x.folder); old = {r["path"]: r["sha256"] for r in inv}; known = set(old.values())
+        now = scan.hash_tree(x.folder, tops); old = {r["path"]: r["sha256"] for r in inv}; known = set(old.values())
         if x.cmd == "verify":
             miss = [p for p in old if p not in now]; bad = [p for p in old if p in now and now[p] != old[p]]
             print("%d files checked, %d missing, %d changed" % (len(old), len(miss), len(bad))); [print("  missing", b) for b in miss]; [print("  changed", b) for b in bad]; return int(bool(miss or bad))
-        n = [(h, p) for p, h in now.items() if h not in known]; print(len(n), "unknown files"); [print("  %s  %s" % r) for r in n]; return 0
+        skip = set(rd(root, "inventory", "not-cataloged.json", default=[])); n = [(h, p) for p, h in now.items() if h not in known and p not in skip and not p.lower().endswith(".ogg")]; print(len(n), "unknown files"); [print("  %s  %s" % r) for r in n]; return 0
     if x.cmd == "dupes":
         for t, g in zip(("Exact", "Same contents, different file"), report.duplicates(inv)):
             print(t + ":", len(g)); [print("  ", k[:16], v if isinstance(v, list) else list(v.values())) for k, v in g.items()]

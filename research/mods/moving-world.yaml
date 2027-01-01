@@ -1,0 +1,61 @@
+schema: 2
+id: moving-world
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of movingworld-1.7.10-1.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 97eaa45ce8244be00a1935f56f95c64d782b1d754c864c5c652e187004459d7d
+    notes: 'Version in the code: 1.7.10-1.8. Mod ID: MovingWorld. Uses Forge.'
+  D1:
+    title: mcmod.info, from movingworld-1.7.10-1.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d2c74bac35e7127e78f5c2e912819766e0de3b934c72e0d3b2cff88f608533a7
+    path: research/private/bundled/97eaa45ce8244be0/mcmod.info
+  B2:
+    title: Static inspection of movingworld-1.7.10-1.8.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bcae1f78f547bda8e6bc0304eae9d0138d8b19e748164092cba85381bde3e10b
+    notes: 'Version in the code: 1.7.10-1.8.1. Mod ID: MovingWorld. Uses Forge.'
+  D2:
+    title: mcmod.info, from movingworld-1.7.10-1.8.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bbfc6a6901d7bc83b83101a6a394f2139970ccdf12b61cf0d57c69c77abad117
+    path: research/private/bundled/bcae1f78f547bda8/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

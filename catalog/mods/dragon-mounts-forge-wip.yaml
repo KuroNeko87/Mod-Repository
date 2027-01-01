@@ -1,0 +1,122 @@
+schema: 2
+id: dragon-mounts-forge-wip
+record_level: full
+name:
+  value: Dragon Mounts Forge (WIP)
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "A mod that allows you to breed dragon eggs and foster them to ridable…"'
+people:
+- person: barracuda
+  role: author
+  claim:
+    value: Barracuda
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: restrictive
+  claim:
+    value: All rights reserved
+    confidence: probable
+    direct:
+    - mr
+    note: As shown on Modrinth today.
+relations: []
+external_ids:
+  modrinth:
+    slug: dragon-mounts
+    url: https://modrinth.com/mod/dragon-mounts
+releases:
+- id: 0.99.2
+  version:
+    value: 0.99.2
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.5.1
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name. Kept in the 1.5.2 folder.
+  released:
+    value: about 2013-04-13
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: restrictive
+    claim:
+      value: All rights reserved
+      confidence: probable
+      direct:
+      - mr
+      note: As shown on Modrinth today.
+  files:
+  - sha256: 7e8abf2161093f8c29ba5bc0db1ff4986e6896518d81f99224685e957555aac6
+    original_names:
+    - dragonmount_v0.99.2_mc1.5.1.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/dragon-mounts/version/fTtYb5PM
+      hash: sha1:dd65acaba17ad59a31f549e11626bab83a9cf544
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+categories:
+- Magic
+- Mobs
+- Transport
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/827863-
+  state: not-opened
+- type: source-code
+  url: https://github.com/DragonMounts-Team/DragonMounts
+  state: not-opened

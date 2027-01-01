@@ -1,0 +1,44 @@
+schema: 2
+id: donuts
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Donuts-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b9cd1a8e5389e5b1b7b9969b6829c8183f9578a625bbae4a9c75c0abed2e9a0c
+    notes: 'Version text: 1.2.5. Uses ModLoader. Packed inside: Donuts 1.2.5/Donuts.zip.'
+  D1:
+    title: README.rtf, from Donuts-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d778955fecf39b4cc3fa265fe41e9bf4e3b4c74a4077f2089c2044938b44ffc2
+    path: research/private/bundled/b9cd1a8e5389e5b1/Donuts 1.2.5/README.rtf
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

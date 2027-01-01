@@ -1,0 +1,63 @@
+schema: 2
+id: foundry
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Foundry-1.7.10-1.2.2.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 613a604edec110799e64df063a925b5a8d47be5e9de25e06018b93fd796f116f
+    notes: 'Version in the code: 1.2.2.0. Mod ID: foundry. Declares: required-after:Forge@[10.13.4.1448,);after:TConstruct;after:BuildCraft|Core;after:Railcraft;after:ThermalExpansion;after:RedstoneArsenal;after:IC2;after:Forestry;after:gregtech;after:Thaumcraft;after:.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Foundry-1.7.10-1.2.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c237d0904a9e87f10ae552a95466636e0065697d86903a78f7eab8ec715798d5
+    path: research/private/bundled/613a604edec11079/mcmod.info
+  B2:
+    title: Static inspection of Foundry-1.8.9-1.3.3.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ec66f753530e2baf4f77fc00151e6a601fa00fd4e2b487f3edca521f59a10c62
+    notes: 'Version in the code: 1.3.3.1. Mod ID: foundry. Declares: required-after:Forge@[11.15.0.1699,). Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from Foundry-1.8.9-1.3.3.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4fa6f88d402041c338cf345c032c5c966661cd42d51a77d4900cba64ef68ead9
+    path: research/private/bundled/ec66f753530e2baf/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

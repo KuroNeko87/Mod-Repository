@@ -1,0 +1,130 @@
+schema: 2
+id: xenos-reliquary
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of XReliquary.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 666b1596fce65d76dbbba8fb766017d0e10f134c1cab689ec1c5aa66951f6fb6
+    notes: 'Version in the code: 1.0.3. Mod ID: XReliquary. Uses Forge.'
+  D1:
+    title: mcmod.info, from XReliquary.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c3fb60789103d95ffd3430cbb9da53b0bf4f6544648fd442087d99cdbca0651c
+    path: research/private/bundled/666b1596fce65d76/mcmod.info
+  B2:
+    title: Static inspection of Reliquary1.0.6b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f4df6a83cbccb4af8b61bd353452d7894083e5a3b5c6db989195bab660c29d7b
+    notes: 'Version in the code: 1.5.2. Mod ID: XReliquary. Uses Forge.'
+  D2:
+    title: mcmod.info, from Reliquary1.0.6b.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fd13fb5e8646a0683813b6bad79391650ed06c11fd9f3573aac86c43cc1aac8a
+    path: research/private/bundled/f4df6a83cbccb4af/mcmod.info
+  B3:
+    title: Static inspection of Reliquary-1.1.2b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 59dec81ecdfca407c522d6cdbe90dd2755c9636701e23f3e235d07443816b874
+    notes: 'Version in the code: 1.1.2. Mod ID: xreliquary. Uses Forge.'
+  D3:
+    title: mcmod.info, from Reliquary-1.1.2b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1a0bf68dc00349259fa801c0a10134a972d79de30f1b3b726a776045506ceb0b
+    path: research/private/bundled/59dec81ecdfca407/mcmod.info
+  B4:
+    title: Static inspection of Reliquary-1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9cb0324d5f964439dcc2203a6b2fd8ac470e65457775c095d270571e7c13be1a
+    notes: 'Version in the code: 1.2. Mod ID: xreliquary. Declares: required-after:libsandstone. Uses Forge.'
+  D4:
+    title: mcmod.info, from Reliquary-1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e04cc204abdc66a6603e668781c3a8469e169fa6ed2a71f5b0f47ea5b9c04c36
+    path: research/private/bundled/9cb0324d5f964439/mcmod.info
+  B5:
+    title: Static inspection of Reliquary-1.2.257.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: be73b1b9be5c8b4df695200bdb2d3f93c42a9005c88e3d043423f82f1240be59
+    notes: 'Version in the code: 1.2. Mod ID: xreliquary. Declares: required-after:libsandstone. Uses Forge.'
+  D5:
+    title: mcmod.info, from Reliquary-1.2.257.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e04cc204abdc66a6603e668781c3a8469e169fa6ed2a71f5b0f47ea5b9c04c36
+    path: research/private/bundled/be73b1b9be5c8b4d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

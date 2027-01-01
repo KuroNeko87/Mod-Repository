@@ -1,0 +1,44 @@
+schema: 2
+id: planetguylib
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of PlanetguyLib-1.9.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2bd87c33404b4fb3911d8d7e56dd2ddd3a7e309b784b0bdac497f20ffade9e45
+    notes: 'Version in the code: 1.9. Mod ID: planetguyLib. Uses Forge.'
+  B2:
+    title: Static inspection of PlanetguyLib-1.9.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e17c5512483915da988d845ec33f542acf076617377a2e01493bd8656a8a6a22
+    notes: 'Version in the code: 1.9. Mod ID: planetguyLib. Uses Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

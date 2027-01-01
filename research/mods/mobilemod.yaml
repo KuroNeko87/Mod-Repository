@@ -1,0 +1,43 @@
+schema: 2
+id: mobilemod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MobileCraft.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ce0a1708ccaa13729a9f0c5de316dc16ce64cf1da70233a14ffbdb7109eac29d
+    notes: 'Version in the code: Version 1.8.2. Mod ID: gopnikmod. Uses Forge.'
+  D1:
+    title: mcmod.info, from MobileCraft.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fa0514748d7bffdd30f5749dda37b58aee234744e2c006b9c1cd25aef5425a61
+    path: research/private/bundled/ce0a1708ccaa1372/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,79 @@
+schema: 2
+id: cloud-storage
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of cloudstorage-59.0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0160c0af61b471e21be8e4bb6e5fbba058ebe825d206c306c5f239a20f8ca00a
+    notes: 'Version in the code: 59.0.1. Mod ID: Cloud Storage. Uses Forge.'
+  D1:
+    title: LICENSE.TXT, from cloudstorage-59.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/0160c0af61b471e2/mods/immibis/LICENSE.TXT
+  D2:
+    title: changelog.txt, from cloudstorage-59.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 379f00d9f77217b98a9b40c9d19f8bbb8f889d59d627af75de974833c5e6da10
+    path: research/private/bundled/0160c0af61b471e2/mods/immibis/cloudstorage/changelog.txt
+  D3:
+    title: LICENSE.TXT, from cloudstorage-59.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/0160c0af61b471e2/src/mods/immibis/LICENSE.TXT
+  D4:
+    title: mcmod.info, from cloudstorage-59.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9dc0ffe6101d3d539e56f9bc3682dc05e92ad4bb7030c48fe35f734520638e9e
+    path: research/private/bundled/0160c0af61b471e2/mcmod.info
+  mr:
+    title: 'Modrinth: Cloud Storage'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/cloud-storage
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

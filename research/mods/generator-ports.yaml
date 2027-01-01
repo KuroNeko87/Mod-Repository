@@ -1,0 +1,80 @@
+schema: 2
+id: generator-ports
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Generator Ports (minecraft 1.2.5), v.1.1.4-2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c80a4c5107d2fef39e70e2c77350ce23d05fdd1a3c0820b7359984fc09e40d37
+    notes: Contains Minecraft classes fp, ms, vx.
+  D1:
+    title: README FOR OLD WORLDS.txt, from Generator Ports (minecraft 1.2.5), v.1.1.4-2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3eaff184e42471084e6325096baba8c7a0ac57581bf2a64d1b51e3fbe24b8ebd
+    path: research/private/bundled/c80a4c5107d2fef3/README FOR OLD WORLDS.txt
+  D2:
+    title: README.txt, from Generator Ports (minecraft 1.2.5), v.1.1.4-2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a55a422b4a74c240efe1b6f1d0b63b882ce14dc1420a16efe3df72f7f333b954
+    path: research/private/bundled/c80a4c5107d2fef3/README.txt
+  B2:
+    title: Static inspection of Generator-Ports-minecraft-1.2.5-v.1.1.4-1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8aeaa9d5bc51f378cdfeeb1b27a5bc29465dbe180a6e97a38505ccd01741aa10
+    notes: Contains Minecraft classes fp, ms, vx.
+  D3:
+    title: README FOR OLD WORLDS.txt, from Generator-Ports-minecraft-1.2.5-v.1.1.4-1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3eaff184e42471084e6325096baba8c7a0ac57581bf2a64d1b51e3fbe24b8ebd
+    path: research/private/bundled/8aeaa9d5bc51f378/README FOR OLD WORLDS.txt
+  D4:
+    title: README.txt, from Generator-Ports-minecraft-1.2.5-v.1.1.4-1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3dc08847e61731de9afc02dd819c8ef1411da29562ec0f3a2fa1ea981b9356a1
+    path: research/private/bundled/8aeaa9d5bc51f378/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

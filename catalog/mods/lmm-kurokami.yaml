@@ -1,0 +1,93 @@
+schema: 2
+id: lmm-kurokami
+record_level: full
+name:
+  value: Kurokami model (mdl YN kurokami SA)
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: pack
+summary: Textures, models, sounds or other data for Minecraft. No description was found in the file.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations:
+- type: addon-of
+  mod: littlemaidmob
+  claim:
+    value: Textures or models for LittleMaidMob
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+external_ids: {}
+releases:
+- id: '1'
+  version:
+    value: '1'
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2015-05-23
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: probable
+    direct:
+    - B1
+    note: No code inside.
+  side:
+    value: null
+    confidence: unknown
+  install:
+    value: null
+    confidence: unknown
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: cf02d4ae8e7b49646246287f274dabd4e923b3a2824e326846d70cc5d180bc91
+    original_names:
+    - littleMaidMobX-mdl_YN_kurokami_SA_v1.zip
+    role: data
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author

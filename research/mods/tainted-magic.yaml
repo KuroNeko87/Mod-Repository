@@ -1,0 +1,82 @@
+schema: 2
+id: tainted-magic
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Tainted-Magic-1.7.10-8.1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2fbf1f56a1b8cbdfb80296904e4a5a8f6ac585b0423053a170b49259193da824
+    notes: 'Version in the code: 8.1.1. Mod ID: TaintedMagic. Declares: required-after:Forge@[10.13.4.1448,);required-after:Thaumcraft@[4.2.3.5,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Tainted-Magic-1.7.10-8.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 67fcd469bb326496e134b5993ab579f7850b50102511a1c6d40f889f908f3ddb
+    path: research/private/bundled/2fbf1f56a1b8cbdf/mcmod.info
+  B2:
+    title: Static inspection of Tainted-Magic-r7.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 89684953790b40662917414bf0827bb6f28e048d5bdd044f36fd55428c44fcf1
+    notes: 'Version in the code: r7.6. Mod ID: TaintedMagic. Declares: required-after:Forge@[10.13.2.1291,);required-after:Thaumcraft@[4.2.3.5,);after:ThaumicTinkerer.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from Tainted-Magic-r7.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 870da86e53c3b2319785159be381ea24fe4553e4b8d118b7514fed0900ed84c8
+    path: research/private/bundled/89684953790b4066/mcmod.info
+  B3:
+    title: Static inspection of TaintedMagic-1.1.6.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5ce62a8beaf99401723b9255bbb8a6af97a4275c466f3835a9a698abab71505d
+    notes: 'Version in the code: 1.1.6.4. Mod ID: TaintedMagic. Declares: required-after:Forge@[10.13.2.1291,);required-after:Thaumcraft@[4.2.3.5,);after:ThaumicTinkerer;after:UndergroundBiomes.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from TaintedMagic-1.1.6.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: beb8dc3494a2bf14bf5065b58acfdd95d71891bfbc57dd55eb432fae13821f9d
+    path: research/private/bundled/5ce62a8beaf99401/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

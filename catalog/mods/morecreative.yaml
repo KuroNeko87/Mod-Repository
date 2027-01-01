@@ -1,0 +1,98 @@
+schema: 2
+id: morecreative
+record_level: full
+name:
+  value: MoreCreative
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: No description was found in the file.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: more-creative
+    url: https://mcarchive.net/mods/more-creative
+releases:
+- id: '2.5'
+  version:
+    value: '2.5'
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+    note: MCArchive holds the same file as "MoreCreative2.5.zip".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-04-11
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: probable
+    direct:
+    - B1
+    note: Replaces game classes directly.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 00cc58b77d0a59fd9ba92c01cf6a94b0a82876bd8551aae5c0203f36ba67b59b
+    original_names:
+    - MoreCreative2.5.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/more-creative?gvsn=1.2.5
+      hash: sha256:00cc58b77d0a59fd9ba92c01cf6a94b0a82876bd8551aae5c0203f36ba67b59b
+      checked: '2027-01-01'
+      note: Listed there as "MoreCreative2.5.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author

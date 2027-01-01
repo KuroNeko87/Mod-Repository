@@ -1,0 +1,52 @@
+schema: 2
+id: opencomponents
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of OpenComponents-MC1.6.4-0.1.1.40-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2ce024697cfb764aae67d33bc4d7a882f9ab079fbcda0c4634c0b32fc5b8b157
+    notes: 'Mod ID: OpenComponents. Uses Forge.'
+  D1:
+    title: mcmod.info, from OpenComponents-MC1.6.4-0.1.1.40-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f85759591f5bd3776003ec3257b7aa9259fd6045beb881de39a218428b805690
+    path: research/private/bundled/2ce024697cfb764a/mcmod.info
+  D2:
+    title: LICENSE, from OpenComponents-MC1.6.4-0.1.1.40-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7fd40ac9fa655b6a54aa62ae60905f2f26e525a024ff2ddb757c613bafe407bd
+    path: research/private/bundled/2ce024697cfb764a/LICENSE
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

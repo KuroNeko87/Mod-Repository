@@ -1,0 +1,43 @@
+schema: 2
+id: fairy-lights
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of fairylights-1.4.0-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 334ffe4a237cd878f9e4558f8fa22e9d60f9eea502c57b63e541897e266376fa
+    notes: 'Version in the code: 1.4.0. Mod ID: fairylights. Uses Forge.'
+  D1:
+    title: mcmod.info, from fairylights-1.4.0-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ee7f6311443097ca0b668d1fb4053f344df668c3a1cf237591a11b875ce5dce
+    path: research/private/bundled/334ffe4a237cd878/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

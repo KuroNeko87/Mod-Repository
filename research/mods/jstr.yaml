@@ -1,0 +1,53 @@
+schema: 2
+id: jstr
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of JSTR_Universal_1.2.x.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 68bae0e010c62496757cb564d867f38c03f44dc3793c5a18890a01136dd86e12
+    notes: No code; images, sounds or data only.
+  D1:
+    title: credits.txt, from JSTR_Universal_1.2.x.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 45ed953e9502ec81ab0d31917e4f6b5ac592105e6d60c9e09321074dae758423
+    path: research/private/bundled/68bae0e010c62496/credits.txt
+  D2:
+    title: ROLLING_CHANGELOG.txt, from JSTR_Universal_1.2.x.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 28c547ad2ed7e7af67d05b82dd24ff07b4d2e7bad4f0d7fdf045d0353baa8649
+    path: research/private/bundled/68bae0e010c62496/ROLLING_CHANGELOG.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

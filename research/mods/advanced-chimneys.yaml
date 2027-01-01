@@ -1,0 +1,53 @@
+schema: 2
+id: advanced-chimneys
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of AdChimneys-1.7.10-2.16.8.0-build.0071.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a033dbc99910d86c41c70d2d8385396015c25ba400c6a54edfc4f8ff84b53c00
+    notes: 'Version in the code: 1.7.10-2.16.8.0. Mod ID: adchimneys. Declares: required-after:forgeendertech@[1.7.10-1.9.2.0,).
+      Uses Forge.'
+  D1:
+    title: CHANGELOG.md, from AdChimneys-1.7.10-2.16.8.0-build.0071.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e8a9765a1d1066b863979eb2a6eeb60623d71c7ffdc483dadfa632711f96003f
+    path: research/private/bundled/a033dbc99910d86c/CHANGELOG.md
+  D2:
+    title: mcmod.info, from AdChimneys-1.7.10-2.16.8.0-build.0071.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 619da5bf4daaf982749679a41897cd74fa1cf4b80f10878c51a7d0f7ee50daba
+    path: research/private/bundled/a033dbc99910d86c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

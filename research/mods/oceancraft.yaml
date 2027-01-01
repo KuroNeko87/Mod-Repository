@@ -1,0 +1,43 @@
+schema: 2
+id: oceancraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Oceancraft-1.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9b01fdf66769a6706dfd06b7435ac83beaaefe360be79cc59332b35b8a00cf7e
+    notes: 'Version in the code: 1.4. Mod ID: Oceancraft. Uses Forge.'
+  D1:
+    title: mcmod.info, from Oceancraft-1.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3283754cf5657bf55730296abf3497ed85d6ddc8a757bfabba6338df5b1652de
+    path: research/private/bundled/9b01fdf66769a670/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

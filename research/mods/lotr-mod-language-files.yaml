@@ -1,0 +1,170 @@
+schema: 2
+id: lotr-mod-language-files
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of de_DE.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 68d82094810de5726d8ffdaaf1fc59593cd2b6de55d157f9255d74a1149afc52
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of en_PT.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 593ddae959458ab0083aaaa930ed0e4a4e569d00776ac24bd88e7d06ca47132d
+    notes: No descriptive text found.
+  B3:
+    title: Static inspection of en_US.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0d6596c4386e1f52ff09f5a109348ac3a98539673a48b4720a5cd773e65c600d
+    notes: No descriptive text found.
+  B4:
+    title: Static inspection of es_AR.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 30787030c120a86c083fbc1edb54b3960f1f6ff3c6cd2ff215fd7398f4bab9de
+    notes: No descriptive text found.
+  B5:
+    title: Static inspection of es_MX.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4aea84dcf630276687cbb02ab8c031f2a55497bab45a39037d6d8aa947f95406
+    notes: No descriptive text found.
+  B6:
+    title: Static inspection of fr_CA.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3b736b10461f4db7ced095d7c6103046f488944d5be40ba585111004bcca23ba
+    notes: No descriptive text found.
+  B7:
+    title: Static inspection of fr_FR.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 65b89f24d988a621bd37f47505399d22ac42268eb99892c504619214b573cf52
+    notes: No descriptive text found.
+  B8:
+    title: Static inspection of hr_HR.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a624d514078a8d619fa622a324f08b3c00824548cac3bd20b9bd898e2c616f09
+    notes: No descriptive text found.
+  B9:
+    title: Static inspection of it_IT.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 774c1013b7a2d16aa4339c3ba95f1612eedd37312a846cae40bf51054d0a05db
+    notes: No descriptive text found.
+  B10:
+    title: Static inspection of nl_NL.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 23f25065bb7e9da5b8275b0a308d4cda88e36e5e480d625da7723e686cc1b299
+    notes: No descriptive text found.
+  B11:
+    title: Static inspection of pt_BR.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7e1a26c7c40f38e962a9aed2f9d968ddb36d8e0aba1c0a9f36f0caa05864e8b5
+    notes: No descriptive text found.
+  B12:
+    title: Static inspection of qya_AA.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4ca566480384443dc7a8e4e6ed1d2c0fd2f79ae9e2d775a2a43862ed5cb6d6e3
+    notes: No descriptive text found.
+  B13:
+    title: Static inspection of readme.txt
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e66cdc682dc67ee60aa68a27e8ab4a86c2589f6d883f4b1ce8fa8ed70dca513e
+    notes: No descriptive text found.
+  B14:
+    title: Static inspection of ru_RU.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 049bf3994e57980b9101426a6264a843969db33a54369c4115234459fbe2740d
+    notes: No descriptive text found.
+  B15:
+    title: Static inspection of sr_SP.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 551b4449c663cc390d3e8649f56ecbef594f8b2761636d7862ad35ea81ae18e3
+    notes: No descriptive text found.
+  B16:
+    title: Static inspection of zh_CN.lang
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7749fcf878206ce45f19962aaec597b6d765956e5429b6ef9be3c10b920a267b
+    notes: No descriptive text found.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

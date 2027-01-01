@@ -1,0 +1,84 @@
+schema: 2
+id: random-things
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Random Things v. 1.9 [MC 1.6.4].jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cc3b350aed5a41b48da68ebcea27cb156c4eed6347bf060bbdbb00b5109faa49
+    notes: 'Version in the code: 1.9. Mod ID: randomthings. Uses Forge.'
+  D1:
+    title: mcmod.info, from Random Things v. 1.9 [MC 1.6.4].jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 57a2dbcd407afdf9ce92e9afa900bc65c2ee673c43353aa9e3f5bc6acd6894ea
+    path: research/private/bundled/cc3b350aed5a41b4/mcmod.info
+  B2:
+    title: Static inspection of RandomThings-2.2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c60aa318787341b4bcebc8c4f97c340bed0285955f1183fc1749fd70235f771b
+    notes: 'Version in the code: 2.2.4. Mod ID: RandomThings. Uses Forge.'
+  D2:
+    title: mcmod.info, from RandomThings-2.2.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9488473b6660eb773b700f473242b494f17ed16dd2f7d4c3b9747494e0914279
+    path: research/private/bundled/c60aa318787341b4/mcmod.info
+  B3:
+    title: Static inspection of RandomThings-MC1.8-3.5.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4e912cdc0d20169f487d6ac84fea9d2168bc28aa2cf6e7e842109f1f3bb1d119
+    notes: 'Version in the code: 3.5.6. Mod ID: RandomThings. Uses Forge.'
+  D3:
+    title: mcmod.info, from RandomThings-MC1.8-3.5.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 87f7a3540d9fc4f14bfcbbfd6f538105a6a2ebc1404559e984ae25f6ecb41962
+    path: research/private/bundled/4e912cdc0d20169f/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

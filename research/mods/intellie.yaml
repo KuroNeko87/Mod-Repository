@@ -1,0 +1,82 @@
+schema: 2
+id: intellie
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of IntelligentEnergistics-1.7.10-2.1.4.554-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 98efaca976d08836c28f10f4edfc1b459b2ace85e952ae0d81e5fde719c4e00e
+    notes: 'Version in the code: 2.1.4.554. Mod ID: intellie. Declares: required-after:Forge@[7.0,);required-after:FML@[5.0.5,);required-after:appliedenergistics2@[rv1-stable-1,);after:NotEnoughItems.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from IntelligentEnergistics-1.7.10-2.1.4.554-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 41ac232c4f352b0248f2b2b174c2fb83f3df8d97aa176f20d85df9f887a6c86c
+    path: research/private/bundled/98efaca976d08836/mcmod.info
+  B2:
+    title: Static inspection of IntelligentEnergistics-1.7.10-2.2.1.607-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6d4af0552d1d17dfe4d73d2ff3326208beafee6ee1372826ac6a267184b3ceca
+    notes: 'Version in the code: 2.2.1.607. Mod ID: intellie. Declares: required-after:Forge@[7.0,);required-after:FML@[5.0.5,);required-after:appliedenergistics2@[rv1-stable-1,);after:NotEnoughItems.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from IntelligentEnergistics-1.7.10-2.2.1.607-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e88766b360c386875d3fa89d87a8b95f0f193c6db6e1cd36186f88f4ac716e3c
+    path: research/private/bundled/6d4af0552d1d17df/mcmod.info
+  B3:
+    title: Static inspection of IntelligentEnergistics-1.7.10-2.2.1.610-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 23c6919bfd2c8ab80bc053c3a989e582eddae36199d87703c348cf9101565074
+    notes: 'Version in the code: 2.2.1.610. Mod ID: intellie. Declares: required-after:Forge@[7.0,);required-after:FML@[5.0.5,);required-after:appliedenergistics2@[rv1-stable-1,);after:NotEnoughItems.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from IntelligentEnergistics-1.7.10-2.2.1.610-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: aca90278c09116d7dcb8619e1fdbf03e07408342053b0c3ba0b1d1ff3d0a931b
+    path: research/private/bundled/23c6919bfd2c8ab8/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

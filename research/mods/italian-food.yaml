@@ -1,0 +1,44 @@
+schema: 2
+id: italian-food
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Italian Food 2.1.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a09963fb2a8c0f29621e2f5888664292cee9363cf49b1d021f5856d00f186302
+    notes: Uses ModLoader.
+  D1:
+    title: Readme.txt, from Italian Food 2.1.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fe58a65c4ccee950b9e7f5f417c3fdd2fe01eba4513b284e3cf6bdbeff01b5a9
+    path: research/private/bundled/a09963fb2a8c0f29/Italian Food 2.1.2/Readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

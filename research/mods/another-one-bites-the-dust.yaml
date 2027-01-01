@@ -1,0 +1,106 @@
+schema: 2
+id: another-one-bites-the-dust
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of AOBD v1.4.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b9b2f18f90cd2a4e6320401cfa51b50a35ed5c54390206e1422315ff91e721ba
+    notes: 'Version in the code: 1.4.0. Mod ID: aobd. Declares: required-after:Forge@[9.10.1.849,);required-after:TConstruct@[1.5.3,);after:IC2;after:Mekanism;after:ThermalExpansion.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from AOBD v1.4.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bd506b1599fa9fc52b79292183a619b383dc65de58cae5d892b751b83928d877
+    path: research/private/bundled/b9b2f18f90cd2a4e/mcmod.info
+  B2:
+    title: Static inspection of AOBD-2.8.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 64c3169b94af1da3039128a421932801bef800453773f819c30c70a7df82ea10
+    notes: 'Version in the code: 2.8.4. Mod ID: aobd. Declares: required-after:Forge@[10.13.4.1448,);after:*. Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from AOBD-2.8.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2611d00f6ac0e3c49d4d0a62d6204e96b20e7835d4cc431036c76a65a2016e04
+    path: research/private/bundled/64c3169b94af1da3/mcmod.info
+  B3:
+    title: Static inspection of AOBD-2.9.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 97f4480b6cd63703a148c020785a375204eac5d9dff58065f75e8c22ac1d5e20
+    notes: 'Version in the code: 2.9.1. Mod ID: aobd. Declares: required-after:Forge@[10.13.4.1558,);after:*. Uses
+      Forge.'
+  D3:
+    title: mcmod.info, from AOBD-2.9.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c128a52f3f7468e25015d1dd76d7d0dcf5a14d1b0bafe14db41ad5050f52a8f8
+    path: research/private/bundled/97f4480b6cd63703/mcmod.info
+  B4:
+    title: Static inspection of AOBD-2.9.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 814be9fcddf80d6b35f13b96bbdacc366ca71656300b26968b190215bde62e0c
+    notes: 'Version in the code: 2.9.2. Mod ID: aobd. Declares: required-after:Forge@[10.13.4.1558,);after:*. Uses
+      Forge.'
+  D4:
+    title: mcmod.info, from AOBD-2.9.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eaac28d8228176c606ebcf5000d5ae04455e4d1cbefd490ddddaf359fb95883a
+    path: research/private/bundled/814be9fcddf80d6b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

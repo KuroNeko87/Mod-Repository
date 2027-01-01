@@ -1,0 +1,89 @@
+schema: 2
+id: world-tweaks
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of World-Tweaks-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f0fef021ce4d960b7209b23146b1fa2b8be5e1aa129744de3776a9221ec38e89
+    notes: Contains Minecraft classes aag, ago, aly, bn, fn, ha, qr, rd, sb, un, zc.
+  D1:
+    title: Readme.txt, from World-Tweaks-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9c318e33dc56b008f0523abac10de4c325a4cfc51b4eb0274d696a4caa1c543e
+    path: research/private/bundled/f0fef021ce4d960b/Readme.txt
+  B2:
+    title: Static inspection of World-Tweaks-1.2.5-Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1fc0a65d7fb9869bb8ee7a87f29cbe5a5efab064d0f022befd59333e7f69b292
+    notes: Contains Minecraft classes aaq, aat, ch, cn, it, iu, ki, lg, sm, yl, zg.
+  B3:
+    title: Static inspection of World-Tweaks-1.2.5-v2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 16f9d72648e85b86dd473e866cb8368ada1978ff3d58c17fc8d91d8e0163d961
+    notes: Uses Forge. Contains Minecraft classes aag, aer, agh, ago, aly, bn, fn, ha, qr, rd, sb, un and 1 more.
+  D2:
+    title: Readme.txt, from World-Tweaks-1.2.5-v2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3a275d1e1ab95c3bf652e4bc527f110ca18a78de88301639e9e0f3231b107bf6
+    path: research/private/bundled/16f9d72648e85b86/Readme.txt
+  B4:
+    title: Static inspection of World-Tweaks-1.2.5-v2-Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ef6dba10bf063e598aa26e44c7046b73402b3ab74a838c271e3cae90be259fe5
+    notes: Uses Forge. Contains Minecraft classes aaq, aat, ch, cn, it, iu, ki, lg, qc, sb, sm, yl and 1 more.
+  D3:
+    title: Readme.txt, from World-Tweaks-1.2.5-v2-Server.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 655a24725a6550f5e057c5b593d06c2ce4f4981eea713a1f240d1a05c7d9e98b
+    path: research/private/bundled/ef6dba10bf063e59/Readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

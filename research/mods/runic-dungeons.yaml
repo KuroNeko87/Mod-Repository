@@ -1,0 +1,61 @@
+schema: 2
+id: runic-dungeons
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of runicdungeons-1.1.5c.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 667260216e5bba75244045dc8aef6617cce6a296defe00e8c1fa9b33d9010828
+    notes: 'Version in the code: 1.1.5c. Mod ID: runicdungeons. Uses Forge.'
+  D1:
+    title: mcmod.info, from runicdungeons-1.1.5c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c9d46b10966d311fee34fab493ec09996f07751450aaeb8952f456158b7c732f
+    path: research/private/bundled/667260216e5bba75/mcmod.info
+  B2:
+    title: Static inspection of RunicDungeons-1.1.7b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 36c0a96683ec1cb84fcfc2fb70a194d21f393af18cbe8fe181265cb4a80a5f7a
+    notes: 'Version in the code: 1.1.7b. Mod ID: runicdungeons. Uses Forge.'
+  D2:
+    title: mcmod.info, from RunicDungeons-1.1.7b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b81827d86515bf30bda54a310e315e5e44f135595b3eb82cfcd911b4b6d54448
+    path: research/private/bundled/36c0a96683ec1cb8/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

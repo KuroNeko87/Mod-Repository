@@ -1,0 +1,44 @@
+schema: 2
+id: littletiles
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of LittleTiles v1.0.0 mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 265fd95afc5ba952095770f818bb472f035ad17e1e6576c62a30ad220f659106
+    notes: 'Version in the code: 1.0.0. Mod ID: littletiles. Uses Forge.'
+  B2:
+    title: Static inspection of LittleTiles v1.0.2 mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: eca4cb98a0022c68dacbf223c2a7b221a80c33717619e29065c9b9e5c8294ff1
+    notes: 'Version in the code: 1.0.2. Mod ID: littletiles. Uses Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

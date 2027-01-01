@@ -1,0 +1,79 @@
+schema: 2
+id: dynmap
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Dynmap-2.3-forge-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6862d2c5436b4f1598adbcde43e699574abdaaffc6554c7ea64d73b98d0c7979
+    notes: 'Version in the code: 2.3-163. Mod ID: Dynmap. Uses Forge.'
+  D1:
+    title: mcmod.info, from Dynmap-2.3-forge-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 06f2d5021b3d82c3d80b8bfc6c084227a2a3b91db2094fed98aa0e8de291b57e
+    path: research/private/bundled/6862d2c5436b4f15/mcmod.info
+  D2:
+    title: permissions.yml.example, from Dynmap-2.3-forge-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cd533f0e1d8ea7a7232337a45bd01a7ead44a7324e1a3a90b35d43e1563171e4
+    path: research/private/bundled/6862d2c5436b4f15/permissions.yml.example
+  D3:
+    title: LICENSE_CDDL.txt, from Dynmap-2.3-forge-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a4c80869daf4350b6773bd5e6ee1d0a6cc52b63db3a3d2dc20961b0cdd272a5c
+    path: research/private/bundled/6862d2c5436b4f15/about_files/LICENSE_CDDL.txt
+  D4:
+    title: README, from Dynmap-2.3-forge-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: abc0e67d2e376e4ba00a31deea488b091221132c9a073e94ecd3ece41b657e00
+    path: research/private/bundled/6862d2c5436b4f15/extracted/renderdata/README
+  D5:
+    title: README, from Dynmap-2.3-forge-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de3e2e1d51e09de96b51b1d52ba35257e0bf3d7bbf62ce4d2101380cf1ea850e
+    path: research/private/bundled/6862d2c5436b4f15/extracted/texturepacks/standard/README
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

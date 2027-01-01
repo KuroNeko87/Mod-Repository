@@ -1,0 +1,36 @@
+schema: 2
+id: wasteland-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of WASTELAND-MOD-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6cad3124f1975125d1d8ac59ca49b201003c422444053b4b14565da1aad70b2f
+    notes: 'Version text: Post-Apocalypse Mod. Uses ModLoader. Contains Minecraft classes abn, agp, ahn, ahs, ahy,
+      akl, alb, aly, ao, dq, ew, jw and 9 more.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

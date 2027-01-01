@@ -1,0 +1,52 @@
+schema: 2
+id: archimedes-ships
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ArchimedesShips-1.7.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d64560120f070b86caf95a9fdeb470abd26076fe0a433239edda100a79662606
+    notes: 'Version in the code: 1.7.10 v1.7.1. Mod ID: ArchimedesShips. Uses Forge.'
+  D1:
+    title: mcmod.info, from ArchimedesShips-1.7.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3927db1aab30323b5f9dfb198bd5d79065796f29f716f327000024bdf9295a04
+    path: research/private/bundled/d64560120f070b86/mcmod.info
+  D2:
+    title: README.txt, from ArchimedesShips-1.7.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b6a907597d6069ac55b0ae6a64f6fc7f2e81f6dbb519a9452b61a1879a772d18
+    path: research/private/bundled/d64560120f070b86/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

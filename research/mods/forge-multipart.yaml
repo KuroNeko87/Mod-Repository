@@ -1,0 +1,111 @@
+schema: 2
+id: forge-multipart
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of ForgeMultipart-universal-1.6.4-1.0.0.250.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 674842f66bff1cd7ab86571dc4de4bb716acb8823b0a0f473cc78d65b3a1b018
+    notes: 'Mod ID: ForgeMultipart. Uses Forge.'
+  D1:
+    title: mcmod.info, from ForgeMultipart-universal-1.6.4-1.0.0.250.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a834918fb22fa435a90f88d430f85858ab31fabed6848511942bfee40a59ff2e
+    path: research/private/bundled/674842f66bff1cd7/mcmod.info
+  B2:
+    title: Static inspection of ForgeMultipart-universal-1.6.4-1.0.1.268.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2ea67486cbb7d6060da9fed3f053e32e2e09dc71fb37d5932ef9d17c05eb8703
+    notes: 'Mod ID: ForgeMultipart. Uses Forge.'
+  D2:
+    title: mcmod.info, from ForgeMultipart-universal-1.6.4-1.0.1.268.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1c045808089cd8393d25680bdaf2b398321d2d768915d28e5d6e44e933f6f213
+    path: research/private/bundled/2ea67486cbb7d606/mcmod.info
+  B3:
+    title: Static inspection of ForgeMultipart-1.7.10-1.1.1.325-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e41f665f50e93aa744dba269d40fe3b04a15f8f15a30ffab31b89b01994096ee
+    notes: 'Mod ID: ForgeMultipart. Uses Forge.'
+  D3:
+    title: mcmod.info, from ForgeMultipart-1.7.10-1.1.1.325-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5c30f7be54405ffb77e121a31ffd595b64910e5b498eb424f64f493af1e6ba2c
+    path: research/private/bundled/e41f665f50e93aa7/mcmod.info
+  B4:
+    title: Static inspection of ForgeMultipart-1.7.10-1.2.0.345-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6ff759efc10f9ea0deabb4aed7c1f61408d9bb9bce278949544c0a613f7ae4c8
+    notes: 'Mod ID: ForgeMultipart. Uses Forge.'
+  D4:
+    title: mcmod.info, from ForgeMultipart-1.7.10-1.2.0.345-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c08b8677d2bcde2f03e992971df0ecc345bb5d6326fcd75d5662899a1868caea
+    path: research/private/bundled/6ff759efc10f9ea0/mcmod.info
+  mr:
+    title: 'Modrinth: CB Multipart'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/cb-multipart
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,6 +1,6 @@
 schema: 2
 id: minechem
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -46,10 +46,75 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of Minechem V1 - 1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6439ac4c7dbe00648e9ada8d841b3a9b727ec39d86c29ed91d2b8c2c4c9f67f2
+    notes: 'Version text: V1 - 1.2.5. Uses ModLoader and Forge. Packed inside: mods/Minechem V1 - 1.2.5.zip.'
+  B3:
+    title: Static inspection of Minechem-4.2-18.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: eaf256a6750cee43bd5c663f91801f9715b1477fcba34849ab551ac9bc23ed7b
+    notes: 'Mod ID: minechem. Uses Forge.'
+  D3:
+    title: mcmod.info, from Minechem-4.2-18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 704e4fc72e5a6464cf093e2315dc9dd3bf27a382071c55bc1e1c91811d3340d3
+    path: research/private/bundled/eaf256a6750cee43/mcmod.info
+  B4:
+    title: Static inspection of Minechem-1.7.10-5.0.5.406.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8d0d30cc4de2cee9c42f8ad0e5e7a98987007f8cc9c3e02f30751b48a0f9eaea
+    notes: 'Version in the code: 5.0.5.406. Mod ID: minechem. Declares: required-after:Forge@[10.13.3.1360,). Uses
+      Forge.'
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions:

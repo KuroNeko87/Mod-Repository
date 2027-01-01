@@ -1,0 +1,36 @@
+schema: 2
+id: malisis-advert
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of malisisadvert-1.7.10-0.5.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cda9dc88e401c946a0556bc1b2f48fee0325facecda1525489ff07f38593ffb3
+    notes: 'Version in the code: 1.7.10-0.5.0. Mod ID: malisisadvert. Declares: required-after:malisiscore. Uses
+      Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

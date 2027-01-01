@@ -1,0 +1,61 @@
+schema: 2
+id: compactstorage
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of compactstorage-1.7.10-release-2.0.0.4-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e466d7cd5e32bc6c6f1c308aac01760b051fdb2bc0e5f30fcf8c78438800fc3f
+    notes: 'Version in the code: v2.0.0a. Mod ID: compactstorage. Uses Forge.'
+  D1:
+    title: mcmod.info, from compactstorage-1.7.10-release-2.0.0.4-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6ffc9f9715de8425e9622259125fcfc45adb9356c6ab8f16251a6d22061c0ab9
+    path: research/private/bundled/e466d7cd5e32bc6c/mcmod.info
+  B2:
+    title: Static inspection of compactstorage-1.7.10-release-2.1.0-lts.21-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 91bae21b275d950b7657cce844698d23fafbe2dd9404e65654bb4789519e6e1a
+    notes: 'Version in the code: v2.0.0a. Mod ID: compactstorage. Uses Forge.'
+  D2:
+    title: mcmod.info, from compactstorage-1.7.10-release-2.1.0-lts.21-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3af24af7a0c1ec47f6ee7b48f15fbf020635ad88f9380956d8aef1acb6387583
+    path: research/private/bundled/91bae21b275d950b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

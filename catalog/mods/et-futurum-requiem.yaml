@@ -1,0 +1,151 @@
+schema: 2
+id: et-futurum-requiem
+record_level: full
+name:
+  value: Et Futurum Requiem
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "??9Brings the future to now, for real this time."'
+people:
+- person: 9ganymedes01
+  role: author
+  claim:
+    value: ??9ganymedes01
+    confidence: confirmed
+    direct:
+    - D1
+- person: broadhog360
+  role: author
+  claim:
+    value: ??bRoadhog360
+    confidence: confirmed
+    direct:
+    - D1
+- person: aembeddedt
+  role: author
+  claim:
+    value: ??aembeddedt
+    confidence: confirmed
+    direct:
+    - D1
+- person: ajss2a98aj
+  role: author
+  claim:
+    value: ??ajss2a98aj
+    confidence: confirmed
+    direct:
+    - D1
+- person: amakamys
+  role: author
+  claim:
+    value: ??amakamys
+    confidence: confirmed
+    direct:
+    - D1
+- person: akryptoncaptain
+  role: author
+  claim:
+    value: ??aKryptonCaptain
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: open-source
+  claim:
+    value: BSD license
+    confidence: confirmed
+    direct:
+    - D2
+relations: []
+external_ids:
+  modrinth:
+    slug: etfuturum
+    url: https://modrinth.com/mod/etfuturum
+releases:
+- id: 2.6.2
+  version:
+    value: 2.6.2
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2024-11-04
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: BSD license
+      confidence: confirmed
+      direct:
+      - D2
+  files:
+  - sha256: d0442ccfb72e9d9592654be0ee1e9d7b736ae35ae4bf6a349582dc9b19f58b00
+    original_names:
+    - etfuturum-2.6.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/etfuturum/version/u63ixvSd
+      hash: sha1:fe3e94eed1d7432122f0551d070fd385335fa629
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Decoration
+- Utility
+- World
+links:
+- type: source-code
+  url: https://github.com/jss2a98aj/Et-Futurum
+  state: not-opened

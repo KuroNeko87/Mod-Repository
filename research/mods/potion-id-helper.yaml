@@ -1,0 +1,44 @@
+schema: 2
+id: potion-id-helper
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of PotionIDHelper-1.0.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e1e50cb49d6a0130941ab52fd0d961132294a320a04756bb5d86ec874d984609
+    notes: 'Version in the code: 1.0.4. Mod ID: PotionIDHelper. Declares: required-before:BrandonsCore@[1.0.0.4,);.'
+  D1:
+    title: mcmod.info, from PotionIDHelper-1.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6e17e828722478bc23c9e1464dcf779f034e6488028b933d1bc4a42d1f40329d
+    path: research/private/bundled/e1e50cb49d6a0130/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: adventure-backpack
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of adventurebackpack-1.7.10-0.8c.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 73b5a033aaea72ff166280c69950b1150d13ce5dae2be3aab9f5afc06a725d0b
+    notes: 'Version in the code: 1.7.10-0.8b. Mod ID: adventurebackpack. Uses Forge.'
+  D1:
+    title: mcmod.info, from adventurebackpack-1.7.10-0.8c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 56d5379c4f8d6e9770ae057f2d0448b1b61c0809b0dc53e68cd1eddf5cf4499d
+    path: research/private/bundled/73b5a033aaea72ff/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

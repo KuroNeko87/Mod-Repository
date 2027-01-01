@@ -1,0 +1,82 @@
+schema: 2
+id: openperipheralintegration
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of OpenPeripheralIntegration-1.7.10-0.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 76921d966ef0f9aa9314cb7b0bc2206ef0e65db0e47e4ef98b6fd7ca0993dd3a
+    notes: 'Version in the code: 0.3. Mod ID: OpenPeripheralIntegration. Declares: required-after:OpenMods@[0.8,0.9);required-after:OpenPeripheralApi@[3.3.1,3.4);after:ComputerCraft@[1.70,];after:appliedEnergistics-2;after:IC2;after:EnderStorage;after:BuildCraft|Core;after:Forestry;.
+      Uses Forge. Needs OpenPeripheralApi, which is not in the collection.'
+  D1:
+    title: mcmod.info, from OpenPeripheralIntegration-1.7.10-0.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5a936da009b3c6a57ffb67cfcd5b9e71fc0420bda2d1b1f748a9bb8a93df28d9
+    path: research/private/bundled/76921d966ef0f9aa/mcmod.info
+  B2:
+    title: Static inspection of OpenPeripheralIntegration-1.7.10-0.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 754eeed95a7b67cd04efae5ed2c365598a279c3a3f5507fc7c5e7fcc2e832855
+    notes: 'Version in the code: 0.5. Mod ID: OpenPeripheralIntegration. Declares: required-after:OpenMods@[0.9.1,0.10);required-after:OpenPeripheralApi@3.3.2;after:ComputerCraft@[1.70,];after:appliedEnergistics-2;after:IC2;after:EnderStorage;after:BuildCraft|Core;after:Forestry;aft.
+      Uses Forge. Needs OpenPeripheralApi, which is not in the collection.'
+  D2:
+    title: mcmod.info, from OpenPeripheralIntegration-1.7.10-0.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1da74a9d8098db7f340009eef84ca841088fbe84fd3c0fe88b9f37fba9aebdd9
+    path: research/private/bundled/754eeed95a7b67cd/mcmod.info
+  B3:
+    title: Static inspection of OpenPeripheralIntegration-1.7.10-0.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a22785e88576df2883f35fa7b6ddb3f1854d7c4b8bfc94b759d052bd074d2ce8
+    notes: 'Version in the code: 0.6. Mod ID: OpenPeripheralIntegration. Declares: required-after:OpenMods@[0.10,0.11);required-after:OpenPeripheralApi@3.4.2;after:ComputerCraft@[1.70,];after:appliedEnergistics-2;after:IC2;after:EnderStorage;after:BuildCraft|Core;after:Forestry;afte.
+      Uses Forge. Needs OpenPeripheralApi, which is not in the collection.'
+  D3:
+    title: mcmod.info, from OpenPeripheralIntegration-1.7.10-0.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dda710ef94304d1f95313d304fafdeff9c86f381a25db3779dea839ad33b8402
+    path: research/private/bundled/a22785e88576df28/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

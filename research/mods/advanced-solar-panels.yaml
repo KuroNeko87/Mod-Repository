@@ -28,10 +28,161 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/advancedsolarpanels?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of mod_zAdvanced_Solar_Panel_3_0_0_bukkit_r2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 086d1bf863a6f369e7cedd0366cb792d8c84fdea9af3f8d5a9a86c0dae66778f
+    notes: 'Version text: v3.0.0. Uses Forge. Contains Minecraft classes net/minecraft/server/mod_zAdvancedSolarPanel.'
+  B3:
+    title: Static inspection of mod_zAdvancedSolarPanel_3_0_0_server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 325f751fe52a3cade32deae88542d2600f95bedebe13998956d9f4197caf8c2d
+    notes: 'Version text: v3.0.0. Uses ModLoader and Forge.'
+  B4:
+    title: Static inspection of advancedsolarpanel.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 190a2986ccd9494db89509a1a671c7de9bd4e18ac517375ad488833ab719050e
+    notes: 'Version in the code: 3.3.4. Mod ID: AdvancedSolarPanel. Declares: required-after:IC2; after:GraviSuite.
+      Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from advancedsolarpanel.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f7660d9a4fe94d590c9bf21070b7167c446749f430fa2c72ecd90318a0a9de7b
+    path: research/private/bundled/190a2986ccd9494d/mcmod.info
+  B5:
+    title: Static inspection of mod_AdvancedSolarPanels_3_3_7.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a27ebd7b87204d6835e2c4953305639a483fc53cbf84531278159a2d14c1bc20
+    notes: 'Version in the code: 3.3.7. Mod ID: AdvancedSolarPanel. Declares: required-after:IC2; after:GraviSuite.
+      Uses ModLoader and Forge.'
+  D2:
+    title: mcmod.info, from mod_AdvancedSolarPanels_3_3_7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9bb1f4c57ae668c5ab87b4b15b832e406208c97cd331cb8d4c967992fcc3cf15
+    path: research/private/bundled/a27ebd7b87204d68/mcmod.info
+  B6:
+    title: Static inspection of mod_AdvancedSolarPanels_3_3_8.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bae555da78515074f395a615b508e816a11c2b67db2c70bdd57ddadceb0594d4
+    notes: 'Version in the code: 3.3.8. Mod ID: AdvancedSolarPanel. Declares: required-after:IC2. Uses ModLoader
+      and Forge.'
+  D3:
+    title: mcmod.info, from mod_AdvancedSolarPanels_3_3_8.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0406537680a0186fbba00b1a4030d88768b2a40b631354923ae53b000c22aca1
+    path: research/private/bundled/bae555da78515074/mcmod.info
+  B7:
+    title: Static inspection of mod_AdvancedSolarPanels_3_4_7_IC_EXP.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 204dbdc343e0905342f641556ce998420f172cec552bd2f164d0f1d3d75165fe
+    notes: 'Version in the code: 3.4.7. Mod ID: AdvancedSolarPanel. Declares: required-after:IC2; after:gregtech_addon;
+      after:AppliedEnergistics;. Uses ModLoader and Forge.'
+  D4:
+    title: mcmod.info, from mod_AdvancedSolarPanels_3_4_7_IC_EXP.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5a2da9b65bbb1561bd27ac72769559b93ee1fbd73dacf805557cb6aa14bb844b
+    path: research/private/bundled/204dbdc343e09053/mcmod.info
+  B8:
+    title: Static inspection of AdvancedSolarPanel-1.7.10-3.5.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 55dfd86410fae33ac968682b46bac63a30fe2cf379dc13d5dd0af7cb021787c2
+    notes: 'Version in the code: 1.7.10-3.5.1. Mod ID: AdvancedSolarPanel. Declares: required-after:IC2; after:gregtech_addon;
+      after:AppliedEnergistics;. Uses Forge.'
+  D5:
+    title: mcmod.info, from AdvancedSolarPanel-1.7.10-3.5.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6f6f69fc6f425a260981fca79fb9179ecb1c6684c5039bc665887d7a4074abfb
+    path: research/private/bundled/55dfd86410fae33a/mcmod.info
 searches:
 - where: MCArchive
   query: advancedsolarpanels, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

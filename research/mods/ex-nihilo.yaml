@@ -1,0 +1,60 @@
+schema: 2
+id: ex-nihilo
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of crowley-skyblock-v1.29d.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8c1fc8bd66fcae2925aa40c27327a5f89fa22912758d027dfe93644c152ce978
+    notes: 'Version in the code: 1.29d. Mod ID: crowley.skyblock. Uses Forge.'
+  B2:
+    title: Static inspection of Ex-Nihilo-1.38-49.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 20022b606fa203368c483777bebcae72faae3f9a1dcbb92971377c7d7c0c5ac7
+    notes: 'Version in the code: 1.38-49. Mod ID: exnihilo. Declares: required-after:Forge@[10.13.0.1180,);. Uses
+      Forge.'
+  B3:
+    title: Static inspection of Ex-Nihilo-1.38-53.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6b88e12db7ed6fd67f4f16c108ea297f52c564eeb213f5b097bda9924a246b09
+    notes: 'Version in the code: 1.38-53. Mod ID: exnihilo. Declares: required-after:Forge@[10.13.0.1180,);. Uses
+      Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

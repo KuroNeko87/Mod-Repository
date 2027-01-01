@@ -1,0 +1,52 @@
+schema: 2
+id: villagers-nose
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of VillagersNose-1.7.10-1.3c.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a01350c98e9131ce614cc72ab275e6ee4e4bc2338ced1e6935cae5828a47867a
+    notes: 'Version in the code: 1.3a. Mod ID: VillagersNose. Uses Forge.'
+  D1:
+    title: mcmod.info, from VillagersNose-1.7.10-1.3c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d3eec8644d3a72dde3c011051ed996ef6fe8043a6c6937955f7ca7cf2bf0fc9
+    path: research/private/bundled/a01350c98e9131ce/mcmod.info
+  D2:
+    title: readme.txt, from VillagersNose-1.7.10-1.3c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 62e64bf3197814e7efcde70f6b6af776e7fc7fa84848b5344fc0dc3fa7750002
+    path: research/private/bundled/a01350c98e9131ce/assets/villagersnose/sounds/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,53 @@
+schema: 2
+id: denlib
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of DenEvents.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2d0e9ac18a28ab4d4b4381d3fc001abfe2d88ecff6b77b6a9cebbbd85e052fbe
+    notes: 'Version in the code: 1.0. Mod ID: DenEvents. Uses Forge.'
+  B2:
+    title: Static inspection of denLib-1.6.4-3.2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e6da3c04c5173c0a5b4716ab9ef73885b50d9232dc4fec038124ea7baebd0ab4
+    notes: Uses Forge.
+  B3:
+    title: Static inspection of denLib-1.6.4-3.2.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 054e82bdd9e1484628c7c79806e8992b6b4ce2aff0548d832f947662940b059c
+    notes: Uses Forge.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

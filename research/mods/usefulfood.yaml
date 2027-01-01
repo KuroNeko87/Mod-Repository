@@ -1,0 +1,61 @@
+schema: 2
+id: usefulfood
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of usefulfood_v1.0.0-bukkit-r1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: be36ffd0a868988bcf0a299d38f5f608245a4f0d49c92bb3fe82e9719fb437a9
+    notes: 'Version text: 1.0. Uses Forge. Contains Minecraft classes net/minecraft/server/mod_usefulfood.'
+  B2:
+    title: Static inspection of usefulfood_v1.0.0-client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6cdfab16e0291dbef251aeb29e369e0883817b4dcd5b8d90ea262d7790dff7e7
+    notes: 'Version text: 1.0. Mod ID: mod_usefulfood. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from usefulfood_v1.0.0-client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3c7e4161227b2f5e086cc54c3dc024adcd1e6e3ec97f5e820b8957ea171e1570
+    path: research/private/bundled/6cdfab16e0291dbe/mcmod.info
+  B3:
+    title: Static inspection of usefulfood_v1.0.0-server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d58fe6b5c2dda6edf3d0f67a92b4656f1109c8dda1134a66ebca89eae61b5174
+    notes: 'Version text: 1.0. Uses ModLoader and Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

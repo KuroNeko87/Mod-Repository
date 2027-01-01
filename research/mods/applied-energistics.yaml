@@ -1,0 +1,109 @@
+schema: 2
+id: applied-energistics
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of appeng-rv9-i.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 33c0376e3b88b844629fb37c1a046d4e378314c809ef7329756d620546393e02
+    notes: 'Version in the code: rv.9.i. Mod ID: AppliedEnergistics. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from appeng-rv9-i.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fd526a672b5012989d5a3339710d32e28818e2243dd862415fc186f2875301e1
+    path: research/private/bundled/33c0376e3b88b844/mcmod.info
+  B2:
+    title: Static inspection of appeng-rv11-c.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b8ff220248ee216d6182e80ed0a6e72e5a4e6fa7808892cdfb611d4e2fe4aed6
+    notes: 'Version in the code: rv11.c. Mod ID: AppliedEnergistics. Declares: after:MineFactoryReloaded;after:BasicComponents;after:ThermalExpansion;after:IC2;after:BuildCraft|Silicon;required-after:Forge@[7.7.2.682,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from appeng-rv11-c.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0ea645f9914b7b4ae204326d04f72bf58c89c0d44732401bdbdab8d4f5e085df
+    path: research/private/bundled/b8ff220248ee216d/mcmod.info
+  B3:
+    title: Static inspection of appeng-rv14-finale3-mc16x.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9616979adf7887d36316d9c08203487d15de6eb0e5144313d575dfe43c4a817c
+    notes: 'Version in the code: rv14.finale3. Mod ID: AppliedEnergistics. Declares: required-after:AppliedEnergistics-Core;required-after:Forge@[9.10.1.870,).
+      Uses Forge. Packed inside: appeng_api.zip. Needs AppliedEnergistics-Core, which is not in the collection.'
+  D3:
+    title: mcmod.info, from appeng-rv14-finale3-mc16x.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d05c446f1febb200259edfc16819471750eb5bb55526d161028681bfa7c05979
+    path: research/private/bundled/9616979adf7887d3/mcmod.info
+  mc:
+    title: 'MCArchive: applied-energistics'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/applied-energistics
+    group: mcarchive
+  mr:
+    title: 'Modrinth: Applied Energistics'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/ae1
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

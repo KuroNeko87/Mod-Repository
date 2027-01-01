@@ -1,0 +1,44 @@
+schema: 2
+id: endangered-mobs
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Endangered-Mobs-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5b6d90629576af9664c9acf1c644c8deaef1484974bcc9f85e08a20452734f07
+    notes: 'Version text: 1.1. Uses ModLoader.'
+  D1:
+    title: README.rtf, from Endangered-Mobs-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c8e9765c2fb9843f7ad9f5b8b1c01e3a6b2d24a08a8244361c40f9ea815376f4
+    path: research/private/bundled/5b6d90629576af96/Endangered Mobs 1.2.5/README.rtf
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,154 @@
+schema: 2
+id: dynamic-lights
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of DynamicLights_1.5.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ed05cde171b0f5dec9b51f11c05fe0c60e62b5d1fb311ebd694c1b9eb9458fff
+    notes: 'Version in the code: 1.2.2. Mod ID: DynamicLights. Uses Forge.'
+  D1:
+    title: changelog.txt, from DynamicLights_1.5.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 76033e0165589689a23b2e763ed02ca2de5d6f37c8cd691585184e276be66017
+    path: research/private/bundled/ed05cde171b0f5de/changelog.txt
+  D2:
+    title: mcmod.info, from DynamicLights_1.5.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6e405362feb8bcd340aec5d013f5ce190d64a3f84eae01ad5c15441930b9d4e7
+    path: research/private/bundled/ed05cde171b0f5de/mcmod.info
+  B2:
+    title: Static inspection of DynamicLights_1.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fceb1403d93ee86899f37b6ae6292384a422bf10cfa0df196240d4e5369ac83d
+    notes: 'Version in the code: 1.2.1. Mod ID: DynamicLights. Uses Forge. Packed inside: for mcp testing/jars/coremods/DynamicLights_dummy.jar,
+      setup/coremods/DynamicLights_1.5.2.jar, setup/mods/UpdateCheckerMod_1.5.2.zip, src/for mcp testing/jars/coremods/DynamicLights_dummy.jar.'
+  D3:
+    title: readme.txt, from DynamicLights_1.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ebdb14e059c5c0be8da57f74b1adf79b687fbafc6ff305ef1edc68ee10af1bd4
+    path: research/private/bundled/fceb1403d93ee868/readme.txt
+  B3:
+    title: Static inspection of DynamicLights_1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fa12cb5932057a220ec9c5b946a8fb8a4e72f33938708ae55e6946111472b368
+    notes: 'Version in the code: 1.2.8. Mod ID: DynamicLights. Uses Forge. Packed inside: for mcp testing/jars/mods/DynamicLights_dummy.jar,
+      setup/mods/DynamicLights_1.6.4.jar, setup/mods/UpdateCheckerMod_1.6.4.zip, src/for mcp testing/jars/coremods/DynamicLights_dummy.jar.'
+  D4:
+    title: readme.txt, from DynamicLights_1.6.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1ccdaf7346b5057accc426fcc968ddd62130da7a2b911bcb3069588164752472
+    path: research/private/bundled/fa12cb5932057a22/readme.txt
+  B4:
+    title: Static inspection of Dynamic Lights-1.3.9a-MC1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c70d65a62800d1ef334715e9208b4b1fa1b24dcc9408c66d4ce207ed8fbf68de
+    notes: 'Version in the code: 1.3.9a. Mod ID: DynamicLights. Uses Forge.'
+  D5:
+    title: changelog.txt, from Dynamic Lights-1.3.9a-MC1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c6da36299fc98d0c86f0a4ffcdc7d40a0df3de0eaf9d4418b4d2cff55a3fce66
+    path: research/private/bundled/c70d65a62800d1ef/changelog.txt
+  D6:
+    title: mcmod.info, from Dynamic Lights-1.3.9a-MC1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e643a51b8b80757e1b231bb32e7ee347873e15fe03db809d8930f2465d2bf989
+    path: research/private/bundled/c70d65a62800d1ef/mcmod.info
+  B5:
+    title: Static inspection of Dynamic.Lights-1.3.9abugfix2024.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b1eba64ba487852c030fb439e3867240c8fefaf9335b8f534a35f2649e1680b9
+    notes: 'Version in the code: 1.3.9a. Mod ID: DynamicLights. Uses Forge.'
+  D7:
+    title: changelog.txt, from Dynamic.Lights-1.3.9abugfix2024.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0a7006c614393357b068d02f502d00cbc53d6c9f4db0c83ffd677eb1de3ccc4c
+    path: research/private/bundled/b1eba64ba487852c/changelog.txt
+  D8:
+    title: mcmod.info, from Dynamic.Lights-1.3.9abugfix2024.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 28593471bcd32acf3a159b5dcbe7289acfab8ba524212fbdecd029ee98a43630
+    path: research/private/bundled/b1eba64ba487852c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,44 @@
+schema: 2
+id: melon-equipment-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of 1.2.5-Melon-Equipment-Mod-v1.0.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 583ac50096ea94ec6f355179518ef11e77ba78af644dc3d26e98fa7b46a822be
+    notes: 'Version text: 1.2.5. Uses ModLoader. Contains Minecraft classes cg, uk, we.'
+  D1:
+    title: readme.txt, from 1.2.5-Melon-Equipment-Mod-v1.0.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: aef1e6980ac55d96062b7db0c600bc18d112c278bae560f12190870264b185ff
+    path: research/private/bundled/583ac50096ea94ec/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

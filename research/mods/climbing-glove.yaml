@@ -1,0 +1,36 @@
+schema: 2
+id: climbing-glove
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Climbing-Glove-v0.1-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fcc6c4abc8bcebf52a8e74dbe0fdc70333f6c630d477b9e96341bb81df2bf708
+    notes: 'Version text: Climbing Glove v0.1 for Minecraft v1.2.5. Uses ModLoader. Packed inside: Climbing Glove
+      v0.1 1.2.5/src.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

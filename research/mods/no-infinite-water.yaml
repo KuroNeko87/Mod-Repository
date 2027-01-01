@@ -1,0 +1,44 @@
+schema: 2
+id: no-infinite-water
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of WaterNoJoin125.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 681453feb845a10ca9bfb3c0de5d19a56cdfc4f8d4ae5b77da89280e02d8f97b
+    notes: Contains Minecraft classes kr.
+  B2:
+    title: Static inspection of WaterNoJoinserver125.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 69db2d1df63cdbeb6f2fe63b40a899a45ae55513c4645f5e35590e9d96d9865a
+    notes: Contains Minecraft classes pz.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

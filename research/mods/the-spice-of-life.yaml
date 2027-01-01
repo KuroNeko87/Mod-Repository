@@ -1,0 +1,103 @@
+schema: 2
+id: the-spice-of-life
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of SpiceOfLife-mc1.6.4-1.0.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 40659ef428ac982150a6b4ff743409674d86a627433cb9434514bf9ece19f53c
+    notes: 'Version in the code: 1.0.2. Mod ID: SpiceOfLife. Uses Forge.'
+  D1:
+    title: mcmod.info, from SpiceOfLife-mc1.6.4-1.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4b5f076c8681f7888174e147f0d903807ec1411d8f633db57de8e5d433425370
+    path: research/private/bundled/40659ef428ac9821/mcmod.info
+  B2:
+    title: Static inspection of SpiceOfLife-mc1.6.4-1.2.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fe7554cd5d2d1e2ffdd13fc0e35a575e3f005bcc892628d796662e6faf5a32be
+    notes: 'Version in the code: 1.2.2. Mod ID: SpiceOfLife. Declares: after:HungerOverhaul;after:TConstruct. Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from SpiceOfLife-mc1.6.4-1.2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0e21f3cdc56d37ead937518c57a947f84763d2b8353d0e67ce8146d02258294f
+    path: research/private/bundled/fe7554cd5d2d1e2f/mcmod.info
+  D3:
+    title: LICENSE, from SpiceOfLife-mc1.6.4-1.2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 81abb1a3d4ef1673f7a46725fa8704a55519b319dc25d15b32b26b966bd2cb1c
+    path: research/private/bundled/fe7554cd5d2d1e2f/com/udojava/evalex/LICENSE
+  B3:
+    title: Static inspection of SpiceOfLife-mc1.7.10-1.3.11.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9639f2af1587cbda7ae32bbf5c1866e42224780f0d382e3ef4313112585792d0
+    notes: 'Version in the code: 1.3.11. Mod ID: SpiceOfLife. Declares: required-after:AppleCore. Uses Forge.'
+  D4:
+    title: LICENSE, from SpiceOfLife-mc1.7.10-1.3.11.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ecd360314fee70e8fbb2dc598e7b71aa6d49b04d7a9c02f054414aefad110d95
+    path: research/private/bundled/9639f2af1587cbda/com/udojava/evalex/LICENSE
+  D5:
+    title: mcmod.info, from SpiceOfLife-mc1.7.10-1.3.11.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6fa11bfc9735cdc6a23f673fe1070036f3b24eee288a505aabeee7bdcf1a5607
+    path: research/private/bundled/9639f2af1587cbda/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

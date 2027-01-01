@@ -64,10 +64,199 @@ sources:
     rights: private-research
     url: https://www.curseforge.com/minecraft/modpacks/full-retro
     notes: Compiled years later by the pack maker, Rsge.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of abo_client_bc3.1.6_0.9.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d244465ab4e4594fea43f56363f6084109986b706918fa5d04fdd6ff1a20285d
+    notes: Uses ModLoader and Forge.
+  D3:
+    title: README.txt, from abo_client_bc3.1.6_0.9.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: beaa27a4ef5bc20c29e56be200b04d3ba9ffcc45fc03803a3b42c1dd03fb541b
+    path: research/private/bundled/d244465ab4e4594f/README.txt
+  B4:
+    title: Static inspection of buildcraft-Z-additional-buildcraft-objects-1.0.2.108.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e60eb0d0f69a2b4affab68eebe53c784695e999a194db862e3bca4fb9109822f
+    notes: 'Version in the code: 1.0.2. Mod ID: Additional-Buildcraft-Objects. Declares: required-after:BuildCraft|Transport;required-after:BuildCraft|Energy.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from buildcraft-Z-additional-buildcraft-objects-1.0.2.108.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 06f56ff25681f51f1dd0ea1d04902c6b5159e8360945afb734f161ecf4478674
+    path: research/private/bundled/e60eb0d0f69a2b4a/mcmod.info
+  B5:
+    title: Static inspection of buildcraft-Z-additional-buildcraft-objects-1.0.6.159.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 90cf20b3d7c6e372f520fea35e5c27bc49230bf9e2c4beb302e3ff3d0f604a8e
+    notes: 'Version in the code: 1.0.6.159. Mod ID: Additional-Buildcraft-Objects. Declares: required-after:Forge@7.7.2.682,);required-after:BuildCraft|Transport;required-after:BuildCraft|Energy.
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from buildcraft-Z-additional-buildcraft-objects-1.0.6.159.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 06f56ff25681f51f1dd0ea1d04902c6b5159e8360945afb734f161ecf4478674
+    path: research/private/bundled/90cf20b3d7c6e372/mcmod.info
+  B6:
+    title: Static inspection of buildcraft-Z-additional-buildcraft-objects-1.0.7.560.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: af3b55d4ac2ac51579d12ba68db1a87c05ed9e818418821e8ce18bd2d54f157d
+    notes: 'Version in the code: 1.0.7.560. Mod ID: Additional-Buildcraft-Objects. Declares: required-after:Forge@7.7.2.682,);required-after:BuildCraft|Transport;required-after:BuildCraft|Energy.
+      Uses Forge.'
+  D6:
+    title: mcmod.info, from buildcraft-Z-additional-buildcraft-objects-1.0.7.560.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 06f56ff25681f51f1dd0ea1d04902c6b5159e8360945afb734f161ecf4478674
+    path: research/private/bundled/af3b55d4ac2ac515/mcmod.info
+  B7:
+    title: Static inspection of buildcraft-Z-additional-buildcraft-objects-1.6.4-4.2.2-1.0.7.561.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ab4070ef7ee9461f891fef6e7cfe89795ee8de7479348f43c5e23ad4414de64b
+    notes: 'Version in the code: 1.0.7.561. Mod ID: Additional-Buildcraft-Objects. Declares: required-after:Forge@7.7.2.682,);required-after:BuildCraft|Transport;required-after:BuildCraft|Energy.
+      Uses Forge.'
+  D7:
+    title: mcmod.info, from buildcraft-Z-additional-buildcraft-objects-1.6.4-4.2.2-1.0.7.561.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 06f56ff25681f51f1dd0ea1d04902c6b5159e8360945afb734f161ecf4478674
+    path: research/private/bundled/ab4070ef7ee9461f/mcmod.info
+  B8:
+    title: Static inspection of ABO-MC1.7.10-BC7.1release4.0.13.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0bec2f8ecce8778c897fe13febb2b504dfefe278059151be154de996810fdef7
+    notes: 'Version in the code: MC1.7.10-BC7.1release4.0.13. Mod ID: Additional-Buildcraft-Objects. Declares: required-after:Forge@[10.13.2.1208,);required-after:BuildCraft|Transport;required-after:BuildCraft|Energy;required-after:BuildCraft|Silicon;required-after:BuildCraft|Factory;required-after:BuildCraft|.
+      Uses Forge.'
+  D8:
+    title: mcmod.info, from ABO-MC1.7.10-BC7.1release4.0.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 06b776570269317285e6a3e80b12230eaf35aa2600093733120f7f83f88a90dc
+    path: research/private/bundled/0bec2f8ecce8778c/mcmod.info
+  B9:
+    title: Static inspection of ABO-MC1.7.10-BC7.1release4.0.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 85990077daf37f7828e4d3b3aedf05a2b5dc5caf445677e665ae918297da700a
+    notes: 'Version in the code: MC1.7.10-BC7.1release4.0.6. Mod ID: Additional-Buildcraft-Objects. Declares: required-after:Forge@[10.13.2.1208,);required-after:BuildCraft|Transport;required-after:BuildCraft|Energy;required-after:BuildCraft|Silicon;required-after:BuildCraft|Factory;required-after:BuildCraft|.
+      Uses Forge.'
+  D9:
+    title: mcmod.info, from ABO-MC1.7.10-BC7.1release4.0.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 19286a01a16c439696a8f6cb3a73b677e271968700180c4581d049f65d66bf50
+    path: research/private/bundled/85990077daf37f78/mcmod.info
+  B10:
+    title: Static inspection of ABO-MC1.7.10-BC7.1release4.0.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 42f5a717f51a0cf39a04e56c4bd3daa8c75181ac866fa02d04710f60c73a84e9
+    notes: 'Version in the code: MC1.7.10-BC7.1release4.0.9. Mod ID: Additional-Buildcraft-Objects. Declares: required-after:Forge@[10.13.2.1208,);required-after:BuildCraft|Transport;required-after:BuildCraft|Energy;required-after:BuildCraft|Silicon;required-after:BuildCraft|Factory;required-after:BuildCraft|.
+      Uses Forge.'
+  D10:
+    title: mcmod.info, from ABO-MC1.7.10-BC7.1release4.0.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 05a68083ffc9e73a80a6e5162d778e2747ce0c1107d0fdb95b6773528758bc94
+    path: research/private/bundled/42f5a717f51a0cf3/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions:

@@ -55,10 +55,220 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/thermal-expansion?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of thermalexpansion-1.0.2.1_bc2-mcpc-r1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a0bf7b1f2cc4a37f31c88a95a305a8f58993d5446d67536b6ff500aa62f567ca
+    notes: 'Version text: 1.0.2. Uses Forge. Contains Minecraft classes net/minecraft/server/ThermalExpansionCore,
+      net/minecraft/server/ThermalExpansionCore$RenderMode, net/minecraft/server/ThermalExpansionEnergy, net/minecraft/server/ThermalExpansionFactory,
+      net/minecraft/server/mod_ThermalExpansionCore, net/minecraft/server/mod_ThermalExpansionEnergy, net/minecraft/server/mod_ThermalExpansionFactory.'
+  B4:
+    title: Static inspection of ThermalExpansion-server-1.0.4.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 276a512debc75160f988c46911ffd67b980fc8c8bb26922399d2882ccae62ee0
+    notes: 'Version text: 1.0.4.3. Uses ModLoader and Forge.'
+  B5:
+    title: Static inspection of thermalexpansion.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f24d706c37e525d8e7804968b7019b57b571cba98b4ffc0c32a9521731f69d4c
+    notes: 'Version in the code: 2.2.2.2. Mod ID: ThermalExpansion. Declares: required-after:Forge;required-after:CoFHCore;after:BuildCraft|Core;after:CCTurtle;before:IC2;before:OmniTools.
+      Uses ModLoader and Forge.'
+  D3:
+    title: mcmod.info, from thermalexpansion.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c2387915cb98200bdb763fc9de28d0fc3787c1624bef5661dd438c503f33367c
+    path: research/private/bundled/f24d706c37e525d8/mcmod.info
+  B6:
+    title: Static inspection of ThermalExpansion-2.4.4.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d3fa67db7ace576d8dbb575ff7b6f7b08da101f772122c0c4599a293ccccdd66
+    notes: 'Version in the code: 2.4.4.1. Mod ID: ThermalExpansion. Declares: required-after:Forge@[7.8.0.688,);required-after:CoFHCore@[1.5.2.4,);before:IC2;before:Metallurgy.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from ThermalExpansion-2.4.4.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1e3a1dd7c0eda803a8b18f51a0b6f7de8460c6310523fe8a1d0e5f5eb23eee17
+    path: research/private/bundled/d3fa67db7ace576d/mcmod.info
+  B7:
+    title: Static inspection of ThermalExpansion-3.0.0.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b549205dad80a65e1ac60a7f034ac1817f4658def8d0a51514929f312f37e2b2
+    notes: 'Version in the code: 3.0.0.7. Mod ID: ThermalExpansion. Declares: required-after:Forge@[9.1.11.953,);required-after:CoFHCore@[2.0.0.5,);required-after:ForgeMultipart;before:IC2;before:Metallurgy.
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from ThermalExpansion-3.0.0.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6c97ddee90b76c5127c48b2e5c06e5dd0a86e21de28de2673e72f7e14d62fb16
+    path: research/private/bundled/b549205dad80a65e/mcmod.info
+  B8:
+    title: Static inspection of ThermalExpansion-[1.7.10]4.0.0RC6-138.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: af6f23da581ad3f0a10f48f5d9753b07586d6b3397bcb78e18716583a133ef80
+    notes: 'Version in the code: 1.7.10R4.0.0RC6. Mod ID: ThermalExpansion. Declares: required-after:ThermalFoundation@[1.7.10R1.0.0RC4,).
+      Uses Forge.'
+  D6:
+    title: mcmod.info, from ThermalExpansion-[1.7.10]4.0.0RC6-138.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 92ffcaf36cdf611458e2156ecda1d61fc176822158f7dd8a80402d69f7bc2b56
+    path: research/private/bundled/af6f23da581ad3f0/mcmod.info
+  B9:
+    title: Static inspection of ThermalExpansion-[1.7.10]4.0.3B1-218.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 58ab46d5652dcbb9a916d44fb6f531b06d5e2fb5dfe5892429f87e56b3e7f807
+    notes: 'Version in the code: 1.7.10R4.0.3B1. Mod ID: ThermalExpansion. Declares: required-after:CoFHCore@[1.7.10R3.0.3,);required-after:ThermalFoundation@[1.7.10R1.2.0,).
+      Uses Forge.'
+  D7:
+    title: mcmod.info, from ThermalExpansion-[1.7.10]4.0.3B1-218.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b4e6b2b10e4a0f42575f0faf445f8a48e776d0b12600cd7a5412ff5386ae90cb
+    path: research/private/bundled/58ab46d5652dcbb9/mcmod.info
+  B10:
+    title: Static inspection of ThermalExpansion-[1.7.10]4.1.1-237.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b8a24ec55568e6ce03f5e18d35282ce31114a4c06f774083f9946e99305bca8e
+    notes: 'Version in the code: 1.7.10R4.1.1. Mod ID: ThermalExpansion. Declares: required-after:CoFHCore@[1.7.10R3.1.0,1.7.10R3.2.0);required-after:ThermalFoundation@[1.7.10R1.2.2,1.7.10R1.3.0);.
+      Uses Forge.'
+  D8:
+    title: mcmod.info, from ThermalExpansion-[1.7.10]4.1.1-237.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 037704c0fd7e82a32a61aee357dd3b05c8acf9618db96fcb94783d221a9cae7d
+    path: research/private/bundled/b8a24ec55568e6ce/mcmod.info
+  B11:
+    title: Static inspection of ThermalExpansion-[1.7.10]4.1.4-247.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 27168f2fb2a0e6e6cc002d29590cbe2a565649ddb6d6f742c61b25bd32096d83
+    notes: 'Version in the code: 1.7.10R4.1.4. Mod ID: ThermalExpansion. Declares: required-after:CoFHCore@[1.7.10R3.1.3,1.7.10R3.2.0);required-after:ThermalFoundation@[1.7.10R1.2.5,1.7.10R1.3.0);.
+      Uses Forge.'
+  D9:
+    title: mcmod.info, from ThermalExpansion-[1.7.10]4.1.4-247.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5c88369e4d2f33a499dd637f4fef2d8e1c0ed7a6c0f1115d0defadda13d04ca7
+    path: research/private/bundled/27168f2fb2a0e6e6/mcmod.info
+  B12:
+    title: Static inspection of ThermalExpansion-[1.7.10]4.1.5-248.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cbfeebd28c8e48ac41e88f08957dc2f99a1160a0c641bbd95eff232071e884d0
+    notes: 'Version in the code: 1.7.10R4.1.5. Mod ID: ThermalExpansion. Declares: required-after:CoFHCore@[1.7.10R3.1.4,1.7.10R3.2.0);required-after:ThermalFoundation@[1.7.10R1.2.6,1.7.10R1.3.0);.
+      Uses Forge.'
+  D10:
+    title: mcmod.info, from ThermalExpansion-[1.7.10]4.1.5-248.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0220c64af9880d8eb30952fd695e09ac4b37562cda349f495237d521db2b8b01
+    path: research/private/bundled/cbfeebd28c8e48ac/mcmod.info
 searches:
 - where: MCArchive
   query: thermal-expansion, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions:

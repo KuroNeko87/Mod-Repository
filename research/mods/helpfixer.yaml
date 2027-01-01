@@ -1,0 +1,43 @@
+schema: 2
+id: helpfixer
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of HelpFixer-1.0.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8d9dac6b95915285b2a1a7e433d1a28a1933266e89d99248eb363d30c49e4c0b
+    notes: 'Mod ID: HelpFixer.'
+  D1:
+    title: mcmod.info, from HelpFixer-1.0.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cd0df0bbe960911fbdf96e2bd09934bd206cb5a56507ed99d618d35068738bb7
+    path: research/private/bundled/8d9dac6b95915285/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

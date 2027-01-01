@@ -1,0 +1,44 @@
+schema: 2
+id: flying-turtles
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Flying-Turtles-V1.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8727502f0696a5b9496cd4ab13966d0ce0371958b713d106513d63f6ec0d8de6
+    notes: 'Version text: V1.0 (MC 1.2.5). Uses ModLoader. Packed inside: Flying Turtles.zip.'
+  D1:
+    title: README.txt, from Flying-Turtles-V1.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 81070f1c417d95ea044b088dc16fc48ec9cd6c7df1a1f5aa470bcb79d5530c28
+    path: research/private/bundled/8727502f0696a5b9/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

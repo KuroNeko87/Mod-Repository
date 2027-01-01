@@ -1,0 +1,163 @@
+schema: 2
+id: enchanting-plus
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Enchanting-Plus.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3717eaa5ba677a3318db17d85b02923339c265d8ed09b4cbc9376a7687ae4659
+    notes: 'Version text: 1.0b. Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of EnchantingPlus-1.12.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 44ea78cd99fc8d59b20c489499a4db481da89ec38bfca70825257156f984981f
+    notes: 'Mod ID: eplus. Uses Forge.'
+  D1:
+    title: changelog, from EnchantingPlus-1.12.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a19444b43703558c8575a3e3311249298d1942047b2140398e1a4d740e393aeb
+    path: research/private/bundled/44ea78cd99fc8d59/changelog
+  D2:
+    title: mcmod.info, from EnchantingPlus-1.12.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a5f3f47b3c1ab99f1b6f6559185fde8abda199070f13dab35e7a715c96e4850c
+    path: research/private/bundled/44ea78cd99fc8d59/mcmod.info
+  B3:
+    title: Static inspection of EnchantingPlus-1.14.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 89b14170f6e27b60e71ca3e59dc5de9b9e3dab593b7d11694ac466172dda4085
+    notes: 'Mod ID: eplus. Declares: required-after:Forge@[7.7.1.649,). Uses Forge.'
+  D3:
+    title: mcmod.info, from EnchantingPlus-1.14.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ebf4ebd909c06b3099dd5a414dea88648011ef7d525a87258f71e86621d05197
+    path: research/private/bundled/89b14170f6e27b60/mcmod.info
+  B4:
+    title: Static inspection of EnchantingPlus-1.16.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 27925e9a0d45acb336327040661a88ed887639b4c16214b6f595fbf93d29f8e8
+    notes: 'Mod ID: eplus. Declares: required-after:Forge@[7.10.0.789,). Uses Forge.'
+  D4:
+    title: mcmod.info, from EnchantingPlus-1.16.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc12812bfefb771cd16a5c8f6d1a6f8b29aa94a89b8e8a758292839ffdfa0b85
+    path: research/private/bundled/27925e9a0d45acb3/mcmod.info
+  B5:
+    title: Static inspection of EnchantingPlus-1.7.10-3.0.2-d.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9ea551dd81da9af7ae95c845d246da2a947dfe9cf4071e89b5c53f4967dcea2f
+    notes: 'Version in the code: 3.0.2-d. Mod ID: eplus. Uses Forge.'
+  D5:
+    title: mcmod.info, from EnchantingPlus-1.7.10-3.0.2-d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 688e83c642f4cddb44dcc1adeed63f5c7ddc18d63de379a46c8ec9e21ada142e
+    path: research/private/bundled/9ea551dd81da9af7/mcmod.info
+  B6:
+    title: Static inspection of EnchantingPlus-1.7.10-4.0.0.74.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5c61cc93113467d0db3444d187a8b87ae69d10af4ea99dfcfc32688e94a47dd7
+    notes: 'Version in the code: 4.0.0..73. Mod ID: eplus. Declares: required-after:bookshelf@[1.0.4.172,). Uses
+      Forge.'
+  D6:
+    title: mcmod.info, from EnchantingPlus-1.7.10-4.0.0.74.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eb67b6e025b5c3cfd191a6cae5a9ae490bdad25e2dedd65d6ace8b96757e26b5
+    path: research/private/bundled/5c61cc93113467d0/mcmod.info
+  mr:
+    title: 'Modrinth: Enchanting Plus'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/enchanting-plus
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

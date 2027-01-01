@@ -1,0 +1,52 @@
+schema: 2
+id: grimoire-of-gaia-3
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of GrimoireOfGaia3-1.7.10-1.2.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ad9c1e8cbe65292cd8d36b10b9a422ea916a3492119e74968d22a0f0781b1e36
+    notes: 'Version in the code: 1.0.0. Mod ID: GrimoireOfGaia. Uses Forge.'
+  D1:
+    title: mcmod.info, from GrimoireOfGaia3-1.7.10-1.2.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ce055e411fc1a6cd2ea6866dd615105b420399bdae3c8f8963d3054e586830c5
+    path: research/private/bundled/ad9c1e8cbe65292c/mcmod.info
+  mr:
+    title: 'Modrinth: Grimoire of Gaia'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/grimoire-of-gaia
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

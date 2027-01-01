@@ -1,0 +1,52 @@
+schema: 2
+id: evoc
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of Evoc_1.0.0a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4a7a4db7d8afefd26cfb689021b5821de57d07e26cf6a7c116572f72845bb894
+    notes: 'Mod ID: Evoc.'
+  D1:
+    title: mcmod.info, from Evoc_1.0.0a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 38ab7f2775c6c7c74315e00ac50429e327359007bd8c6ea9db2a087991af95c1
+    path: research/private/bundled/4a7a4db7d8afefd2/mcmod.info
+  D2:
+    title: LICENSE.txt, from Evoc_1.0.0a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6976c88ee62b19950a70022bd8fbcc51f576fd9d7753fb3b8d10a485c624a389
+    path: research/private/bundled/4a7a4db7d8afefd2/LICENSE.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

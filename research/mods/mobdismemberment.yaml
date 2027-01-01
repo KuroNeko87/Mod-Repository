@@ -1,0 +1,82 @@
+schema: 2
+id: mobdismemberment
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of MobDismemberment1.2.5v4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 61125a8e71a1b9c094aa14a1bfae3911db61cb8b6ef30be6aa7d52079f724eeb
+    notes: 'Version text: 1.2.5v4. Uses ModLoader.'
+  B2:
+    title: Static inspection of MobDismemberment1.2.5v5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 60f89d589e922d0ab9a65ee2dadae87e69b6c8e1602ec5c24b6a400cd8f04bd7
+    notes: 'Version text: 1.2.5v5. Uses ModLoader.'
+  B3:
+    title: Static inspection of MobDismemberment2.0.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b483fa3161566075fcfa7eefd120cad5291ab8bf21f1364bb737aa3a33d2227c
+    notes: 'Version in the code: 2.0.0. Mod ID: MobDismemberment. Declares: required-after:iChunUtil@[2.1.0,). Uses
+      Forge.'
+  B4:
+    title: Static inspection of MobDismemberment-4.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1c5650fcda1f91a3d9d36a6241cc3e134e1d312a66e338ddc918b0ce67595520
+    notes: 'Version in the code: 4.0.0. Mod ID: MobDismemberment. Declares: required-after:iChunUtil@[4.0.0,). Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from MobDismemberment-4.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 047f524ccb70e6c88f2702f58413bb636a43e844e6f7e64a2c599224da1e6f50
+    path: research/private/bundled/1c5650fcda1f91a3/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

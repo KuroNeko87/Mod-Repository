@@ -1,0 +1,157 @@
+schema: 2
+id: bspkrscore
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of [1.4.7]bspkrsCorev1.01.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 46f54815ee0005c743884615d956048b866e1922d9bd131e270e2e9bb599fc9a
+    notes: 'Version text: v1.01(1.4.7). Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of [1.5.2]bspkrsCorev3.05.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3607e380230883c6a63bb8010d6898209fc70200e845d1927ba226719baebefd
+    notes: 'Version text: v3.05(1.5.2). Mod ID: mod_bspkrsCore. Uses ModLoader and Forge.'
+  D1:
+    title: LICENSE, from [1.5.2]bspkrsCorev3.05.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de93cbda4d52dfe4b443634dcbaa41bb0782f8d8d17c2fb5e6565069df8dd8a0
+    path: research/private/bundled/3607e380230883c6/LICENSE
+  D2:
+    title: mcmod.info, from [1.5.2]bspkrsCorev3.05.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2929be735fbd8228f99fc2e2e28b985ec65224f329b32aadc2c4ac67e1f08746
+    path: research/private/bundled/3607e380230883c6/mcmod.info
+  B3:
+    title: Static inspection of [1.6.4]bspkrsCorev5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 185167de8691b9fdc36cf571e9187e68e91db3b797af3f877fd317d52b214fad
+    notes: 'Version in the code: v5.2(1.6.4). Mod ID: bspkrsCore. Declares: before:*. Uses Forge.'
+  D3:
+    title: LICENSE, from [1.6.4]bspkrsCorev5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de93cbda4d52dfe4b443634dcbaa41bb0782f8d8d17c2fb5e6565069df8dd8a0
+    path: research/private/bundled/185167de8691b9fd/LICENSE
+  D4:
+    title: mcmod.info, from [1.6.4]bspkrsCorev5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a944d223a281db39f94895aa4e95581ad951579e5ecb7a38e60af8acab435422
+    path: research/private/bundled/185167de8691b9fd/mcmod.info
+  B4:
+    title: Static inspection of [1.6.4]bspkrsCorev5.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 408c950662408cdd08e0fab37a90b67eff4fa7ee01c7877f03cb4b2c49d065dc
+    notes: 'Version in the code: v5.3(1.6.4). Mod ID: bspkrsCore. Declares: before:*. Uses Forge.'
+  D5:
+    title: LICENSE, from [1.6.4]bspkrsCorev5.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de93cbda4d52dfe4b443634dcbaa41bb0782f8d8d17c2fb5e6565069df8dd8a0
+    path: research/private/bundled/408c950662408cdd/LICENSE
+  D6:
+    title: mcmod.info, from [1.6.4]bspkrsCorev5.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 30ad6ed263c63b8b9670ffa06b431111a0d99b9ddf6fb61cd109facf0e8c3adf
+    path: research/private/bundled/408c950662408cdd/mcmod.info
+  B5:
+    title: Static inspection of [1.7.10]bspkrsCore-universal-6.16.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c023c00cd531887b45c8d2650559159510a192fc0f016f769b1cc492d8c47810
+    notes: 'Version in the code: 6.16. Mod ID: bspkrsCore. Uses Forge.'
+  D7:
+    title: LICENSE, from [1.7.10]bspkrsCore-universal-6.16.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 98aae51f37f41d1f2cf3e538fd38cd52823ef59bf5db2c5d3c0971c8e1af20c4
+    path: research/private/bundled/c023c00cd531887b/LICENSE
+  D8:
+    title: mcmod.info, from [1.7.10]bspkrsCore-universal-6.16.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 22824bc176438d06d1dfaffcd3017cfd86bea90419491406e8de5104b899939a
+    path: research/private/bundled/c023c00cd531887b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

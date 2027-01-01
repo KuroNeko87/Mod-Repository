@@ -1,0 +1,81 @@
+schema: 2
+id: gadomancy
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of gadomancy-1.7.10-1.0.6.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5b0c5a7f93371d08860133e41051cc80a4f95e677993cf8737b1218f3e75cbfc
+    notes: 'Version in the code: 1.0.6.1. Mod ID: gadomancy. Declares: required-after:Thaumcraft@[4.1.1.11,);after:Waila;after:Automagy.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from gadomancy-1.7.10-1.0.6.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 48f763c91ad35d988e30acc1f06158b6c4bc4b57ec38b5d13bcc0bed4521cb36
+    path: research/private/bundled/5b0c5a7f93371d08/mcmod.info
+  D2:
+    title: README.md, from gadomancy-1.7.10-1.0.6.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fd7406b9909aeb015246f1586d5fd63350552361c73ddc798b42084d1a839515
+    path: research/private/bundled/5b0c5a7f93371d08/assets/gadomancy/textures/README.md
+  B2:
+    title: Static inspection of gadomancy-1.7.10-1.0.7.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 28aea728f1ac7c4f0165c3cdf11d367c140764841181c867c15bd35bc823bcc5
+    notes: 'Version in the code: 1.0.7.3. Mod ID: gadomancy. Declares: required-after:Thaumcraft@[4.1.1.11,);after:Waila;after:Automagy.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from gadomancy-1.7.10-1.0.7.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c35f56cf21e07c8e2ab7431cd37bf0dd62a74a7c3248f58001eac60633bab754
+    path: research/private/bundled/28aea728f1ac7c4f/mcmod.info
+  D4:
+    title: README.md, from gadomancy-1.7.10-1.0.7.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fd7406b9909aeb015246f1586d5fd63350552361c73ddc798b42084d1a839515
+    path: research/private/bundled/28aea728f1ac7c4f/assets/gadomancy/textures/README.md
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,6 +1,6 @@
 schema: 2
 id: portal-gun
-record_level: stub
+record_level: full
 name:
   value: Portal Gun
   confidence: probable
@@ -25,9 +25,749 @@ licensing:
     confidence: unknown
     note: No terms were found in the file or in the sources read so far.
 relations: []
-external_ids: {}
-releases: []
+external_ids:
+  mcarchive:
+    slug: portalgun
+    url: https://mcarchive.net/mods/portalgun
+releases:
+- id: 1.2.5v1
+  version:
+    value: 1.2.5v1
+    confidence: probable
+    direct:
+    - B1
+    note: Text found in the code.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-04-16
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 0203405a4b49e47bac7475785dff1edefe6628f8331db4af8281bf5a82734206
+    original_names:
+    - PortalGun.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/portalgun?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: '3'
+  version:
+    value: '3'
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F2
+    note: MCArchive holds the same file as "portalgun1.2.5v3_bukkit.zip".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-07-22
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7938e501afd1455ec8318a08e76683ccf9d860ff9e1dd9bd79f3fb08e6ea3d93
+    original_names:
+    - portalgun1.2.5v3_bukkit.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/portalgun?gvsn=1.2.5
+      hash: sha256:7938e501afd1455ec8318a08e76683ccf9d860ff9e1dd9bd79f3fb08e6ea3d93
+      checked: '2027-01-01'
+      note: Listed there as "portalgun1.2.5v3_bukkit.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 8f5845ce72125491a4cfcc3b9501b80374eb21045297889e24c81987b6d05795
+    original_names:
+    - portalgun1.2.5v3_client.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/portalgun?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 19a4e533b383aca5dc3c12ec9db3653e70342509da38ca477aede47e79ef7de3
+    original_names:
+    - portalgun1.2.5v3_server.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/portalgun?gvsn=1.2.5
+      hash: sha256:19a4e533b383aca5dc3c12ec9db3653e70342509da38ca477aede47e79ef7de3
+      checked: '2027-01-01'
+      note: Listed there as "portalgun1.2.5v3_server.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 1.4.7v5-mc1.4.7
+  version:
+    value: 1.4.7v5
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2013-03-05
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B5
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 52528539170507bd248a63ff25e3433675d54e87458843a5877f7496e18a03c6
+    original_names:
+    - PortalGun1.4.7v5.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/portalgun?gvsn=1.4.7
+      hash: sha256:52528539170507bd248a63ff25e3433675d54e87458843a5877f7496e18a03c6
+      checked: '2027-01-01'
+      note: Listed there as "PortalGun1.4.7v5.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: unversioned-mc1.5.2
+  version:
+    value: null
+    confidence: unknown
+    note: No version text was found in the name or the file.
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2013-05-27
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B6
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B6
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B6
+  - mod: ichunutil
+    claim:
+      value: Required ([1.0.0,))
+      confidence: confirmed
+      direct:
+      - B6
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 3ec2679655b666aedf6204295dfd449817b17e0a1bcacaead934bc6d3b7e7336
+    original_names:
+    - PortalGun1.5.2.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/portalgun?gvsn=1.5.2
+      hash: sha256:3ec2679655b666aedf6204295dfd449817b17e0a1bcacaead934bc6d3b7e7336
+      checked: '2027-01-01'
+      note: Listed there as "PortalGun1.5.2.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 2.0.1-mc1.6.4
+  version:
+    value: 2.0.1
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-09-02
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  - mod: ichunutil
+    claim:
+      value: Required ([2.1.0,))
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 862e8827cb075a54cb021ddb930eeaa5d3f2fc32ff5a2f05244d675d07f551fe
+    original_names:
+    - PortalGun2.0.1.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/portalgun?gvsn=1.6.4
+      hash: sha256:862e8827cb075a54cb021ddb930eeaa5d3f2fc32ff5a2f05244d675d07f551fe
+      checked: '2027-01-01'
+      note: Listed there as "PortalGun2.0.1.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.0.2-mc1.6.4
+  version:
+    value: 2.0.2
+    confidence: confirmed
+    direct:
+    - B8
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-12-25
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B8
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B8
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B8
+  - mod: ichunutil
+    claim:
+      value: Required ([2.1.0,))
+      confidence: confirmed
+      direct:
+      - B8
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 5c625d84ce540114715bc23f4a6229981c5c398dfa0bca46b6674d69a11916ad
+    original_names:
+    - PortalGun2.0.2.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/portalgun?gvsn=1.6.4
+      hash: sha256:5c625d84ce540114715bc23f4a6229981c5c398dfa0bca46b6674d69a11916ad
+      checked: '2027-01-01'
+      note: Listed there as "PortalGun2.0.2.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: unversioned-mc1.6.4
+  version:
+    value: null
+    confidence: unknown
+    note: No version text was found in the name or the file.
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-07-19
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: probable
+    direct:
+    - B9
+    note: No code inside.
+  side:
+    value: null
+    confidence: unknown
+  install:
+    value: null
+    confidence: unknown
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: bbcf0eb8f2f83159c1e577ad86787771c37d151fd071546d0c5283c5a0ac3df5
+    original_names:
+    - PortalGunSounds.pak
+    role: data
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/portalgun?gvsn=1.6.4
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 4.0.0-beta-6-mc1.7.10
+  version:
+    value: 4.0.0-beta-6
+    confidence: confirmed
+    direct:
+    - B10
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2017-09-14
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B10
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B10
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B10
+  - mod: ichunutil
+    claim:
+      value: Required ([4.2.2,))
+      confidence: confirmed
+      direct:
+      - B10
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 456efda1ebea9302022a5fb661767847dac05a8e36d8277decc739530e9b7435
+    original_names:
+    - PortalGun-4.0.0-beta-6.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/portalgun?gvsn=1.7.10
+      hash: sha256:456efda1ebea9302022a5fb661767847dac05a8e36d8277decc739530e9b7435
+      checked: '2027-01-01'
+      note: Listed there as "PortalGun-4.0.0-beta-6.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 1374895f32445f20e8eec428e4a36a581ad2072d98d616a2d4cb13841066a891
+    original_names:
+    - PortalGun-4.0.0-beta-6-fix-1.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/portalgun?gvsn=1.7.10
+      hash: sha256:1374895f32445f20e8eec428e4a36a581ad2072d98d616a2d4cb13841066a891
+      checked: '2027-01-01'
+      note: Listed there as "PortalGun-4.0.0-beta-6-fix-1.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: unversioned-mc1.7.10
+  version:
+    value: null
+    confidence: unknown
+    note: No version text was found in the name or the file.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2015-04-11
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: probable
+    direct:
+    - B12
+    note: No code inside.
+  side:
+    value: null
+    confidence: unknown
+  install:
+    value: null
+    confidence: unknown
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 97c7e3c8d48004ace74d4aa8e8f2c5c0183788c0a3297828e9d2c8dfe71a847a
+    original_names:
+    - PortalGunSounds.pak
+    role: data
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/portalgun?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
 categories:
 - Tools
 wanted:
 - The 1.2.5 release named in Mods.txt
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/199391-/
+  state: not-opened

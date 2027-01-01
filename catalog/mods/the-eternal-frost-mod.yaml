@@ -1,0 +1,99 @@
+schema: 2
+id: the-eternal-frost-mod
+record_level: full
+name:
+  value: The Eternal Frost Mod
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: A frozen dimension with its own mobs and blocks.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: eternal-frost
+    url: https://mcarchive.net/mods/eternal-frost
+releases:
+- id: '1.2'
+  version:
+    value: '1.2'
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-05-28
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: ccf662d29a1994ee450e49c2e8f854e4d7aeb5aa7613534974d044b933ead50f
+    original_names:
+    - The Eternal Frost Mod v1.2 .rar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/eternal-frost?gvsn=1.2.5
+      hash: sha256:ccf662d29a1994ee450e49c2e8f854e4d7aeb5aa7613534974d044b933ead50f
+      checked: '2027-01-01'
+      note: Listed there as "The Eternal Frost Mod v1.2 .rar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms

@@ -1,0 +1,247 @@
+schema: 2
+id: fossils-and-archeology-revival
+record_level: full
+name:
+  value: Fossils and Archeology Revival
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Adding dinosaurs, fossils, and more to Minecraft. If you have downloaded this
+  mod from…"'
+people:
+- person: microjunk
+  role: author
+  claim:
+    value: Microjunk
+    confidence: confirmed
+    direct:
+    - D1
+- person: shadowbeast007
+  role: author
+  claim:
+    value: Shadowbeast007
+    confidence: confirmed
+    direct:
+    - D1
+- person: tyranno66
+  role: author
+  claim:
+    value: tyranno66
+    confidence: confirmed
+    direct:
+    - D1
+- person: 4f6f3b
+  role: author
+  claim:
+    value: 4f6f3b
+    confidence: confirmed
+    direct:
+    - D1
+- person: cannibal-vox
+  role: author
+  claim:
+    value: Cannibal Vox
+    confidence: confirmed
+    direct:
+    - D2
+- person: jtghawk137
+  role: author
+  claim:
+    value: JTGhawk137
+    confidence: confirmed
+    direct:
+    - D2
+- person: alexthe666
+  role: author
+  claim:
+    value: Alexthe666
+    confidence: confirmed
+    direct:
+    - D2
+- person: ilexiconn
+  role: author
+  claim:
+    value: iLexiconn
+    confidence: confirmed
+    direct:
+    - D2
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  modrinth:
+    slug: fossils-and-archeology-revival
+    url: https://modrinth.com/mod/fossils-and-archeology-revival
+releases:
+- id: build-6.4.1
+  version:
+    value: Build 6.4.1
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 315e9b7ef73eea60d453adb255ff996ab794da6c3a0a665f8a02729b3e450933
+    original_names:
+    - Fossils_Archeology_Revival-1.6.4_Build-6.4.1.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 7.3.2
+  version:
+    value: 7.3.2
+    confidence: confirmed
+    direct:
+    - B2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: llibrary
+    claim:
+      value: Required ([1.5.1,))
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 67d7d1ab70d4de28b625418ea257caca54485fe258ea10c75123052a20254d89
+    original_names:
+    - fossilsarcheology-7.3.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/fossils-and-archeology-revival/version/xrKK0Ej7
+      hash: sha1:09f5de5543b400f29238a9712e7f9bcf3da1d1fb
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Mobs
+- Technology
+- World
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1288066
+  state: not-opened
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2398119
+  state: not-opened
+- type: source-code
+  url: https://github.com/TeamFossilsArcheology/FossilsArcheologyRevival
+  state: not-opened

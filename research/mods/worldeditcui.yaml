@@ -1,0 +1,80 @@
+schema: 2
+id: worldeditcui
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of WorldEditCUI-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e1d22d78324e479c7fc17199226dae4e869e03f718c8fa883a509a19049d9b22
+    notes: Uses ModLoader.
+  B2:
+    title: Static inspection of mod_worldeditcui_1.6.4_00_lite_mc1.6.4.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9101603444cc88c451a848947f3756b5e035cf380002c60ae1b4219a6c2e58e0
+    notes: No descriptive text found.
+  D1:
+    title: litemod.json, from mod_worldeditcui_1.6.4_00_lite_mc1.6.4.litemod
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b0bbe46ba89535bf4ee1ce5c7ff8a9ed512692a41619618af6b8c346bfc34891
+    path: research/private/bundled/9101603444cc88c4/litemod.json
+  B3:
+    title: Static inspection of mod_worldeditcui_1.7.10_00_mc1.7.10.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a26cf19c0df114a67087cd8a2d45feb7b2091c842cce29cc959bbdb29a670e7f
+    notes: No descriptive text found.
+  D2:
+    title: litemod.json, from mod_worldeditcui_1.7.10_00_mc1.7.10.litemod
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1f9691575b20b52d6a47bc2634a1d504ec1736faa1e6c7d2f1a3ea24cb4a25d4
+    path: research/private/bundled/a26cf19c0df114a6/litemod.json
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

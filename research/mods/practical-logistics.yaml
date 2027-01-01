@@ -1,0 +1,61 @@
+schema: 2
+id: practical-logistics
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Practical-Logistics-1.7.10-0.2.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a8bb16bc1ba7f052de5d4f0050f78ebeba332d07d9303d0210c8e200fb7d112d
+    notes: 'Version in the code: 0.2.1. Mod ID: PracticalLogistics. Uses Forge.'
+  D1:
+    title: mcmod.info, from Practical-Logistics-1.7.10-0.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9d187e3861890fcb6b0351100e6491a62cf13ed0f68fd95306abbca49d3dd482
+    path: research/private/bundled/a8bb16bc1ba7f052/mcmod.info
+  B2:
+    title: Static inspection of Practical-Logistics-1.7.10-0.2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dba90a4058b8677784bca801c9fd15ca0ff6d0ace7cf2093dfd93a6ab443471e
+    notes: 'Version in the code: 0.2.4. Mod ID: PracticalLogistics. Uses Forge.'
+  D2:
+    title: mcmod.info, from Practical-Logistics-1.7.10-0.2.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33bca57434f67f825cbf14f3ce52e7298e8c6f429b32df810f231498633a54c4
+    path: research/private/bundled/dba90a4058b86777/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

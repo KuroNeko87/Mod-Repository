@@ -1,0 +1,62 @@
+schema: 2
+id: quidcraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of 1.2.5-quidcraft-client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4a71c6eeca120887e071700b275ff646c8d8bf1c990111ebcf3ba1332f1d80ab
+    notes: 'Version text: 1.2.3 Rev2. Uses ModLoader.'
+  D1:
+    title: ReadMe.txt, from 1.2.5-quidcraft-client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d769dd9c8361cb12ffcb85195e9b8a29fde8157b8cd9ebe02c3c889de9dde1c9
+    path: research/private/bundled/4a71c6eeca120887/ReadMe.txt
+  B2:
+    title: Static inspection of 1.2.5-quidcraft-server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ae4d5eb4c1d55149a27405d22a3e41ef3f7e4ce18274d4d80cc18bf5d6147cb3
+    notes: 'Version text: 1.2.3 Rev2. Uses ModLoader.'
+  D2:
+    title: ReadMe.txt, from 1.2.5-quidcraft-server.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d769dd9c8361cb12ffcb85195e9b8a29fde8157b8cd9ebe02c3c889de9dde1c9
+    path: research/private/bundled/ae4d5eb4c1d55149/ReadMe.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

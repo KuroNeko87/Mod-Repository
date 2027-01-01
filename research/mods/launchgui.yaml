@@ -1,0 +1,43 @@
+schema: 2
+id: launchgui
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of LaunchGui-1.7.10-2.0-18-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: befe345aed75fce5bd99d49dc03aba55c465511fb93e89b0689d17c6d1f8e858
+    notes: 'Version in the code: 1.7.10-2.0-18. Mod ID: launchgui. Uses Forge.'
+  D1:
+    title: mcmod.info, from LaunchGui-1.7.10-2.0-18-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 206d9231a50159d2aa5720e5480feb117398a4deee517a5b0e26c03f3ccdfd81
+    path: research/private/bundled/befe345aed75fce5/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

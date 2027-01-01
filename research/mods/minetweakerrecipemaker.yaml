@@ -1,0 +1,61 @@
+schema: 2
+id: minetweakerrecipemaker
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MineTweakerRecipeMaker-1.7.10-1.1.0.11.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3a39374ca93c0f1ac7cc738c162c70747987a8a2daa85aa1c9594cf90b107445
+    notes: 'Mod ID: MineTweakerRecipeMaker. Uses Forge.'
+  D1:
+    title: mcmod.info, from MineTweakerRecipeMaker-1.7.10-1.1.0.11.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 75de4c4a735ed1e44ead7ff6ed482f00c4d3a5de694e054956c26794e9c72c3b
+    path: research/private/bundled/3a39374ca93c0f1a/mcmod.info
+  B2:
+    title: Static inspection of MineTweakerRecipeMaker-1.7.10-1.1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 904819d2cc209e5c7b99f6a7310fafc1075dce4ac60a39474fcca7c6d967162d
+    notes: 'Mod ID: MineTweakerRecipeMaker. Uses Forge.'
+  D2:
+    title: mcmod.info, from MineTweakerRecipeMaker-1.7.10-1.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 361ba7f84fa9a1c771be4cae2ed686b18276d5153f292db0d9e4476d0fbe43ff
+    path: research/private/bundled/904819d2cc209e5c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

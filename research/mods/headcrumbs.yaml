@@ -1,0 +1,63 @@
+schema: 2
+id: headcrumbs
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Headcrumbs-1.5.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6e9beed25e0685c30922f824fec86627bfdf5c4c3a5a828734709ba4c33f8f13
+    notes: 'Version in the code: 1.5.4. Mod ID: headcrumbs. Declares: required-after:Forge@[10.13.2.1291,);. Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from Headcrumbs-1.5.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cea6fad5bef82d1b239861a09c1101b7df73a97d16d691fa8e9d3c8ff15e52c8
+    path: research/private/bundled/6e9beed25e0685c3/mcmod.info
+  B2:
+    title: Static inspection of Headcrumbs-1.7.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 36c5f648bafa3df3d089b275150caf6d3b6e1ac71d30cfb227d62fb3386387f9
+    notes: 'Version in the code: 1.7.4. Mod ID: headcrumbs. Declares: required-after:Forge@[10.13.4.1558,);. Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from Headcrumbs-1.7.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b3e5db0989d5abb65e7427c76008ba14823e3f35459790be04925d3f50e5bf7e
+    path: research/private/bundled/36c5f648bafa3df3/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

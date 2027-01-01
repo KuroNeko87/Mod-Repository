@@ -1,0 +1,45 @@
+schema: 2
+id: gravitycraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of GravityCraft_Beta3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6609f542ea2e79bf6ed965e4d5793273ef5aae9087f7dbf015fdc914f7b1dc1b
+    notes: Uses ModLoader. Contains Minecraft classes aah, ach, ack, acq, adl, adz, aec, aes, aff, agb, agp, ahm
+      and 42 more.
+  mc:
+    title: 'MCArchive: gravitycraft'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/gravitycraft
+    group: mcarchive
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

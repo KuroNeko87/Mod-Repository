@@ -1,0 +1,44 @@
+schema: 2
+id: zombdismemberment
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of ZombDismemberment1.2.5v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9329b1799aba638de962043a02aa6457814486d2d9930b507ef64b0ee5bfef75
+    notes: 'Version text: 1.2.5v1. Uses ModLoader.'
+  B2:
+    title: Static inspection of ZombDismemberment1.2.5v2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 737b5109c8e9b436ca0d2f3b1fe5283e6ea7ba41e346c48bc4ab2b574669b8e8
+    notes: 'Version text: 1.2.5v2. Uses ModLoader.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

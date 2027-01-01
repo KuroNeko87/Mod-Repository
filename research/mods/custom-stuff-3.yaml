@@ -1,0 +1,62 @@
+schema: 2
+id: custom-stuff-3
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CustomStuff3-0.7.10-MC1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f387735e03a0c0735a2e44ca229eddbbe8dbbd8d5911e0414ffd2010dca31df8
+    notes: 'Version in the code: 0.7.10. Mod ID: CustomStuff3. Uses Forge.'
+  D1:
+    title: mcmod.info, from CustomStuff3-0.7.10-MC1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 031cf9a85cd1adde9accacf4c0637e1d3918258d6dad5e2e60db450c9c4ed17e
+    path: research/private/bundled/f387735e03a0c073/mcmod.info
+  B2:
+    title: Static inspection of CustomStuff3-0.7.9-MC1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d543d61786b5cfeb28aa64fb1c61b1de711b62a5ca431dcc191e0ee35bad715a
+    notes: 'Version in the code: 0.7.9. Mod ID: CustomStuff3. Uses Forge.'
+  D2:
+    title: mcmod.info, from CustomStuff3-0.7.9-MC1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 002621cf46622a9b53c9b7d63ebafde3c1fe80cd9ddbf3257ebcb221d155dabf
+    path: research/private/bundled/d543d61786b5cfeb/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

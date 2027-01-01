@@ -1,0 +1,177 @@
+schema: 2
+id: openblocks
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of OpenBlocks-1.2.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 43267d1265b42ed5873ac6942893465059f51f5695663b2be033dc99b31d7ccd
+    notes: 'Version in the code: 1.2.8. Mod ID: OpenBlocks. Declares: required-after:OpenMods@[0.5,];after:OpenPeripheral;after:NotEnoughCodecs.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from OpenBlocks-1.2.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 175a4037c23c8810068844b84fdd9db233b698b1eec29ebb831afc2a20567964
+    path: research/private/bundled/43267d1265b42ed5/mcmod.info
+  B2:
+    title: Static inspection of OpenBlocks-1.2.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8a425ff2bc1b5c358c6c40963cb7684c7fa99a04b81d45d4b520cb5625fd956e
+    notes: 'Version in the code: 1.2.9. Mod ID: OpenBlocks. Declares: required-after:OpenMods@[0.5.1,];after:OpenPeripheral;after:NotEnoughCodecs.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from OpenBlocks-1.2.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1168179f7ff49d5bc79436f41399252d46137d804698e05a7150fbc6d685ebaf
+    path: research/private/bundled/8a425ff2bc1b5c35/mcmod.info
+  B3:
+    title: Static inspection of OpenBlocks-1.7.10-1.4.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 391c36b48c4737b688b36d931da606b7ae890f60a031d326547c0bb3461536f9
+    notes: 'Version in the code: 1.4.4. Mod ID: OpenBlocks. Declares: required-after:OpenMods@[0.8,0.9). Uses Forge.'
+  D3:
+    title: mcmod.info, from OpenBlocks-1.7.10-1.4.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 24e6f2beaad1c3b4e1206a3f1e628e463e706937189895744cb86780d58db634
+    path: research/private/bundled/391c36b48c4737b6/mcmod.info
+  D4:
+    title: changelog.json, from OpenBlocks-1.7.10-1.4.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 75a7f51118094e009ba4e4be001d00eda7911a2c960c4f0bbc6f1763cbb8ca3d
+    path: research/private/bundled/391c36b48c4737b6/assets/openblocks/changelog.json
+  B4:
+    title: Static inspection of OpenBlocks-1.7.10-1.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 158addcd7c516a6401e9b8fea8917a3d1321243dab9a7e61cdbdb1cf2b3c951e
+    notes: 'Version in the code: 1.5. Mod ID: OpenBlocks. Declares: required-after:OpenMods@[0.9,0.10). Uses Forge.'
+  D5:
+    title: mcmod.info, from OpenBlocks-1.7.10-1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 589e65ec7ece7c5f0d27d4796440f3d109cf803d09d620fc5d1547972801892e
+    path: research/private/bundled/158addcd7c516a64/mcmod.info
+  D6:
+    title: changelog.json, from OpenBlocks-1.7.10-1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 20ab47e0a9e0dedc5821236c2925632491833ca1432009eafd08a1e0b0fe5e13
+    path: research/private/bundled/158addcd7c516a64/assets/openblocks/changelog.json
+  B5:
+    title: Static inspection of OpenBlocks-1.7.10-1.5.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e76d88c2cc3786d8fe8b025c230e8a2557a35d63759972f890555f11325be9e7
+    notes: 'Version in the code: 1.5.1. Mod ID: OpenBlocks. Declares: required-after:OpenMods@[0.9.1,0.10). Uses
+      Forge.'
+  D7:
+    title: mcmod.info, from OpenBlocks-1.7.10-1.5.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 23969e24e742c10ffd908a79966bc78d85e7468dfd284c50d153a3946e890d47
+    path: research/private/bundled/e76d88c2cc3786d8/mcmod.info
+  D8:
+    title: changelog.json, from OpenBlocks-1.7.10-1.5.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4a23bb7aeebd3de6fac1a1f5b287b391631add63f6c4104e53c6f14fa356a112
+    path: research/private/bundled/e76d88c2cc3786d8/assets/openblocks/changelog.json
+  B6:
+    title: Static inspection of OpenBlocks-1.7.10-1.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a75ea97c1977e11942df8189d184caf96afe464fefe4b28337a7fb7f00e74300
+    notes: 'Version in the code: 1.6. Mod ID: OpenBlocks. Declares: required-after:OpenMods@[0.10,0.11). Uses Forge.'
+  D9:
+    title: changelog.json, from OpenBlocks-1.7.10-1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fafcd09aa84976989e6607bc146c7263e613f8ada05dac1b672a3bf0cf38bca9
+    path: research/private/bundled/a75ea97c1977e119/assets/openblocks/changelog.json
+  D10:
+    title: mcmod.info, from OpenBlocks-1.7.10-1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 421aeebe0bf39cab8636e57dfb04bfdb70f41442f69faa09ffb87f01d048d8c6
+    path: research/private/bundled/a75ea97c1977e119/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

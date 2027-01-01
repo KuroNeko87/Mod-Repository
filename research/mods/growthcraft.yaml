@@ -1,0 +1,534 @@
+schema: 2
+id: growthcraft
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.7.10.'
+  B1:
+    title: Static inspection of growthcraft-apples-1.5.2-4.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7a32fdab6181e682df38554b9a701b01e356f284024c83b2747e73361f14f576
+    notes: 'Version in the code: 4.2. Mod ID: growthcraft_apples. Declares: required-after:growthcraft_core_cellar.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from growthcraft-apples-1.5.2-4.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c524b70e3f74bedd9eb5cd94835ed8521502033791716f5fa29fe9f4c9830a00
+    path: research/private/bundled/7a32fdab6181e682/mcmod.info
+  D2:
+    title: GrCApples Readme.txt, from growthcraft-apples-1.5.2-4.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 59d7f34a0615b0e48f1c88f2c4b62470a328f0017f64f8242ee4764f5b647d9e
+    path: research/private/bundled/7a32fdab6181e682/GrCApples Readme.txt
+  B2:
+    title: Static inspection of growthcraft-bamboo-1.5.2-1.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7e02babec0f49687547d75e73496e37944057ab3837ccb81f086ed92ed0bcbbb
+    notes: 'Version in the code: 1.2. Mod ID: growthcraft_bamboo. Declares: required-after:growthcraft_core. Uses
+      Forge.'
+  D3:
+    title: GrCBamboo Readme.txt, from growthcraft-bamboo-1.5.2-1.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a0d96046a768d84f97e919bf38264a47f99e8149e7ed46111178433ab74c7591
+    path: research/private/bundled/7e02babec0f49687/GrCBamboo Readme.txt
+  D4:
+    title: mcmod.info, from growthcraft-bamboo-1.5.2-1.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ddab5168a30fcc0242189aa5bd4cc2125081e49584affdfb5d02c5b4009a9bf6
+    path: research/private/bundled/7e02babec0f49687/mcmod.info
+  B3:
+    title: Static inspection of growthcraft-core-1.5.2-2.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0de1def75a333bd7608fc9d1c2d40d22d439659ea87f76ffb52f44d33be20fe5
+    notes: 'Version in the code: 2.1. Mod ID: growthcraft_core. Declares: required-after:Forge. Uses Forge.'
+  D5:
+    title: GrCCore Readme.txt, from growthcraft-core-1.5.2-2.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5c7d6d971a4e7a1f592eadd3a73543b7ba9d4213c32ce9e5c91e8cadb671e2dd
+    path: research/private/bundled/0de1def75a333bd7/GrCCore Readme.txt
+  D6:
+    title: mcmod.info, from growthcraft-core-1.5.2-2.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a4678d97d5ee6fb59b651490c557a1c1118df7505b18bd7d6e58823587df4e02
+    path: research/private/bundled/0de1def75a333bd7/mcmod.info
+  B4:
+    title: Static inspection of growthcraft-core-cellar-1.5.2-2.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ca4594d0d93dc4395845d07d7070c2400601a22f724cd2c4f9f4e1d793310639
+    notes: 'Version in the code: 2.1. Mod ID: growthcraft_core_cellar. Declares: required-after:growthcraft_core.
+      Uses Forge.'
+  D7:
+    title: GrCCore_Cellar Readme.txt, from growthcraft-core-cellar-1.5.2-2.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f92fdf624d8f79e202193ab75eea30f19b37431944049edeb88e5844a4b7ebe4
+    path: research/private/bundled/ca4594d0d93dc439/GrCCore_Cellar Readme.txt
+  D8:
+    title: mcmod.info, from growthcraft-core-cellar-1.5.2-2.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7acc747a8abcbb01d0cc99cdd2e75c5338b21056b9b9c91430739ef42c6460a8
+    path: research/private/bundled/ca4594d0d93dc439/mcmod.info
+  B5:
+    title: Static inspection of growthcraft-fishnet-1.5.2-4.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 07577053d1627b543afac935bf7eaed05787a17230b957d1bc55c918114a5c29
+    notes: 'Version in the code: 4.3. Mod ID: growthcraft_fishnet. Uses Forge.'
+  D9:
+    title: mcmod.info, from growthcraft-fishnet-1.5.2-4.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3b30791923471e67e01e5351bc52123229994023c444d1e554c0c2199c7b54aa
+    path: research/private/bundled/07577053d1627b54/mcmod.info
+  D10:
+    title: GrCFishnet Readme.txt, from growthcraft-fishnet-1.5.2-4.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5c70ce16b09f9df5e850ac6b257c549f0fc617535a0df8dce6f6c4a802239730
+    path: research/private/bundled/07577053d1627b54/GrCFishnet Readme.txt
+  B6:
+    title: Static inspection of growthcraft-flowers-1.5.2-5.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a7550ab0534678cbf4331e43d8f1a0734c15d8e63e4360b5be3641bd6362dca6
+    notes: 'Version in the code: 5.4. Mod ID: growthcraft_flowers. Declares: required-after:growthcraft_core. Uses
+      Forge.'
+  D11:
+    title: mcmod.info, from growthcraft-flowers-1.5.2-5.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0113813962aa5f930d699053a87d2afb3cb80120ddfe24962e54f7faf85d93a7
+    path: research/private/bundled/a7550ab0534678cb/mcmod.info
+  D12:
+    title: GrCFlowers Readme.txt, from growthcraft-flowers-1.5.2-5.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8668f6d5e1b30eff376ec97088b11cf2923c2ca11d90785edb8db5c4f47aafc5
+    path: research/private/bundled/a7550ab0534678cb/GrCFlowers Readme.txt
+  B7:
+    title: Static inspection of growthcraft-grapes-1.5.2-5.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6db4028ba3f6a9915b6bbff01e9ceab172b00d0af4463f4223c9e67ea98cbab9
+    notes: 'Version in the code: 5.1. Mod ID: growthcraft_grapes. Declares: required-after:growthcraft_core_cellar.
+      Uses Forge.'
+  D13:
+    title: mcmod.info, from growthcraft-grapes-1.5.2-5.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d7e0043840f04767ff9065a692ea62d5ec984990f2430e2e0666fdf0ba100626
+    path: research/private/bundled/6db4028ba3f6a991/mcmod.info
+  D14:
+    title: GrCGrapes Readme.txt, from growthcraft-grapes-1.5.2-5.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 78cbe22d175a561cbd01a9e478297552d5c198ffe355087fd429c9e15904aadf
+    path: research/private/bundled/6db4028ba3f6a991/GrCGrapes Readme.txt
+  B8:
+    title: Static inspection of growthcraft-hops-1.5.2-3.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 978100e396cffa705e5440d8a9898f3b5ed2e8c426586b2115115114102a016d
+    notes: 'Version in the code: 3.1. Mod ID: growthcraft_hops. Declares: required-after:growthcraft_core_cellar.
+      Uses Forge.'
+  D15:
+    title: mcmod.info, from growthcraft-hops-1.5.2-3.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 59138467dbe57ff59c638c4eb49830c9e596f88e9c3740101a7367cd2eed7158
+    path: research/private/bundled/978100e396cffa70/mcmod.info
+  D16:
+    title: GrCHops Readme.txt, from growthcraft-hops-1.5.2-3.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3c57ef776819e4c8daa43e9bd9847b6136825d1b0b09e9613f0c6c11fc99afcf
+    path: research/private/bundled/978100e396cffa70/GrCHops Readme.txt
+  B9:
+    title: Static inspection of growthcraft-rice-1.5.2-1.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 55164239e3b6334cf2d0385b1e4902e875e855325be821d29a6e816898ca3c9f
+    notes: 'Version in the code: 1.1. Mod ID: growthcraft_rice. Declares: required-after:growthcraft_core. Uses
+      Forge.'
+  D17:
+    title: mcmod.info, from growthcraft-rice-1.5.2-1.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f01518d9c9d86b147ddba9a0116383f9a2e52f6d376c16a574b601571959654d
+    path: research/private/bundled/55164239e3b6334c/mcmod.info
+  D18:
+    title: GrCRice Readme.txt, from growthcraft-rice-1.5.2-1.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d312c263f8a109486e8ed03fab08aea385dddc687b2be7d15b10018a406a98c
+    path: research/private/bundled/55164239e3b6334c/GrCRice Readme.txt
+  B10:
+    title: Static inspection of growthcraft-1.7.10-2.6.2-complete.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 17fe26cbaa5480011ac6f2d1b7d882f54fbac87a102b0fd68226962f73aad7e1
+    notes: 'Version in the code: 1.7.10-2.6.2. Mod ID: Growthcraft. Declares: required-after:Forge@[10.13.4.1566,);required-after:AppleCore@[1.3.0,);required-after:Forestry@[4.2.8,).
+      Uses Forge.'
+  D19:
+    title: mcmod.info, from growthcraft-1.7.10-2.6.2-complete.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bea1584b1b5f9ea75db55e384e958ade0d1beba0b7e4c55c138472e03e1d9712
+    path: research/private/bundled/17fe26cbaa548001/mcmod.info
+  D20:
+    title: LICENSE, from growthcraft-1.7.10-2.6.2-complete.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8c7c15007a7eed1a93a0d647ec1f2eccb7d2269102cc17c083a266c2450323ec
+    path: research/private/bundled/17fe26cbaa548001/thaumcraft/api/LICENSE
+  D21:
+    title: LICENSE.txt, from growthcraft-1.7.10-2.6.2-complete.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b79ea59ef1956fdfc189fdf2fcb0f522879128c10400268808f174dd6a47fde1
+    path: research/private/bundled/17fe26cbaa548001/forestry/api/LICENSE.txt
+  B11:
+    title: Static inspection of growthcraft-1.7.10-2.6.3-complete.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 58da2ea654a787fe2e03482c58b3708e13d8e53277623e191e81e799d37362f1
+    notes: 'Version in the code: 1.7.10-2.6.3. Mod ID: Growthcraft. Declares: required-after:Forge@[10.13.4.1566,);required-after:AppleCore@[1.3.0,);required-after:Forestry@[4.2.8,).
+      Uses Forge.'
+  D22:
+    title: mcmod.info, from growthcraft-1.7.10-2.6.3-complete.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5c3d1a1bdfe2fc7ed41968b36de9958325b1eaed22184852d7c027b82a0480b2
+    path: research/private/bundled/58da2ea654a787fe/mcmod.info
+  D23:
+    title: LICENSE, from growthcraft-1.7.10-2.6.3-complete.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8c7c15007a7eed1a93a0d647ec1f2eccb7d2269102cc17c083a266c2450323ec
+    path: research/private/bundled/58da2ea654a787fe/thaumcraft/api/LICENSE
+  D24:
+    title: LICENSE.txt, from growthcraft-1.7.10-2.6.3-complete.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b79ea59ef1956fdfc189fdf2fcb0f522879128c10400268808f174dd6a47fde1
+    path: research/private/bundled/58da2ea654a787fe/forestry/api/LICENSE.txt
+  B12:
+    title: Static inspection of growthcraft-1.7.10-2.7.0-complete.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e58e302129cd3998f0cd8cc2a468de1e239bd9105b386aef55a6973f53b8699a
+    notes: 'Version in the code: 1.7.10-2.7.0. Mod ID: Growthcraft. Declares: required-after:Forge@[10.13.4.1566,);required-after:AppleCore@[1.3.0,);required-after:Forestry@[4.2.8,).
+      Uses Forge.'
+  D25:
+    title: mcmod.info, from growthcraft-1.7.10-2.7.0-complete.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 20e9799e44f384c82d05886254ed8c50023ce32b54697821f11ecbecb347b843
+    path: research/private/bundled/e58e302129cd3998/mcmod.info
+  D26:
+    title: LICENSE, from growthcraft-1.7.10-2.7.0-complete.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8c7c15007a7eed1a93a0d647ec1f2eccb7d2269102cc17c083a266c2450323ec
+    path: research/private/bundled/e58e302129cd3998/thaumcraft/api/LICENSE
+  D27:
+    title: LICENSE.txt, from growthcraft-1.7.10-2.7.0-complete.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b79ea59ef1956fdfc189fdf2fcb0f522879128c10400268808f174dd6a47fde1
+    path: research/private/bundled/e58e302129cd3998/forestry/api/LICENSE.txt
+  B13:
+    title: Static inspection of growthcraft-1.7.10-2.7.3-complete.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fcb7409ea0026e33dc17ce5cfb9285a7c9320552021c5c1daec65daece4e0399
+    notes: 'Version in the code: 1.7.10-2.7.3. Mod ID: Growthcraft. Declares: required-after:Forge@[10.13.4.1566,);required-after:AppleCore@[1.3.0,);required-after:Forestry@[4.2.8,).
+      Uses Forge.'
+  D28:
+    title: mcmod.info, from growthcraft-1.7.10-2.7.3-complete.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0a32417ceb7f5d1e1c8d52f846fdf49975b30e1ab404291233a42e550d58e61a
+    path: research/private/bundled/fcb7409ea0026e33/mcmod.info
+  B14:
+    title: Static inspection of growthcraft-1.7.10.2.4.0-bundle.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6134eec408bee8a7739492fb1b67396ad161effde52b2d4588c17eb6a10f31a7
+    notes: 'Version in the code: 1.7.10-2.4.0. Mod ID: Growthcraft. Declares: required-after:Forge@[10.13.4.1566,).
+      Uses Forge. Packed inside: growthcraft-1.7.10.2.4.0/growthcraft-1.7.10-2.4.0-api.jar, growthcraft-1.7.10.2.4.0/growthcraft-1.7.10-2.4.0-complete-apples.jar,
+      growthcraft-1.7.10.2.4.0/growthcraft-1.7.10-2.4.0-complete-bamboo.jar, growthcraft-1.7.10.2.4.0/growthcraft-1.7.10-2.4.0-complete-bees.jar,
+      growthcraft-1.7.10.2.4.0/growthcraft-1.7.10-2.4.0-complete-cellar.jar and more.'
+  B15:
+    title: Static inspection of growthcraft-bamboo-1.7.10-2.1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b80e839601530083f174ce44caa4f3fc315b5770a2acc2ac13373633dce44ef4
+    notes: 'Version in the code: 2.1.0. Mod ID: Growthcraft|Bamboo. Declares: required-after:Growthcraft. Uses Forge.'
+  D29:
+    title: mcmod.info, from growthcraft-bamboo-1.7.10-2.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: febf6694589244a123936a0cef1d72c38d3d8eccbdbe128a6aa5d10736885dce
+    path: research/private/bundled/b80e839601530083/mcmod.info
+  B16:
+    title: Static inspection of growthcraft-cellar-1.7.10-2.1.0b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b5e6851008a791a2b6c10e7f39147b1637ea69ff8a0ec5f5054fdc9afedce40e
+    notes: 'Version in the code: 2.1.0a. Mod ID: Growthcraft|Cellar. Declares: required-after:Growthcraft. Uses
+      Forge.'
+  D30:
+    title: mcmod.info, from growthcraft-cellar-1.7.10-2.1.0b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d0e37125141eeff5769699c9838b3bcb00ad759b3f1d06d5b37ea9c41ed769e1
+    path: research/private/bundled/b5e6851008a791a2/mcmod.info
+  B17:
+    title: Static inspection of growthcraft-core-1.7.10-2.1.0a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ab2cf2247420af5c4424700e1c316f12126bcc968f5888e32feb5d8f75710cfa
+    notes: 'Version in the code: 2.1.0a. Mod ID: Growthcraft. Uses Forge.'
+  D31:
+    title: mcmod.info, from growthcraft-core-1.7.10-2.1.0a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ab9077c28e694f3d2019616d9ed27b73ef2d0777510c91bcafcb316c63a08caa
+    path: research/private/bundled/ab2cf2247420af5c/mcmod.info
+  B18:
+    title: Static inspection of growthcraft-grapes-1.7.10-2.1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8e280c14b410457b9262f69936cc10aae67dc6182b9173eb53e020ae052a9e36
+    notes: 'Version in the code: 2.1.0. Mod ID: Growthcraft|Grapes. Declares: required-after:Growthcraft;required-after:Growthcraft|Cellar.
+      Uses Forge.'
+  D32:
+    title: mcmod.info, from growthcraft-grapes-1.7.10-2.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 281a0b13730edbae14cf9112e2e187247bce06290d29adee6fdba9b14b43c0a8
+    path: research/private/bundled/8e280c14b410457b/mcmod.info
+  B19:
+    title: Static inspection of growthcraft-hops-1.7.10-2.1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 38775b41f49129f0e798baf14dfa1a6ebfa20e03a55aa86c11bb0dc1581dec66
+    notes: 'Version in the code: 2.1.0. Mod ID: Growthcraft|Hops. Declares: required-after:Growthcraft;required-after:Growthcraft|Cellar.
+      Uses Forge.'
+  D33:
+    title: mcmod.info, from growthcraft-hops-1.7.10-2.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ade7b6c719dd548b8444f78bc97eb68ee3d4a2e1c65d69b3d614274517e4df9a
+    path: research/private/bundled/38775b41f49129f0/mcmod.info
+  B20:
+    title: Static inspection of growthcraft-rice-1.7.10-2.1.0a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 65eb28c0743b811d63ac262294b963a45a92b2ff98900ed298d9c6ae7afa5a9f
+    notes: 'Version in the code: 2.1.0a. Mod ID: Growthcraft|Rice. Declares: required-after:Growthcraft;required-after:Growthcraft|Cellar.
+      Uses Forge.'
+  D34:
+    title: mcmod.info, from growthcraft-rice-1.7.10-2.1.0a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1cb5267879b2306a96d9620518d8477e14034fb2f9eda6047f1a0a59c14fdfd0
+    path: research/private/bundled/65eb28c0743b811d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

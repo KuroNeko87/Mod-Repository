@@ -1,0 +1,89 @@
+schema: 2
+id: soartex-modded
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of soartex-modded.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 08da2f6ffb813dd0961b8027cfe2d94bbe9da8705793ac972e362ada876579ee
+    notes: No code; images, sounds or data only.
+  D1:
+    title: SoarCredits.txt, from soartex-modded.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: afe311895bbc1f1fc9e3092f42e4c45886f4e726fd0ed271706cce88c53f40bd
+    path: research/private/bundled/08da2f6ffb813dd0/SoarCredits.txt
+  D2:
+    title: change_log.txt, from soartex-modded.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f007ad8c5e969114d36993523bae3b847abd4649a0d26df5eb27de184ce6bc95
+    path: research/private/bundled/08da2f6ffb813dd0/furniture/change_log.txt
+  D3:
+    title: read_me.txt, from soartex-modded.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 79be5130bc691db2877d8b42010504c1601950fe1a774f7585f871b5800337fe
+    path: research/private/bundled/08da2f6ffb813dd0/furniture/read_me.txt
+  D4:
+    title: readme.txt, from soartex-modded.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3ab8b8608c4aeee1da9c78e171d39503009b91b21e330e306b594e4ccd0af7ca
+    path: research/private/bundled/08da2f6ffb813dd0/rocketScience/readme.txt
+  D5:
+    title: readme.txt, from soartex-modded.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 780e15cfe34b9fbc5e24e0aa74bb0988ef707a2185b6186df9b3b0572c2867a3
+    path: research/private/bundled/08da2f6ffb813dd0/Transformers/readme.txt
+  D6:
+    title: credits.txt, from soartex-modded.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77fbd71a2a0f58f48badb5cd3e3619020dfb5ad82773bf8b5cd3aed688b13030
+    path: research/private/bundled/08da2f6ffb813dd0/credits.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

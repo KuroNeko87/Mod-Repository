@@ -5,7 +5,7 @@ from . import report
 TAG = lambda mod: "files-" + mod
 def upload_name(mod, rel, sha, name):
     """A plain name that GitHub, mirrors and Windows all keep unchanged. The original name lives in the manifest."""
-    ext = re.search(r"\.(zip|jar|rar|7z|txt)$", name, re.I)
+    ext = re.search(r"\.(zip|jar|rar|7z|txt|litemod|exe|gz|lang|pak)$", name, re.I)
     return "%s--%s--%s%s" % (mod[:50], re.sub(r"[^a-z0-9.]+", "-", rel.lower()).strip("-.")[:40], sha[:8], ext[0].lower() if ext else ".bin")
 
 def sha(path):

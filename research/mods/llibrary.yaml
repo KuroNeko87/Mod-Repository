@@ -1,0 +1,43 @@
+schema: 2
+id: llibrary
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of llibrary-1.5.2-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e59075ad73e52f6f154f74af9aa4556c54dc6c20a8b2beb34d917143da1874ef
+    notes: 'Version in the code: 1.5.2. Mod ID: llibrary. Uses Forge.'
+  D1:
+    title: mcmod.info, from llibrary-1.5.2-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3b9a85d92d7e380acdcc2c5bf4e7c9c2cd80f234f7379144fe566d0ad53beafc
+    path: research/private/bundled/e59075ad73e52f6f/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

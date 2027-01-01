@@ -1,0 +1,286 @@
+schema: 2
+id: liquid-xp
+record_level: full
+name:
+  value: Liquid XP
+  confidence: confirmed
+  direct:
+  - D5
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Liquid XP and related machines."'
+people:
+- person: immibis
+  role: author
+  claim:
+    value: immibis
+    confidence: confirmed
+    direct:
+    - D5
+licensing:
+  class: open-source
+  claim:
+    value: MIT License
+    confidence: confirmed
+    direct:
+    - D1
+relations: []
+external_ids:
+  modrinth:
+    slug: liquid-xp
+    url: https://modrinth.com/mod/liquid-xp
+releases:
+- id: 52.0.7
+  version:
+    value: 52.0.7
+    confidence: confirmed
+    direct:
+    - D5
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F1
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2013-03-06
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: immibis-core
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 4636c48c947e0d5cfe3578b59363ea4bfbadff9adf188d16dbc6a217bfff5142
+    original_names:
+    - liquid-xp-52.0.7.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/liquid-xp/version/IX5tOafY
+      hash: sha1:e87693a469513760882c26b2bd0306f521e0126f
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 57.1.2
+  version:
+    value: 57.1.2
+    confidence: confirmed
+    direct:
+    - D9
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D9
+  released:
+    value: about 2014-03-14
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: immibis-core
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 4ad2958dfcbbc4a686d8f59c2bd7d753f575f8793d1d59b2cdbd5e71cc6b0577
+    original_names:
+    - liquid-xp-57.1.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/liquid-xp/version/mihNumG7
+      hash: sha1:e2303fd707c84e1f1a0db67db4e85bfaf601f91a
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 59.0.2
+  version:
+    value: 59.0.2
+    confidence: confirmed
+    direct:
+    - D11
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D11
+  released:
+    value: about 2025-04-14
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  - mod: immibis-core
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 30af1a63261f1cfc92565a72a47c4197c08a2036ec7b0f1e16b5979b7fe0e9a4
+    original_names:
+    - liquid-xp-59.0.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Mobs
+- Technology
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1001131-110-immibiss-mods-smp/
+  state: not-opened

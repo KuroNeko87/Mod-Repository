@@ -1,0 +1,120 @@
+schema: 2
+id: reauth
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of ReAuth-3.5.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: abd2952741d91e6a23fcd6d08b1af1a855a9a2cc2c76ea35847b27e0fbbeca0a
+    notes: 'Version in the code: 3.5.0. Mod ID: reauth. Uses Forge.'
+  D1:
+    title: mcmod.info, from ReAuth-3.5.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 739d8f199cd57edd80f012d70d37af68591475fd7ffb9e0a299682b475ef371a
+    path: research/private/bundled/abd2952741d91e6a/mcmod.info
+  B2:
+    title: Static inspection of ReAuth-1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0a4ccf8c1bdd1a8f8bc802b62429cbdd9498bea7617e30e8a552458fad81b77e
+    notes: 'Mod ID: ReAuth. Uses Forge.'
+  D2:
+    title: mcmod.info, from ReAuth-1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4aefc10aa4845a282807f9475fb7a76a338437f97891641f16d42425daf4cadc
+    path: research/private/bundled/0a4ccf8c1bdd1a8f/mcmod.info
+  B3:
+    title: Static inspection of ReAuth-1.7.10-Forge-4.0.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e8bbf2e7320210bbe3fd826b07742b0c3695499eca4aa3d4d380ba415c656bc6
+    notes: 'Version in the code: 4.0.7. Mod ID: reauth. Uses Forge.'
+  D3:
+    title: mcmod.info, from ReAuth-1.7.10-Forge-4.0.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a796136fb089cc478827ea60b34a1917261ae3f125702d6cf00914c11dd7418e
+    path: research/private/bundled/e8bbf2e7320210bb/mcmod.info
+  B4:
+    title: Static inspection of ReAuth-2.1-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 437fa07e775e9a07f945f9b0b760522d5210045ab94142f24bff11e9dcd0b0c9
+    notes: 'Version in the code: 2.1. Mod ID: ReAuth. Uses Forge.'
+  D4:
+    title: mcmod.info, from ReAuth-2.1-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1b5d9792be0d0788454ad36f7973a2546d39fa8b769f13d2ac29163ea05c464d
+    path: research/private/bundled/437fa07e775e9a07/mcmod.info
+  B5:
+    title: Static inspection of ReAuth-3.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f337cb5b4e8bd2ac6bee3a0f49fa9a2d780682587c5ba2e962dd0684f877056d
+    notes: 'Version in the code: 3.2. Mod ID: ReAuth. Uses Forge.'
+  D5:
+    title: mcmod.info, from ReAuth-3.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6ec435048138c9d445a7cf7a6b9121a32fede17269e2faa6dbba57a5f2324ce5
+    path: research/private/bundled/f337cb5b4e8bd2ac/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

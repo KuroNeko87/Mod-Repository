@@ -1,0 +1,53 @@
+schema: 2
+id: better-than-wolves
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of BTWMod3-59.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8dae06c158ae3da0f406b965735cc83d4f0ebd0263c1e2c841ce5cacaceecfe3
+    notes: 'Version text: 3.59. Uses ModLoader and Forge.'
+  D1:
+    title: readme.txt, from BTWMod3-59.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1a0014984238193bca757ac554c828a16295a333373205ebfb934ae49f03eef9
+    path: research/private/bundled/8dae06c158ae3da0/readme.txt
+  mr:
+    title: 'Modrinth: Better Than Wolves'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/better-than-wolves
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,52 @@
+schema: 2
+id: progression
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Progression-1.7.10-0.4.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2e82ccd012762725636688a170ddd07092930c00af0f20dccdf3589fba85a439
+    notes: 'Version in the code: 0.4.1. Mod ID: Progression. Uses Forge.'
+  D1:
+    title: changelog.txt, from Progression-1.7.10-0.4.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bd838ae9a03a30e7389e98e97edc09640736457a7a40442130ba3e4268b15524
+    path: research/private/bundled/2e82ccd012762725/changelog.txt
+  D2:
+    title: mcmod.info, from Progression-1.7.10-0.4.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 09f6f98b834fcb7a5f8bf49999c6baddde5c13468eb5e3d9c7d975e9882e5227
+    path: research/private/bundled/2e82ccd012762725/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

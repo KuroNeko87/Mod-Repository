@@ -1,0 +1,85 @@
+schema: 2
+id: witchery
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of witchery-1.6.4-0.20.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b4dbba5076e03308953522d0ce4b74b250588e565cd220cd9a09b9609c427643
+    notes: 'Version in the code: 0.20.5. Mod ID: witchery. Uses Forge.'
+  D1:
+    title: mcmod.info, from witchery-1.6.4-0.20.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: efdeedeb21833c50b328a0eed30a8aecd84444e00fbb944313311a7ef7ba82f5
+    path: research/private/bundled/b4dbba5076e03308/mcmod.info
+  B2:
+    title: Static inspection of Witchery_0-16-3_164.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 37e41065f1fd2637009833aff3d5c37951fd6c5a8c243c92f0289949d007a719
+    notes: 'Version in the code: 0.16.3. Mod ID: witchery. Uses Forge.'
+  D2:
+    title: mcmod.info, from Witchery_0-16-3_164.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d0b06204339ee40ef55b33c6f2536b13ddf6dc294a81e8f01d021f1ed8c1472a
+    path: research/private/bundled/37e41065f1fd2637/mcmod.info
+  B3:
+    title: Static inspection of witchery-1.7.10-0.24.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 68c331f624cea6c0827a31e96a6dce2e75461227c42da70f11ba765a8c6a8cec
+    notes: 'Version in the code: 0.24.1. Mod ID: witchery. Declares: required-after:Forge@[10.13.2.1277,);after:MineFactoryReloaded;after:NotEnoughItems;after:Waila;after:ForgeMultipart;after:AWWayofTime.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from witchery-1.7.10-0.24.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fb8d7e8270e5c88746adea97524f791a468141537de486415fb1e021fa2d17d4
+    path: research/private/bundled/68c331f624cea6c0/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

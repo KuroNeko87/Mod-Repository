@@ -1,0 +1,52 @@
+schema: 2
+id: babby-creeper
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of BabyCreeper-1.0.1-MC1.2.5-joserobjr.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 546628995a317fbfefbc07b4f949565487f4b6a786740d39f6cd8781f6a98d75
+    notes: 'Version text: 1.0.1 - 1.2.5 by joserobjr. Mod ID: mod_babbyCreeper. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from BabyCreeper-1.0.1-MC1.2.5-joserobjr.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dbd8fdb41af9b4a18c931136e5e14c0ca8bd4b8cf6a45dd6bf0c45237160824b
+    path: research/private/bundled/546628995a317fbf/mcmod.info
+  D2:
+    title: READ ME.txt, from BabyCreeper-1.0.1-MC1.2.5-joserobjr.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 879d0b7a835d04918d886a1db1511c5be267429cc104671ec5a4f18d209357f4
+    path: research/private/bundled/546628995a317fbf/READ ME.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

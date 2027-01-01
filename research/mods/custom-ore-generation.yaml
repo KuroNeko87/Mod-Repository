@@ -1,0 +1,79 @@
+schema: 2
+id: custom-ore-generation
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CustomOreGen-1.7.10-1.2.21.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f47f3c3663a9038986e7dff9488edc6a0c734696dd997a65669649c2cfe7011c
+    notes: 'Mod ID: CustomOreGen. Uses Forge.'
+  D1:
+    title: mcmod.info, from CustomOreGen-1.7.10-1.2.21.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 62e293072670ac98b268a9114e0b44b9d17bd4c420a9359d0f1878d3775eceaf
+    path: research/private/bundled/f47f3c3663a90389/mcmod.info
+  B2:
+    title: Static inspection of CustomOreGen-1.7.10-1.2.24.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 719929223b83543c6525f2fe62e9a098efeb590d39e32655561b103e90e984c0
+    notes: 'Mod ID: CustomOreGen. Uses Forge.'
+  D2:
+    title: mcmod.info, from CustomOreGen-1.7.10-1.2.24.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eb74620cdff0fdc5159178edb1b36270282ea21cb2c3a5eecf253ec48a4abab6
+    path: research/private/bundled/719929223b83543c/mcmod.info
+  B3:
+    title: Static inspection of CustomOreGen-1.7.10-1.2.26.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 57759e8344ecea59ae531b0a03f4c5bde036487ab82601360a69bf0c16a39e18
+    notes: 'Mod ID: CustomOreGen. Uses Forge.'
+  D3:
+    title: mcmod.info, from CustomOreGen-1.7.10-1.2.26.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9871aaffb33438bd1d5d9584f55eef719cd17cdeabcd1bf58246d65e62513185
+    path: research/private/bundled/57759e8344ecea59/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

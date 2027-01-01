@@ -1,0 +1,138 @@
+schema: 2
+id: thaumic-tinkerer
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Thaumic Tinkerer [1.0.5].zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5155b19402751f053019a71ed1224de14a29d5781322da567d9298cde82494fd
+    notes: 'Version in the code: 1.0.5. Mod ID: ThaumicTinkerer. Declares: required-after:Thaumcraft. Uses Forge.'
+  D1:
+    title: mcmod.info, from Thaumic Tinkerer [1.0.5].zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da4c77b8579643c9f39b4046ed86737a1c191ad071e4a72f5f676aab610e77f4
+    path: research/private/bundled/5155b19402751f05/mcmod.info
+  B2:
+    title: Static inspection of ThaumicTinkerer-2.3-138.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c32a83b74278f15744fcf0decdb9533e79692c5e84bab5e59a175332c39fe7a6
+    notes: 'Version in the code: 2.3-138. Mod ID: ThaumicTinkerer. Declares: required-after:Thaumcraft@[4.1.0f,];before:MagicBees;before:advthaum;after:IC2;after:ThaumicTinkererKami;after:Waila.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from ThaumicTinkerer-2.3-138.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: caa2cdaf37b02f62bc41a1de58d28eea388cd0e5041f152848074cac471ab6fe
+    path: research/private/bundled/c32a83b74278f157/mcmod.info
+  B3:
+    title: Static inspection of ThaumicTinkerer-2.3-140.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3d042056eae06ded664d196c3c2997910b247cd607cca3929672988975715da7
+    notes: 'Version in the code: 2.3-140. Mod ID: ThaumicTinkerer. Declares: required-after:Thaumcraft@[4.1.0f,];before:MagicBees;before:advthaum;after:IC2;after:ThaumicTinkererKami;after:Waila.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from ThaumicTinkerer-2.3-140.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0ccfab21517f61a2f4f7a35465591a8ac0523e114f3b6bbedf85170db05e4eae
+    path: research/private/bundled/3d042056eae06ded/mcmod.info
+  B4:
+    title: Static inspection of ThaumicTinkerer-2.3-141.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2bab0f885dbd2826e5d6d3381292f360fa983c0cdb53c7fb40faa048d11bc5d9
+    notes: 'Version in the code: 2.3-141. Mod ID: ThaumicTinkerer. Declares: required-after:Thaumcraft@[4.1.0f,];before:MagicBees;before:advthaum;after:IC2;after:ThaumicTinkererKami;after:Waila.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from ThaumicTinkerer-2.3-141.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 638fa74a110c7e0cc69f293591157c2014649a6cd2bbd86815b228d313580afe
+    path: research/private/bundled/2bab0f885dbd2826/mcmod.info
+  B5:
+    title: Static inspection of ThaumicTinkerer-2.5-1.7.10-164.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7aeb6d77a24c96a05324ba22c34b5a682d468daf8adf3c8540136b417f4727f1
+    notes: 'Version in the code: unspecified. Mod ID: ThaumicTinkerer. Declares: required-after:Forge@[10.12.1.1112,);required-after:Thaumcraft@[4.2.2.0,];before:MagicBees;before:advthaum;after:IC2;after:ThaumicTinkererKami;after:Waila;after:ForgeMultipart;after:ComputerCraft.
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from ThaumicTinkerer-2.5-1.7.10-164.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 87ee7c6150a868288c1f6c1df7a8a5a6dbf34a2c6e8c1dd6bcc66bdd9785746d
+    path: research/private/bundled/7aeb6d77a24c96a0/mcmod.info
+  mr:
+    title: 'Modrinth: Thaumic Tinkerer'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/thaumic-tinkerer
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

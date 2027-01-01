@@ -38,10 +38,157 @@ sources:
     rights: private-research
     url: https://www.curseforge.com/minecraft/modpacks/full-retro
     notes: Compiled years later by the pack maker, Rsge.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of AdditionalPipes2.1.3u42-BC3.4.2-MC1.4.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0e8445420c2eaaed46b44801fa987a9a88dd06bde73dab7cef7201ef68a087d3
+    notes: 'Version in the code: 2.1.3u42. Mod ID: APUnofficial. Declares: after:BuildCraft|Transport;after:BuildCraft|Silicon;after:BuildCraft|Transport;after:BuildCraft|Factory.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from AdditionalPipes2.1.3u42-BC3.4.2-MC1.4.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 40928a00f4a13ddff704db95de1f3b96fac0b350ffd44b392deb575146df5c55
+    path: research/private/bundled/0e8445420c2eaaed/mcmod.info
+  B3:
+    title: Static inspection of AdditionalPipes2.3.1-BC3.7.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0644f142fd985afbe1c752f85d726b948bf0f4cd39f180cbb832328afab77df7
+    notes: 'Version in the code: 2.3.1. Mod ID: APUnofficial. Declares: after:BuildCraft|Transport;after:BuildCraft|Silicon;after:BuildCraft|Transport;after:BuildCraft|Factory.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from AdditionalPipes2.3.1-BC3.7.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7c24262b23f43362119e84b52eba8b9983daf8cdfe5a0c00124f842d69feb242
+    path: research/private/bundled/0644f142fd985afb/mcmod.info
+  B4:
+    title: Static inspection of AdditionalPipes2.6.0-BC4.2.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 61c5fb921ce66291b6280dd9f134eb91fdc5f9bac2d444b688bba0be3c2bc6f8
+    notes: 'Version in the code: 2.6.0. Mod ID: APUnofficial. Declares: after:BuildCraft|Transport;after:BuildCraft|Silicon;after:BuildCraft|Transport;after:BuildCraft|Factory.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from AdditionalPipes2.6.0-BC4.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9a68350eba0ea6b0b5c2ced7fb1404cd6738dcc206c86f40f038d7cec042a22d
+    path: research/private/bundled/61c5fb921ce66291/mcmod.info
+  B5:
+    title: Static inspection of additionalpipes-4.7.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4129fe9af194e7f53a629aebe7ed8fb702e70fb091b8dd1c5b05a244dec0ad83
+    notes: 'Version in the code: 4.7.0. Mod ID: additionalpipes. Declares: after:BuildCraft|Transport[7.1.5,);after:BuildCraft|Silicon;after:BuildCraft|Transport;after:BuildCraft|Factory;after:LogisticsPipes.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from additionalpipes-4.7.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b263118699c7e16cc527807c9c55e37afd2689dd2fc272da5118eb0e2541b16a
+    path: research/private/bundled/4129fe9af194e7f5/mcmod.info
+  B6:
+    title: Static inspection of additionalpipes-4.7.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ff33406619f75eb601ecc144d99f1ff3aff89c2c096f5d48519e7b98615d7cc1
+    notes: 'Version in the code: 4.7.0. Mod ID: additionalpipes. Declares: after:BuildCraft|Transport[7.1.5,);after:BuildCraft|Silicon;after:BuildCraft|Transport;after:BuildCraft|Factory;after:LogisticsPipes.
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from additionalpipes-4.7.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 78d30427ba7bf625dba8f71e36b54894c6030676121ef4868e42eb3f9e8e868b
+    path: research/private/bundled/ff33406619f75eb6/mcmod.info
+  B7:
+    title: Static inspection of additionalpipes-4.7.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7e4c941e70ca43d56e1611901697bd85811e7d0fa032ed44f5d96f9c886a7297
+    notes: 'Version in the code: 4.7.7. Mod ID: additionalpipes. Declares: after:BuildCraft|Transport[7.1.18,);after:BuildCraft|Silicon;after:BuildCraft|Transport;after:BuildCraft|Factory;after:LogisticsPipes.
+      Uses Forge.'
+  D6:
+    title: mcmod.info, from additionalpipes-4.7.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9c7d7ef880445aab6c5e532f0183fec0d22c88677623498d86a30fbea8a68910
+    path: research/private/bundled/7e4c941e70ca43d5/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

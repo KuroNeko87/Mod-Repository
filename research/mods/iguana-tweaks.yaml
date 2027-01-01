@@ -1,0 +1,44 @@
+schema: 2
+id: iguana-tweaks
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of IguanaTweaks-1.7.10-2B.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cdaa940db69d4658a242c8319bb49efb782dc0ea2aef3e5b54feb6cab2d84cec
+    notes: 'Version in the code: 2B. Mod ID: IguanaTweaks. Declares: required-after:Forge@[10.13.2.1291,);. Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from IguanaTweaks-1.7.10-2B.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 555ea993afaef762e2648d48e88a2a0995934487b36754ec0484e5208bc46263
+    path: research/private/bundled/cdaa940db69d4658/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

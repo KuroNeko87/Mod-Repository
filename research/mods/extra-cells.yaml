@@ -1,0 +1,140 @@
+schema: 2
+id: extra-cells
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of extracells_for_147.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7c1816caa5d4ceb20d00cd6641b89948c3dc83ebc3641a7335e424cbae0300ea
+    notes: 'Version in the code: 1.0_147. Mod ID: extracells. Declares: required-after:AppliedEnergistics. Uses
+      Forge.'
+  B2:
+    title: Static inspection of ExtraCells-1.6.9b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 43dc611da375f5805eafcfa1e5abbcccac5534e143b9da176f9bbde6cf32151f
+    notes: 'Mod ID: extracells. Declares: after:LogisticsPipes|Main;after:Waila;required-after:AppliedEnergistics.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ExtraCells-1.6.9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 44e01312211790f8f98de2260a049118a15c9728ec35ccd9f8854adf280cb514
+    path: research/private/bundled/43dc611da375f580/mcmod.info
+  B3:
+    title: Static inspection of ExtraCells-1.6.9e.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 00e78205f05a8ebbe25632aa69f4fab530d3c26509b95280c9b14f962c8463a0
+    notes: 'Mod ID: extracells. Declares: after:LogisticsPipes|Main;after:Waila;required-after:AppliedEnergistics.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from ExtraCells-1.6.9e.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4a0b098fca92089a3ef37286f12c89e1a373978f1670d2d6dc26a23be33b7abc
+    path: research/private/bundled/00e78205f05a8ebb/mcmod.info
+  B4:
+    title: Static inspection of ExtraCells-1.7.10-2.3.14b197.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 48735b82e240bcadea62baa3a5ab601d091045579e1ecd1945866393394f4ce1
+    notes: 'Mod ID: extracells. Declares: after:LogisticsPipes|Main;after:Waila;required-after:appliedenergistics2.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from ExtraCells-1.7.10-2.3.14b197.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ad8494015e982d72a2a4e3bc791d72a6427de74a32a6ba5405b525393d1c8cc7
+    path: research/private/bundled/48735b82e240bcad/mcmod.info
+  B5:
+    title: Static inspection of ExtraCells-1.7.10-2.3.14b200.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bb7634c184ab1c652ab227bfff29f1557791e17da763553e31ad5e50cbafe95a
+    notes: 'Mod ID: extracells. Declares: after:LogisticsPipes|Main;after:Waila;required-after:appliedenergistics2.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from ExtraCells-1.7.10-2.3.14b200.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ad8494015e982d72a2a4e3bc791d72a6427de74a32a6ba5405b525393d1c8cc7
+    path: research/private/bundled/bb7634c184ab1c65/mcmod.info
+  B6:
+    title: Static inspection of ExtraCells-1.7.10-2.3.5b171.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 430f3f452d3ed0f2f6df3091cf6d98d52cb74fbfc6dae0c50ca9f1b3ddff0aaa
+    notes: 'Mod ID: extracells. Declares: after:LogisticsPipes|Main;after:Waila;required-after:appliedenergistics2.
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from ExtraCells-1.7.10-2.3.5b171.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6199fa064523117859c0015b2a3d5258a68acab94ef6e6601cef8309c28614ec
+    path: research/private/bundled/430f3f452d3ed0f2/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

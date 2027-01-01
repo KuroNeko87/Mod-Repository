@@ -1,0 +1,43 @@
+schema: 2
+id: chunk-animator
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ChunkAnimator-MC1.7.10-1.0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 83f4086ad87f94e948fec38f6526c944ab2cc6db52720ee2e7b1c3cbc816bf4a
+    notes: 'Mod ID: ChunkAnimator. Uses Forge.'
+  D1:
+    title: mcmod.info, from ChunkAnimator-MC1.7.10-1.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 526abb024d60b61ba2f41191f047b405e736d0f5f3d33284d0c81f82ae0c5bfe
+    path: research/private/bundled/83f4086ad87f94e9/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

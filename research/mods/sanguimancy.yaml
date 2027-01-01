@@ -1,0 +1,82 @@
+schema: 2
+id: sanguimancy
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Sanguimancy-1.7.10-1.1.9-31.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0c733bd73cb8659ac4d932b63170137cec1ed712ecb1cf694d73f43ea98ec405
+    notes: 'Version in the code: 1.7.10-1.1.9-31. Mod ID: Sanguimancy. Declares: required-after:AWWayofTime;required-after:guideapi;after:Waila.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Sanguimancy-1.7.10-1.1.9-31.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 969094c0cf4731e0297a8d6b3e24b7429dc1d99f6fafd08f650d5a30d9943ebc
+    path: research/private/bundled/0c733bd73cb8659a/mcmod.info
+  B2:
+    title: Static inspection of Sanguimancy-1.7.10-1.1.9-33.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6dc36e599c38cb96dc7ecb7c3837d9b1803d6be895a382827190523ee7255ec8
+    notes: 'Version in the code: 1.7.10-1.1.9-33. Mod ID: Sanguimancy. Declares: required-after:AWWayofTime;required-after:guideapi;after:Waila.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from Sanguimancy-1.7.10-1.1.9-33.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c56c8a319c6bab10b4b5577eed72ca68ae8da2b2fd2ccec120c787cfa09d300e
+    path: research/private/bundled/6dc36e599c38cb96/mcmod.info
+  B3:
+    title: Static inspection of Sanguimancy-1.7.10-1.1.9-35.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 830e69776e015e8042711d1e3e3f7740bfa923850ae63b8a547aadd2efea22ea
+    notes: 'Version in the code: 1.7.10-1.1.9-35. Mod ID: Sanguimancy. Declares: required-after:AWWayofTime;required-after:guideapi;after:Waila.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from Sanguimancy-1.7.10-1.1.9-35.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: efff72f9b2f0ab41a7fae94418435d5eb0e6441d339a20255538a35c82b1c812
+    path: research/private/bundled/830e69776e015e80/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

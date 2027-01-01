@@ -1,0 +1,179 @@
+schema: 2
+id: liquid-xp
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of liquid-xp-52.0.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4636c48c947e0d5cfe3578b59363ea4bfbadff9adf188d16dbc6a217bfff5142
+    notes: 'Version in the code: 52.0.7. Mod ID: LiquidXP. Declares: required-after:ImmibisCore. Uses Forge.'
+  D1:
+    title: LICENSE.TXT, from liquid-xp-52.0.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/4636c48c947e0d5c/immibis/LICENSE.TXT
+  D2:
+    title: changelog.txt, from liquid-xp-52.0.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a5fa3aef5bee5cab10796fd3d7361b82e057b423e1843cb639720923b52b1b9
+    path: research/private/bundled/4636c48c947e0d5c/immibis/lxp/changelog.txt
+  D3:
+    title: LICENSE.TXT, from liquid-xp-52.0.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/4636c48c947e0d5c/src/immibis/LICENSE.TXT
+  D4:
+    title: changelog.txt, from liquid-xp-52.0.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a5fa3aef5bee5cab10796fd3d7361b82e057b423e1843cb639720923b52b1b9
+    path: research/private/bundled/4636c48c947e0d5c/src/immibis/lxp/changelog.txt
+  D5:
+    title: mcmod.info, from liquid-xp-52.0.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ef71194ad862268ee86f6294d6668bdf6d84962e25c90f2af81238ca4ebfb159
+    path: research/private/bundled/4636c48c947e0d5c/mcmod.info
+  B2:
+    title: Static inspection of liquid-xp-57.1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4ad2958dfcbbc4a686d8f59c2bd7d753f575f8793d1d59b2cdbd5e71cc6b0577
+    notes: 'Version in the code: 57.1.2. Mod ID: LiquidXP. Declares: required-after:ImmibisCore. Uses Forge.'
+  D6:
+    title: LICENSE.TXT, from liquid-xp-57.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/4ad2958dfcbbc4a6/mods/immibis/LICENSE.TXT
+  D7:
+    title: changelog.txt, from liquid-xp-57.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 386776eab06d7b9d3d131f374b516082e839a3ff218d6989d849395df6c3d764
+    path: research/private/bundled/4ad2958dfcbbc4a6/mods/immibis/lxp/changelog.txt
+  D8:
+    title: LICENSE.TXT, from liquid-xp-57.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/4ad2958dfcbbc4a6/src/mods/immibis/LICENSE.TXT
+  D9:
+    title: mcmod.info, from liquid-xp-57.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7375c1266230a3fa1059220ff60c5271e545d8be9fadf66abbd2377398b2a0c6
+    path: research/private/bundled/4ad2958dfcbbc4a6/mcmod.info
+  B3:
+    title: Static inspection of liquid-xp-59.0.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 30af1a63261f1cfc92565a72a47c4197c08a2036ec7b0f1e16b5979b7fe0e9a4
+    notes: 'Version in the code: 59.0.2. Mod ID: LiquidXP. Declares: required-after:ImmibisCore. Uses Forge.'
+  D10:
+    title: changelog.txt, from liquid-xp-59.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d8ead87e323ea53e8bb93796589d221105723404433c649a7d83e2920f9adc90
+    path: research/private/bundled/30af1a63261f1cfc/mods/immibis/lxp/changelog.txt
+  D11:
+    title: mcmod.info, from liquid-xp-59.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 64c90972d9ca9f0839a920b409a022cf112003053615e3209a5266a61c1b063b
+    path: research/private/bundled/30af1a63261f1cfc/mcmod.info
+  D12:
+    title: LICENSE.TXT, from liquid-xp-59.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ffd255dd0136a5d0c5df3ea40658bd15678a175a50aaa8208a63cc3d0f66f70b
+    path: research/private/bundled/30af1a63261f1cfc/LICENSE.TXT
+  mr:
+    title: 'Modrinth: Liquid XP'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/liquid-xp
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

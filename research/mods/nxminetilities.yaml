@@ -1,0 +1,44 @@
+schema: 2
+id: nxminetilities
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of nxMinetilities-0.2.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2235331f4269786a437f3b174af1b7d6fd601265c6dc812e66569e273e00d944
+    notes: 'Version in the code: 0.2.8. Mod ID: nxMinetilities. Declares: required-after:Forge@[9.10.0.789,);after:BuildCraft|Transport;.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from nxMinetilities-0.2.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8cb8a7de144d3a3a7540790eced832e599054095aecab4a6819b3f9dc80b6efb
+    path: research/private/bundled/2235331f4269786a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

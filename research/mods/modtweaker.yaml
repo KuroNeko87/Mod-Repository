@@ -1,0 +1,61 @@
+schema: 2
+id: modtweaker
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of ModTweaker-1.6.4-0.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 03e29322adb14e59feb4c5e63cfa74d10c91b8c560f45c30d7d8abd46338d5eb
+    notes: 'Mod ID: ModTweaker. Declares: required-after:MineTweaker; after:ThermalExpansion. Uses Forge.'
+  D1:
+    title: changelog.txt, from ModTweaker-1.6.4-0.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eb2d5505615d929634602caa7d51117c6d3de39d047d473fc42e57db6a809d0b
+    path: research/private/bundled/03e29322adb14e59/changelog.txt
+  D2:
+    title: mcmod.info, from ModTweaker-1.6.4-0.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 417dfae551d62834f2fdcff3c52a45c607139676cfb627e94d903cd1dad1b35c
+    path: research/private/bundled/03e29322adb14e59/mcmod.info
+  mr:
+    title: 'Modrinth: ModTweaker'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/modtweaker
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

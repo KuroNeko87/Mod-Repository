@@ -36,10 +36,69 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.7.10.'
+  B2:
+    title: Static inspection of Floating Ruins 1.2.5.c.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dde49246c6981421b35940854e17d3df13c577d815d0ab0b95be517445d7dbee
+    notes: 'Version text: 1.2.5.c modified by bspkrs. Uses ModLoader.'
+  B3:
+    title: Static inspection of Ruins-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 30cb8e10104ffcf95350ec783b463b5332aaa9f1b7ee62ada63b531e637a4ae2
+    notes: 'Version in the code: 13.8. Mod ID: AS_Ruins. Declares: after:ExtraBiomes. Uses Forge.'
+  D1:
+    title: changelog.txt, from Ruins-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2a2d0ceb6eb7b59ac6e8e2b6d815c434f548f2014f7e287bd502a05bff29f10
+    path: research/private/bundled/30cb8e10104ffcf9/changelog.txt
+  D2:
+    title: mcmod.info, from Ruins-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1954f192b98b0ba4f26c2dc3709417cc32bd7e26cfc296b8cb85bb9dda7da575
+    path: research/private/bundled/30cb8e10104ffcf9/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions:

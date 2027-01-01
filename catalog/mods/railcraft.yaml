@@ -16,6 +16,27 @@ people:
     confidence: confirmed
     direct:
     - I1
+- person: cream-tea
+  role: author
+  claim:
+    value: Cream Tea
+    confidence: confirmed
+    direct:
+    - D47
+- person: hanakocz
+  role: author
+  claim:
+    value: Hanakocz
+    confidence: confirmed
+    direct:
+    - D48
+- person: kurogari
+  role: author
+  claim:
+    value: Kurogari
+    confidence: confirmed
+    direct:
+    - D48
 licensing:
   class: restrictive
   claim:
@@ -45,6 +66,9 @@ links:
   state: not-opened
 - type: original-wiki
   url: http://railcraft.wikispaces.com/
+  state: not-opened
+- type: link-in-the-file
+  url: http://railcraft.info/
   state: not-opened
 categories:
 - Transport
@@ -198,3 +222,1047 @@ releases:
     gaps:
     - Whether this pre-release was public
     - Release notes
+- id: 5.3.3
+  version:
+    value: 5.3.3
+    confidence: confirmed
+    direct:
+    - B3
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-07-18
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 0c50eb61c6c8f0008051b93be2c638814db5060e79b8233488106e3fe533190d
+    original_names:
+    - Railcraft-5.3.3-MCPC-1.2.5-r8.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/railcraft?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 98b9ea6d8db25a8e53efb966578432006d61e07099e767aa73eac95c39af9ff0
+    original_names:
+    - Railcraft_API_5.3.3.zip
+    role: data
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/railcraft?gvsn=1.2.5
+      hash: sha256:98b9ea6d8db25a8e53efb966578432006d61e07099e767aa73eac95c39af9ff0
+      checked: '2027-01-01'
+      note: Listed there as "Railcraft_API_5.3.3.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 18fd1d5af9d086bd8ad5a4af8de0e7009990177309e654a529aef6d26d7e708e
+    original_names:
+    - Railcraft_Client_5.3.3.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/railcraft?gvsn=1.2.5
+      hash: sha256:18fd1d5af9d086bd8ad5a4af8de0e7009990177309e654a529aef6d26d7e708e
+      checked: '2027-01-01'
+      note: Listed there as "Railcraft_Client_5.3.3.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: d10f0bcd96501d51e6ba9515fe9c64070e351cd7824aafca36d80df91400c7ce
+    original_names:
+    - Railcraft_Server_5.3.3.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/railcraft?gvsn=1.2.5
+      hash: sha256:d10f0bcd96501d51e6ba9515fe9c64070e351cd7824aafca36d80df91400c7ce
+      checked: '2027-01-01'
+      note: Listed there as "Railcraft_Server_5.3.3.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 5.4.7
+  version:
+    value: 5.4.7
+    confidence: confirmed
+    direct:
+    - B4
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-08-23
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B4
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 9e3de649fd206c2a00d28d0ba3c8337240ffa048d1407f631592d7fe6bb1f91d
+    original_names:
+    - Railcraft-5.4.7-MCPC-1.2.5-r7.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/railcraft?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 8ec2c9c7c69d47159da1f9b212a5ee60d6729c66e9fdc454a5595578d9ae7069
+    original_names:
+    - Railcraft_Client_5.4.7.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/railcraft?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 6.17.0.0-mc1.4.7
+  version:
+    value: 6.17.0.0
+    confidence: confirmed
+    direct:
+    - D1
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2013-02-28
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B9
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B9
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B9
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: d1cfae23b2a56599bff5212695cc31253f529ded3e6d79e10acff7895e469c18
+    original_names:
+    - railcraft.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 7.2.1.0-mc1.5.2
+  version:
+    value: 7.2.1.0
+    confidence: confirmed
+    direct:
+    - D5
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D5
+    indirect:
+    - F2
+  released:
+    value: about 2013-05-30
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B10
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B10
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B10
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 4ec3991a9c653fc92c5412261e9c3997f09655e99b06fc6b473aaddcd249af30
+    original_names:
+    - Railcraft_1.5.2-7.2.1.0.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 8.4.0.0-mc1.6.4
+  version:
+    value: 8.4.0.0
+    confidence: confirmed
+    direct:
+    - D11
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D11
+    indirect:
+    - F2
+  released:
+    value: about 2014-02-25
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B11
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B11
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B11
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 2dc157c75a756a2f7cc46420a11a395bc96122ef852fd982c9b5feccf78355ef
+    original_names:
+    - Railcraft_1.6.4-8.4.0.0.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 9.10.0.0-mc1.7.10
+  version:
+    value: 9.10.0.0
+    confidence: confirmed
+    direct:
+    - D16
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D16
+    indirect:
+    - F2
+  released:
+    value: about 2016-03-22
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B12
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B12
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B12
+  licensing:
+    class: open-source
+    claim:
+      value: GNU LGPL
+      confidence: confirmed
+      direct:
+      - D17
+  files:
+  - sha256: 1569b2fed791a7cfd6c2548987cdc3dd49a39f5ebddcfd892ead7602b96d511a
+    original_names:
+    - Railcraft_1.7.10-9.10.0.0.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 9.12.2.0-mc1.7.10
+  version:
+    value: 9.12.2.0
+    confidence: confirmed
+    direct:
+    - D23
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D23
+    indirect:
+    - F2
+  released:
+    value: about 2016-05-12
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B13
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B13
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B13
+  licensing:
+    class: open-source
+    claim:
+      value: GNU LGPL
+      confidence: confirmed
+      direct:
+      - D17
+  files:
+  - sha256: 20d3c6ab0961545853207d263132788dde7198e9b9856a3abcd289c05691d1d5
+    original_names:
+    - Railcraft_1.7.10-9.12.2.0.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 9.12.2.1-mc1.7.10
+  version:
+    value: 9.12.2.1
+    confidence: confirmed
+    direct:
+    - D30
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D30
+    indirect:
+    - F2
+  released:
+    value: about 2016-05-22
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B14
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B14
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B14
+  licensing:
+    class: open-source
+    claim:
+      value: GNU LGPL
+      confidence: confirmed
+      direct:
+      - D17
+  files:
+  - sha256: 6482009038d0a6143fcba2c9e53da9a223321a373a8e8502e7438dab7a7297e3
+    original_names:
+    - Railcraft_1.7.10-9.12.2.1.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 9.7.0.0-mc1.7.10
+  version:
+    value: 9.7.0.0
+    confidence: confirmed
+    direct:
+    - D37
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D37
+    indirect:
+    - F2
+  released:
+    value: about 2015-08-09
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B15
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B15
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B15
+  licensing:
+    class: open-source
+    claim:
+      value: GNU LGPL
+      confidence: confirmed
+      direct:
+      - D17
+  files:
+  - sha256: 22e0e7ca457d79dbcebbaadd92801a67169afbbf615c646ff2b548649f2a5a8d
+    original_names:
+    - Railcraft_1.7.10-9.7.0.0.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 9.8.0.0-mc1.7.10
+  version:
+    value: 9.8.0.0
+    confidence: confirmed
+    direct:
+    - D44
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D44
+    indirect:
+    - F2
+  released:
+    value: about 2015-10-21
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B16
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B16
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B16
+  licensing:
+    class: open-source
+    claim:
+      value: GNU LGPL
+      confidence: confirmed
+      direct:
+      - D17
+  files:
+  - sha256: 80ad40ab3f5285c0b822e1aa642e87cc5f90201ea7fec88e98b7afe6672920a5
+    original_names:
+    - Railcraft_1.7.10-9.8.0.0.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 2.0-mc1.7.10
+  version:
+    value: '2.0'
+    confidence: confirmed
+    direct:
+    - B17
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D47
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B17
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B17
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B17
+  licensing:
+    class: open-source
+    claim:
+      value: GNU LGPL
+      confidence: confirmed
+      direct:
+      - D17
+  files:
+  - sha256: b273e3836701c980ecba8422447095d92a68950abc082a85e842ca7713401634
+    original_names:
+    - Railcraft_Cosmetics-1.7.10-v2.0.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: v2.1.1-mc1.7.10
+  version:
+    value: v2.1.1
+    confidence: confirmed
+    direct:
+    - D48
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D48
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B18
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B18
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B18
+  licensing:
+    class: open-source
+    claim:
+      value: GNU LGPL
+      confidence: confirmed
+      direct:
+      - D17
+  files:
+  - sha256: ff1ca9cc2597186c37bc2b96f8dec587fe5245fe58f8e2d4554fc5f5b34b16e2
+    original_names:
+    - Railcraft_Cosmetics-1.7.10-v2.1.1.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 2.1.3-mc1.7.10
+  version:
+    value: 2.1.3
+    confidence: confirmed
+    direct:
+    - B19
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D49
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B19
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B19
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B19
+  licensing:
+    class: open-source
+    claim:
+      value: GNU LGPL
+      confidence: confirmed
+      direct:
+      - D17
+  files:
+  - sha256: 7d7ac808d4c94cd48d5f4084f3fe446eea743b05a7d545cc14b18858b06ef563
+    original_names:
+    - Railcraft_Cosmetics-1.7.10-v2.1.3.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date

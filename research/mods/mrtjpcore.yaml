@@ -1,0 +1,79 @@
+schema: 2
+id: mrtjpcore
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MrTJPCore-1.1.0.32-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e1eed6b9bf50457130c37b57ec07a5d670b0345aa110b5b47e80e60003bcabe2
+    notes: 'Mod ID: MrTJPCoreMod. Uses Forge.'
+  D1:
+    title: Changelog, from MrTJPCore-1.1.0.32-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fb1f4914112cdcfa796d9caeef33f63e7fd4bdbf7ba03a0ef821db551919e7f3
+    path: research/private/bundled/e1eed6b9bf504571/Changelog
+  D2:
+    title: mcmod.info, from MrTJPCore-1.1.0.32-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: aff94360a37ff7667da739d034d494c0d2017f2ff62a729a3ed9ca1949af8fad
+    path: research/private/bundled/e1eed6b9bf504571/mcmod.info
+  B2:
+    title: Static inspection of MrTJPCore-1.7.10-1.1.0.33-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 98fc3447c5fccf995e4030aad5de5243d13885477648961fdd761040e0629271
+    notes: 'Mod ID: MrTJPCoreMod. Uses Forge.'
+  D3:
+    title: Changelog, from MrTJPCore-1.7.10-1.1.0.33-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fb1f4914112cdcfa796d9caeef33f63e7fd4bdbf7ba03a0ef821db551919e7f3
+    path: research/private/bundled/98fc3447c5fccf99/Changelog
+  D4:
+    title: mcmod.info, from MrTJPCore-1.7.10-1.1.0.33-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 73533c73d2d1de456680e6036b193edfcbf94de016ceac79ecb27cbf7e3ec702
+    path: research/private/bundled/98fc3447c5fccf99/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,121 @@
+schema: 2
+id: magic-wands
+record_level: full
+name:
+  value: Magic Wands
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: No description was found in the file.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: magic-wands
+    url: https://mcarchive.net/mods/magic-wands
+releases:
+- id: '1'
+  version:
+    value: '1'
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+    note: MCArchive holds the same file as "MagicWands_Client_1.2.5_v1.zip".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2012-04-12
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge includes a replacement for ModLoader.
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 5a502f46bf3c7baa548d905fd118a10f37e93ccd9ac63dbaab804dac4f4ba888
+    original_names:
+    - MagicWands_Client_1.2.5_v1.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/magic-wands?gvsn=1.2.5
+      hash: sha256:5a502f46bf3c7baa548d905fd118a10f37e93ccd9ac63dbaab804dac4f4ba888
+      checked: '2027-01-01'
+      note: Listed there as "MagicWands_Client_1.2.5_v1.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 209f39f31133a5ba711cb913c454ca931fa6475a195fa0ac3e445d26012a2631
+    original_names:
+    - MagicWands_Server_1.2.5_v1.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/magic-wands?gvsn=1.2.5
+      hash: sha256:209f39f31133a5ba711cb913c454ca931fa6475a195fa0ac3e445d26012a2631
+      checked: '2027-01-01'
+      note: Listed there as "MagicWands_Server_1.2.5_v1.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author

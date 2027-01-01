@@ -1,0 +1,43 @@
+schema: 2
+id: doomlike-dungeons
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of DoomlikeDungeons-1.8.8-MC1.6.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ca43ef0aad7c0a6272773c3ab6eb8f25e142e7d1a6460857bf7581bd5d5327d4
+    notes: 'Version in the code: 1.8.8. Mod ID: dldungeonjbg. Uses Forge.'
+  D1:
+    title: mcmod.info, from DoomlikeDungeons-1.8.8-MC1.6.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ec55d7d93247613aadf0dc0dd83815d00191cbe882f8a349a1f5ae155e6d3b7
+    path: research/private/bundled/ca43ef0aad7c0a62/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

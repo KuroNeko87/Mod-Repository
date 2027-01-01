@@ -1,0 +1,63 @@
+schema: 2
+id: more-creeps-and-weirdos
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of MoreCreepsAndWeirdos.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c2e223019406497d8e7305edc1cdec6db3056c1efaa1369ff9fe640d5db488cf
+    notes: 'Version text: MoreCreeps And Weirdos 2.57 for Minecraft 1.2.5; ver 2.57 for Minecraft 1.2.5. Uses ModLoader
+      and Forge.'
+  B2:
+    title: Static inspection of MoreCreepsv2.62a.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fb1615d327f28f9622e736f7aa134e5ed2eb2a8de60469e9a62a0abfa79390b8
+    notes: 'Version text: MoreCreeps And Weirdos 2.62 for Minecraft 1.2.5; ver 2.62 for Minecraft 1.2.5. Mod ID:
+      mod_MoreCreepsAndWeirdos. Uses ModLoader and Forge. Packed inside: PUT CONTENTS INTO MINECRAFT FOLDER/mods/MoreCreepsAndWeirdos.zip.'
+  D1:
+    title: Readme.txt, from MoreCreepsv2.62a.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 04329980b05c50838c8585a5b84dc24ed04503384a088bc2be9e0fb04f974df0
+    path: research/private/bundled/fb1615d327f28f96/Readme.txt
+  mc:
+    title: 'MCArchive: morecreepsandweirdos'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/morecreepsandweirdos
+    group: mcarchive
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

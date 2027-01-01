@@ -37,10 +37,37 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/nei-forestry?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B3:
+    title: Static inspection of NEI_ForestryPlugin 1.0.5.17.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7abcc9b88eb15ecd28afb8a556136ad56a9776ebb78448aa57c3c5362fb4d9e7
+    notes: Uses ModLoader and Forge.
 searches:
 - where: MCArchive
   query: nei-forestry, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

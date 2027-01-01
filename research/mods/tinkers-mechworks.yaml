@@ -1,0 +1,95 @@
+schema: 2
+id: tinkers-mechworks
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of TMechworks_mc1.6.4_0.1.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e8e599a8c657f192ff50f579393ce071bfd798f8921cb3cee87ab41391f20013
+    notes: 'Version in the code: 33.c001660. Mod ID: TMechworks. Declares: required-after:TConstruct. Uses Forge.'
+  D1:
+    title: mcmod.info, from TMechworks_mc1.6.4_0.1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2595ac8ee6d8c64b698a6b69dab3823a70d7213e191a3edc974245c51d1ed156
+    path: research/private/bundled/e8e599a8c657f192/mcmod.info
+  B2:
+    title: Static inspection of TMechworks-1.7.10-0.2.14.100.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b8ef3cec785d5221af9a9234dc42971bac70b6050ca44446a0b915a1851b4953
+    notes: 'Version in the code: 0.2.14.100. Mod ID: TMechworks. Declares: required-after:Forge@[10.13.0.1208,];required-after:TConstruct;required-after:Mantle.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from TMechworks-1.7.10-0.2.14.100.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e1ef6e0fe56bc0ae23d2cf60d4232f5f78c964e9ef0dfa8967c7f0c0f760d357
+    path: research/private/bundled/b8ef3cec785d5221/mcmod.info
+  B3:
+    title: Static inspection of TMechworks-1.7.10-0.2.15.106.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a91a1848197b29b6e6547ca7200bdd47a9ae1bf96ef06446844d21fdfe172851
+    notes: 'Version in the code: 0.2.15.106. Mod ID: TMechworks. Declares: required-after:Forge@[10.13.0.1208,];required-after:TConstruct;required-after:Mantle.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from TMechworks-1.7.10-0.2.15.106.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 20d46cada226bca686fdc51033bc4a8ce3ff42f0ab9c490cddbd59609047dbba
+    path: research/private/bundled/a91a1848197b29b6/mcmod.info
+  mr:
+    title: 'Modrinth: Tinkers'' Mechworks'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/tinkers-mechworks
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

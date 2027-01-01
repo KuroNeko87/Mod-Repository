@@ -45,10 +45,894 @@ sources:
     rights: private-research
     url: https://www.curseforge.com/minecraft/modpacks/full-retro
     notes: Compiled years later by the pack maker, Rsge.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.5.2.'
+  B2:
+    title: Static inspection of Millenaire2.5.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4e9a6dd9337f5c53475ec3892a384d5a1fefa2b29d10a7e3e8dea8471a214fc9
+    notes: 'Version text: 2.5.1. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.5.1/Put in mods folder/millenaire2.5.1.zip.'
+  D1:
+    title: English - Readme.txt, from Millenaire2.5.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/4e9a6dd9337f5c53/Mille╠ünaire 2.5.1/English - Readme.txt
+  D2:
+    title: English - Translation Readme.txt, from Millenaire2.5.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/4e9a6dd9337f5c53/Mille╠ünaire 2.5.1/English - Translation Readme.txt
+  D3:
+    title: Readme.txt, from Millenaire2.5.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/4e9a6dd9337f5c53/Mille╠ünaire 2.5.1/ForgeSpriteExtender-SRC/Readme.txt
+  B3:
+    title: Static inspection of Millenaire2.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7822cdbd409a781a941f3e7c541d93711ffbb6154776e0ddce251237f5511b4f
+    notes: 'Version text: 2.5.2. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.5.2/Put in mods folder/millenaire2.5.2.zip.'
+  D4:
+    title: English - Readme.txt, from Millenaire2.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/7822cdbd409a781a/Mille╠ünaire 2.5.2/English - Readme.txt
+  D5:
+    title: English - Translation Readme.txt, from Millenaire2.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/7822cdbd409a781a/Mille╠ünaire 2.5.2/English - Translation Readme.txt
+  D6:
+    title: Readme.txt, from Millenaire2.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/7822cdbd409a781a/Mille╠ünaire 2.5.2/ForgeSpriteExtender-SRC/Readme.txt
+  B4:
+    title: Static inspection of Millenaire2.5.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f9669daa446fe0a01e11e244fcb2e6a662f376580a784c36b5f7b0f2cf12885d
+    notes: 'Version text: 2.5.3. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.5.3/Put in mods folder/millenaire2.5.3.zip.'
+  D7:
+    title: English - Readme.txt, from Millenaire2.5.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/f9669daa446fe0a0/Mille╠ünaire 2.5.3/English - Readme.txt
+  D8:
+    title: English - Translation Readme.txt, from Millenaire2.5.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/f9669daa446fe0a0/Mille╠ünaire 2.5.3/English - Translation Readme.txt
+  D9:
+    title: Readme.txt, from Millenaire2.5.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/f9669daa446fe0a0/Mille╠ünaire 2.5.3/ForgeSpriteExtender-SRC/Readme.txt
+  B5:
+    title: Static inspection of Millenaire2.5.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6f42df2ae2f79b698856a115d3d3af490b2f666aed234f051762cd78c0b9fb4f
+    notes: 'Version text: 2.5.3. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.5.4/Put in mods folder/millenaire2.5.4.zip.'
+  D10:
+    title: English - Readme.txt, from Millenaire2.5.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/6f42df2ae2f79b69/Mille╠ünaire 2.5.4/English - Readme.txt
+  D11:
+    title: English - Translation Readme.txt, from Millenaire2.5.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/6f42df2ae2f79b69/Mille╠ünaire 2.5.4/English - Translation Readme.txt
+  D12:
+    title: Readme.txt, from Millenaire2.5.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/6f42df2ae2f79b69/Mille╠ünaire 2.5.4/ForgeSpriteExtender-SRC/Readme.txt
+  B6:
+    title: Static inspection of Millenaire2.5.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c440349af85e884f5151e840008a354da6df8cebd41fb6a1d643f1edff421a9d
+    notes: 'Version text: 2.5.3. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.5.5/Put in mods folder/millenaire2.5.5.zip.'
+  D13:
+    title: English - Readme.txt, from Millenaire2.5.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/c440349af85e884f/Mille╠ünaire 2.5.5/English - Readme.txt
+  D14:
+    title: English - Translation Readme.txt, from Millenaire2.5.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/c440349af85e884f/Mille╠ünaire 2.5.5/English - Translation Readme.txt
+  D15:
+    title: Readme.txt, from Millenaire2.5.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/c440349af85e884f/Mille╠ünaire 2.5.5/ForgeSpriteExtender-SRC/Readme.txt
+  B7:
+    title: Static inspection of Millenaire2.5.7.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a2eb28c6edc7dbd31df4e33165bcfc5ac99e84d85b88d2f5d0377e9be17c9830
+    notes: 'Version text: 2.5.7. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.5.7/Put in mods folder/millenaire2.5.7.zip.'
+  D16:
+    title: English - Readme.txt, from Millenaire2.5.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/a2eb28c6edc7dbd3/Mille╠ünaire 2.5.7/English - Readme.txt
+  D17:
+    title: English - Translation Readme.txt, from Millenaire2.5.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/a2eb28c6edc7dbd3/Mille╠ünaire 2.5.7/English - Translation Readme.txt
+  D18:
+    title: Readme.txt, from Millenaire2.5.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/a2eb28c6edc7dbd3/Mille╠ünaire 2.5.7/ForgeSpriteExtender-SRC/Readme.txt
+  B8:
+    title: Static inspection of Millenaire2.5.8.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e7c150b3a6fc4ca22624cf59585f5fa65c5aff81ee4c48f2a4aae77f18f4860b
+    notes: 'Version text: 2.5.8. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.5.8/Put in mods folder/millenaire2.5.8.zip.'
+  D19:
+    title: English - Readme.txt, from Millenaire2.5.8.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/e7c150b3a6fc4ca2/Mille╠ünaire 2.5.8/English - Readme.txt
+  D20:
+    title: English - Translation Readme.txt, from Millenaire2.5.8.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/e7c150b3a6fc4ca2/Mille╠ünaire 2.5.8/English - Translation Readme.txt
+  D21:
+    title: Readme.txt, from Millenaire2.5.8.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/e7c150b3a6fc4ca2/Mille╠ünaire 2.5.8/ForgeSpriteExtender-SRC/Readme.txt
+  B9:
+    title: Static inspection of Millenaire2.5.9.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 79c9a2d8971ac12a48d68ef4d4a0adf7a3de99b8973ed0fdcabeaa4ac814000d
+    notes: 'Version text: 2.5.9. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.5.9/Put in mods folder/millenaire2.5.9.zip.'
+  D22:
+    title: English - Readme.txt, from Millenaire2.5.9.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/79c9a2d8971ac12a/Mille╠ünaire 2.5.9/English - Readme.txt
+  D23:
+    title: English - Translation Readme.txt, from Millenaire2.5.9.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/79c9a2d8971ac12a/Mille╠ünaire 2.5.9/English - Translation Readme.txt
+  D24:
+    title: Readme.txt, from Millenaire2.5.9.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/79c9a2d8971ac12a/Mille╠ünaire 2.5.9/ForgeSpriteExtender-SRC/Readme.txt
+  B10:
+    title: Static inspection of Millenaire2.6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a7334508a487502b0314f4fcbcb18bc4a6f6686620317b0c81e30ea347732e5a
+    notes: 'Version text: 2.6. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.6/Put in mods folder/millenaire2.6.zip.'
+  D25:
+    title: English - Readme.txt, from Millenaire2.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/a7334508a487502b/Mille╠ünaire 2.6/English - Readme.txt
+  D26:
+    title: English - Translation Readme.txt, from Millenaire2.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/a7334508a487502b/Mille╠ünaire 2.6/English - Translation Readme.txt
+  D27:
+    title: Readme.txt, from Millenaire2.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/a7334508a487502b/Mille╠ünaire 2.6/ForgeSpriteExtender-SRC/Readme.txt
+  B11:
+    title: Static inspection of Millenaire2.6.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2edceb0bdce06200c426dfe373d404b106d4aed7926ff1d89640bba4ec90f301
+    notes: 'Version text: 2.6.1. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.6.1/Put in mods folder/millenaire2.6.1.zip.'
+  D28:
+    title: English - Readme.txt, from Millenaire2.6.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/2edceb0bdce06200/Mille╠ünaire 2.6.1/English - Readme.txt
+  D29:
+    title: English - Translation Readme.txt, from Millenaire2.6.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/2edceb0bdce06200/Mille╠ünaire 2.6.1/English - Translation Readme.txt
+  D30:
+    title: Readme.txt, from Millenaire2.6.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/2edceb0bdce06200/Mille╠ünaire 2.6.1/ForgeSpriteExtender-SRC/Readme.txt
+  B12:
+    title: Static inspection of Millenaire2.7.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b81759e0b9e020ac57f72fc4721ebd092edfcb9fb060f85b3159d8fd2762a279
+    notes: 'Version text: 2.7. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.7/Put in mods folder/millenaire2.7.zip.'
+  D31:
+    title: English - Readme.txt, from Millenaire2.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/b81759e0b9e020ac/Mille╠ünaire 2.7/English - Readme.txt
+  D32:
+    title: English - Translation Readme.txt, from Millenaire2.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/b81759e0b9e020ac/Mille╠ünaire 2.7/English - Translation Readme.txt
+  D33:
+    title: Readme.txt, from Millenaire2.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/b81759e0b9e020ac/Mille╠ünaire 2.7/ForgeSpriteExtender-SRC/Readme.txt
+  B13:
+    title: Static inspection of Millenaire2.7.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6bae30d10bd4bc4d65f9e924e3eb83d56c63166d560c7defad3a8de7e4692876
+    notes: 'Version text: 2.7.1. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.7.1/Put in mods folder/millenaire2.7.1.zip.'
+  D34:
+    title: English - Readme.txt, from Millenaire2.7.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/6bae30d10bd4bc4d/Mille╠ünaire 2.7.1/English - Readme.txt
+  D35:
+    title: English - Translation Readme.txt, from Millenaire2.7.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/6bae30d10bd4bc4d/Mille╠ünaire 2.7.1/English - Translation Readme.txt
+  D36:
+    title: Readme.txt, from Millenaire2.7.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/6bae30d10bd4bc4d/Mille╠ünaire 2.7.1/ForgeSpriteExtender-SRC/Readme.txt
+  B14:
+    title: Static inspection of Millenaire2.7.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7e2aaf570cfe3f73b376e23d2f53785f74ac89bfd9ac4c1046e8c3d7a9938176
+    notes: 'Version text: 2.7.2. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.7.2/Put in mods folder/millenaire2.7.2.zip.'
+  D37:
+    title: English - Readme.txt, from Millenaire2.7.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/7e2aaf570cfe3f73/Mille╠ünaire 2.7.2/English - Readme.txt
+  D38:
+    title: English - Translation Readme.txt, from Millenaire2.7.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/7e2aaf570cfe3f73/Mille╠ünaire 2.7.2/English - Translation Readme.txt
+  D39:
+    title: Readme.txt, from Millenaire2.7.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/7e2aaf570cfe3f73/Mille╠ünaire 2.7.2/ForgeSpriteExtender-SRC/Readme.txt
+  B15:
+    title: Static inspection of Millenaire2.7.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d4fad6c8eedb3d31e4b65a6479d5518e6c657536b9537f6a8813a767182413c2
+    notes: 'Version text: 2.7.3. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.7.3/Put in mods folder/millenaire2.7.3.zip.'
+  D40:
+    title: English - Readme.txt, from Millenaire2.7.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/d4fad6c8eedb3d31/Mille╠ünaire 2.7.3/English - Readme.txt
+  D41:
+    title: English - Translation Readme.txt, from Millenaire2.7.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/d4fad6c8eedb3d31/Mille╠ünaire 2.7.3/English - Translation Readme.txt
+  D42:
+    title: Readme.txt, from Millenaire2.7.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/d4fad6c8eedb3d31/Mille╠ünaire 2.7.3/ForgeSpriteExtender-SRC/Readme.txt
+  B16:
+    title: Static inspection of millenaire2.7.3(1).zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 676ff1688be3ea197045d49b90637b2dc3561bedec3b3c2275ec3ea9b42d76d6
+    notes: 'Version text: 2.7.3. Uses ModLoader and Forge.'
+  B17:
+    title: Static inspection of Millenaire2.7.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f63c8a39f2c7a4d19ceeb369d54832172d75ae22f6ce2337fefb73b1bded8641
+    notes: 'Version text: 2.7.4. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.7.4/Put in mods folder/millenaire2.7.4.zip.'
+  D43:
+    title: English - Readme.txt, from Millenaire2.7.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/f63c8a39f2c7a4d1/Mille╠ünaire 2.7.4/English - Readme.txt
+  D44:
+    title: English - Translation Readme.txt, from Millenaire2.7.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/f63c8a39f2c7a4d1/Mille╠ünaire 2.7.4/English - Translation Readme.txt
+  D45:
+    title: Readme.txt, from Millenaire2.7.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/f63c8a39f2c7a4d1/Mille╠ünaire 2.7.4/ForgeSpriteExtender-SRC/Readme.txt
+  B18:
+    title: Static inspection of Millenaire2.7.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 80040fbf2154ff58f308480ff4685d12f4142b09d1f827eaf5c5747b173bdfbf
+    notes: 'Version text: 2.7.5. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.7.5/Put in mods folder/millenaire2.7.5.zip.'
+  D46:
+    title: English - Readme.txt, from Millenaire2.7.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/80040fbf2154ff58/Mille╠ünaire 2.7.5/English - Readme.txt
+  D47:
+    title: English - Translation Readme.txt, from Millenaire2.7.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/80040fbf2154ff58/Mille╠ünaire 2.7.5/English - Translation Readme.txt
+  D48:
+    title: Readme.txt, from Millenaire2.7.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/80040fbf2154ff58/Mille╠ünaire 2.7.5/ForgeSpriteExtender-SRC/Readme.txt
+  B19:
+    title: Static inspection of Millenaire2.7.6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 57e4201e299a4c9b5b8b4f3184de16ef38fcef39a60172866e05267da90a4108
+    notes: 'Version text: 2.7.5. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.7.6/Put in mods folder/millenaire.zip.'
+  D49:
+    title: English - Readme.txt, from Millenaire2.7.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/57e4201e299a4c9b/Mille╠ünaire 2.7.6/English - Readme.txt
+  D50:
+    title: English - Translation Readme.txt, from Millenaire2.7.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/57e4201e299a4c9b/Mille╠ünaire 2.7.6/English - Translation Readme.txt
+  D51:
+    title: Readme.txt, from Millenaire2.7.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/57e4201e299a4c9b/Mille╠ünaire 2.7.6/ForgeSpriteExtender-SRC/Readme.txt
+  B20:
+    title: Static inspection of Millenaire2.7.7.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2f6ad6bb5fd6d596ff6a4875e0462d9b54f3e09994d5eae9d30aed9ad08e352c
+    notes: 'Version text: 2.7.7. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.7.7/Put in mods folder/millenaire2.7.7.zip.'
+  D52:
+    title: English - Readme.txt, from Millenaire2.7.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/2f6ad6bb5fd6d596/Mille╠ünaire 2.7.7/English - Readme.txt
+  D53:
+    title: English - Translation Readme.txt, from Millenaire2.7.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/2f6ad6bb5fd6d596/Mille╠ünaire 2.7.7/English - Translation Readme.txt
+  D54:
+    title: Readme.txt, from Millenaire2.7.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/2f6ad6bb5fd6d596/Mille╠ünaire 2.7.7/ForgeSpriteExtender-SRC/Readme.txt
+  D55:
+    title: Read me.txt, from Millenaire2.7.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e67512f6a58563a063cfe0150a1ce689d455ac8bbbf5566c84f6b0d42b8886b8
+    path: research/private/bundled/2f6ad6bb5fd6d596/Mille╠ünaire 2.7.7/Put in minecraft folder/millenaire-custom/Read
+      me.txt
+  B21:
+    title: Static inspection of Millenaire2.7.8.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c0fe92cddb45da34964f91d1dadc7db5c005ae7750ea58cca8317c9a9c5cde4a
+    notes: 'Version text: 2.7.8. Uses ModLoader and Forge. Packed inside: Mille╠ünaire 2.7.8/Put in mods folder/millenaire2.7.8.zip.'
+  D56:
+    title: English - Readme.txt, from Millenaire2.7.8.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ba5cba1c12583e447e44b8eae3dc0678f7928537832f1488ca15614d3c0f5978
+    path: research/private/bundled/c0fe92cddb45da34/Mille╠ünaire 2.7.8/English - Readme.txt
+  D57:
+    title: English - Translation Readme.txt, from Millenaire2.7.8.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/c0fe92cddb45da34/Mille╠ünaire 2.7.8/English - Translation Readme.txt
+  D58:
+    title: Readme.txt, from Millenaire2.7.8.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66bce64bb831280bd41583db464af3393288d706b474a8db7c3afe0964c56a63
+    path: research/private/bundled/c0fe92cddb45da34/Mille╠ünaire 2.7.8/ForgeSpriteExtender-SRC/Readme.txt
+  D59:
+    title: Read me.txt, from Millenaire2.7.8.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e67512f6a58563a063cfe0150a1ce689d455ac8bbbf5566c84f6b0d42b8886b8
+    path: research/private/bundled/c0fe92cddb45da34/Mille╠ünaire 2.7.8/Put in minecraft folder/millenaire-custom/Read
+      me.txt
+  B22:
+    title: Static inspection of Millenaire3.0.0r1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f79908db2df8c861565f00649d9a42837a1291fb6c0ce90bc646467c304bd2de
+    notes: 'Uses ModLoader and Forge. Packed inside: Mille╠ünaire 3.0.0r1/Put in mods folder/millenaire3.0.0r1.zip.'
+  D60:
+    title: English - Readme.txt, from Millenaire3.0.0r1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0a3aa66008211eb768e0e0cb08d10516a1cad45245768aae8e4e4ef82dd0cd84
+    path: research/private/bundled/f79908db2df8c861/Mille╠ünaire 3.0.0r1/English - Readme.txt
+  D61:
+    title: English - Translation Readme.txt, from Millenaire3.0.0r1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/f79908db2df8c861/Mille╠ünaire 3.0.0r1/English - Translation Readme.txt
+  B23:
+    title: Static inspection of Millenaire3.0.0r2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b051f196da37f7c5fc3d36002b3c3980fa589ffade920c85148d4242b25cb080
+    notes: 'Uses ModLoader and Forge. Packed inside: Mille╠ünaire 3.0.0r2/Put in mods folder/millenaire3.0.0r2.zip.'
+  D62:
+    title: English - Readme.txt, from Millenaire3.0.0r2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0a3aa66008211eb768e0e0cb08d10516a1cad45245768aae8e4e4ef82dd0cd84
+    path: research/private/bundled/b051f196da37f7c5/Mille╠ünaire 3.0.0r2/English - Readme.txt
+  D63:
+    title: English - Translation Readme.txt, from Millenaire3.0.0r2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/b051f196da37f7c5/Mille╠ünaire 3.0.0r2/English - Translation Readme.txt
+  B24:
+    title: Static inspection of MillenaireServer3.0.0r1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0c9245a76257313066546b9b9ab6c7e861594ead2efdc7737354d7888d170837
+    notes: 'Packed inside: Mille╠ünaire Server 3.0.0r1/Put in mods folder/millenaire_server3.0.0r1.zip. No code;
+      images, sounds or data only.'
+  D64:
+    title: English - Readme.txt, from MillenaireServer3.0.0r1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fa062c7d7f5b8d62235466b0a4e80414ba2eced51ee9228b470518a762686eda
+    path: research/private/bundled/0c9245a762573130/Mille╠ünaire Server 3.0.0r1/English - Readme.txt
+  D65:
+    title: English - Translation Readme.txt, from MillenaireServer3.0.0r1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/0c9245a762573130/Mille╠ünaire Server 3.0.0r1/English - Translation Readme.txt
+  B25:
+    title: Static inspection of MillenaireServer3.0.0r2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fde04eea974e1a7b375874c126377070ddbe674d1c852b73350fbe5ba30a0c3d
+    notes: 'Packed inside: Mille╠ünaire Server 3.0.0r2/Put in mods folder/millenaire_server3.0.0r2.zip. No code;
+      images, sounds or data only.'
+  D66:
+    title: English - Readme.txt, from MillenaireServer3.0.0r2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fa062c7d7f5b8d62235466b0a4e80414ba2eced51ee9228b470518a762686eda
+    path: research/private/bundled/fde04eea974e1a7b/Mille╠ünaire Server 3.0.0r2/English - Readme.txt
+  D67:
+    title: English - Translation Readme.txt, from MillenaireServer3.0.0r2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/fde04eea974e1a7b/Mille╠ünaire Server 3.0.0r2/English - Translation Readme.txt
+  B26:
+    title: Static inspection of MillenaireServer3.0.0r3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 55b6077ddf8fe89e34def6780495a76b360ebd95bee2cf50373569eca9879c66
+    notes: 'Packed inside: Mille╠ünaire Server 3.0.0r3/Put in mods folder/millenaire_server3.0.0r3.zip. No code;
+      images, sounds or data only.'
+  D68:
+    title: English - Readme.txt, from MillenaireServer3.0.0r3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fa062c7d7f5b8d62235466b0a4e80414ba2eced51ee9228b470518a762686eda
+    path: research/private/bundled/55b6077ddf8fe89e/Mille╠ünaire Server 3.0.0r3/English - Readme.txt
+  D69:
+    title: English - Translation Readme.txt, from MillenaireServer3.0.0r3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b009480b78777ac0bf2a85f484b707ee45ae5da411f2dff383db9f7616956cc
+    path: research/private/bundled/55b6077ddf8fe89e/Mille╠ünaire Server 3.0.0r3/English - Translation Readme.txt
+  B27:
+    title: Static inspection of millenaire5.0.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2c7f05b2454f48fac099957c9c9f6516a2785b6a116695ae70ad5012f9156732
+    notes: 'Version in the code: 5.0.0. Mod ID: Millenaire. Uses Forge. Contains Minecraft classes net/minecraft/client/model/ModelBiped,
+      net/minecraft/client/multiplayer/NetClientHandler, net/minecraft/client/renderer/entity/RenderLiving.'
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

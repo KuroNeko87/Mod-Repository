@@ -1,0 +1,84 @@
+schema: 2
+id: directionhud
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4.'
+  B1:
+    title: Static inspection of [1.2.5]DirectionHUDv1.52.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c38e6ea6f571dcf2c735272fed1fff52f112070f25fd2ea59882c3cb9d916d29
+    notes: 'Version text: v1.52(1.2.5). Uses ModLoader.'
+  B2:
+    title: Static inspection of DirectionHUDv1.0(1.2.5).zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 020a61782a5f1f428a25dc58032a513a9220d5a6bfa3b8308d6d608ca5b21b01
+    notes: 'Version text: v1.0 (1.2.5). Uses ModLoader.'
+  B3:
+    title: Static inspection of DirectionHUDv1.1(1.2.5).zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1ec78003a77f09cc58c819e77ede65e841335fafd7b302f7150761f00e0f04dd
+    notes: 'Version text: v1.1 (1.2.5). Uses ModLoader.'
+  B4:
+    title: Static inspection of [1.6.4]DirectionHUDv1.16.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 387319e76b438794e166bbe5cab6289b78a2386ca68ebe3002bcfd66d5b177e3
+    notes: 'Version in the code: v1.16(1.6.4). Mod ID: mod_DirectionHUD. Declares: required-after:bspkrsCore.'
+  D1:
+    title: LICENSE, from [1.6.4]DirectionHUDv1.16.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de93cbda4d52dfe4b443634dcbaa41bb0782f8d8d17c2fb5e6565069df8dd8a0
+    path: research/private/bundled/387319e76b438794/LICENSE
+  D2:
+    title: mcmod.info, from [1.6.4]DirectionHUDv1.16.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2586ebf8a3edb8b25446a283f98b3ff296879b1761828b0121d2115eb839cd75
+    path: research/private/bundled/387319e76b438794/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

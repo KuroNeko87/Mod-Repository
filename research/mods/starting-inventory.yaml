@@ -1,6 +1,6 @@
 schema: 2
 id: starting-inventory
-status: complete
+status: active
 sources:
   F1:
     title: File name, folder and stored dates
@@ -56,6 +56,77 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of [1.4.6]StartingInventory.ML.1.4.6.r04.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 06d541f27c2da15fc746db4f163b4bd97acb0b9d1df8d388c7a9142cf0757df1
+    notes: 'Version text: ML 1.4.6.r04. Uses ModLoader.'
+  B3:
+    title: Static inspection of [1.6.4]StartingInventory.Forge.1.6.4.r03.Universal.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d66e329b4cfea8a4b001f2a8c7be8e600f451ce7a9598abaed97565992da831d
+    notes: 'Version in the code: Forge 1.6.4.r03. Mod ID: StartingInventory. Declares: required-after:bspkrsCore.'
+  D1:
+    title: LICENSE, from [1.6.4]StartingInventory.Forge.1.6.4.r03.Universal.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de93cbda4d52dfe4b443634dcbaa41bb0782f8d8d17c2fb5e6565069df8dd8a0
+    path: research/private/bundled/d66e329b4cfea8a4/LICENSE
+  D2:
+    title: mcmod.info, from [1.6.4]StartingInventory.Forge.1.6.4.r03.Universal.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2e720f5f14d8aee778410d8e1d9982e985d3996f5970e4e6d049daa735dcf9ff
+    path: research/private/bundled/d66e329b4cfea8a4/mcmod.info
+  B4:
+    title: Static inspection of [1.7.10]StartingInventory-universal-1.7.10.r03.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1d021aa5310d7796b84bafdec0f1a93e927fa207feb92bd80567b08004da357a
+    notes: 'Version in the code: 1.7.10.r03. Mod ID: StartingInventory. Declares: required-after:bspkrsCore@[6.15,).'
+  D3:
+    title: LICENSE, from [1.7.10]StartingInventory-universal-1.7.10.r03.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 98aae51f37f41d1f2cf3e538fd38cd52823ef59bf5db2c5d3c0971c8e1af20c4
+    path: research/private/bundled/1d021aa5310d7796/LICENSE
+  D4:
+    title: mcmod.info, from [1.7.10]StartingInventory-universal-1.7.10.r03.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 31537ac886d7a2b7927d4f63744ae0ea6becd8aef11992e9b19762e6a045643d
+    path: research/private/bundled/1d021aa5310d7796/mcmod.info
 searches:
 - where: Web search
   query: Starting Inventory mod Minecraft 1.2.5.a bspkrs DaftPVF
@@ -72,6 +143,26 @@ searches:
   query: Full mod list
   date: '2026-12-27'
   result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
   language: en
 questions: []
 next: Research with Treecapitator and Floating Ruins, which share the thread.

@@ -1,0 +1,61 @@
+schema: 2
+id: compact-lava-generator
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CLG-1.0.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4856d194fae3ca53a6160a13dfda0a8a1900a5714d30950232cf27f190a6fa83
+    notes: 'Version in the code: 1.0.4. Mod ID: CLG. Uses Forge.'
+  D1:
+    title: mcmod.info, from CLG-1.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 52299c45eea2358cba3487f116297a6106a27dd40fbacbf51550c1f9602626f4
+    path: research/private/bundled/4856d194fae3ca53/mcmod.info
+  B2:
+    title: Static inspection of CLG-2.0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 913296270fc291790c91530b479a0677134168ad6c2800451f3ac0bfc3e78267
+    notes: 'Version in the code: 2.0.1. Mod ID: CLG. Uses Forge.'
+  D2:
+    title: mcmod.info, from CLG-2.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70a53e59ac2b2e7f2072b063319ce27a8f6faeeaa66db619c6cd62cd6e70fa2e
+    path: research/private/bundled/913296270fc29179/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

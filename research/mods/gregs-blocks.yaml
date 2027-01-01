@@ -1,0 +1,43 @@
+schema: 2
+id: gregs-blocks
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of GregsBlocks-1.5.2-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b718d7ab7a2ad3f5306a9ed5cc904acd43a0a204e5d509f47a82816e31a8504b
+    notes: 'Version in the code: 1.5.2. Mod ID: GregsBlocks. Uses Forge.'
+  D1:
+    title: mcmod.info, from GregsBlocks-1.5.2-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b50f0cdfe208ca48d9caa1266ed4209c50e2276abfd0d032de76cb0146ca57a8
+    path: research/private/bundled/b718d7ab7a2ad3f5/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

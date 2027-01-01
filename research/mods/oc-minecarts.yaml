@@ -1,0 +1,44 @@
+schema: 2
+id: oc-minecarts
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ocminecart-1.7-oc1.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: eae6d071cd814e97af5c26e5fd5ebedac0c87d62c1c022cceb15b2f9108e36e0
+    notes: 'Version in the code: 1.7. Mod ID: ocminecart. Declares: required-after:OpenComputers@[1.5.14,);after:Waila;after:Railcraft@[9.7.0.0,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ocminecart-1.7-oc1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cad53878d144fee197c79e9716250bbdc5faba731917cd84330621aec1a12ee0
+    path: research/private/bundled/eae6d071cd814e97/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

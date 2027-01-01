@@ -1,6 +1,6 @@
 schema: 2
 id: lmm-nanoha
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -48,10 +48,69 @@ sources:
     rights: private-research
     url: http://forum.minecraftuser.jp/viewtopic.php?f=13&t=176&start=2800
     notes: 'Search extract only. Terms: no commercial use, no reposting or secondary distribution.'
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.7.10.'
+  B2:
+    title: Static inspection of littleMaidMob-1_5_2-2-littleForces_mdl_v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b65b3b38134f880ff53da27d9d7add6f50c5455414a64844b13d05e3b0ea7d65
+    notes: No descriptive text found.
+  D1:
+    title: readme.txt, from littleMaidMob-1_5_2-2-littleForces_mdl_v1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4a6ed457b1be8c5bb0f47fdeec79496ccb9171c17d687b3665b0996f3023dc3a
+    path: research/private/bundled/b65b3b38134f880f/readme.txt
+  B3:
+    title: Static inspection of littleMaidMob-1_6_2-littleForces_mdl+mdltex_v7a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 16c4c3aa80c40ec9d7406749928759ac456c138939aa1305dcdc965a8642379a
+    notes: No descriptive text found.
+  D2:
+    title: readme.txt, from littleMaidMob-1_6_2-littleForces_mdl+mdltex_v7a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c65580c2f97fac6f036a3e9bf4a9713fc1e5538584fcefc211f78fbbfb8c92f3
+    path: research/private/bundled/16c4c3aa80c40ec9/readme.txt
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

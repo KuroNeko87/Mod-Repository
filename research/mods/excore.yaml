@@ -1,0 +1,43 @@
+schema: 2
+id: excore
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Excore-1.5.3-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 661f239bc0a756ff20123b150026c1d3a31b2fa769e1bc7f13f06cd70e932ee9
+    notes: 'Version in the code: 1.5.3. Mod ID: excore. Uses Forge.'
+  D1:
+    title: mcmod.info, from Excore-1.5.3-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f76f445cc4ec933f05407d8fe63398c53c4559e29a798a9d61cd121fdfe7c7fc
+    path: research/private/bundled/661f239bc0a756ff/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,75 @@
+schema: 2
+id: fabric-discord-link
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Fabric-Discord-Link-0.7.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 31f36c050f9976e82223959afe540c518d7db9525c41a0ec5ffb1a2cbcfc2d4d
+    notes: 'Packed inside: META-INF/jars/1.16.2-0.7.4.jar, META-INF/jars/1.2.5-0.7.4.jar, META-INF/jars/1.15.2-0.7.4.jar,
+      META-INF/jars/common-0.7.4.jar, META-INF/jars/b1.7.3-0.7.4.jar.'
+  B2:
+    title: Static inspection of Fabric-Discord-Link-0.7.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 74a2cc0c7af014f7b852bfd487229d361019950c0ddf40af7f11071b10007521
+    notes: 'Packed inside: META-INF/jars/common-0.7.5.jar, META-INF/jars/1.16.2-0.7.5.jar, META-INF/jars/1.15.2-0.7.5.jar,
+      META-INF/jars/1.2.5-0.7.5.jar, META-INF/jars/b1.7.3-0.7.5.jar.'
+  B3:
+    title: Static inspection of Fabric-Discord-Link-0.7.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 48ac99f1cfbadf5d71217a98b1fbdcdaf29189739e779b551c31afb2852d03ed
+    notes: 'Packed inside: META-INF/jars/b1.7.3-0.7.6.jar, META-INF/jars/common-0.7.6.jar, META-INF/jars/1.15.2-0.7.6.jar,
+      META-INF/jars/1.2.5-0.7.6.jar, META-INF/jars/1.16.2-0.7.6.jar.'
+  B4:
+    title: Static inspection of FDLink-0.3.0-1.2.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c148020675150b1d80fe3398512af6ca072cb88f9538180b50ec898615a14930
+    notes: 'Packed inside: META-INF/jars/jackson-databind-2.9.3.jar, META-INF/jars/gson-2.8.6.jar, META-INF/jars/emoji-java-5.1.1.jar,
+      META-INF/jars/javacord-core-3.0.5.jar, META-INF/jars/okio-1.13.0.jar and more.'
+  D1:
+    title: LICENSE, from FDLink-0.3.0-1.2.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e3c12f5c8dd4e8eb45c0e3a0850221de2654a1a3563416e3f9cb7b1cee31fb09
+    path: research/private/bundled/c148020675150b1d/LICENSE
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

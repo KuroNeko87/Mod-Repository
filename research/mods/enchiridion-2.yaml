@@ -1,0 +1,70 @@
+schema: 2
+id: enchiridion-2
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Enchiridion 2-1.7.10-2.0.2a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: af168f67ea58a05664a43104bca81bd57ee8c7a0f292ebe14cd310c469bbfd15
+    notes: 'Version in the code: 2.0.2a. Mod ID: Enchiridion2. Uses Forge.'
+  D1:
+    title: changelog.txt, from Enchiridion 2-1.7.10-2.0.2a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 74da0c2eae097805f74fce0010f4cae0791969eb40e107dbef4d223fb4d71206
+    path: research/private/bundled/af168f67ea58a056/changelog.txt
+  D2:
+    title: mcmod.info, from Enchiridion 2-1.7.10-2.0.2a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 57a47ec5db45897415fe7dd8b09f9bff3c2a6a51a5a0511ca05c85c3ba6d1f36
+    path: research/private/bundled/af168f67ea58a056/mcmod.info
+  B2:
+    title: Static inspection of Enchiridion2-2.0.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 87c3fdad1807d30f1c7cb027ecefcca4647a94715126475ba8a54b75e486bc5b
+    notes: 'Mod ID: Enchiridion2. Uses Forge.'
+  D3:
+    title: mcmod.info, from Enchiridion2-2.0.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 57a47ec5db45897415fe7dd8b09f9bff3c2a6a51a5a0511ca05c85c3ba6d1f36
+    path: research/private/bundled/87c3fdad1807d30f/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,39 @@
+schema: 2
+id: craftbukkit-forge
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Server-Craftbukkit-R4.1-1.2.5Forge.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 75db615a709d4a2340ad62ffaebf06922d14acdc0cff999615dfcbef28bae26f
+    notes: 'Uses Forge. Contains Minecraft classes net/minecraft/server/Achievement, net/minecraft/server/AchievementList,
+      net/minecraft/server/AchievementMap, net/minecraft/server/AxisAlignedBB, net/minecraft/server/BaseMod, net/minecraft/server/BiomeBase,
+      net/minecraft/server/BiomeBeach, net/minecraft/server/BiomeBigHills, net/minecraft/server/BiomeCache, net/minecraft/server/BiomeCacheBlock,
+      net/minecraft/server/BiomeDecorator, net/minecraft/server/BiomeDesert and 755 more. Packed inside: Сервер
+      Craftbukkit R4.1 [1.2.5][Forge]/craftbukkit-1.2.5-R4.1.jar.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

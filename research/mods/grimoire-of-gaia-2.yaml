@@ -1,0 +1,98 @@
+schema: 2
+id: grimoire-of-gaia-2
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of GrimoireOfGaia2 1.1.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c5bafef3eee4557252cdd26aa1c6cf2686cab0108f6678d2da4aeafe9fea5080
+    notes: 'Version in the code: 1.1.0. Mod ID: GrimoireGaia2. Uses Forge.'
+  D1:
+    title: mcmod.info, from GrimoireOfGaia2 1.1.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e37c6ebdc8c6eec1ddbb8c35f124948059a56b38deaaa060d41ab0c92a439289
+    path: research/private/bundled/c5bafef3eee45572/mcmod.info
+  B2:
+    title: Static inspection of [1.5.2]GrimoireofGaia2 1.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bfa4e5e0754b9b48b1538a2961b9dd52fd77bf77adc49210599a6e865b792a20
+    notes: 'Version in the code: 1.2.0. Mod ID: GrimoireGaia2. Uses Forge.'
+  D2:
+    title: mcmod.info, from [1.5.2]GrimoireofGaia2 1.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dde64b606e87e52c8a73c488c142d456f0896ce3826ff8a365a3d3c2f23e74b5
+    path: research/private/bundled/bfa4e5e0754b9b48/mcmod.info
+  B3:
+    title: Static inspection of [1.6.4]GrimoireofGaia2(1.8.2c).zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 328442074fa2a90e363cd1e8d6eb50fef48a1fb298d57faf7043b3771004b35d
+    notes: 'Version in the code: 1.8.2. Mod ID: GrimoireGaia2. Uses Forge.'
+  D3:
+    title: mcmod.info, from [1.6.4]GrimoireofGaia2(1.8.2c).zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e0920e460434295b059ec7e73a02b27d751ab03790e5c5b3e497f2af4e1a1162
+    path: research/private/bundled/328442074fa2a90e/mcmod.info
+  mr:
+    title: 'Modrinth: Grimoire of Gaia'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/grimoire-of-gaia
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

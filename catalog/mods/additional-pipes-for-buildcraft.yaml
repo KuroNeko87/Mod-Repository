@@ -1,0 +1,130 @@
+schema: 2
+id: additional-pipes-for-buildcraft
+record_level: full
+name:
+  value: Additional Pipes for BuildCraft
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Extending BuildCraft with Teleport Pipes, Advanced Pipes, and Teleport Tethers"'
+people:
+- person: dastormbringer
+  role: author
+  claim:
+    value: DaStormBringer
+    confidence: confirmed
+    direct:
+    - D1
+- person: kyprus
+  role: author
+  claim:
+    value: Kyprus
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 3.2.0.3
+  version:
+    value: 3.2.0.3
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2012-09-02
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 0f587f4a8ed5de434d6d344b2ae26e66ab2e17d52a1c65c80dd06ea3de73b309
+    original_names:
+    - AdditionalPipes-3.2.0.3-MCPC1.2.5-r2.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 3c65a288fd402e489538353b2135441ecc2fa1ac4f7f1a95a4b316e0c2df54a3
+    original_names:
+    - additionalpipes-client-3.2.0.3.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+links:
+- type: link-in-the-file
+  url: https://github.com/DaStormBringer/AdditionalPipes/wiki
+  state: not-opened

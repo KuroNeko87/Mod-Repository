@@ -1,0 +1,63 @@
+schema: 2
+id: expanded-armory
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ExpandedArmory-1.7.10-1.3.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fee2d013743b26b3a847fd17c42a6e4ff2ae8f705220e1c79e2d37871cb74143
+    notes: 'Version in the code: 1.3.4. Mod ID: exparmory. Declares: required-after:Forge@[10.13.2.1291,10.14);required-after:weaponmod@[v1.14.3,v1.15);after:Botania;after:appliedenergistics2;after:Thaumcraft;after:simpleores;after:fusion;after:netherrocks.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ExpandedArmory-1.7.10-1.3.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 60346461a56a9c11923dd0e7c743af481c48f49095b7f3702c47892eae7e5862
+    path: research/private/bundled/fee2d013743b26b3/mcmod.info
+  B2:
+    title: Static inspection of ExpandedArmory-1.7.10-1.4.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c1e438e0046c56ecd72f5d7c555accd51723148ef57429dfedbb4684cb615172
+    notes: 'Version in the code: 1.4.1. Mod ID: exparmory. Declares: required-after:Forge@[10.13.2.1291,10.14);required-after:weaponmod@[v1.14.3,v1.15);after:Botania;after:appliedenergistics2;after:Thaumcraft;after:simpleores;after:fusion;after:netherrocks.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from ExpandedArmory-1.7.10-1.4.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e22849e7ba342a18a703ce02fe29c0669b9e3bb14fad0d373105d026f84d4dd5
+    path: research/private/bundled/c1e438e0046c56ec/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

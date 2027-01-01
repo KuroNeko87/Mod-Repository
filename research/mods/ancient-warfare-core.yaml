@@ -1,0 +1,63 @@
+schema: 2
+id: ancient-warfare-core
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ancientwarfare-2.4.114-beta-MC1.7.10-FULL.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ab47fa7f96c20841b0f9bebbc5b8fe075d0816fdc0e8464a790a791296e8353d
+    notes: 'Version in the code: 2.4.114-beta-MC1.7.10. Mod ID: AncientWarfare. Uses Forge. Packed inside: assets/ancientwarfare/skin_pack/default_skin_pack.zip,
+      assets/ancientwarfare/template/default_structure_pack.zip.'
+  D1:
+    title: mcmod.info, from ancientwarfare-2.4.114-beta-MC1.7.10-FULL.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d94f894dc498df9a679ad6c965adc00c3241a4ea453a4e249a7d99ec090d82ba
+    path: research/private/bundled/ab47fa7f96c20841/mcmod.info
+  B2:
+    title: Static inspection of ancientwarfare-2.4.115-beta-MC1.7.10-FULL.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 29ee15cf48c9ead64f9a734ce808de57170a9d1923b2c63b5f417e7fb6fc1f48
+    notes: 'Version in the code: 2.4.114-beta-MC1.7.10. Mod ID: AncientWarfare. Uses Forge. Packed inside: assets/ancientwarfare/skin_pack/default_skin_pack.zip,
+      assets/ancientwarfare/template/default_structure_pack.zip.'
+  D2:
+    title: mcmod.info, from ancientwarfare-2.4.115-beta-MC1.7.10-FULL.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c17d27f7b907e6521f958c90bcc510742653480ca3fa591f284e11cf123b11f7
+    path: research/private/bundled/29ee15cf48c9ead6/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

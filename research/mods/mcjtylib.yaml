@@ -1,0 +1,88 @@
+schema: 2
+id: mcjtylib
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of mcjtylib-1.6.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dbe409ee8b8a2b0fd2ef9781bb85ce8b94ad494fff6804c71cee0e60d1ff22bc
+    notes: 'Mod ID: mcjtylib. Uses Forge.'
+  D1:
+    title: mcmod.info, from mcjtylib-1.6.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f00e45741985767309a6f0bdaa66f6a039cdcd46e507f340ed7305c20ab07ddb
+    path: research/private/bundled/dbe409ee8b8a2b0f/mcmod.info
+  B2:
+    title: Static inspection of mcjtylib-1.8.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d76f07cf792f617886ea8e69119605ac00713b2c03e435de0ca87165add1d996
+    notes: 'Mod ID: mcjtylib. Uses Forge.'
+  D2:
+    title: mcmod.info, from mcjtylib-1.8.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a4416b275e873a133f9c8b4ece037f445c72a827000ca146c4c694837777c6aa
+    path: research/private/bundled/d76f07cf792f6178/mcmod.info
+  B3:
+    title: Static inspection of mcjtylib-1.8.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a872dc7bb155d809329e15912b27aced47a5a56b999476269f54489472edec08
+    notes: 'Mod ID: mcjtylib. Uses Forge.'
+  D3:
+    title: mcmod.info, from mcjtylib-1.8.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 770f3301da04623aab450bf63ec97f0b6e6734381c4a785b725423473a137e0c
+    path: research/private/bundled/a872dc7bb155d809/mcmod.info
+  mr:
+    title: 'Modrinth: McJtyLib'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/mcjtylib
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

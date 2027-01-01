@@ -1,0 +1,52 @@
+schema: 2
+id: custom-music-discs
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Custom Music Discs-1.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fc7acbf9564247cac467c14f22d3196bc12031116949b4e03934532816a5a8af
+    notes: 'Version in the code: 1.7. Mod ID: cmd. Uses Forge.'
+  D1:
+    title: mcmod.info, from Custom Music Discs-1.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bd8b14dc70eb6cb23fbf755509d345ebf00090b6e110a50c4efa179c7d943ef0
+    path: research/private/bundled/fc7acbf9564247ca/mcmod.info
+  D2:
+    title: README.txt, from Custom Music Discs-1.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89948c5b5cabafd85ae2022ce6bd300ee2e0cb55e27fa582bf3dc13446171f39
+    path: research/private/bundled/fc7acbf9564247ca/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

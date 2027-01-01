@@ -1,0 +1,53 @@
+schema: 2
+id: no-more-silverfish-griefing
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of no-more-silverfish-griefing-v1.2.5-01.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 69b033dd3f5fe43ee5bdd045887e310377c73e3304382d50a09019b74980ddfe
+    notes: Contains Minecraft classes age, qn.
+  D1:
+    title: LICENSE, from no-more-silverfish-griefing-v1.2.5-01.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 64263b1add36543fac85531bb66ce86628833c4b45bfb98c89d1e0d97399bd3d
+    path: research/private/bundled/69b033dd3f5fe43e/LICENSE
+  D2:
+    title: README, from no-more-silverfish-griefing-v1.2.5-01.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d91698a979b94e2c837fe54c2a36d6f701f6fadcc2802d4120394d07fc2203fa
+    path: research/private/bundled/69b033dd3f5fe43e/README
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

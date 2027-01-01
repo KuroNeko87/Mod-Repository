@@ -1,0 +1,62 @@
+schema: 2
+id: bigtrees
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of BigTrees-client-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7f7cfc2d903affe6347f77741132ac4a74b350a758b2654a2c92fb508211fafa
+    notes: No descriptive text found.
+  D1:
+    title: readme.txt, from BigTrees-client-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ff5bedc0f44f03ac4311ecec119422e68331c4384ca88a356685c9331443d571
+    path: research/private/bundled/7f7cfc2d903affe6/readme.txt
+  B2:
+    title: Static inspection of BigTrees-server-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7f62cbe7b957a4d844ded43e8d08aec9685403af451cfb93b15d051855770a6b
+    notes: No descriptive text found.
+  D2:
+    title: readme.txt, from BigTrees-server-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 583b8f73d4c6afb1c0863e6aa42b557056db1799b9bba10d9239e38da630c806
+    path: research/private/bundled/7f62cbe7b957a4d8/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

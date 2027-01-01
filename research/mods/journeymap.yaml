@@ -1,0 +1,250 @@
+schema: 2
+id: journeymap
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of JourneyMap4.0.3_Unlimited_MC1.6.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fe09adf5b15d5ca19c2e7bb5686aa4631436e6129bf36faf061b7771cb2ab710
+    notes: 'Version in the code: 4.0.3. Mod ID: journeymap. Uses Forge.'
+  D1:
+    title: changelog.txt, from JourneyMap4.0.3_Unlimited_MC1.6.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c6e3a90adb4a2c78aaaf5073231118a9ca7fa97fc91fbe6a70e43870dd99e0a9
+    path: research/private/bundled/fe09adf5b15d5ca1/changelog.txt
+  D2:
+    title: license.txt, from JourneyMap4.0.3_Unlimited_MC1.6.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ff4424e442af12a4d77ac8375df94b05947608784b8892006d0ea69b1add0abb
+    path: research/private/bundled/fe09adf5b15d5ca1/license.txt
+  D3:
+    title: mcmod.info, from JourneyMap4.0.3_Unlimited_MC1.6.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4eff7f23d43790d3299a938af929c4203fcbf8f64ff34ab64b91ea07b43d0e13
+    path: research/private/bundled/fe09adf5b15d5ca1/mcmod.info
+  B2:
+    title: Static inspection of journeymap-1.7.10-5.1.0-unlimited.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6ef1481434d9fe7f9353a2c21e9e57ba9a36300a6169307f47600da5f767c671
+    notes: 'Mod ID: journeymap. Uses Forge.'
+  D4:
+    title: license.txt, from journeymap-1.7.10-5.1.0-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bc925494ef5267d2d30497b9aebb2c0c4d0b040a215d2fafd86d4cfc87e4442a
+    path: research/private/bundled/6ef1481434d9fe7f/license.txt
+  D5:
+    title: mcmod.info, from journeymap-1.7.10-5.1.0-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4eea104c04dc58d4fe682f9f8725dfb747655b63f0a8c34bb6837654f69a8339
+    path: research/private/bundled/6ef1481434d9fe7f/mcmod.info
+  B3:
+    title: Static inspection of journeymap-1.7.10-5.1.3-unlimited.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 20ebcc9d398896d3d825c20279b28d8028f5abcefa8be53e16250a1ba2487c6c
+    notes: 'Version in the code: 5.1.3. Mod ID: journeymap. Declares: required-after:Forge@[${10.13.4.1558},). Uses
+      Forge.'
+  D6:
+    title: license.txt, from journeymap-1.7.10-5.1.3-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 599b3bd82df711bec1df602c07df168e947e911ac9185646d3dc32820e147be6
+    path: research/private/bundled/20ebcc9d398896d3/license.txt
+  D7:
+    title: mcmod.info, from journeymap-1.7.10-5.1.3-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8062e83bd124c361321826dcff74a423f63a82be4a04fd16db89ba20572bc87a
+    path: research/private/bundled/20ebcc9d398896d3/mcmod.info
+  B4:
+    title: Static inspection of journeymap-1.7.10-5.1.4p1-unlimited.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cdd5ac5cc5112b71a022ba3cc3b278323dd0f3bdafa2921b37720e9723b0e7dd
+    notes: 'Version in the code: 5.1.4p1. Mod ID: journeymap. Declares: required-after:Forge@[${10.13.4.1558},).
+      Uses Forge.'
+  D8:
+    title: license.txt, from journeymap-1.7.10-5.1.4p1-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9cb28395144641e9ee9cd1046b8a9ab9b1ac74fe629335e1552950346c1bdb91
+    path: research/private/bundled/cdd5ac5cc5112b71/license.txt
+  D9:
+    title: mcmod.info, from journeymap-1.7.10-5.1.4p1-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6f5d70a1371f98f1b99fc13343821a9aec599a5249e87c480933f55a8cca1159
+    path: research/private/bundled/cdd5ac5cc5112b71/mcmod.info
+  B5:
+    title: Static inspection of journeymap-1.7.10-5.2.10-unlimited.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 909ce7d0362abdcd0f93b787dfc75460ca7103246b8fbb28b65cf69638d25d75
+    notes: 'Version in the code: 5.2.10. Mod ID: journeymap. Declares: required-after:Forge@[10.13.4.1614,). Uses
+      Forge.'
+  D10:
+    title: license.txt, from journeymap-1.7.10-5.2.10-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3b3e46153b544c9e8b1d01950d2d0a37f85f7ef1673ce1ea584dfe310daaa0b0
+    path: research/private/bundled/909ce7d0362abdcd/license.txt
+  D11:
+    title: mcmod.info, from journeymap-1.7.10-5.2.10-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ad00a4419bf24532dc9ad7e8b8ba1cda8e8fea92dbf490403fdff36925924f69
+    path: research/private/bundled/909ce7d0362abdcd/mcmod.info
+  D12:
+    title: LICENSE, from journeymap-1.7.10-5.2.10-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fbcfec309af6df13f29222ebc1b8832210a6737a99cbc2d9ddd87342803d7316
+    path: research/private/bundled/909ce7d0362abdcd/META-INF/LICENSE
+  D13:
+    title: LICENSE.txt, from journeymap-1.7.10-5.2.10-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a4c80869daf4350b6773bd5e6ee1d0a6cc52b63db3a3d2dc20961b0cdd272a5c
+    path: research/private/bundled/909ce7d0362abdcd/META-INF/LICENSE.txt
+  B6:
+    title: Static inspection of journeymap-1.7.10-5.2.5-unlimited.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f0b583f8618b5ab419f9cec9cc07f8b5c674b08ed0b89437d0e2231ecdbdde39
+    notes: 'Version in the code: 5.2.5. Mod ID: journeymap. Declares: required-after:Forge@[10.13.4.1614,). Uses
+      Forge.'
+  D14:
+    title: mcmod.info, from journeymap-1.7.10-5.2.5-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9317a8d9521e4b07b9399dfa57731274ac84cfc227df24bfeda8a4b77831ccd8
+    path: research/private/bundled/f0b583f8618b5ab4/mcmod.info
+  D15:
+    title: license.txt, from journeymap-1.7.10-5.2.5-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 03ce1b6a4d8a5bf97c01b388fbfca032153d18d95e39e2a55e3d061c8659e754
+    path: research/private/bundled/f0b583f8618b5ab4/license.txt
+  D16:
+    title: LICENSE, from journeymap-1.7.10-5.2.5-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fbcfec309af6df13f29222ebc1b8832210a6737a99cbc2d9ddd87342803d7316
+    path: research/private/bundled/f0b583f8618b5ab4/META-INF/LICENSE
+  D17:
+    title: LICENSE.txt, from journeymap-1.7.10-5.2.5-unlimited.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a4c80869daf4350b6773bd5e6ee1d0a6cc52b63db3a3d2dc20961b0cdd272a5c
+    path: research/private/bundled/f0b583f8618b5ab4/META-INF/LICENSE.txt
+  mr:
+    title: 'Modrinth: JourneyMap'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/journeymap
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

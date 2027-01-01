@@ -1,0 +1,43 @@
+schema: 2
+id: fancy-block-particles
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of FancyBlockParticles-1.7.x-2.4.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6d09d5f36d518a4a5b5a910c218f4bb9e42918d8c38276cb6478b17a89413023
+    notes: 'Mod ID: fbp. Uses Forge.'
+  D1:
+    title: mcmod.info, from FancyBlockParticles-1.7.x-2.4.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 98d9f6bd82e555b6be4c4c936984331df3a1a2acf003d4170513d597716c239d
+    path: research/private/bundled/6d09d5f36d518a4a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

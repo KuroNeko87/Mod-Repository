@@ -127,10 +127,292 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of immibis-core_49.1.1_for_1.2.5-bukkit.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 322658c2b3b0d3e7e76fe1114d0ff1d6d9c928f5dfc4a995916e981f32a46b92
+    notes: 'Version text: /immibis/mod_ImmibisCore.info.txt; version. Uses Forge. Contains Minecraft classes net/minecraft/server/mod_ImmibisCore.'
+  D11:
+    title: LICENSE.TXT, from immibis-core_49.1.1_for_1.2.5-bukkit.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/322658c2b3b0d3e7/immibis/LICENSE.TXT
+  B4:
+    title: Static inspection of immibis-core_49.2.2_for_1.2.5-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a2ade2149a6a6f157b3f9fc1ae413132631844d1baadfaa07e2be8bc621dcabf
+    notes: 'Version text: /immibis/core/mod_ImmibisCore.info.txt; version. Mod ID: mod_ImmibisCore. Uses ModLoader
+      and Forge.'
+  D12:
+    title: mcmod.info, from immibis-core_49.2.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3d4467c97f5e97cbcdc96a7a2ae67b1b47df5344ee11b5d8604fda92b0c1a52a
+    path: research/private/bundled/a2ade2149a6a6f15/mcmod.info
+  D13:
+    title: LICENSE.TXT, from immibis-core_49.2.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/a2ade2149a6a6f15/immibis/LICENSE.TXT
+  D14:
+    title: LICENSE.TXT, from immibis-core_49.2.2_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/a2ade2149a6a6f15/mod_shared/immibis/LICENSE.TXT
+  B5:
+    title: Static inspection of immibis-core-52.4.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9efc4ec47957641308d6cae737e2116d1e55e5496a171809060a157e1515ad83
+    notes: 'Version in the code: 52.4.6. Mod ID: ImmibisCore. Declares: before:IC2. Uses ModLoader and Forge.'
+  D15:
+    title: changelog.txt, from immibis-core-52.4.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 97bb9bdddb49a75e7f1af5008721a4cb39b04d61bc686e3f25604f758e268732
+    path: research/private/bundled/9efc4ec479576413/immibis/core/changelog.txt
+  D16:
+    title: LICENSE.TXT, from immibis-core-52.4.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/9efc4ec479576413/immibis/LICENSE.TXT
+  D17:
+    title: changelog.txt, from immibis-core-52.4.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 97bb9bdddb49a75e7f1af5008721a4cb39b04d61bc686e3f25604f758e268732
+    path: research/private/bundled/9efc4ec479576413/src/immibis/core/changelog.txt
+  D18:
+    title: LICENSE.TXT, from immibis-core-52.4.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/9efc4ec479576413/src/immibis/LICENSE.TXT
+  D19:
+    title: mcmod.info, from immibis-core-52.4.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4862d64f9c0e6ef267b9d49249e7aedd6819975951fa936652210b979835568a
+    path: research/private/bundled/9efc4ec479576413/mcmod.info
+  B6:
+    title: Static inspection of immibis-core-55.1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3f4037ae8862e5c0a80c9f070f81d34a1320a113ad0de91d917b04df8794a8c4
+    notes: 'Version in the code: 55.1.2. Mod ID: ImmibisCore. Declares: before:IC2. Uses Forge.'
+  D20:
+    title: changelog.txt, from immibis-core-55.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: acce10557f51883504e84d7bba11a84bd859ff11ca152d5634a9809f66e7a91b
+    path: research/private/bundled/3f4037ae8862e5c0/mods/immibis/core/changelog.txt
+  D21:
+    title: LICENSE.TXT, from immibis-core-55.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/3f4037ae8862e5c0/mods/immibis/LICENSE.TXT
+  D22:
+    title: LICENSE.TXT, from immibis-core-55.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/3f4037ae8862e5c0/src/mods/immibis/LICENSE.TXT
+  D23:
+    title: mcmod.info, from immibis-core-55.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d41b8b270997d1c74dcc8dbdccbb550e70fe1ce6f0021700e4a79559d53e433e
+    path: research/private/bundled/3f4037ae8862e5c0/mcmod.info
+  B7:
+    title: Static inspection of immibis-core-57.2.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cb8c6664071f227f1dcbc8c2cdeed627fd1a2f1f158b24a6f22edee1afb0db85
+    notes: 'Version in the code: 57.2.0. Mod ID: ImmibisCore. Declares: before:IC2. Uses Forge.'
+  D24:
+    title: changelog.txt, from immibis-core-57.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 91ba9a8dc549eb87319d4e3e47e50d928a1c2a7939b2c0e8cbcccea017a30b5c
+    path: research/private/bundled/cb8c6664071f227f/mods/immibis/core/changelog.txt
+  D25:
+    title: LICENSE.TXT, from immibis-core-57.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/cb8c6664071f227f/mods/immibis/LICENSE.TXT
+  D26:
+    title: LICENSE.TXT, from immibis-core-57.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/cb8c6664071f227f/src/mods/immibis/LICENSE.TXT
+  D27:
+    title: mcmod.info, from immibis-core-57.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b528a5782abf7fe835222f6d613f9dc58ee5c36eb69cd448d19b9bc585cb92d0
+    path: research/private/bundled/cb8c6664071f227f/mcmod.info
+  B8:
+    title: Static inspection of immibis-core-59.1.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7abd94c021ed3e74a624f2c2118627602e9ced2d0b4330af4045d529083bbabe
+    notes: 'Version in the code: 59.1.4. Mod ID: ImmibisCore. Declares: before:IC2. Uses Forge.'
+  D28:
+    title: changelog.txt, from immibis-core-59.1.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ab02559e9c9f5a35c70c8212ef916bb2b3ddcc500713df61fc4658f10150d6ff
+    path: research/private/bundled/7abd94c021ed3e74/mods/immibis/core/changelog.txt
+  D29:
+    title: mcmod.info, from immibis-core-59.1.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5a86e8584cf02e798bb2bdf2ea9e4035eabff41093e5985b658d0a31bdafcbb7
+    path: research/private/bundled/7abd94c021ed3e74/mcmod.info
+  D30:
+    title: LICENSE.TXT, from immibis-core-59.1.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ffd255dd0136a5d0c5df3ea40658bd15678a175a50aaa8208a63cc3d0f66f70b
+    path: research/private/bundled/7abd94c021ed3e74/LICENSE.TXT
+  mr:
+    title: 'Modrinth: Immibis Core'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/immibis-core
+    group: modrinth
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

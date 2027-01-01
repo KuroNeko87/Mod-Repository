@@ -1,0 +1,58 @@
+schema: 2
+id: zans-minimap
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of ZansMinimap1.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 57b859d0eb82fdd9ff13aa5e8d29a11e059aff6e7c737038c4336f53aaacac27
+    notes: 'Version text: 0.9.4. Uses ModLoader.'
+  B2:
+    title: Static inspection of ZansMinimap1.6.4 (different copy).zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5c14a88bec342cfdb18325a022e7a47da00ac6f66f0fa1d269a65d01dc85ec2f
+    notes: 'Version text: 0.9.4. Uses ModLoader.'
+  B3:
+    title: Static inspection of ZansMinimap1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2ca0cbddc07b43b778a9fe7d3143bb99f11361e68e616522893edc8811973c86
+    notes: 'Version text: 0.9.4. Uses ModLoader.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

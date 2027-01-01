@@ -1,0 +1,268 @@
+schema: 2
+id: unimixins
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f2ad56844653dbef0df2d92ac37ef7a2790b2b2a646cba26525f4366fd229ce7
+    notes: 'Version in the code: 0.1.19. Mod ID: unimixins. Uses Forge.'
+  D1:
+    title: CREDITS, from +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0d747791f1e5df83a732e660393818cb84515be826190accdde9220d7b2bf2c0
+    path: research/private/bundled/f2ad56844653dbef/CREDITS
+  D2:
+    title: mcmod.info, from +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 96f916ab23da60e7bb0e14dedd4cf4f14a379f381ae88df9b1d7e4e1fa68b947
+    path: research/private/bundled/f2ad56844653dbef/mcmod.info
+  D3:
+    title: LICENSE, from +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c
+    path: research/private/bundled/f2ad56844653dbef/META-INF/licenses/module-common/LICENSE
+  D4:
+    title: LICENSE, from +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c
+    path: research/private/bundled/f2ad56844653dbef/META-INF/licenses/module-mixin/LICENSE
+  D5:
+    title: LICENSE.txt, from +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8f71659370c5268d9a1dc962a46232540e8fca63462586d8efaa95aab492a208
+    path: research/private/bundled/f2ad56844653dbef/META-INF/licenses/module-mixin/LICENSE.txt
+  D6:
+    title: LICENSE, from +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c
+    path: research/private/bundled/f2ad56844653dbef/META-INF/licenses/module-compat/LICENSE
+  D7:
+    title: CREDITS, from +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 497d2d001f0fff346a96d5570e12e296064393f274cdd6f5b74d01a7b97ee831
+    path: research/private/bundled/f2ad56844653dbef/META-INF/licenses/module-mixingasm/CREDITS
+  D8:
+    title: LICENSE, from +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c
+    path: research/private/bundled/f2ad56844653dbef/META-INF/licenses/module-mixingasm/LICENSE
+  D9:
+    title: CREDITS, from +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a17c5722865d77133028117c8afba3330fc9842c73fc146991eaf6997eb38647
+    path: research/private/bundled/f2ad56844653dbef/META-INF/licenses/module-spongemixins/CREDITS
+  D10:
+    title: LICENSE, from +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 318c84e27e7d02fe84bba0721631d5bdbfdfe5c08c18274e33114a1259375728
+    path: research/private/bundled/f2ad56844653dbef/META-INF/licenses/module-spongemixins/LICENSE
+  D11:
+    title: LICENSE.LGPLv3, from +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ea8af5e789cb2d4e9b10bce3874982ade163b749b6bfbdb32e2df21c4d106de1
+    path: research/private/bundled/f2ad56844653dbef/META-INF/licenses/module-spongemixins/LICENSE.LGPLv3
+  D12:
+    title: LICENSE.SpongeMixins, from +unimixins-all-1.7.10-0.1.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2598da8d2c6cfeee992256dfb725b3532d95442af0b6a73ce963922db2971aea
+    path: research/private/bundled/f2ad56844653dbef/META-INF/licenses/module-spongemixins/LICENSE.SpongeMixins
+  B2:
+    title: Static inspection of +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 53b1721a9fef8e3351ece7c6b1b9598ed5290f67b1d00f312244ef603845425e
+    notes: 'Version in the code: 0.1.23. Mod ID: unimixins. Uses Forge.'
+  D13:
+    title: CREDITS, from +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0d747791f1e5df83a732e660393818cb84515be826190accdde9220d7b2bf2c0
+    path: research/private/bundled/53b1721a9fef8e33/CREDITS
+  D14:
+    title: mcmod.info, from +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7330de0a2b6f834f07e55a4935254fd04111049523edf44c2e3b4baa99eb1f5a
+    path: research/private/bundled/53b1721a9fef8e33/mcmod.info
+  D15:
+    title: LICENSE, from +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c
+    path: research/private/bundled/53b1721a9fef8e33/META-INF/licenses/module-common/LICENSE
+  D16:
+    title: LICENSE, from +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c
+    path: research/private/bundled/53b1721a9fef8e33/META-INF/licenses/module-mixin/LICENSE
+  D17:
+    title: LICENSE.txt, from +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8f71659370c5268d9a1dc962a46232540e8fca63462586d8efaa95aab492a208
+    path: research/private/bundled/53b1721a9fef8e33/META-INF/licenses/module-mixin/LICENSE.txt
+  D18:
+    title: LICENSE, from +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c
+    path: research/private/bundled/53b1721a9fef8e33/META-INF/licenses/module-compat/LICENSE
+  D19:
+    title: CREDITS, from +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 497d2d001f0fff346a96d5570e12e296064393f274cdd6f5b74d01a7b97ee831
+    path: research/private/bundled/53b1721a9fef8e33/META-INF/licenses/module-mixingasm/CREDITS
+  D20:
+    title: LICENSE, from +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c
+    path: research/private/bundled/53b1721a9fef8e33/META-INF/licenses/module-mixingasm/LICENSE
+  D21:
+    title: CREDITS, from +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a17c5722865d77133028117c8afba3330fc9842c73fc146991eaf6997eb38647
+    path: research/private/bundled/53b1721a9fef8e33/META-INF/licenses/module-spongemixins/CREDITS
+  D22:
+    title: LICENSE, from +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 318c84e27e7d02fe84bba0721631d5bdbfdfe5c08c18274e33114a1259375728
+    path: research/private/bundled/53b1721a9fef8e33/META-INF/licenses/module-spongemixins/LICENSE
+  D23:
+    title: LICENSE.LGPLv3, from +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ea8af5e789cb2d4e9b10bce3874982ade163b749b6bfbdb32e2df21c4d106de1
+    path: research/private/bundled/53b1721a9fef8e33/META-INF/licenses/module-spongemixins/LICENSE.LGPLv3
+  D24:
+    title: LICENSE.SpongeMixins, from +unimixins-all-1.7.10-0.1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2598da8d2c6cfeee992256dfb725b3532d95442af0b6a73ce963922db2971aea
+    path: research/private/bundled/53b1721a9fef8e33/META-INF/licenses/module-spongemixins/LICENSE.SpongeMixins
+  mr:
+    title: 'Modrinth: UniMixins'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/unimixins
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

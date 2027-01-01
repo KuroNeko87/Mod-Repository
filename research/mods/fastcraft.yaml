@@ -1,0 +1,97 @@
+schema: 2
+id: fastcraft
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of fastcraft-1.21.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 534313028fe05f39cffee217f385e222cf17ed258a95292d25982248f20d0193
+    notes: 'Version in the code: 1.21. Mod ID: FastCraft. Uses Forge.'
+  D1:
+    title: mcmod.info, from fastcraft-1.21.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7f8a997c00202b317118166196c17cd9d1309c435e2d051e889e158e027b5417
+    path: research/private/bundled/534313028fe05f39/mcmod.info
+  B2:
+    title: Static inspection of fastcraft-1.22-ctest18.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b8d9d22de4ddd8b05efe450ebb216271764c1da7073a60f0e5a9cccefd3871d7
+    notes: 'Version in the code: 0. Mod ID: FastCraft. Uses Forge.'
+  D2:
+    title: mcmod.info, from fastcraft-1.22-ctest18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da093bcda93cf1c6cee41da25ed9cdaf8477564378ad18ebebe51c3836fd2bff
+    path: research/private/bundled/b8d9d22de4ddd8b0/mcmod.info
+  B3:
+    title: Static inspection of fastcraft-1.23.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a71c6396aa3152773c1db3444eb0667e22c440ee76552306a617cacd11277840
+    notes: 'Version in the code: 0. Mod ID: FastCraft. Uses Forge.'
+  D3:
+    title: mcmod.info, from fastcraft-1.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6b91d399b92a9e7cfec49aac76f50887d287ffe115f7caf84128252ccf5daeca
+    path: research/private/bundled/a71c6396aa315277/mcmod.info
+  B4:
+    title: Static inspection of fastcraft-1.25.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 11e974ac0a0bbe1ed63eb4d0f8ecce5245e77dde8aefd78ee3c95f49b3c3c31d
+    notes: 'Version in the code: 0. Mod ID: FastCraft. Uses Forge.'
+  D4:
+    title: mcmod.info, from fastcraft-1.25.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7df6431a68356a0f8a970496580db9b82108f23133f6f46d0db9816fc0fa8aeb
+    path: research/private/bundled/11e974ac0a0bbe1e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

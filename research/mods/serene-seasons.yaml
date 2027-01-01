@@ -1,0 +1,61 @@
+schema: 2
+id: serene-seasons
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SereneSeasons-1.7.10-1.2.18.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ba433a319c260bf0176c5d8288f38b16a29a01b260836209168c0f58e03bcc05
+    notes: 'Version in the code: 1.2.18. Mod ID: sereneseasons. Uses Forge.'
+  D1:
+    title: mcmod.info, from SereneSeasons-1.7.10-1.2.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: aab0b0a302e9ec8299695174697a31426a8e238784acf88695beea078948f309
+    path: research/private/bundled/ba433a319c260bf0/mcmod.info
+  D2:
+    title: LICENSE.txt, from SereneSeasons-1.7.10-1.2.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1969da35a4ec9d24f82280fe693d656d890ad61a8b477144e8184d0969463b08
+    path: research/private/bundled/ba433a319c260bf0/LICENSE.txt
+  mr:
+    title: 'Modrinth: Serene Seasons'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/serene-seasons
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

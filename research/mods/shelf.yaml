@@ -1,0 +1,54 @@
+schema: 2
+id: shelf
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Shelf 1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ebb4a571e9e9b6abcf24a124138bc6826abf5a0304f4b965de7448c7405e94ef
+    notes: 'Version text: 1.2.5. Uses ModLoader.'
+  B2:
+    title: Static inspection of shelf-fml125-r2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0f7b604f9af85a414197922f83d3be1e390a4fe33062874f02fa6f31717ffcca
+    notes: 'Version text: 1.2.5 FML. Uses ModLoader and Forge.'
+  B3:
+    title: Static inspection of shelf-mcpc125-r1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a1654b29481363865a6212fbfc04d52a383944e7d64f3bfeda7341e76dcccd3b
+    notes: 'Version text: 1.2.5 FML. Uses Forge. Contains Minecraft classes net/minecraft/server/BlockShelf, net/minecraft/server/CraftingInventoryShelfCB,
+      net/minecraft/server/ItemShelf, net/minecraft/server/TileEntityShelf, net/minecraft/server/mod_Shelf.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

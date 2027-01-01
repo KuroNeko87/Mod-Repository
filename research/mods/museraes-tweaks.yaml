@@ -1,0 +1,35 @@
+schema: 2
+id: museraes-tweaks
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Museraes Tweaks.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: da8aaf1a6b3924b9a4e25dc013dfbfd7f5aad98bc3f2b06951a9c87627a5dbff
+    notes: Contains Minecraft classes ahx, ajp, akv, ame, cu, ep, fq, jg, jj, jz, kr, mv and 10 more.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

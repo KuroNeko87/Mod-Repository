@@ -1,0 +1,165 @@
+schema: 2
+id: opis
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Opis_1.2.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: af861bc4c6fccc5a3c2ee6cfe58514cb54e7f2fa40112c5be704c082b4630d0d
+    notes: 'Version in the code: 1.2.1. Mod ID: Opis. Uses Forge.'
+  D1:
+    title: LICENSE.txt, from Opis_1.2.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6976c88ee62b19950a70022bd8fbcc51f576fd9d7753fb3b8d10a485c624a389
+    path: research/private/bundled/af861bc4c6fccc5a/LICENSE.txt
+  D2:
+    title: mcmod.info, from Opis_1.2.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e66f1fdeb84849a44c058470d9722d91c2ee4cc2318da9a488ee015f16d300e8
+    path: research/private/bundled/af861bc4c6fccc5a/mcmod.info
+  B2:
+    title: Static inspection of Opis_1.2.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 40e47c17f87d2e050b33b2794730ef02b65a9f00901d4467ef879cabcd73c173
+    notes: 'Version in the code: 1.2.2. Mod ID: Opis. Uses Forge.'
+  D3:
+    title: LICENSE.txt, from Opis_1.2.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6976c88ee62b19950a70022bd8fbcc51f576fd9d7753fb3b8d10a485c624a389
+    path: research/private/bundled/40e47c17f87d2e05/LICENSE.txt
+  D4:
+    title: mcmod.info, from Opis_1.2.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f61c7fd7a02703309609a0ef5fc893a3e0db0fd88d33d48f8e12e09a6917395e
+    path: research/private/bundled/40e47c17f87d2e05/mcmod.info
+  B3:
+    title: Static inspection of Opis-1.2.5_1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 76905f92f829a960500ebe038924290e2757930102963920a3a347922c3402cf
+    notes: 'Version in the code: 1.2.5. Mod ID: Opis. Declares: required-after:MobiusCore@[1.2.5]. Uses Forge.'
+  D5:
+    title: mcmod.info, from Opis-1.2.5_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8e71ad045ce2095e1e3e26c10e257f2e4036380d5d5380dac758ab77b1719e94
+    path: research/private/bundled/76905f92f829a960/mcmod.info
+  D6:
+    title: LICENSE.txt, from Opis-1.2.5_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b23dec4d09a070a40e3572aac8a3f51799a24c9117d5f87974925adc3ccf2982
+    path: research/private/bundled/76905f92f829a960/LICENSE.txt
+  D7:
+    title: LICENSE, from Opis-1.2.5_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5
+    path: research/private/bundled/76905f92f829a960/license/LICENSE
+  D8:
+    title: LICENSE.dom-documentation.txt, from Opis-1.2.5_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a6dbf46a8a820e353a5ff9e559b940f2409892d853e0cc4a31dd4a54a3688a8a
+    path: research/private/bundled/76905f92f829a960/license/LICENSE.dom-documentation.txt
+  D9:
+    title: LICENSE.dom-software.txt, from Opis-1.2.5_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4cb80054a604d9fe512e8ff1152db4032ae70fe362b83e5f17c104481a44c8fa
+    path: research/private/bundled/76905f92f829a960/license/LICENSE.dom-software.txt
+  D10:
+    title: LICENSE.sax.txt, from Opis-1.2.5_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: add61f525baf71c63a6f96cc10976efecfe3ad111036048d6e3096530b709731
+    path: research/private/bundled/76905f92f829a960/license/LICENSE.sax.txt
+  D11:
+    title: README.dom.txt, from Opis-1.2.5_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1eb5ef36287b5a184476b1156bc7ec42c87e0702b28e9f0c979d09414bca389c
+    path: research/private/bundled/76905f92f829a960/license/README.dom.txt
+  D12:
+    title: README.sax.txt, from Opis-1.2.5_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f379b6af6ecfebff566986c16d463012033bcd0112a9dd0d34b294fa4fd9c9b
+    path: research/private/bundled/76905f92f829a960/license/README.sax.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

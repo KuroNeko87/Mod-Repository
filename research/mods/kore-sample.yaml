@@ -1,0 +1,61 @@
+schema: 2
+id: kore-sample
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of KoreSample-1.7.10-1.3.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1afa0981f531071bd413086f6a351a4330ec5e0c59519b24af3d132bd522fb95
+    notes: 'Version in the code: 1.7.10-1.3.2. Mod ID: koresample. Uses Forge.'
+  D1:
+    title: CHANGELOG.md, from KoreSample-1.7.10-1.3.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5abfbf11a8914d82863df7e7056c128662a6c25d7dccaffdbfaf9dce26ae34d2
+    path: research/private/bundled/1afa0981f531071b/CHANGELOG.md
+  D2:
+    title: mcmod.info, from KoreSample-1.7.10-1.3.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ff438213c28af7a119a94a24601a3c66c44fd67376f2de12146136c4d9d5eab1
+    path: research/private/bundled/1afa0981f531071b/mcmod.info
+  D3:
+    title: UNLICENSE, from KoreSample-1.7.10-1.3.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a9af3f7b85834f6274bcaba07255e0e832a3aa281cae17f1372fcdf56aff209a
+    path: research/private/bundled/1afa0981f531071b/UNLICENSE
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

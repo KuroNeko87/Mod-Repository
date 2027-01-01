@@ -1,0 +1,52 @@
+schema: 2
+id: better-ping
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BetterPing-1.7.10-1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 838910c9a37f66f1344e0f193cf1c613239938cd8f42d7372cbd6098afbb2291
+    notes: 'Version in the code: 1.0. Mod ID: BetterPing. Uses Forge.'
+  D1:
+    title: mcmod.info, from BetterPing-1.7.10-1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 794bdea72f1c3b6267af62acbd5db1d150f16deecebd908019d9dd945a8d584f
+    path: research/private/bundled/838910c9a37f66f1/mcmod.info
+  mr:
+    title: 'Modrinth: Better Ping Display [Forge/NeoForge]'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/better-ping-display
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

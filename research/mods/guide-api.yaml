@@ -1,0 +1,88 @@
+schema: 2
+id: guide-api
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Guide-API-1.7.10-1.0.1-20.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d0359053d4f8299509889d6b3632b06bdc11251b93af8aa4385b08f435316439
+    notes: 'Version in the code: 1.7.10-1.0.1-20. Mod ID: guideapi. Uses Forge.'
+  D1:
+    title: mcmod.info, from Guide-API-1.7.10-1.0.1-20.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6c096b7d247cac231d602c139965419a017642aaee8c1e4eab58c19deefbd13e
+    path: research/private/bundled/d0359053d4f82995/mcmod.info
+  B2:
+    title: Static inspection of Guide-API-1.7.10-1.0.1-22.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 57306fbeaf46966950b716bc1d18a9d65b0e16dddb1e1b5ab188931fe297ef8f
+    notes: 'Version in the code: 1.7.10-1.0.1-22. Mod ID: guideapi. Uses Forge.'
+  D2:
+    title: mcmod.info, from Guide-API-1.7.10-1.0.1-22.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1a91ad43afeebf03bc3d6434841715232b006f19557bd154fb2189767feffd07
+    path: research/private/bundled/57306fbeaf469669/mcmod.info
+  B3:
+    title: Static inspection of Guide-API-1.7.10-1.0.1-29.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 634966e3908a1ef712905701ca4301e0f7c4062d132f899eb847ea5b25e61b58
+    notes: 'Version in the code: 1.7.10-1.0.1-29. Mod ID: guideapi. Uses Forge.'
+  D3:
+    title: mcmod.info, from Guide-API-1.7.10-1.0.1-29.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d8e74ac036752cc103cd7100cdf9cac9e81b51ba220204a0a589617e9a26ece4
+    path: research/private/bundled/634966e3908a1ef7/mcmod.info
+  mr:
+    title: 'Modrinth: Guide-API'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/guide-api-legacy
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -40,6 +40,48 @@ people:
     - I1
     indirect:
     - L2
+- person: searge
+  role: author
+  claim:
+    value: Searge
+    confidence: probable
+    direct:
+    - B4
+- person: profmobius
+  role: author
+  claim:
+    value: ProfMobius
+    confidence: probable
+    direct:
+    - B4
+- person: ingiskahn
+  role: author
+  claim:
+    value: IngisKahn
+    confidence: probable
+    direct:
+    - B4
+- person: fesh0r
+  role: author
+  claim:
+    value: Fesh0r
+    confidence: probable
+    direct:
+    - B4
+- person: zeux
+  role: author
+  claim:
+    value: ZeuX
+    confidence: probable
+    direct:
+    - B4
+- person: r4wk
+  role: author
+  claim:
+    value: R4wk
+    confidence: probable
+    direct:
+    - B4
 licensing:
   class: explicit-permission
   claim:
@@ -59,6 +101,9 @@ links:
 - type: download-page
   url: https://files.minecraftforge.net/net/minecraftforge/forge/index_1.2.5.html
   state: search-extract
+- type: link-in-the-file
+  url: http://mcp.ocean-labs.de/
+  state: not-opened
 categories:
 - Loader
 wanted:
@@ -198,3 +243,143 @@ releases:
     status: complete
     gaps:
     - Hash check against the official build 152
+- id: 3.3.8
+  version:
+    value: 3.3.8
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-06-29
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 10fd28a78bcb0c445686887aca28ce45f0187b77b92ab44268a8dc2def984e55
+    original_names:
+    - Minecraft-Forge-v3.3.8-Bukkit-1.2.5.rar
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/minecraftforge?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 6.6.2.534-mc1.4.7
+  version:
+    value: 6.6.2.534
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: confirmed
+    direct:
+    - B4
+    indirect:
+    - F2
+  released:
+    value: about 2013-02-25
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B4
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B4
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires: []
+  licensing:
+    class: open-source
+    claim:
+      value: GNU LGPL
+      confidence: confirmed
+      direct:
+      - D4
+  files:
+  - sha256: 7ae860d3f7423b97b1fb5343a65fcc6866242fde23e1aa00c113dd9b61fa8187
+    original_names:
+    - forge-1.4.7-6.6.2.534-universal.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/minecraftforge?gvsn=1.4.7
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author

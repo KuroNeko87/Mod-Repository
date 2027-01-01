@@ -1,0 +1,82 @@
+schema: 2
+id: thaumic-energistics
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of thaumicenergistics-0.8.10.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 85cdee53a336ab22a2f5f70293816c3b5c42edb448d54928bec16e25561bb63f
+    notes: 'Version in the code: 0.8.10.10. Mod ID: thaumicenergistics. Declares: required-after:appliedenergistics2@[rv2-stable-1,);required-after:Thaumcraft@[4.2.3.5,);after:Waila;after:extracells.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from thaumicenergistics-0.8.10.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8f321e7c1ecf5a8931570c6e14f2710af8738204ac89c59eca1280ef4e84d8ce
+    path: research/private/bundled/85cdee53a336ab22/mcmod.info
+  B2:
+    title: Static inspection of thaumicenergistics-1.0.0.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 27cf01972d3bb37cd4ca56683b924821d142f5dc27d3d1bb46fea5fa31a1c774
+    notes: 'Version in the code: 1.0.0.5. Mod ID: thaumicenergistics. Declares: required-after:ThE-core;required-after:appliedenergistics2@[rv3-beta-1,);required-after:Thaumcraft@[4.2.3.5,);after:Waila;after:extracells.
+      Uses Forge. Needs ThE-core, which is not in the collection.'
+  D2:
+    title: mcmod.info, from thaumicenergistics-1.0.0.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c11fd4a063c91317eb20bd3180fff6dce8961132f918617fe9583c3fa6c9670f
+    path: research/private/bundled/27cf01972d3bb37c/mcmod.info
+  B3:
+    title: Static inspection of thaumicenergistics-1.1.3.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5657c17a6b8b6ad77169cbf7496d40b6ade7a846759278db162dfc61ee42a58f
+    notes: 'Version in the code: 1.1.3.0. Mod ID: thaumicenergistics. Declares: required-after:ThE-core;required-after:appliedenergistics2@[rv3-beta-1,);required-after:Thaumcraft@[4.2.3.5,);after:Waila;after:extracells.
+      Uses Forge. Needs ThE-core, which is not in the collection.'
+  D3:
+    title: mcmod.info, from thaumicenergistics-1.1.3.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 92e434815c38c2ffc13a8d26562605eb223ef44b15897f79a87775600bd2d9bd
+    path: research/private/bundled/5657c17a6b8b6ad7/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

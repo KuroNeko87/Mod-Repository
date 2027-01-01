@@ -1,0 +1,287 @@
+schema: 2
+id: inficraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of InfiCraft-1.2.5-Client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 520f0f6f337835e604eec52b074c31aa1390038ce2adf43e27ce78af294a52e6
+    notes: 'Version text: 0.3.11 Height; 0.3.12 Height; 1.0.6; 1.0.6 Prototype. Mod ID: mod_MinecraftForge. Uses
+      ModLoader and Forge. Packed inside: Mods/Flora-Soma-0.3.11.zip, Mods/Flora-Soma-0.3.12.zip, Mods/InfiBase-1.0.9.zip,
+      Mods/InfiBlocks-0.7.13.zip, Mods/InfiTools-2x2Extended-1.0.7.zip and more.'
+  D1:
+    title: Readme.txt, from InfiCraft-1.2.5-Client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4ec69ff88f61361ad36e37256c3b0a3d5b47e120076b01d063c119ec15a2ef68
+    path: research/private/bundled/520f0f6f337835e6/Readme.txt
+  D2:
+    title: CREDITS-fml.txt, from InfiCraft-1.2.5-Client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 31ec52f68b40224499d34922d9f684444fbf85b28454236cecb4350041533a99
+    path: research/private/bundled/520f0f6f337835e6/Clean Jar (Complete Base Edit Package)/CREDITS-fml.txt
+  D3:
+    title: LICENSE-fml.txt, from InfiCraft-1.2.5-Client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0aa26af4f30d160818c2483eb172363833c2f2fa7eccd37208150694d4405131
+    path: research/private/bundled/520f0f6f337835e6/Clean Jar (Complete Base Edit Package)/LICENSE-fml.txt
+  D4:
+    title: MinecraftForge-Credits.txt, from InfiCraft-1.2.5-Client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6a8b7a30c942a940ddd1715108d45489604ecbd4688347a41587c4b3ae3ed669
+    path: research/private/bundled/520f0f6f337835e6/Clean Jar (Complete Base Edit Package)/MinecraftForge-Credits.txt
+  D5:
+    title: MinecraftForge-License.txt, from InfiCraft-1.2.5-Client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 43b7f97838919135ac63f8e4e62f3df1e023348820435387b04bbd8307da2ec0
+    path: research/private/bundled/520f0f6f337835e6/Clean Jar (Complete Base Edit Package)/MinecraftForge-License.txt
+  D6:
+    title: Paulscode IBXM Library License.txt, from InfiCraft-1.2.5-Client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1f141708736e14709d0a116c12226d2674e5fe2c79a590d088a73dac8058939f
+    path: research/private/bundled/520f0f6f337835e6/Clean Jar (Complete Base Edit Package)/Paulscode IBXM Library
+      License.txt
+  D7:
+    title: Paulscode SoundSystem CodecIBXM License.txt, from InfiCraft-1.2.5-Client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 457f80e3e304b069e3d81244bc1c57ca50cc2da6dfa93a82f25f46783beb069a
+    path: research/private/bundled/520f0f6f337835e6/Clean Jar (Complete Base Edit Package)/Paulscode SoundSystem
+      CodecIBXM License.txt
+  D8:
+    title: README-fml.txt, from InfiCraft-1.2.5-Client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 25a95243ecac05ddd861acb1d5b8c5e4ee56cc7275a59b1dce485685120bd437
+    path: research/private/bundled/520f0f6f337835e6/Clean Jar (Complete Base Edit Package)/README-fml.txt
+  D9:
+    title: Readme.txt, from InfiCraft-1.2.5-Client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3a275d1e1ab95c3bf652e4bc527f110ca18a78de88301639e9e0f3231b107bf6
+    path: research/private/bundled/520f0f6f337835e6/Jar mods (Custom builds)/World-Tweaks-1.2.5-v2/Readme.txt
+  B2:
+    title: Static inspection of InfiCraft-1.2.5-Client-PreFML.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bd6bd0094e651958c00f63971720ccc5a1002f791ee5057ffeb6a62cc141f7f8
+    notes: 'Version text: 0.3.11 Height; 0.3.12 Height; 1.0.6; 1.0.6 Prototype. Uses ModLoader and Forge. Packed
+      inside: Mods/Flora-Soma-0.3.11.zip, Mods/InfiBase-1.0.9.zip, Mods/InfiBlocks-0.7.13.zip, Mods/InfiTools-2x2Extended-1.0.7.zip,
+      Mods/InfiTools-Core-3.0.7.zip and more.'
+  D10:
+    title: Readme.txt, from InfiCraft-1.2.5-Client-PreFML.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5b7a84299504efe4c71054c634fa02803b0b550d116abc714cbb3da97df06fd1
+    path: research/private/bundled/bd6bd0094e651958/Required (Custom builds)/4096-Fix-v4.0-mc1.2.5/Readme.txt
+  D11:
+    title: Readme.txt, from InfiCraft-1.2.5-Client-PreFML.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a0fa458625967a860a9e9ef7db560629a2143da1863500b8d1fdfbdf00831015
+    path: research/private/bundled/bd6bd0094e651958/Readme.txt
+  D12:
+    title: minecraftforge_credits.txt, from InfiCraft-1.2.5-Client-PreFML.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6a8b7a30c942a940ddd1715108d45489604ecbd4688347a41587c4b3ae3ed669
+    path: research/private/bundled/bd6bd0094e651958/Clean Jar (Complete Base Edit Package)/minecraftforge_credits.txt
+  D13:
+    title: Readme.txt, from InfiCraft-1.2.5-Client-PreFML.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5b7a84299504efe4c71054c634fa02803b0b550d116abc714cbb3da97df06fd1
+    path: research/private/bundled/bd6bd0094e651958/Clean Jar (Complete Base Edit Package)/Readme.txt
+  D14:
+    title: Readme.txt, from InfiCraft-1.2.5-Client-PreFML.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9c318e33dc56b008f0523abac10de4c325a4cfc51b4eb0274d696a4caa1c543e
+    path: research/private/bundled/bd6bd0094e651958/Jar mods (Custom builds)/World-Tweaks-1.2.5/Readme.txt
+  B3:
+    title: Static inspection of InfiCraft-1.2.5-Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fae9705a5284e8859518df945cf11d61f5cbd27a255ca3208401964613b1b326
+    notes: 'Version text: 1.0.9 for 1.2.5. Mod ID: mod_MinecraftForge. Uses ModLoader and Forge. Packed inside:
+      Mods/Flora-Soma-0.3.11-Server.zip, Mods/InfiBase-1.0.9.zip, Mods/InfiBlocks-0.7.13-Server.zip, Mods/InfiTools-2x2Extended-1.0.7-Server.zip,
+      Mods/InfiTools-Core-3.0.7-Server.zip and more.'
+  D15:
+    title: Readme.txt, from InfiCraft-1.2.5-Server.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 17e2d10214f4135553a27ee6131b72c44d8cdc4a33939dd4bfbdd383d205583f
+    path: research/private/bundled/fae9705a5284e885/Readme.txt
+  D16:
+    title: CREDITS-fml.txt, from InfiCraft-1.2.5-Server.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 31ec52f68b40224499d34922d9f684444fbf85b28454236cecb4350041533a99
+    path: research/private/bundled/fae9705a5284e885/Clean Jar (Complete Base Edit Package)/CREDITS-fml.txt
+  D17:
+    title: LICENSE-fml.txt, from InfiCraft-1.2.5-Server.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0aa26af4f30d160818c2483eb172363833c2f2fa7eccd37208150694d4405131
+    path: research/private/bundled/fae9705a5284e885/Clean Jar (Complete Base Edit Package)/LICENSE-fml.txt
+  D18:
+    title: MinecraftForge-Credits.txt, from InfiCraft-1.2.5-Server.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6a8b7a30c942a940ddd1715108d45489604ecbd4688347a41587c4b3ae3ed669
+    path: research/private/bundled/fae9705a5284e885/Clean Jar (Complete Base Edit Package)/MinecraftForge-Credits.txt
+  D19:
+    title: MinecraftForge-License.txt, from InfiCraft-1.2.5-Server.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 43b7f97838919135ac63f8e4e62f3df1e023348820435387b04bbd8307da2ec0
+    path: research/private/bundled/fae9705a5284e885/Clean Jar (Complete Base Edit Package)/MinecraftForge-License.txt
+  D20:
+    title: README-fml.txt, from InfiCraft-1.2.5-Server.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 25a95243ecac05ddd861acb1d5b8c5e4ee56cc7275a59b1dce485685120bd437
+    path: research/private/bundled/fae9705a5284e885/Clean Jar (Complete Base Edit Package)/README-fml.txt
+  D21:
+    title: Readme.txt, from InfiCraft-1.2.5-Server.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 655a24725a6550f5e057c5b593d06c2ce4f4981eea713a1f240d1a05c7d9e98b
+    path: research/private/bundled/fae9705a5284e885/Jar mods (Custom builds)/World-Tweaks-1.2.5-v2-Server/Readme.txt
+  B4:
+    title: Static inspection of InfiCraft-1.2.5-Server-PreFML.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fb51cd56343f44e90841ebb7c88723f3fb5122ced0a10f46b5db7b55f81b1cad
+    notes: 'Version text: 1.0.9 for 1.2.5; v4 for 1.2.5. Uses ModLoader and Forge. Packed inside: Mods/Flora-Soma-0.3.11-Server.zip,
+      Mods/InfiBase-1.0.9.zip, Mods/InfiBlocks-0.7.13-Server.zip, Mods/InfiTools-2x2Extended-1.0.7-Server.zip, Mods/InfiTools-Core-3.0.7-Server.zip
+      and more.'
+  D22:
+    title: Readme.txt, from InfiCraft-1.2.5-Server-PreFML.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2ac300eba8b4cb88fe14c6b04514aac3d0f50acda1912e27af407b3b99de96b7
+    path: research/private/bundled/fb51cd56343f44e9/Required (Custom builds)/4096-Fix-v4.0-Server-mc1.2.5/Readme.txt
+  D23:
+    title: Readme.txt, from InfiCraft-1.2.5-Server-PreFML.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 06c2f44503269aa8db3bff866ad2eed2063026067014c2de5c19e24f193b1ec6
+    path: research/private/bundled/fb51cd56343f44e9/Readme.txt
+  D24:
+    title: minecraftforge_credits.txt, from InfiCraft-1.2.5-Server-PreFML.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6a8b7a30c942a940ddd1715108d45489604ecbd4688347a41587c4b3ae3ed669
+    path: research/private/bundled/fb51cd56343f44e9/Clean Jar (Complete Base Edit Package)/minecraftforge_credits.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

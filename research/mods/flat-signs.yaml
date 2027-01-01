@@ -1,0 +1,112 @@
+schema: 2
+id: flat-signs
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of flatsigns-1.6.2-universal-1.4.0.15.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 152c2b95ccd52fee227c1a774e88df57de2359b5c075917541c9c07c15ba6bba
+    notes: 'Version in the code: 1.4.0. Mod ID: flatsigns. Declares: required-after:Forge@[9.10.0.790,);required-after:FML@[6.2.7,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from flatsigns-1.6.2-universal-1.4.0.15.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 18c44f3cc6b1bd3f355debad4d2a5fda556ff3dc3d53d8808e1b5203eaf6ca47
+    path: research/private/bundled/152c2b95ccd52fee/mcmod.info
+  D2:
+    title: LICENSE.txt, from flatsigns-1.6.2-universal-1.4.0.15.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5c040de3de96bc521fe9dd0627dbcfc17e4b76e581ae9fd8c5e9d14bc7f9e67d
+    path: research/private/bundled/152c2b95ccd52fee/LICENSE.txt
+  D3:
+    title: README.txt, from flatsigns-1.6.2-universal-1.4.0.15.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ac227f59760887271f8cfae27b0318d760db27cdba149e20aa3a9e230f0e82dc
+    path: research/private/bundled/152c2b95ccd52fee/README.txt
+  B2:
+    title: Static inspection of FlatSigns-1.7.10-universal-2.1.0.19.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b73960e3311152477a3b8fc5589631f86e8ae8a45d98a655bd7d4e662f6119f8
+    notes: 'Version in the code: 2.1.0.19. Mod ID: FlatSigns. Uses Forge.'
+  D4:
+    title: CHANGELOG.txt, from FlatSigns-1.7.10-universal-2.1.0.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f479ed145798b8d365d4633d354f927ba190f861eef7c37d763b6e8ad9b58618
+    path: research/private/bundled/b73960e331115247/CHANGELOG.txt
+  D5:
+    title: LICENSE.txt, from FlatSigns-1.7.10-universal-2.1.0.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5c040de3de96bc521fe9dd0627dbcfc17e4b76e581ae9fd8c5e9d14bc7f9e67d
+    path: research/private/bundled/b73960e331115247/LICENSE.txt
+  D6:
+    title: mcmod.info, from FlatSigns-1.7.10-universal-2.1.0.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3076910e452ae86af6124af9980054564df317525e4c8ad97ef892e8a9f5c559
+    path: research/private/bundled/b73960e331115247/mcmod.info
+  D7:
+    title: README.txt, from FlatSigns-1.7.10-universal-2.1.0.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b4e0c446813b68c59192569e225d6250b725d873c21070910f6605c500bf4fde
+    path: research/private/bundled/b73960e331115247/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

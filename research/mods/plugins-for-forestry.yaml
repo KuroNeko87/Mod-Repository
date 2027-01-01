@@ -1,0 +1,59 @@
+schema: 2
+id: plugins-for-forestry
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4.'
+  B1:
+    title: Static inspection of PluginsForForestry_1.2d_Client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a17bdd800efa093abfd744390b33a3ad0c6f280056a7078300a8fc7ab9adbb99
+    notes: Uses ModLoader and Forge.
+  B2:
+    title: Static inspection of PluginsforForestry-1.6.4-3.2.30-hotfix.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4c122eb894401a31555478dae08a3a277432e48d5482b2825c7dbe4de37ebe5e
+    notes: 'Version in the code: 3.2.30. Mod ID: PluginsforForestry. Declares: required-after:denLib;after:MineFactoryReloaded;after:BuildCraft|Core;after:Forestry.
+      Uses Forge. Needs denLib, which is not in the collection.'
+  D1:
+    title: READ_ME_IF_YOU_INTEND_TO_EDIT.txt, from PluginsforForestry-1.6.4-3.2.30-hotfix.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9f047a6449927d0c27b759831d2ef9111f440e1aedda556d3a5cdf720ecceedb
+    path: research/private/bundled/4c122eb894401a31/denoflionsx/PluginsforForestry/Dictionary/READ_ME_IF_YOU_INTEND_TO_EDIT.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

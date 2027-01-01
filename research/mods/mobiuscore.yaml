@@ -1,0 +1,165 @@
+schema: 2
+id: mobiuscore
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of MobiusCore_1.0.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e60c886e078bdd817163ce395f002b54ceb82b9dbaf9c71261b62ec8addc0e20
+    notes: 'Mod ID: MobiusCore.'
+  D1:
+    title: mcmod.info, from MobiusCore_1.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ff0ab84f0a45c6410df0343458c5ac271671d8258c765dae48db4b31a5bbc038
+    path: research/private/bundled/e60c886e078bdd81/mcmod.info
+  D2:
+    title: LICENSE.txt, from MobiusCore_1.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6976c88ee62b19950a70022bd8fbcc51f576fd9d7753fb3b8d10a485c624a389
+    path: research/private/bundled/e60c886e078bdd81/LICENSE.txt
+  B2:
+    title: Static inspection of MobiusCore_1.2.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e52bc1df83eddcf3c7c030c50b7c7279e137332e507fb41d52c6c4316236fe1c
+    notes: 'Mod ID: MobiusCore.'
+  D3:
+    title: mcmod.info, from MobiusCore_1.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 306a3e674f56844f07ee02410a0f1c57d84ee436a06eacec0d29c47981f1bb91
+    path: research/private/bundled/e52bc1df83eddcf3/mcmod.info
+  D4:
+    title: LICENSE.txt, from MobiusCore_1.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6976c88ee62b19950a70022bd8fbcc51f576fd9d7753fb3b8d10a485c624a389
+    path: research/private/bundled/e52bc1df83eddcf3/LICENSE.txt
+  B3:
+    title: Static inspection of MobiusCore_1.2.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c92898f009fa8430a7c0a8f9c9a4733db91c5819554f90c437996ba12ddd63ee
+    notes: 'Mod ID: MobiusCore.'
+  D5:
+    title: mcmod.info, from MobiusCore_1.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d7476be25f7af7801bb257fd9c573389ea21d86885d3463274cc1e2943d1d04
+    path: research/private/bundled/c92898f009fa8430/mcmod.info
+  D6:
+    title: LICENSE.txt, from MobiusCore_1.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6976c88ee62b19950a70022bd8fbcc51f576fd9d7753fb3b8d10a485c624a389
+    path: research/private/bundled/c92898f009fa8430/LICENSE.txt
+  B4:
+    title: Static inspection of MobiusCore_1.2.2_1.6.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8f2c57db5ba6ee263436d4b7c12b72565db7cdac92b8082c8220a96406c5e830
+    notes: 'Mod ID: MobiusCore.'
+  D7:
+    title: LICENSE.txt, from MobiusCore_1.2.2_1.6.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6976c88ee62b19950a70022bd8fbcc51f576fd9d7753fb3b8d10a485c624a389
+    path: research/private/bundled/8f2c57db5ba6ee26/LICENSE.txt
+  D8:
+    title: mcmod.info, from MobiusCore_1.2.2_1.6.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 497c28f002f0b137cd182ad13f45c9ad6199602c88f13ab8f35fe4e66a43130b
+    path: research/private/bundled/8f2c57db5ba6ee26/mcmod.info
+  B5:
+    title: Static inspection of MobiusCore-1.2.5_1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9bb96584505aae1c16ce93f61ca68ee75bc7d59543ea9f13c221ff9305fc6f68
+    notes: 'Mod ID: MobiusCore.'
+  D9:
+    title: mcmod.info, from MobiusCore-1.2.5_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 29559ec7ad6f147aa946e16b873fddb404ba2d45a36d04d720d9b5ffc2242318
+    path: research/private/bundled/9bb96584505aae1c/mcmod.info
+  D10:
+    title: LICENSE.txt, from MobiusCore-1.2.5_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b23dec4d09a070a40e3572aac8a3f51799a24c9117d5f87974925adc3ccf2982
+    path: research/private/bundled/9bb96584505aae1c/LICENSE.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

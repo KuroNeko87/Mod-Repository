@@ -1,0 +1,108 @@
+schema: 2
+id: highlands
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Highlands1.2.3-MC1.4.7.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b70596dc4eb2606b16dd0c817573219f3966146404013e364e5fd878cc6907fc
+    notes: 'Version in the code: 1.2.2. Mod ID: Highlands. Uses Forge.'
+  D1:
+    title: mcmod.info, from Highlands1.2.3-MC1.4.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0777ec71fcc0ebdce7d65a10c03a0b83137493d2091d0e389b78b124936ba0ad
+    path: research/private/bundled/b70596dc4eb2606b/mcmod.info
+  D2:
+    title: Readme.txt, from Highlands1.2.3-MC1.4.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5036ff628b86ac171a867ccededaaff0c86f2e9987b0f1f95f7c1097ce43098b
+    path: research/private/bundled/b70596dc4eb2606b/Readme.txt
+  B2:
+    title: Static inspection of Highlands2.1.7a_MC1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: afdba366eab2780d4ca9b1aa42311e94260ac001fe7d14cda9f2855a03351af2
+    notes: 'Version in the code: 2.1.7. Mod ID: Highlands. Declares: after:Forestry;after:MineFactoryReloaded;after:Thaumcraft;after:BuildCraft|Transport.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from Highlands2.1.7a_MC1.6.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bdb9d17f0a0721fa6505cba7346e58affff89f9e723bf89b4408e62a58774471
+    path: research/private/bundled/afdba366eab2780d/mcmod.info
+  D4:
+    title: Readme.txt, from Highlands2.1.7a_MC1.6.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 335fa32669a7b5dbb60deadc3a93fa0cf1b182a99aaa21502517091db28a1577
+    path: research/private/bundled/afdba366eab2780d/Readme.txt
+  B3:
+    title: Static inspection of Highlands-1.7.2-v-2.2.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f43d55162770e644609f4054801321ff6b83773963293a8f6e11912e6f05b514
+    notes: 'Version in the code: 2.2.3. Mod ID: Highlands. Uses Forge.'
+  D5:
+    title: mcmod.info, from Highlands-1.7.2-v-2.2.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 079895be6ef0ee7f0a3026f58ed51984b726eaf665b1fa6bb53a555f7064e603
+    path: research/private/bundled/f43d55162770e644/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

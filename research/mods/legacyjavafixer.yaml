@@ -1,0 +1,53 @@
+schema: 2
+id: legacyjavafixer
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of legacyjavafixer-1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 056720325ac2c5031691fc2dbf9bd175cb0bc95d9ab6583b23fbace5b25c564a
+    notes: Uses Forge.
+  D1:
+    title: mcmod.info, from legacyjavafixer-1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cc29de7cf2816b92b01c756e0da2bc309e947655a3032667fdea61d16a832ef2
+    path: research/private/bundled/056720325ac2c503/mcmod.info
+  mc:
+    title: 'MCArchive: legacy-java-fixer'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/legacy-java-fixer
+    group: mcarchive
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: mceconomy-2
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MCEconomy2-2.5.4.a-1.7.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f0396c85a0845c5e35839c2744b55a5baa90a7c366554c04af813fa60b012388
+    notes: 'Version in the code: 2.5.4. Mod ID: mceconomy2. Uses Forge.'
+  D1:
+    title: mcmod.info, from MCEconomy2-2.5.4.a-1.7.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9f09775073c866e9db5fc2bd8375839e670b945157333fd61879295d670c7007
+    path: research/private/bundled/f0396c85a0845c5e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

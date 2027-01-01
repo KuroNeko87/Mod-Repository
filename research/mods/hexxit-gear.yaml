@@ -1,0 +1,75 @@
+schema: 2
+id: hexxit-gear
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.7.10.'
+  B1:
+    title: Static inspection of HexxitGear-1.0-23.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6c4ac8ec8ed9a7eaf84d83ca5b4983c30eb899d36bdd7885b932259da30bdf38
+    notes: 'Version in the code: 1.5.2R1.0. Mod ID: hexxitgear. Uses Forge.'
+  D1:
+    title: LICENSE, from HexxitGear-1.0-23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c53a65c2fd561c87eaabf1072ef5dcab8653042bc15308465f52413585eb6271
+    path: research/private/bundled/6c4ac8ec8ed9a7ea/LICENSE
+  D2:
+    title: mcmod.info, from HexxitGear-1.0-23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 19e201f06ad3ec81077c9dc37aa14b963116c3e1fc28a2adc8282e11addc5b94
+    path: research/private/bundled/6c4ac8ec8ed9a7ea/mcmod.info
+  B2:
+    title: Static inspection of hexxitgear-1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5e1da6073c86e7d0e933cc27d8c074d1c66d38efa2bb96a12ece79ec8e35de17
+    notes: 'Version in the code: 1.5.2R1.0. Mod ID: hexxitgear. Uses Forge.'
+  D3:
+    title: mcmod.info, from hexxitgear-1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e2d77a59b9ae8fd8b65bc9290e248807e03c051346923f0c5c089f0ab11493cf
+    path: research/private/bundled/5e1da6073c86e7d0/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

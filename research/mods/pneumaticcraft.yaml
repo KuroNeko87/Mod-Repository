@@ -1,0 +1,81 @@
+schema: 2
+id: pneumaticcraft
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of PneumaticCraft-1.7.10-1.11.18-140-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 43f086570b5ecb56bbbabec81530e87981cc9ae8d8858bab89248c0155f3285a
+    notes: 'Mod ID: PneumaticCraft. Declares: required-after:Forge@[10.13.3.1388,);after:Forestry. Uses Forge.'
+  D1:
+    title: mcmod.info, from PneumaticCraft-1.7.10-1.11.18-140-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bf5b52273c23d557ad50bb96badd51019d2e46027b5c424b1bc4f0eaa30675bd
+    path: research/private/bundled/43f086570b5ecb56/mcmod.info
+  B2:
+    title: Static inspection of PneumaticCraft-1.7.10-1.12.7-150-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 60262b06064d38989e842a05a9ef0d8b2198d1a57ad195c7164f9efc3a9a407c
+    notes: 'Mod ID: PneumaticCraft. Declares: required-after:Forge@[10.13.3.1388,);after:Forestry;after:ComputerCraft.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from PneumaticCraft-1.7.10-1.12.7-150-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 564fc576f88e8a0889ed634358f8a31c599e29bfdae8cdc2c3c1aee473ab8372
+    path: research/private/bundled/60262b06064d3898/mcmod.info
+  B3:
+    title: Static inspection of PneumaticCraft-1.7.10-1.12.7-152-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cfc0bf8e9ea324719a10ac34a148b7b5cb9c2f9ae950b3ae7de1c580e989e3dd
+    notes: 'Mod ID: PneumaticCraft. Declares: required-after:Forge@[10.13.3.1388,);after:Forestry;after:ComputerCraft.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from PneumaticCraft-1.7.10-1.12.7-152-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2064f3edd31dce9324918bf06149be0697143c0e8c50a44f9644c76149aeec3d
+    path: research/private/bundled/cfc0bf8e9ea32471/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

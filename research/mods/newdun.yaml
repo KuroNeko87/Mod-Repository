@@ -1,0 +1,53 @@
+schema: 2
+id: newdun
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of newDun-SMP-V0.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6ac64f8c79644eff1ef576be66331e02ef97d01c7a4633c3c8f883dd2f607ebc
+    notes: 'Version text: 1.5.1 pre F. Uses ModLoader.'
+  B2:
+    title: Static inspection of newDun-V1.6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 31f49ec924d8ef1ad533899ac26b8b8f9bb2efb377f69119c75eb61825e05f42
+    notes: 'Version text: 1.5.1 pre F. Uses ModLoader.'
+  D1:
+    title: Read Me.txt, from newDun-V1.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a391319825183d3ab3f65d8ff015a4c7556a67e74adb189fc75492e8ad5f3a2
+    path: research/private/bundled/31f49ec924d8ef1a/Read Me.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

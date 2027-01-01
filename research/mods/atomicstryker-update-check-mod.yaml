@@ -1,0 +1,84 @@
+schema: 2
+id: atomicstryker-update-check-mod
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of UpdateCheckerMod_1.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4a52f66989ef3426ed1d8c69a4647cbdbc515caab284c8ba002ebe0266cae627
+    notes: 'Version in the code: 1.0.8. Mod ID: AS_UpdateCheck.'
+  D1:
+    title: changelog.txt, from UpdateCheckerMod_1.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4227f254cbf413e08549f85f4ddd1db9e06d51c022011d5649df5316955cbf0e
+    path: research/private/bundled/4a52f66989ef3426/changelog.txt
+  D2:
+    title: mcmod.info, from UpdateCheckerMod_1.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3470317f71f79938b4833b99abace040b6376575c3ffcac12e9c7e201381eee1
+    path: research/private/bundled/4a52f66989ef3426/mcmod.info
+  B2:
+    title: Static inspection of UpdateCheckerMod_1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1fa51fb3fc8ca69638195cc4cf3b01e21c43bc49c7f464b42d3b373744aa05ae
+    notes: 'Version in the code: 1.1.1. Mod ID: AS_UpdateCheck.'
+  D3:
+    title: changelog.txt, from UpdateCheckerMod_1.6.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 028772dcf762b7c6e5a714a1b6f90e51ff2036b161842af848f4d51d0c70984f
+    path: research/private/bundled/1fa51fb3fc8ca696/changelog.txt
+  D4:
+    title: mcmod.info, from UpdateCheckerMod_1.6.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a0786029ab2646e6a9c0808f2cac75754bcba90efb552bbaffe51c8e89fbc951
+    path: research/private/bundled/1fa51fb3fc8ca696/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

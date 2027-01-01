@@ -1,0 +1,44 @@
+schema: 2
+id: integrated-circuits
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of integratedcircuits-1.7.10-0.9r38.228.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 075cde23a6f51a9b543c6196da1c01af974624ac2224b343af9518904a028f99
+    notes: 'Mod ID: integratedcircuits. Declares: required-after:CodeChickenCore; after:ComputerCraft; after:ForgeMultipart@[1.1.2.332,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from integratedcircuits-1.7.10-0.9r38.228.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f5fd67e7e3ec65b67df73962a474f419c8ba4a8c358f6c415709651bd94e512
+    path: research/private/bundled/075cde23a6f51a9b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

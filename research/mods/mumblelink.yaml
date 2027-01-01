@@ -1,0 +1,62 @@
+schema: 2
+id: mumblelink
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of MumbleLinkV2.4.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 65a807836db673c52803d60af6d43be89347b8239c88ef75563ffd951648b7ff
+    notes: 'Version text: 2.4.3. Uses ModLoader.'
+  D1:
+    title: README.txt, from MumbleLinkV2.4.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 04612a576216afdf30c422a3243429c7f91bab2bf9c3795bf0302c67c9595ad8
+    path: research/private/bundled/65a807836db673c5/MumbleLink/README.txt
+  B2:
+    title: Static inspection of MumbleLinkV2.4.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 47f346dc4dfdb28560f6ed0a37b33c6f28ed0fdb8e8348c668e5c0d76e8f4c5a
+    notes: 'Version text: 2.4.4. Uses ModLoader.'
+  D2:
+    title: README.txt, from MumbleLinkV2.4.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f0c30018acad2737a7c2c9c55fb4247d01c213d3ba2d8a86c8504810cb945410
+    path: research/private/bundled/47f346dc4dfdb285/MumbleLink/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

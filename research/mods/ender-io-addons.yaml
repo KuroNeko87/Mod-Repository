@@ -1,0 +1,136 @@
+schema: 2
+id: ender-io-addons
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of EnderIOAddons-1.7.10-2.3.0.422_beta-0.9.13.041_beta.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 16fa478110db983b173a8ea21ae37e34a6ac8eb18901bbfa4b1d0700f266df7a
+    notes: 'Version in the code: 0.9.13. Mod ID: enderioaddons. Declares: required-after:Forge@[10.13.4,);required-after:endercore@[1.7.10-0.2.0.31_beta,);required-after:EnderIO@[1.7.10-2.3.0.422_beta,);after:waterhooks[1.1.2,);after:AgriCraft@[1.7.10-1.4.4,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from EnderIOAddons-1.7.10-2.3.0.422_beta-0.9.13.041_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 73badd2f813e0a5d1848b80568d389f699abfcebe4ba5fc133aa858ca0d6a38c
+    path: research/private/bundled/16fa478110db983b/mcmod.info
+  D2:
+    title: LICENSE, from EnderIOAddons-1.7.10-2.3.0.422_beta-0.9.13.041_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6
+    path: research/private/bundled/16fa478110db983b/LICENSE
+  D3:
+    title: asm-license.txt, from EnderIOAddons-1.7.10-2.3.0.422_beta-0.9.13.041_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77c6be0f08b24e94c8310fe23bdf023c06c33c57c33d9f782514582077109e1b
+    path: research/private/bundled/16fa478110db983b/asm-license.txt
+  B2:
+    title: Static inspection of EnderIOAddons-1.7.10-2.3.0.427_beta-0.10.11.54_beta.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4e730c46f10fa35a681f77a2db56bcf107193fef561546b61cadca06f83cd1f2
+    notes: 'Version in the code: 0.10.11. Mod ID: enderioaddons. Declares: required-after:Forge@[10.13.4,);required-after:endercore@[1.7.10-0.2.0.35_beta,);required-after:EnderIO@[1.7.10-2.3.0.427_beta,);after:waterhooks[1.2.1,);after:AgriCraft@[1.7.10-1.4.4,).
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from EnderIOAddons-1.7.10-2.3.0.427_beta-0.10.11.54_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8f460de8216c899c5890221beb80ab5714007f5eb7e7440bfe7bbd44d80ecd6d
+    path: research/private/bundled/4e730c46f10fa35a/mcmod.info
+  D5:
+    title: LICENSE, from EnderIOAddons-1.7.10-2.3.0.427_beta-0.10.11.54_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6
+    path: research/private/bundled/4e730c46f10fa35a/LICENSE
+  D6:
+    title: asm-license.txt, from EnderIOAddons-1.7.10-2.3.0.427_beta-0.10.11.54_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77c6be0f08b24e94c8310fe23bdf023c06c33c57c33d9f782514582077109e1b
+    path: research/private/bundled/4e730c46f10fa35a/asm-license.txt
+  B3:
+    title: Static inspection of EnderIOAddons-1.7.10-2.3.0.427_beta-0.10.13.56_beta.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 397150a9e065970d09c6d8d2a3b10e5a1c5bd756b8e6487278342923014f4d5c
+    notes: 'Version in the code: 0.10.13. Mod ID: enderioaddons. Declares: required-after:Forge@[10.13.4,);required-after:endercore@[1.7.10-0.2.0.35_beta,);required-after:EnderIO@[1.7.10-2.3.0.427_beta,);after:waterhooks[1.2.1,);after:AgriCraft@[1.7.10-1.4.4,).
+      Uses Forge.'
+  D7:
+    title: mcmod.info, from EnderIOAddons-1.7.10-2.3.0.427_beta-0.10.13.56_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3c67eadaacfced82e8c40bc5aaed4b4d9039ecd8410f16748b617bf8f997be96
+    path: research/private/bundled/397150a9e065970d/mcmod.info
+  D8:
+    title: LICENSE, from EnderIOAddons-1.7.10-2.3.0.427_beta-0.10.13.56_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6
+    path: research/private/bundled/397150a9e065970d/LICENSE
+  D9:
+    title: asm-license.txt, from EnderIOAddons-1.7.10-2.3.0.427_beta-0.10.13.56_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77c6be0f08b24e94c8310fe23bdf023c06c33c57c33d9f782514582077109e1b
+    path: research/private/bundled/397150a9e065970d/asm-license.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

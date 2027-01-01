@@ -1,0 +1,61 @@
+schema: 2
+id: simplelabels
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SimpleLabels-1.7.10-1.0-7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 35b6de94a937b01e6bbf2c5c87e0a4ba146d8fd7887fc47857a25e2c2f91c8a5
+    notes: 'Mod ID: SimpleLabels. Uses Forge.'
+  D1:
+    title: mcmod.info, from SimpleLabels-1.7.10-1.0-7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 757d1bd62c9d4a5cd317a41fb1f160d14d1291846d7825669b3a3e651ca2be6a
+    path: research/private/bundled/35b6de94a937b01e/mcmod.info
+  B2:
+    title: Static inspection of SimpleLabels-1.7.10-1.0-9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4b49fb59fa1fb79096d84033f1537bd2e4092c204249a6a2ef39b2aa5a5d193b
+    notes: 'Mod ID: SimpleLabels. Uses Forge.'
+  D2:
+    title: mcmod.info, from SimpleLabels-1.7.10-1.0-9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5bbb8a5d4a8d44c31afabf2df186a911dad6aab2d225e16f4c95fdfb3a546a87
+    path: research/private/bundled/4b49fb59fa1fb790/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

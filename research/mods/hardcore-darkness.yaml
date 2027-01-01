@@ -1,0 +1,43 @@
+schema: 2
+id: hardcore-darkness
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of HardcoreDarkness-MC1.7.10-1.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dc8f900d3ca90c5be336aae2ac12ae3853fe10317c560a208058d37359055893
+    notes: 'Version in the code: 1.7. Mod ID: HardcoreDarkness. Uses Forge.'
+  D1:
+    title: mcmod.info, from HardcoreDarkness-MC1.7.10-1.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f206bf0ea8216b84b17ac168798a8acdf3cf4345f1355b6255fb93a697d6dfe
+    path: research/private/bundled/dc8f900d3ca90c5b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

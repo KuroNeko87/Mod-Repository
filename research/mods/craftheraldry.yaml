@@ -1,0 +1,43 @@
+schema: 2
+id: craftheraldry
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CraftHeraldry 1.1.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c109afd4d6c1abf1b28a9330330600663df5510faece89143289667b62421888
+    notes: 'Version in the code: 1.1.3. Mod ID: CraftHeraldry. Uses Forge.'
+  D1:
+    title: mcmod.info, from CraftHeraldry 1.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e7c48059e6f8ac8b0f752c9ca7daa620642bf8cd3217e64c3aee3dfe3c9d3872
+    path: research/private/bundled/c109afd4d6c1abf1/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

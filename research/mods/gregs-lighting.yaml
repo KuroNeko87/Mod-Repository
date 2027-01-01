@@ -1,0 +1,98 @@
+schema: 2
+id: gregs-lighting
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of GregsLighting-1.3.1-mc1.2.5-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a345453a30ba5f062d31f4b87dbcd2f0ce8dc60890bed56f99292fb9f8ee8db9
+    notes: Uses ModLoader and Forge.
+  B2:
+    title: Static inspection of GregsLighting-1.3.1-mc1.2.5-server.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c69ff8c4105196ea4d959a01a6c95b44619f4641ad3209b1c0719234f4d698eb
+    notes: Uses ModLoader and Forge.
+  B3:
+    title: Static inspection of GregsLighting-1.3.1-mc1.2.5_docs.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cdd730058581cba9e15bb8574168f71f72f97f069a2757d6a02e52b371d56b21
+    notes: 'Uses ModLoader and Forge. Packed inside: GregsLighting-Client.jar, GregsLighting-Server.jar.'
+  D1:
+    title: README.html, from GregsLighting-1.3.1-mc1.2.5_docs.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f2b2c6db53ec988556164481fe82d6eeed23c7e754cca7a9e7c59f2046061ead
+    path: research/private/bundled/cdd730058581cba9/README.html
+  B4:
+    title: Static inspection of GregsLighting-1.9.1-mc1.6.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e59720ab2b2b839cf134f2749f5f39e1a4ba9e2ca4a558dd5adf7b704a2989bb
+    notes: 'Version in the code: 1.9.1. Mod ID: GregsLighting. Uses Forge.'
+  B5:
+    title: Static inspection of GregsLighting-1.11.2-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b70f9b3f6042c70233de67747bd0553152f1cd9c9019538b778ae8f29a02a491
+    notes: 'Version in the code: 1.11.2. Mod ID: GregsLighting. Uses Forge.'
+  D2:
+    title: mcmod.info, from GregsLighting-1.11.2-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7cff735faddf0fbfa966e821df2998be1efae81d7feaac9d0d2c17b55c9dd75d
+    path: research/private/bundled/b70f9b3f6042c702/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

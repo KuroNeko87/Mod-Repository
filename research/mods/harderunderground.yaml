@@ -1,0 +1,63 @@
+schema: 2
+id: harderunderground
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of 1.7.10-HarderUnderground-10.17.0a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d2fa0e21732c2629184bb92c72ae2abd4021a4d95b65d336bef210b5d24c769e
+    notes: 'Version in the code: 10.17.0a. Mod ID: HarderUnderground. Declares: required-after:HardLib@[10.17,].
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from 1.7.10-HarderUnderground-10.17.0a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 65d5a5f4cc710fa4586a91fa1e380b0fccaa4bbb08fbd299b67fa0745d199842
+    path: research/private/bundled/d2fa0e21732c2629/mcmod.info
+  B2:
+    title: Static inspection of 1.7.10-HarderUnderground-15.26.2a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 97b6eb5c4585cfbacc50f04c065b9da5d9e8d86593ee4f47e0b332132a5b5125
+    notes: 'Version in the code: 15.26.2a. Mod ID: HarderUnderground. Declares: required-after:HardLib@[15.26,].
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from 1.7.10-HarderUnderground-15.26.2a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d452d7505f0c725d564b45360707c6f982fd62fecf0428bd348b7b4bd91732ae
+    path: research/private/bundled/97b6eb5c4585cfba/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

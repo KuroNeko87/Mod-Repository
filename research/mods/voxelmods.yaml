@@ -1,0 +1,62 @@
+schema: 2
+id: voxelmods
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of voxelcommon.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2d23ce596ff04285f729a60a57efe7bfbbb414cd68d127a10b25a385fa2f79e1
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of VoxelMenu.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8f83d8c08da35f65a00ac728fb3577b476ea2206141e788443e3adaafe66c5cf
+    notes: No descriptive text found.
+  B3:
+    title: Static inspection of voxelpacket.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 125206df6550d9f8d9a86b87957a2a7b7d993932c06ed23e36965ac246a5ccd3
+    notes: No descriptive text found.
+  B4:
+    title: Static inspection of voxelplayer.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 403cc4b836a79276f26917b58ff190c73ee297cb21b55d10c1b95b639e54b7fe
+    notes: No descriptive text found.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

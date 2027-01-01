@@ -1,0 +1,200 @@
+schema: 2
+id: redlogic
+record_level: full
+name:
+  value: RedLogic
+  confidence: confirmed
+  direct:
+  - D4
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Replacement for RP2 Wiring, Logic and Control"'
+people:
+- person: immibis
+  role: author
+  claim:
+    value: immibis
+    confidence: confirmed
+    direct:
+    - D4
+licensing:
+  class: open-source
+  claim:
+    value: MIT License
+    confidence: confirmed
+    direct:
+    - D1
+relations: []
+external_ids:
+  modrinth:
+    slug: redlogic
+    url: https://modrinth.com/mod/redlogic
+releases:
+- id: 57.3.1
+  version:
+    value: 57.3.1
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D4
+  released:
+    value: about 2014-03-08
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: immibis-core
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 497cf94200211a816c2d4db2a39450d11d8de5259324cb0fda08df55ddb048ca
+    original_names:
+    - redlogic-57.3.1.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/redlogic/version/HlqEHqH6
+      hash: sha1:75bb946884449662f24c806708788bdae1884655
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 59.1.13
+  version:
+    value: 59.1.13
+    confidence: confirmed
+    direct:
+    - D6
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D6
+  released:
+    value: about 2025-04-14
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: immibis-core
+    claim:
+      value: Required ([59.1.0,])
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: aab979b90697f6be116f5cbc89f029940f1a389bc8971360421331e606bba4e0
+    original_names:
+    - redlogic-59.1.13.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Technology
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1852277-152-redlogic-wip-replacement-for-rp2-wiringlogiccontrollighting/
+  state: not-opened

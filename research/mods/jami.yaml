@@ -1,0 +1,44 @@
+schema: 2
+id: jami
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of JAMI-1.6.4-1.0.13.122.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5ae9529af12e35f6f4b778412a84076eabd047395910959b4e78ea4372abe02f
+    notes: 'Version in the code: 1.0.13.122. Mod ID: JAMI. Declares: required-after:Forge@[9.11.1.965,);after:*;.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from JAMI-1.6.4-1.0.13.122.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 351629d06a950fc8818c251f79ee05268bcb58550755c1b16e52c32d7e41a15b
+    path: research/private/bundled/5ae9529af12e35f6/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

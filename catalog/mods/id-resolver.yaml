@@ -105,11 +105,163 @@ releases:
     gaps:
     - Exact release date
     - Original terms
+- id: 1.4.6.1-mc1.4.7
+  version:
+    value: 1.4.6.1
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-12-31
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: coremods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the core mods in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 07c46c92cd19a1dabf930f2630fd9fd53c868ace63001a47dce673c41cfa40de
+    original_names:
+    - IDResolver-1.4.6.1.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.5.2.0-mc1.5.2
+  version:
+    value: 1.5.2.0
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D2
+  released:
+    value: about 2013-07-24
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: coremods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the core mods in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 9c70a7114e2e235abb238d3c65ac512b6c68c790c05f365044df15395bf662c1
+    original_names:
+    - IDResolver-1.5.2.0.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
 categories:
 - Utility
 links:
 - type: original-thread
   url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1274300-1-5-1-id-resolver-finally-updated
   state: search-extract
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/366377-IDResolver/
+  state: not-opened
 wanted:
 - The normal (non-RAW) build

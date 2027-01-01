@@ -42,6 +42,9 @@ links:
 - type: download-page
   url: http://www.eloraam.com/download-redpower/
   state: not-opened
+- type: link-in-the-file
+  url: http://www.eloraam.com/
+  state: not-opened
 categories:
 - Redstone
 - Technology
@@ -207,3 +210,455 @@ releases:
     direct:
     - T1
     note: Listed for pr5.
+- id: 2.0p
+  version:
+    value: 2.0p
+    confidence: confirmed
+    direct:
+    - B8
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-07-19
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B8
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B8
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B8
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 341a26ceb7bb539901ffeb066a0802fbd7544506f43aa463988f4a47714eb24c
+    original_names:
+    - redpower-all-2.0p5b2-mcpc1.2.5-r15.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: r5b2
+  version:
+    value: r5b2
+    confidence: confirmed
+    direct:
+    - B9
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F2
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2012-05-20
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B9
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B9
+  licensing:
+    class: restrictive
+    claim:
+      value: All rights reserved
+      confidence: probable
+      direct:
+      - mr
+      note: As shown on Modrinth today.
+  files:
+  - sha256: 1801c4742077821364890360d8effca8a2c58d1d656e6aae8282e3c7bb19547f
+    original_names:
+    - RedPowerControl-Server-2.0pr5b2.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/redpower2-control/version/hi8LQP7o
+      hash: sha1:3d5ef726d6566ed2cff2d59e6454dc7448dd0da2
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:1801c4742077821364890360d8effca8a2c58d1d656e6aae8282e3c7bb19547f
+      checked: '2027-01-01'
+      note: Listed there as "RedPowerControl-Server-2.0pr5b2.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: e917fd15366b15dbfe75a776ad8e2b0d4bd712ea97a2ef73397dd13ee12ae4a6
+    original_names:
+    - RedPowerCore-Server-2.0pr5b2.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/redpower2-core/version/WUJy08Hy
+      hash: sha1:68b0cc9c1d36606b22feb9f316efb8e48ef0126a
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:e917fd15366b15dbfe75a776ad8e2b0d4bd712ea97a2ef73397dd13ee12ae4a6
+      checked: '2027-01-01'
+      note: Listed there as "RedPowerCore-Server-2.0pr5b2.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: aa68f84add412b8c767a948215dd993d51efd276bd3b5e53e754fee4dc47f84a
+    original_names:
+    - RedPowerLighting-Server-2.0pr5b2.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/redpower2-lighting/version/8RXXEoL6
+      hash: sha1:2aa9f5c30fa515400c93004f314f936c84a44cdf
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:aa68f84add412b8c767a948215dd993d51efd276bd3b5e53e754fee4dc47f84a
+      checked: '2027-01-01'
+      note: Listed there as "RedPowerLighting-Server-2.0pr5b2.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 6d89e74e40e846695a33864d232b4aed41041bfc685c539b17b009d2132858bb
+    original_names:
+    - RedPowerLogic-Server-2.0pr5b2.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/redpower2-logic/version/pIz3Ex91
+      hash: sha1:ce6209298e531ece8e206a583251cfec31a1706b
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:6d89e74e40e846695a33864d232b4aed41041bfc685c539b17b009d2132858bb
+      checked: '2027-01-01'
+      note: Listed there as "RedPowerLogic-Server-2.0pr5b2.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: f8dc8cad60fd0671e46fe00d1350e77bd4e1962776ed349021f5297a74b08b50
+    original_names:
+    - RedPowerMachine-Server-2.0pr5b2.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/redpower2-machine/version/S1D7pFhJ
+      hash: sha1:e6f711129bd6fc59d26c3fcbba6cf53c57688bb4
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:f8dc8cad60fd0671e46fe00d1350e77bd4e1962776ed349021f5297a74b08b50
+      checked: '2027-01-01'
+      note: Listed there as "RedPowerMachine-Server-2.0pr5b2.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 89a801826204d15b8f606b748ea2b46265840ba865fa41d0f7b1fc11c9d14849
+    original_names:
+    - RedPowerWiring-Server-2.0pr5b2.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/redpower2-wiring/version/hiLkFFSB
+      hash: sha1:cac22055372cd84971d35bb4ed57ef0a9418305d
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:89a801826204d15b8f606b748ea2b46265840ba865fa41d0f7b1fc11c9d14849
+      checked: '2027-01-01'
+      note: Listed there as "RedPowerWiring-Server-2.0pr5b2.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 4b7fa9ea71fbc7ea2c54e7d1ab02399718531bf575c799df6f66fbd1f283cfac
+    original_names:
+    - RedPowerWorld-Server-2.0pr5b2.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/redpower2-world/version/DdaIcAX6
+      hash: sha1:aff38fce1a7696c0fdfc2438c8d7af1eccbf3b3e
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.2.5
+      hash: sha256:4b7fa9ea71fbc7ea2c54e7d1ab02399718531bf575c799df6f66fbd1f283cfac
+      checked: '2027-01-01'
+      note: Listed there as "RedPowerWorld-Server-2.0pr5b2.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 2.0-mc1.4.7
+  version:
+    value: '2.0'
+    confidence: confirmed
+    direct:
+    - D2
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F2
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2012-12-20
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B16
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B16
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B16
+  licensing:
+    class: restrictive
+    claim:
+      value: All rights reserved
+      confidence: probable
+      direct:
+      - mr
+      note: As shown on Modrinth today.
+  files:
+  - sha256: 92638a55df978caf89cf824e1196d12ef2eb5c9c187954257d0030a122efa05a
+    original_names:
+    - redpowercore.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/redpower2-core/version/bixwcHlj
+      hash: sha1:7a047afc4e19148b0cb327f04c0397241a051734
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: a1d5f4b69b7efdb967eed3c4c56fc33bfe68cbcd13381fc38d3768b7cdecf5b9
+    original_names:
+    - redpowerdigital.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/redpower2-digital/version/QtfVbXnA
+      hash: sha1:72170a09e7e9459d648bc47304ec0de73d7a3adb
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 533cb509fdc6cb7c28419b9dba78bdff9fd93eb54bf6a3036c39e378f9c0f975
+    original_names:
+    - redpowermechanical.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/redpower2-mechanical/version/fmqDcdtN
+      hash: sha1:2bd1288dd1c00c19140387dfc1c7614ad1a5019f
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 2.0-mc1.7.10
+  version:
+    value: '2.0'
+    confidence: confirmed
+    direct:
+    - D5
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B19
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B19
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B19
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 453b1413b0ce8a96efccd0d7bdc369567406acfa4f23062b5c2e549dc5650465
+    original_names:
+    - RedPower-2.0pr7-dirty.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/rp2?gvsn=1.7.10
+      hash: sha256:453b1413b0ce8a96efccd0d7bdc369567406acfa4f23062b5c2e549dc5650465
+      checked: '2027-01-01'
+      note: Listed there as "RedPower-2.0pr7-dirty.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms

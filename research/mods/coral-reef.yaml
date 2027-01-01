@@ -1,0 +1,53 @@
+schema: 2
+id: coral-reef
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of coral-reef-1.2.5-forge-client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e2505134b6221f550c80545cf98fb6d81e6e9d69e110333be4387d9491c8446c
+    notes: 'Version text: 1.3. Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of coral-reef-1.2.5-forge-server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c22dd78b5a89192066b6ebcd5b284601331941a780b3d9af60a5ceff552140d3
+    notes: 'Version text: 1.3. Uses ModLoader and Forge.'
+  B3:
+    title: Static inspection of coralreef-1.2.5r2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c9d30effe362826b394f5acfa1ad032b91c04df745bfa1f48c53ca413937bfc4
+    notes: 'Version text: 1.2.x - By q3hardcore; 1.69.10. Uses ModLoader.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

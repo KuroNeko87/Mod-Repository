@@ -1,6 +1,6 @@
 schema: 2
 id: redpower-2
-status: complete
+status: active
 sources:
   F1:
     title: File name, folder and stored dates
@@ -112,6 +112,180 @@ sources:
     rights: private-research
     url: https://modrinth.com/mod/redpower2-control/version/2.0pr5b2
     notes: Lists Core and Wiring as required. An unofficial 2022 upload.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.7.10.'
+  B8:
+    title: Static inspection of redpower-all-2.0p5b2-mcpc1.2.5-r15.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 341a26ceb7bb539901ffeb066a0802fbd7544506f43aa463988f4a47714eb24c
+    notes: 'Version text: 2.0pr5b2. Uses Forge. Contains Minecraft classes net/minecraft/server/RedPowerBase, net/minecraft/server/RedPowerBase$1,
+      net/minecraft/server/RedPowerControl, net/minecraft/server/RedPowerCore, net/minecraft/server/RedPowerCore$1,
+      net/minecraft/server/RedPowerCore$2, net/minecraft/server/RedPowerLighting, net/minecraft/server/RedPowerLogic,
+      net/minecraft/server/RedPowerMachine, net/minecraft/server/RedPowerMachine$1, net/minecraft/server/RedPowerWiring,
+      net/minecraft/server/RedPowerWiring$1 and 15 more.'
+  D1:
+    title: Mae-Changelog.txt, from redpower-all-2.0p5b2-mcpc1.2.5-r15.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d0a1df1224b5576cfa0dbf5f2357cc16ffbf73d3beb296206d313255e6ed0256
+    path: research/private/bundled/341a26ceb7bb5399/Mae-Changelog.txt
+  B9:
+    title: Static inspection of RedPowerControl-Server-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1801c4742077821364890360d8effca8a2c58d1d656e6aae8282e3c7bb19547f
+    notes: 'Version text: 2.0pr5b2. Uses ModLoader and Forge.'
+  B10:
+    title: Static inspection of RedPowerCore-Server-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e917fd15366b15dbfe75a776ad8e2b0d4bd712ea97a2ef73397dd13ee12ae4a6
+    notes: 'Version text: 2.0pr5b2. Uses ModLoader and Forge.'
+  B11:
+    title: Static inspection of RedPowerLighting-Server-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: aa68f84add412b8c767a948215dd993d51efd276bd3b5e53e754fee4dc47f84a
+    notes: 'Version text: 2.0pr5b2. Uses ModLoader and Forge.'
+  B12:
+    title: Static inspection of RedPowerLogic-Server-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6d89e74e40e846695a33864d232b4aed41041bfc685c539b17b009d2132858bb
+    notes: 'Version text: 2.0pr5b2. Uses ModLoader and Forge.'
+  B13:
+    title: Static inspection of RedPowerMachine-Server-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f8dc8cad60fd0671e46fe00d1350e77bd4e1962776ed349021f5297a74b08b50
+    notes: 'Version text: 2.0pr5b2. Uses ModLoader and Forge.'
+  B14:
+    title: Static inspection of RedPowerWiring-Server-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 89a801826204d15b8f606b748ea2b46265840ba865fa41d0f7b1fc11c9d14849
+    notes: 'Version text: 2.0pr5b2. Uses ModLoader and Forge.'
+  B15:
+    title: Static inspection of RedPowerWorld-Server-2.0pr5b2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4b7fa9ea71fbc7ea2c54e7d1ab02399718531bf575c799df6f66fbd1f283cfac
+    notes: 'Version text: 2.0pr5b2. Uses ModLoader and Forge.'
+  B16:
+    title: Static inspection of redpowercore.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 92638a55df978caf89cf824e1196d12ef2eb5c9c187954257d0030a122efa05a
+    notes: 'Version in the code: 2.0pr6. Mod ID: RedPowerCore. Uses Forge.'
+  D2:
+    title: mcmod.info, from redpowercore.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b27c42b38b050e43817a3cd5f8ea4e1e4866da7b692c7f9be23116538fbf142e
+    path: research/private/bundled/92638a55df978caf/mcmod.info
+  B17:
+    title: Static inspection of redpowerdigital.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a1d5f4b69b7efdb967eed3c4c56fc33bfe68cbcd13381fc38d3768b7cdecf5b9
+    notes: 'Version in the code: 2.0pr6. Mod ID: RedPowerCore. Declares: required-after:RedPowerBase. Uses Forge.'
+  D3:
+    title: mcmod.info, from redpowerdigital.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b27c42b38b050e43817a3cd5f8ea4e1e4866da7b692c7f9be23116538fbf142e
+    path: research/private/bundled/a1d5f4b69b7efdb9/mcmod.info
+  B18:
+    title: Static inspection of redpowermechanical.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 533cb509fdc6cb7c28419b9dba78bdff9fd93eb54bf6a3036c39e378f9c0f975
+    notes: 'Version in the code: 2.0pr6. Mod ID: RedPowerCore. Declares: required-after:RedPowerBase. Uses Forge.'
+  D4:
+    title: mcmod.info, from redpowermechanical.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b27c42b38b050e43817a3cd5f8ea4e1e4866da7b692c7f9be23116538fbf142e
+    path: research/private/bundled/533cb509fdc6cb7c/mcmod.info
+  B19:
+    title: Static inspection of RedPower-2.0pr7-dirty.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 453b1413b0ce8a96efccd0d7bdc369567406acfa4f23062b5c2e549dc5650465
+    notes: 'Version in the code: 2.0pr6. Mod ID: RedPowerCore. Uses Forge.'
+  D5:
+    title: mcmod.info, from RedPower-2.0pr7-dirty.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 17471c8e4b2a37eb293843d14aa1c54bc8d5e4e4de149ef1dfbaeb6082e430ac
+    path: research/private/bundled/453b1413b0ce8a96/mcmod.info
+  mr:
+    title: 'Modrinth: RedPower 2 Control'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/redpower2-control
+    group: modrinth
 searches:
 - where: Web search
   query: mcarchive.net mods redpower 2.0pr5b2
@@ -123,6 +297,26 @@ searches:
   date: '2026-12-27'
   result: partial
   note: Release post found; no terms.
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: found
   language: en
 questions: []
 next: None needed beyond the change notes.

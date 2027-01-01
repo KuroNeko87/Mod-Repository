@@ -1,0 +1,43 @@
+schema: 2
+id: anti-id-conflict
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of AntiIdConflict-1.3.5-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5253d2a934791587dd998727516a4cf1986a2f76947851929f57895a2531f45d
+    notes: 'Version in the code: 1.3.5. Mod ID: antiidconflict. Uses Forge.'
+  D1:
+    title: mcmod.info, from AntiIdConflict-1.3.5-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 61fa76b7cd837f86f8035b2e79e9f82340da7116dbb75469bb1112c0395c2c01
+    path: research/private/bundled/5253d2a934791587/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

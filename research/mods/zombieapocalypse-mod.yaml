@@ -1,0 +1,62 @@
+schema: 2
+id: zombieapocalypse-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of ZombieApocalypse Mod-1.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7d7bb6e1b44980a1f047053c7bcc5bb0d9f976d94015559ecd2369f1b261958b
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of ZombieApocalypse Mod-1.1 Lite.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 589fa595c81d17f64e3ed2fc8d72a1a2392464dbfdf6e468f20cff3c76693851
+    notes: No descriptive text found.
+  B3:
+    title: Static inspection of ZombieApocalypse Mod-1.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 09af1d4bfbb77855748b6d5a89f71d0a9a1974447256697235f4edc4c57c7cd4
+    notes: No descriptive text found.
+  B4:
+    title: Static inspection of ZombieApocalypse Mod-1.2.1 Lite.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 453e099da8181d8961e55d24928dd798b89f50fbcef643a7e063a498aa04e196
+    notes: No descriptive text found.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

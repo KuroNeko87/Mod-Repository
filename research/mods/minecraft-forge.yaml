@@ -1,6 +1,6 @@
 schema: 2
 id: minecraft-forge
-status: complete
+status: active
 sources:
   F1:
     title: File name, folder and stored dates
@@ -124,6 +124,96 @@ sources:
     capture: notes-only
     rights: private-research
     url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1279775-1-2-5-forge-mine-blade-battlegear-discontinued
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7.'
+  B3:
+    title: Static inspection of Minecraft-Forge-v3.3.8-Bukkit-1.2.5.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 10fd28a78bcb0c445686887aca28ce45f0187b77b92ab44268a8dc2def984e55
+    notes: Uses Forge.
+  B4:
+    title: Static inspection of forge-1.4.7-6.6.2.534-universal.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7ae860d3f7423b97b1fb5343a65fcc6866242fde23e1aa00c113dd9b61fa8187
+    notes: 'Mod ID: mcp. Uses ModLoader and Forge. Contains Minecraft classes a, aam, aaq, aax, abb, abc, abe, abf,
+      abk, abo, abt, abw and 199 more.'
+  D1:
+    title: MinecraftForge-Credits.txt, from forge-1.4.7-6.6.2.534-universal.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5fc41ae88f55c4d628eac94bfe9abd201480f88db7430f155e960eab0d775612
+    path: research/private/bundled/7ae860d3f7423b97/MinecraftForge-Credits.txt
+  D2:
+    title: MinecraftForge-License.txt, from forge-1.4.7-6.6.2.534-universal.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4c7bfcde67a63591cffb1f091d41727c0ce9116b5d31946533d6638bc6d20d0c
+    path: research/private/bundled/7ae860d3f7423b97/MinecraftForge-License.txt
+  D3:
+    title: CREDITS-fml.txt, from forge-1.4.7-6.6.2.534-universal.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 82a605573cda8ca645c34b4188cbe2692562e4bae2a2a2c32c234dab7433a5cf
+    path: research/private/bundled/7ae860d3f7423b97/CREDITS-fml.txt
+  D4:
+    title: LICENSE-fml.txt, from forge-1.4.7-6.6.2.534-universal.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3a883fe29d8d8a14555de6c921f137355d9cb016552325c345707a4851baf477
+    path: research/private/bundled/7ae860d3f7423b97/LICENSE-fml.txt
+  D5:
+    title: README-fml.txt, from forge-1.4.7-6.6.2.534-universal.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8c47ba19e861bf74fd15737eedcb0f5d6482220860f588cd27615e2f8b3d2448
+    path: research/private/bundled/7ae860d3f7423b97/README-fml.txt
+  D6:
+    title: Paulscode IBXM Library License.txt, from forge-1.4.7-6.6.2.534-universal.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b57c4d07985924730f216093010db50867049905f7e786fde4ccd1b847755c5f
+    path: research/private/bundled/7ae860d3f7423b97/Paulscode IBXM Library License.txt
+  D7:
+    title: Paulscode SoundSystem CodecIBXM License.txt, from forge-1.4.7-6.6.2.534-universal.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f0ea3b08e16c2b031c8d94d92d53a993e3d567ee77f8e8d4b0d67456f39059a0
+    path: research/private/bundled/7ae860d3f7423b97/Paulscode SoundSystem CodecIBXM License.txt
 searches:
 - where: Web search
   query: mcarchive.net Minecraft Forge 1.2.5 3.4.9.171
@@ -133,6 +223,21 @@ searches:
 - where: MCArchive
   query: minecraftforge, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

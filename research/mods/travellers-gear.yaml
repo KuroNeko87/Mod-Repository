@@ -1,0 +1,81 @@
+schema: 2
+id: travellers-gear
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of TravellersGear-1.7.10-1.16.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 40d6b8c92ed74bf608394cc2744ba5e9bb629d1e8f813b2ba115aa569046c761
+    notes: 'Version in the code: 1.16.4. Mod ID: TravellersGear. Declares: required-after:Baubles;before:WitchingGadgets.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from TravellersGear-1.7.10-1.16.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d9e8f042a01445d6de16594a4b06b753682a1d59369c630c043862093c62c7b6
+    path: research/private/bundled/40d6b8c92ed74bf6/mcmod.info
+  D2:
+    title: credits.md, from TravellersGear-1.7.10-1.16.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c8c9a01c0f96d2f0c4b92a9c5a3303e8cb491bc18357c8f443ed316f50dd90b2
+    path: research/private/bundled/40d6b8c92ed74bf6/assets/travellersgear/lang/credits.md
+  B2:
+    title: Static inspection of TravellersGear-1.7.10-1.16.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f4bc72fb618cfcb682c4d8b63cd379daf8f3e75d784778a6b7a511ab786923df
+    notes: 'Version in the code: 1.16.6. Mod ID: TravellersGear. Declares: required-after:Baubles;before:WitchingGadgets.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from TravellersGear-1.7.10-1.16.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 25bb7553dcf4fee7937ad1e09cdb38f4ffced97470599c2948645576ad69f3d5
+    path: research/private/bundled/f4bc72fb618cfcb6/mcmod.info
+  D4:
+    title: credits.md, from TravellersGear-1.7.10-1.16.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 86c312a8b8b170ffc094434c23bb71a23922cbe078c8c54fd95a6df70bff8296
+    path: research/private/bundled/f4bc72fb618cfcb6/assets/travellersgear/lang/credits.md
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

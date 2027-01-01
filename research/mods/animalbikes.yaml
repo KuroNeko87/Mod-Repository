@@ -1,0 +1,44 @@
+schema: 2
+id: animalbikes
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of AnimalBikes_1.2.5_MLMP.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6c644071b5a8b43313dba01e0830fc17e23326a23ba8e30cdf59041729912c8b
+    notes: Uses ModLoader.
+  B2:
+    title: Static inspection of AnimalBikes_1.2.5_MLMP_Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ae31f3efc42627881cadb79d7d403ba48dd9a6778f1733a19a279fa16fd3b1c3
+    notes: Uses ModLoader.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

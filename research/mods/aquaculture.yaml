@@ -1,0 +1,43 @@
+schema: 2
+id: aquaculture
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Aquaculture-1.7.10-1.2.6.21.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 71f197bf934f2f92f832b4db68cc818232bbe0c6be6fdc10d5a9baac78d540fa
+    notes: 'Version in the code: 1.2.6. Mod ID: Aquaculture. Uses Forge.'
+  D1:
+    title: mcmod.info, from Aquaculture-1.7.10-1.2.6.21.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5d2683ff84d004cb9d9c3e7e5edc806a8fdd1318ee3f02ee7c6f3e071333c98e
+    path: research/private/bundled/71f197bf934f2f92/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

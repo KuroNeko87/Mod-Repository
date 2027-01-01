@@ -1,0 +1,52 @@
+schema: 2
+id: neat
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Neat 1.0-1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 40431f50a6dd02164a14e05f1422ead34e5a7f54a44f7feff475c4334a1be278
+    notes: 'Version in the code: GRADLE:VERSION-GRADLE:BUILD. Mod ID: Neat. Uses Forge.'
+  D1:
+    title: mcmod.info, from Neat 1.0-1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0ccccc60101ac519d4aedde3134ee9ea352ed5febe6dc6f7cfc063a76624f076
+    path: research/private/bundled/40431f50a6dd0216/mcmod.info
+  mr:
+    title: 'Modrinth: Neat'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/neat
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

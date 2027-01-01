@@ -1,6 +1,6 @@
 schema: 2
 id: not-enough-items
-status: complete
+status: active
 sources:
   F1:
     title: File name, folder and stored dates
@@ -56,6 +56,168 @@ sources:
     url: https://mcarchive.net/mods/nei?gvsn=1.2.5
     group: mcarchive
     notes: Shows 1.2.1, 1.2.2.3 and 1.3; two files hidden.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of NotEnoughItems-Client 1.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8156eafd2aac91a308de6e8d2c9379a7e640aa959b40648f11cc46e61e229903
+    notes: 'Version text: 1.3. Uses ModLoader and Forge. Contains Minecraft classes gb.'
+  B4:
+    title: Static inspection of NotEnoughItems-Server+1.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d695baca90aad9ebf3f3b70d024eb0bd58390de749f458a978ff21ab288c0702
+    notes: 'Version text: 1.3. Uses ModLoader and Forge.'
+  B5:
+    title: Static inspection of notenoughitems-server-1.2.2.3-bukkit-mcpc-1.2.5-r3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: da31e8d4c4202eb2b381ac567057efe9a8b04a167e667dc1a0ad8c30731f4e51
+    notes: 'Version text: 1.2.2.3. Uses Forge. Contains Minecraft classes net/minecraft/server/ItemMobSpawner, net/minecraft/server/Packager,
+      net/minecraft/server/mod_NotEnoughItems.'
+  B6:
+    title: Static inspection of NotEnoughItems 1.4.7.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3395d9d9721eb6116ac45ea10db97237860c61ae6b1e05dab7b03429bcd096dc
+    notes: 'Mod ID: NotEnoughItems. Uses Forge. Contains Minecraft classes avf.'
+  D1:
+    title: mcmod.info, from NotEnoughItems 1.4.7.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2784b21de16fdf62846eee433bd0fdfc6936c95dc3ec35705389af46b0f066cd
+    path: research/private/bundled/3395d9d9721eb611/mcmod.info
+  B7:
+    title: Static inspection of NotEnoughItems 1.5.2.28.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 605aa7a6243ce22f7a6c4d7633d63b52201d8b40f1fc69a70423673368577672
+    notes: 'Mod ID: NotEnoughItems. Uses Forge. Contains Minecraft classes ayl.'
+  D2:
+    title: mcmod.info, from NotEnoughItems 1.5.2.28.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cf8e772afd55c8e8056671de761f8371caa120e64ffea0824ed41d0b4b0ae9b8
+    path: research/private/bundled/605aa7a6243ce22f/mcmod.info
+  B8:
+    title: Static inspection of NotEnoughItems-1.6.4-1.6.1.9-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0b93216b7c94f7e797875ed3382f59123e275403d8bc828d5a889090ab9920bb
+    notes: 'Mod ID: NotEnoughItems. Uses Forge.'
+  D3:
+    title: mcmod.info, from NotEnoughItems-1.6.4-1.6.1.9-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bb287fa4304ecc18c8151f49407e9a3b34f46efe98e93f184f203e9fcd47e344
+    path: research/private/bundled/0b93216b7c94f7e7/mcmod.info
+  B9:
+    title: Static inspection of NotEnoughItems-1.7.10-1.0.4.107-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 664e4e72dd046fb87400a5f357e5d46c409b812cbb73f237cdb337fd9c13a132
+    notes: 'Mod ID: NotEnoughItems. Uses Forge.'
+  B10:
+    title: Static inspection of NotEnoughItems-1.7.10-1.0.5.111-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5f9e53894206f96568decbf765c5f966471a18867721690729b3fb0796791d15
+    notes: 'Mod ID: NotEnoughItems. Uses Forge.'
+  B11:
+    title: Static inspection of NotEnoughItems-1.7.10-1.0.5.118-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e79ac392c04f26f603ec2c39c244cc3d60ad722c5b9015f91b029a39e510d9b9
+    notes: 'Mod ID: NotEnoughItems. Uses Forge.'
+  B12:
+    title: Static inspection of NotEnoughItems-1.7.10-1.0.5.120-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3ebbc2f82b61812aa158375005a47da4d450bec870860fcbf015a64de74cde1c
+    notes: 'Mod ID: NotEnoughItems. Uses Forge.'
+  B13:
+    title: Static inspection of NotEnoughItems-2.8.15-GTNH.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5a8895c39312a1ff168c93c86a50e87402153644f7eb11c41fa9002ee6024bf1
+    notes: 'Mod ID: NotEnoughItems. Uses Forge.'
+  D4:
+    title: mcmod.info, from NotEnoughItems-2.8.15-GTNH.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: be706a4ab89f5c09522aa50b30198ecc0b34142440e89986a977e88627a78e69
+    path: research/private/bundled/5a8895c39312a1ff/mcmod.info
+  D5:
+    title: LICENSE.txt, from NotEnoughItems-2.8.15-GTNH.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    path: research/private/bundled/5a8895c39312a1ff/META-INF/LICENSE.txt
+  mr:
+    title: 'Modrinth: Not Enough Items'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/nei
+    group: modrinth
 searches:
 - where: Web search
   query: mcarchive.net Not Enough Items 1.3.0.1 CodeChickenCore
@@ -67,6 +229,36 @@ searches:
   date: '2026-12-27'
   result: unavailable
   note: Redirect loop on two attempts; search extract read.
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: found
   language: en
 questions: []
 next: Compare the 1.2.2.4 copy with the author's download.

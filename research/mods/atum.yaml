@@ -1,0 +1,43 @@
+schema: 2
+id: atum
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Atum-1.7.10-0.6.77.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 247000362a4213a2fea84677cdf6776c7ef2e7f4b13eaa0d75c28bb6ecfa5916
+    notes: 'Version in the code: 0.6. Mod ID: atum. Declares: required-after:Forge@[10.13.0.1199,);. Uses Forge.'
+  D1:
+    title: mcmod.info, from Atum-1.7.10-0.6.77.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3b9647c199377e6d5b2ba9f7c59c98011764c16875dc3ff45aa60ed24fae8d10
+    path: research/private/bundled/247000362a4213a2/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

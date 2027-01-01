@@ -37,10 +37,83 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/ee2?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B2:
+    title: Static inspection of EE2ClientV1.4.6.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0fbd1de0a62fc8ab3ca7c80802b9184cbb548fba77dd2d4920244d2c1ccd31d3
+    notes: 'Mod ID: mod_EE. Uses ModLoader and Forge.'
+  D2:
+    title: mcmod.info, from EE2ClientV1.4.6.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3ed6619d70ea2fd80532a83b896973a3ee2310248b4cdac7a2ce42332c0e53fa
+    path: research/private/bundled/0fbd1de0a62fc8ab/mcmod.info
+  B3:
+    title: Static inspection of EE2ModV1.4.3.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 422ddebd04c9326584eb2168690af8e821e9d58e284499157cd54f32f7fb72dc
+    notes: Uses ModLoader and Forge.
+  B4:
+    title: Static inspection of EE2ServerV1.4.6.5-bukkit-mcpc-1.2.5-r5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d7ee1a045bd747683fbc29ece2c924a6fea4053b986d077866729c49a8d94fcc
+    notes: Uses Forge. Contains Minecraft classes net/minecraft/server/EEProxy, net/minecraft/server/EEProxy$TTGroup,
+      net/minecraft/server/mod_EE.
+  B5:
+    title: Static inspection of EE2ServerV1.4.6.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e0826c53ff07951dc5bd77961a328812e7da475edc270fd1782bf48ff165c1f9
+    notes: Uses ModLoader and Forge.
+  mr:
+    title: 'Modrinth: Equivalent Exchange 2'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/ee2
+    group: modrinth
 searches:
 - where: MCArchive
   query: ee2, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

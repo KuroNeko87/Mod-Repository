@@ -1,0 +1,61 @@
+schema: 2
+id: cooking-for-blockheads
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of cookingbook-mc1.7.10-1.0.134.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 502e217015ac18516adaae975d1049f6069ef800d63e1445862e2b89ad6c41ca
+    notes: 'Mod ID: cookingbook. Uses Forge.'
+  D1:
+    title: mcmod.info, from cookingbook-mc1.7.10-1.0.134.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f8a17ba83d41e553e9fa2927bd75b917b200ab5a59a1c2de9f6167236ccd0bdd
+    path: research/private/bundled/502e217015ac1851/mcmod.info
+  B2:
+    title: Static inspection of cookingbook-mc1.7.10-1.0.140.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5330bb9a3bc813d22d4e72100e558dafec79ac2e75e70b768208a6a770ed372a
+    notes: 'Mod ID: cookingbook. Uses Forge.'
+  D2:
+    title: mcmod.info, from cookingbook-mc1.7.10-1.0.140.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 574173e8ed955aa870ab864f303c557d31e36b156e237a0f35b34b6f4c8c4832
+    path: research/private/bundled/5330bb9a3bc813d2/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

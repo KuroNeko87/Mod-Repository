@@ -1,0 +1,52 @@
+schema: 2
+id: relocationfmp
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ForgeRelocationFMP-0.0.1.2-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6a06ed9bd528e67e733eae02912fa4c25b525d3766cf932c5223c1949342eaf7
+    notes: 'Mod ID: RelocationFMP.'
+  D1:
+    title: Changelog, from ForgeRelocationFMP-0.0.1.2-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d7fdd831f2ed703b7a334d01df72a04b4456373b05b4a007c473b0ebce908f4b
+    path: research/private/bundled/6a06ed9bd528e67e/Changelog
+  D2:
+    title: mcmod.info, from ForgeRelocationFMP-0.0.1.2-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 60e7219cd5972896da940c488a9c02a2992058c3f33d34cb3b7c1813d9f6ce0b
+    path: research/private/bundled/6a06ed9bd528e67e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

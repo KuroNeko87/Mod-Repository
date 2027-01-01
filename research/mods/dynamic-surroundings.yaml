@@ -1,0 +1,80 @@
+schema: 2
+id: dynamic-surroundings
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of DynamicSurroundings-1.7.10-1.0.4.2BETA.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1c9fc8e062dd6effb9ba5fc898831f5f0db2e0bc07c1b0d741c5c322b811c67e
+    notes: 'Version in the code: 1.0.4.2BETA. Mod ID: dsurround. Uses Forge.'
+  D1:
+    title: mcmod.info, from DynamicSurroundings-1.7.10-1.0.4.2BETA.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3a24600bad88de91a0d1bd601b2bc7f7ed9866d9d1451c0c5cf4adf0b1f914eb
+    path: research/private/bundled/1c9fc8e062dd6eff/mcmod.info
+  B2:
+    title: Static inspection of DynamicSurroundings-1.7.10-1.0.5.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7ba87171885cb79d6173d9a2c6dce375c3193be51dd4d006984fd0af21feea17
+    notes: 'Version in the code: 1.0.5.6. Mod ID: dsurround. Uses Forge.'
+  D2:
+    title: mcmod.info, from DynamicSurroundings-1.7.10-1.0.5.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6fc55f7774b71dbb2635645cbd68c5c121b87b2e7c686315b5932eb92ea15d82
+    path: research/private/bundled/7ba87171885cb79d/mcmod.info
+  B3:
+    title: Static inspection of DynamicSurroundings-1.7.10-1.0.6.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6cb53f4d96b2c165bdf11095ab8dd46a07cc662a1dd5c73c59573a533b58d9f2
+    notes: 'Version in the code: 1.0.6.4. Mod ID: dsurround. Declares: required-after:Forge@[10.13.4.1614,). Uses
+      Forge.'
+  D3:
+    title: mcmod.info, from DynamicSurroundings-1.7.10-1.0.6.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 822d1a495f6de268f1ba2eccd9523595f986ac073acfefe0b909dbc0f16cd7c7
+    path: research/private/bundled/6cb53f4d96b2c165/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

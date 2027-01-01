@@ -1,0 +1,121 @@
+schema: 2
+id: bundled-java-libraries
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of ejml-0.23.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a0250933fe8cc6a44eb098016d4dadaba7746a27efc3d5a7f4f4c9bf247cfe09
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of scala-library.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b616fa1b3c22c66b50cb6ca28dff6c6341f2ac1cba170ebaa0a7b5d09c220af8
+    notes: No descriptive text found.
+  B3:
+    title: Static inspection of slick-util.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d725e8600879defd415474dbf7276a88bfc10fa3373d613a5b4c7ed264d4b0a6
+    notes: No descriptive text found.
+  B4:
+    title: Static inspection of commons-codec-1.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ad19d2601c3abf0b946b5c3a4113e226a8c1e3305e395b90013b78dd94a723ce
+    notes: No descriptive text found.
+  D1:
+    title: LICENSE.txt, from commons-codec-1.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5
+    path: research/private/bundled/ad19d2601c3abf0b/META-INF/LICENSE.txt
+  B5:
+    title: Static inspection of commons-compress-1.8.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5fca136503f86ecc6cb61fbd17b137d59e56b45c7a5494e6b8fd3cabd4697fbd
+    notes: No descriptive text found.
+  D2:
+    title: LICENSE.txt, from commons-compress-1.8.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+    path: research/private/bundled/5fca136503f86ecc/META-INF/LICENSE.txt
+  B6:
+    title: Static inspection of EJML-core-0.26.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ee7840eb553b850bdb32ed5be6194936f02f2cb2c9b915e4996312ec4a812588
+    notes: No descriptive text found.
+  B7:
+    title: Static inspection of js.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: eb4cbd05a48ee4448825da229e94115e68adc6c5638d29022914e1178c60a6c4
+    notes: No descriptive text found.
+  D3:
+    title: LICENSE.txt, from js.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ada0787f27b581e024972a18b51db92c8e8508d0f05017d104a1c70a61b59951
+    path: research/private/bundled/eb4cbd05a48ee444/LICENSE.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

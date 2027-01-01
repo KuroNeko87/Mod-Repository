@@ -1,0 +1,43 @@
+schema: 2
+id: unicodefontfixer
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of UnicodeFontFixer-1.1.12-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 470e4e89fa86c76ce4235ec1cbadbd15842c9b9359f2e10a1b91c1f43ef1d325
+    notes: 'Mod ID: UnicodeFontFixer. Uses Forge.'
+  D1:
+    title: mcmod.info, from UnicodeFontFixer-1.1.12-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a8f80001fc817c7b08aa3741cfbd131208956ec385f04f1426c7281d12fc824
+    path: research/private/bundled/470e4e89fa86c76c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

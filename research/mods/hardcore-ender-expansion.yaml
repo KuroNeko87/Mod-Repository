@@ -1,0 +1,71 @@
+schema: 2
+id: hardcore-ender-expansion
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of HardcoreEnderExpansion  MC-1.7.10  v1.8.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 34035825a967b34d9b130c19d462e993e789660dd35804aab2357d1fc95c5bbf
+    notes: 'Mod ID: HardcoreEnderExpansion. Uses Forge.'
+  D1:
+    title: mcmod.info, from HardcoreEnderExpansion  MC-1.7.10  v1.8.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 092c802ff9b71e28bc16b6b812dec65ba6fd2da4223be3421786c932355f43e6
+    path: research/private/bundled/34035825a967b34d/mcmod.info
+  B2:
+    title: Static inspection of HardcoreEnderExpansion  MC-1.7.10  v1.8.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2884bb70ba5edaa133981bbf6dae087c47bcef655f93567252f18421138a9693
+    notes: 'Mod ID: HardcoreEnderExpansion. Uses Forge.'
+  D2:
+    title: mcmod.info, from HardcoreEnderExpansion  MC-1.7.10  v1.8.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2b3df3a6b44b547b0eb29a7613e21dcb5229044f58959163e497955f4573ce45
+    path: research/private/bundled/2884bb70ba5edaa1/mcmod.info
+  mr:
+    title: 'Modrinth: Hardcore Ender Expansion'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/hardcore-ender-expansion
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Open the address stored in the file, or search for the original forum thread.

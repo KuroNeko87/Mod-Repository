@@ -1,0 +1,61 @@
+schema: 2
+id: journeymap-unlimited-edition
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of JourneyMap3.3.2_Unlimited_MC1.6.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4f7d6ddaeb1db4e6f8533f738d13ae11a1c22ba8d6a9168fef24387300563c96
+    notes: 'Version in the code: 3.3.2. Mod ID: journeymap. Uses Forge.'
+  D1:
+    title: changelog.txt, from JourneyMap3.3.2_Unlimited_MC1.6.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 88c57f74c3651ef3440bc59a99f7146d743bc329f18dc6db5f09f762c9d0477f
+    path: research/private/bundled/4f7d6ddaeb1db4e6/changelog.txt
+  D2:
+    title: license.txt, from JourneyMap3.3.2_Unlimited_MC1.6.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 685f2c9bebed01d9fee29edf3c3e05b125d5d60cd22ffad05d990ec0e289ac08
+    path: research/private/bundled/4f7d6ddaeb1db4e6/license.txt
+  D3:
+    title: mcmod.info, from JourneyMap3.3.2_Unlimited_MC1.6.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c9d2f47141a4205fa0814bc5162e6fc135f4b44749e92628b2037350e6bf5e3f
+    path: research/private/bundled/4f7d6ddaeb1db4e6/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

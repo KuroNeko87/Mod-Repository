@@ -1,0 +1,44 @@
+schema: 2
+id: eat-the-animals
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Eat-the-animals-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f3f97dc783e7feb5af7147d7dfcbef23cdc9f027647207350092aa22b9aa0788
+    notes: 'Version text: Eat the animals 1.2.5. Uses ModLoader.'
+  B2:
+    title: Static inspection of Eat-the-animals-1.2.5-Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 07f21c4f7901fba4c9d4ff34071d9c4d220d700d0a1b4ff7b66b34000b248d9c
+    notes: 'Version text: Eat the animals 1.2.5. Uses ModLoader. Contains Minecraft classes id, ih, kp.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

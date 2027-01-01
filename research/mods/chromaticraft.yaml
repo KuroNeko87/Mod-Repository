@@ -1,0 +1,98 @@
+schema: 2
+id: chromaticraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ChromatiCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6a4f47d91fc1992d11e028a6950d4bec85fbefb50f371f55ac2bb83a347e1a8a
+    notes: 'Mod ID: ChromatiCraft. Declares: required-after:DragonAPI. Uses Forge.'
+  D1:
+    title: license.txt, from ChromatiCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/6a4f47d91fc1992d/license.txt
+  D2:
+    title: mcmod.info, from ChromatiCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f70e798ca727fc14e71ca45b91108ae91972a8c049b08a9eecc2c8da62ca185
+    path: research/private/bundled/6a4f47d91fc1992d/mcmod.info
+  D3:
+    title: License.txt, from ChromatiCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/6a4f47d91fc1992d/Reika/ChromatiCraft/License.txt
+  B2:
+    title: Static inspection of ChromatiCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5093bb87cdd40e368f5b7abd469218bc625bed40ae8ab30b8a729d0f3129be9f
+    notes: 'Mod ID: ChromatiCraft. Declares: required-after:DragonAPI. Uses Forge.'
+  D4:
+    title: license.txt, from ChromatiCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/5093bb87cdd40e36/license.txt
+  D5:
+    title: mcmod.info, from ChromatiCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 83562a61c4f657966917debf850deee4ba6f1516a2b66ded66940ae949573e55
+    path: research/private/bundled/5093bb87cdd40e36/mcmod.info
+  D6:
+    title: License.txt, from ChromatiCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/5093bb87cdd40e36/Reika/ChromatiCraft/License.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

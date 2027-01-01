@@ -1,0 +1,44 @@
+schema: 2
+id: extra-big-ass-villages
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of extra-big-ass-villages-1.2.5Client.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3702e2361aed5bfd932749227729df87d343b1825722aa8818d50299e6bbed42
+    notes: Contains Minecraft classes an.
+  B2:
+    title: Static inspection of extra-big-ass-villages-1.2.5Server.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f3f234cadf609509d8a3671cdeb4468fc7387d709cb0fe48320461f35ff1383c
+    notes: Contains Minecraft classes au.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

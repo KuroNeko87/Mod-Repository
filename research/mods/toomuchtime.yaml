@@ -1,0 +1,44 @@
+schema: 2
+id: toomuchtime
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of TooMuchTime-1.7.10-2.4.0.B3-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 72ccfe39efab48744862cd60a89913cd0e0605284eb58561eb43af9942b2f3b8
+    notes: 'Version in the code: 2.4.0. Mod ID: TooMuchTime. Declares: after:BiomesOPlenty; required-after:Forge@[10.13.0.1180,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from TooMuchTime-1.7.10-2.4.0.B3-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 605ead6b1a1964da484d476e0ccffe90200e2c004726c7fcc286574d89ec1630
+    path: research/private/bundled/72ccfe39efab4874/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

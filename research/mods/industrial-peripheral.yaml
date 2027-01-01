@@ -1,0 +1,44 @@
+schema: 2
+id: industrial-peripheral
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of industrialperipheral-1.7.10-1.02public-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2e45a6d936bba82cf8fa39a11aa2af49cef34839e38779b857bdd8a0d63057ad
+    notes: 'Version in the code: 1.02. Mod ID: IndustrialPeripheral. Declares: required-after:ComputerCraft@[1.74,);required-after:IC2@[2.0,);required-after:Forge@[9.10,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from industrialperipheral-1.7.10-1.02public-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2b570df992ecf15e8ecd91eb7624f05889cfc90a09ae2c89a694963d617cc80b
+    path: research/private/bundled/2e45a6d936bba82c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,44 @@
+schema: 2
+id: thaumic-exploration
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of Thaumic Exploration 0.5.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2cfbac9c7433c8833c4814cb37f7a59ca80969dc2f5860d0b1a970289ca212ba
+    notes: 'Version in the code: 0.4.0. Mod ID: ThaumicExploration. Declares: required-after:Thaumcraft;after:ThaumicTinkerer.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Thaumic Exploration 0.5.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dbfdd4e50939536315e2078cc059338ece6ef4b60c823ec7b73596a4de4d269b
+    path: research/private/bundled/2cfbac9c7433c883/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

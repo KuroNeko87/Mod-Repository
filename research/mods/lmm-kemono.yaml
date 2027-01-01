@@ -1,0 +1,44 @@
+schema: 2
+id: lmm-kemono
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of littleMaidMob-KemonoMdl1.6.2a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8b261b8d8994adfe71ca90458ef9381773183406be812c8f46a95cb72ade06d8
+    notes: No descriptive text found.
+  D1:
+    title: readme.txt, from littleMaidMob-KemonoMdl1.6.2a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9dbf16baaf014637080d991bd6d4d34e4bc789d7653ac64f7a69c4d306b9415a
+    path: research/private/bundled/8b261b8d8994adfe/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

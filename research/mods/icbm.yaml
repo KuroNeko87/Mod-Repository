@@ -1,0 +1,36 @@
+schema: 2
+id: icbm
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of ICBM-Development-1.4.2.246.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 81da262e20f011c9bc7d86748ca64b27d0e715803a6015dc4af92e83889c0bda
+    notes: 'Version in the code: 1.4.2. Mod ID: ICBM. Declares: after:ResonantInduction|Atomic;required-after:ResonantEngine.
+      Uses Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,49 @@
+schema: 2
+id: mobconfinement
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.6.4.'
+  B1:
+    title: Static inspection of MobConfinement-1.4.6-1.0.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dba8fa57b9f07b6c8d65dc7c87db4b87600d027310fe60d99298484b49900701
+    notes: 'Version text: 1.4.6-1.0.0. Uses ModLoader.'
+  B2:
+    title: Static inspection of MobConfinement-1.6.2-v1.1.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b1e7db64acc43bf914bafc45327b8b60f298d2f4985c501fb36b7811707f4de0
+    notes: 'Version in the code: 1.1.0. Mod ID: ayamitsu.mobconfinement.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

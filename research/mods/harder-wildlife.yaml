@@ -1,0 +1,82 @@
+schema: 2
+id: harder-wildlife
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of 1.7.10-HarderWildlife-10.17.0a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f80d84b7e1cae738c136acab33e13a8cd3518a16e928e3a8ca8e11c1e881f4fb
+    notes: 'Version in the code: 10.17.0a. Mod ID: HarderWildlife. Declares: required-after:HardLib@[10.17,]. Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from 1.7.10-HarderWildlife-10.17.0a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6be21feae946eb7198df1b832beb61761f7c75adf1407bebdf261331c3465805
+    path: research/private/bundled/f80d84b7e1cae738/mcmod.info
+  B2:
+    title: Static inspection of 1.7.10-HarderWildlife-15.26.1b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9d2755d4e9fe7e363054bcfd524a519b75331ea2a65e76369a3e8ef400d78c8c
+    notes: 'Version in the code: 15.26.1b. Mod ID: HarderWildlife. Declares: required-after:HardLib@[15.26,]. Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from 1.7.10-HarderWildlife-15.26.1b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a7abb5b426fe6bf6290ba4ba5039af67147d64b4548f7dded4c0735b7206f861
+    path: research/private/bundled/9d2755d4e9fe7e36/mcmod.info
+  B3:
+    title: Static inspection of 1.7.10-HarderWildlife-15.26.1d.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5a0537ec1dc84549a5692706f36aed18357b3bd06038d860e58aeb246ba22485
+    notes: 'Version in the code: 15.26.1d. Mod ID: HarderWildlife. Declares: required-after:HardLib@[15.26,]. Uses
+      Forge.'
+  D3:
+    title: mcmod.info, from 1.7.10-HarderWildlife-15.26.1d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 19fbf3733882a3ee8ff0f361058bc620c64a88825da17a9eea8d8f28674fef87
+    path: research/private/bundled/5a0537ec1dc84549/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

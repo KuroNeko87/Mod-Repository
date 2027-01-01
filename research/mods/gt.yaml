@@ -1,0 +1,45 @@
+schema: 2
+id: gt
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of GT-PlusPlus-1.7.02.09.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c1bac751f2a5294adda00dcbc01760e3f9cef744e3f4da6066711db98160c135
+    notes: 'Version in the code: 1.7.02.09. Mod ID: miscutils. Declares: required-after:Forge; after:TConstruct;
+      after:PlayerAPI; after:dreamcraft; after:IC2; after:ihl; after:psychedelicraft; after:gregtech; after:Forestry;
+      after:MagicBees; after:CoFHCore; after:Growthcra. Uses Forge.'
+  D1:
+    title: mcmod.info, from GT-PlusPlus-1.7.02.09.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 41efd33b5e33922589fdef687ffbc4918e053fcbb75dd23258669715d631bcc6
+    path: research/private/bundled/c1bac751f2a5294a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.
