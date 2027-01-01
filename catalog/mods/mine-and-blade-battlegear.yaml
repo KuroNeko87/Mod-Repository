@@ -17,6 +17,20 @@ people:
     confidence: confirmed
     direct:
     - T1
+- person: gotolink
+  role: author
+  claim:
+    value: GotoLink
+    confidence: confirmed
+    direct:
+    - D4
+- person: coolalias
+  role: author
+  claim:
+    value: coolAlias
+    confidence: confirmed
+    direct:
+    - D7
 licensing:
   class: restrictive
   claim:
@@ -41,6 +55,15 @@ links:
 - type: original-thread
   url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1279775-1-2-5-forge-mine-blade-battlegear-discontinued
   state: read
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/895339-
+  state: not-opened
+- type: link-in-the-file
+  url: http://minecraft.curseforge.com/mc-mods/mb-battlegear-2/
+  state: not-opened
+- type: link-in-the-file
+  url: http://www.curse.com/mc-mods/minecraft/mb-battlegear-2
+  state: not-opened
 categories:
 - Combat
 wanted:
@@ -160,3 +183,444 @@ releases:
       direct:
       - T1
     with: Dynamic Lights, More Enchanting, Tropicraft, Armor Stand, Aether
+- id: 2.6.1
+  version:
+    value: 2.6.1
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-04-14
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 777d2930bd01ff4cb47c937e2a0607a09466aa0c1dc78570e3b7195c6b8435bf
+    original_names:
+    - 1.2.5-battlegear-2.6.1.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 2.7.8.2
+  version:
+    value: 2.7.8.2
+    confidence: confirmed
+    direct:
+    - B3
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-06-18
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 9f64d0c6114f20ed7c6351d25e41c14581be92210d0130dca93a575962f41a15
+    original_names:
+    - 1.2.5-Mine-Blade-Battlegear-2.7.8.2.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.8.0.1
+  version:
+    value: 2.8.0.1
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-06-24
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 038e06836c74bc8665836d8ec6eaac2c89dcb897fce56bb079479d2a97f2cd27
+    original_names:
+    - 1.2.5-Mine-Blade-Battlegear-2.8.0.1.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.0.5.3-mc1.6.4
+  version:
+    value: 1.0.5.3
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B5
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: open-source
+    claim:
+      value: GNU GPL
+      confidence: confirmed
+      direct:
+      - D3
+  files:
+  - sha256: 7487f2a1ed4f41d6a4175e8386c023fa3d3f77070cb2d1df1e72e9190a268d23
+    original_names:
+    - 1.6.4-MB_Battlegear2-Bullseye-1.0.5.3.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 1.0.8.2-mc1.7.10
+  version:
+    value: 1.0.8.2
+    confidence: confirmed
+    direct:
+    - D7
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D7
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B6
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B6
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B6
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 67d720ab63e2d1f3687ea6b74a5033e76f997c0646301cdef6dc0d867ea7c719
+    original_names:
+    - 1.7.10-MB_Battlegear2-Bullseye-1.0.8.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.0.8.3-mc1.7.10
+  version:
+    value: 1.0.8.3
+    confidence: conflicting
+    direct:
+    - D10
+    indirect:
+    - F2
+    alternatives:
+    - value: 1.0.8.3
+      from: file name
+    - value: 1.0.8.2
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D10
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 99cfba97ff9eb7d7290f59390ba9b6e34ae06586e2fcc9c67e41ffa87aeb1cba
+    original_names:
+    - 1.7.10-MB_Battlegear2-Bullseye-1.0.8.3.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms

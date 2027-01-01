@@ -1,0 +1,106 @@
+schema: 2
+id: gendustry
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of gendustry-mc164-1.1.1.64.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7f59981b8c2b619a27338f51b6bbb624ce18d20dc5165e9fbfe7be3a546eb73b
+    notes: 'Version in the code: 1.1.1.64. Mod ID: gendustry. Declares: required-after:Forestry@[2.3.1.0,);after:BuildCraft|energy;after:BuildCraft|Silicon;after:IC2;after:CoFHCore;after:BinnieCore;after:ExtraBees;after:ExtraTrees;after:MineFactoryReloaded;required-after:.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from gendustry-mc164-1.1.1.64.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5185f14d5bf002fc8960d2d2cfec72bf46cc058a5907397941d150068bf79faf
+    path: research/private/bundled/7f59981b8c2b619a/mcmod.info
+  B2:
+    title: Static inspection of gendustry-mc164-1.1.1.hotfix1.68.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 53692431d10ef8099fed31d73289506b99feff761d579dd8d8ddd7b3f0c0d0e1
+    notes: 'Version in the code: 1.1.1.hotfix1.68. Mod ID: gendustry. Declares: required-after:Forestry@[2.3.1.0,);after:BuildCraft|energy;after:BuildCraft|Silicon;after:IC2;after:CoFHCore;after:BinnieCore;after:ExtraBees;after:ExtraTrees;after:MineFactoryReloaded;required-after:.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from gendustry-mc164-1.1.1.hotfix1.68.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d8e6db2c6b45149e5e1ace35c1600d079b16a899a8a028ca73a34919bcea947c
+    path: research/private/bundled/53692431d10ef809/mcmod.info
+  B3:
+    title: Static inspection of gendustry-mc164-1.1.3.fix1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3faae58cdc8dd30b75d1ce8ae1fc8bd9df18d41c04e6f66e1f1778c84a059976
+    notes: 'Version in the code: 1.1.3.fix1. Mod ID: gendustry. Declares: required-after:Forestry@[2.3.1.0,);after:BuildCraft|energy;after:BuildCraft|Silicon;after:IC2;after:CoFHCore;after:BinnieCore;after:ExtraBees;after:ExtraTrees;after:MineFactoryReloaded;required-after:.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from gendustry-mc164-1.1.3.fix1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2443fec6ef72b8eaf15e2441fe8b89b584496180f8e7123e6375610b3587f2ca
+    path: research/private/bundled/3faae58cdc8dd30b/mcmod.info
+  B4:
+    title: Static inspection of gendustry-1.6.4.135-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fecf3da51213d75ba7089c400744840d2fba0ac1c0ac51c04fec7aa31e32e764
+    notes: 'Version in the code: 1.6.4.135. Mod ID: gendustry. Declares: required-after:Forestry@[4.0.0.0,);after:BuildCraft|energy;after:BuildCraft|Silicon;after:IC2;after:CoFHCore;after:BinnieCore;after:ExtraBees;after:ExtraTrees;after:MineFactoryReloaded;after:MagicBees.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from gendustry-1.6.4.135-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33a289d36d3503b17d5f1d9c6dbef453b5344e0216fa661ca4af33ffba2ca1f7
+    path: research/private/bundled/fecf3da51213d75b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

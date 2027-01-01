@@ -1,0 +1,44 @@
+schema: 2
+id: fm-debugmod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of FM_DebugMod_1.2.5v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8c388073d379da2261010a49a57c5dfb079f8c6a08255b60db1c015ac08d9914
+    notes: Contains Minecraft classes aiy, fe, net/minecraft/client/Minecraft.
+  D1:
+    title: README.txt, from FM_DebugMod_1.2.5v1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c2320017b313832e0f17a4217ee4617864278923a758254be9056793b87a89d5
+    path: research/private/bundled/8c388073d379da22/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: twitchtv-irc-mod-reborn
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of TwitchTV IRC Mod Reborn v1.1 For Minecraft 1.6.2 - 1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 803222232b19e8b6eb981f954de0095c5428aa7465e4f760828a5c175dd0cf5a
+    notes: 'Mod ID: TwitchTVIRCModReborn.'
+  D1:
+    title: mcmod.info, from TwitchTV IRC Mod Reborn v1.1 For Minecraft 1.6.2 - 1.6.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1f9c99989e3411d4a71a41852f9aaa4a23c162c10455c2401f0d9bdf29ff3564
+    path: research/private/bundled/803222232b19e8b6/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

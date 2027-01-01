@@ -1,0 +1,262 @@
+schema: 2
+id: d3core
+record_level: full
+name:
+  value: D3Core
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: library
+summary: 'In the author''s words: "DoubleDoor Development Core"'
+people:
+- person: dries007
+  role: author
+  claim:
+    value: Dries007
+    confidence: confirmed
+    direct:
+    - D1
+- person: doubledoor-team
+  role: author
+  claim:
+    value: Doubledoor team
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: open-source
+  claim:
+    value: BSD license
+    confidence: confirmed
+    direct:
+    - D4
+relations: []
+external_ids: {}
+releases:
+- id: 1.1.0.29
+  version:
+    value: 1.1.0.29
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: BSD license
+      confidence: confirmed
+      direct:
+      - D4
+  files:
+  - sha256: abc3087dd342d7447cad3758439b1b8b8e29b48f8839dd6baa529d08235d2932
+    original_names:
+    - D3Core-1.7.10-1.1.0.29.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 1.1.0.31
+  version:
+    value: 1.1.0.31
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: open-source
+    claim:
+      value: BSD license
+      confidence: confirmed
+      direct:
+      - D4
+  files:
+  - sha256: f1ba3c3e6b0ca8d5c75596248e80a064677bf4dc693d30b70597816fc1d3f356
+    original_names:
+    - D3Core-1.7.10-1.1.0.31.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 1.1.2.41
+  version:
+    value: 1.1.2.41
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: open-source
+    claim:
+      value: BSD license
+      confidence: confirmed
+      direct:
+      - D4
+  files:
+  - sha256: 38aee4a10b90180c32fb8c5dc425c1e20e44c1737eab893969d2a4249381bfb1
+    original_names:
+    - D3Core-1.7.10-1.1.2.41.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Library
+links:
+- type: link-in-the-file
+  url: https://github.com/DoubleDoorDevelopment/D3Core
+  state: not-opened

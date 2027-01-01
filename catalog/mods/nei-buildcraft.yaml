@@ -209,6 +209,71 @@ releases:
     - Exact release date
     - Original terms
     - Version stated by the author
+- id: 1.0.1.2
+  version:
+    value: 1.0.1.2
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-07-19
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: null
+    confidence: unknown
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 70d220dc3d8d4f473392a4432ac513a379c3e3cb37507ce36b582c49072ce532
+    original_names:
+    - NEI_BuildcraftPlugin 1.0.1.2.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/nei-buildcraft?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
 categories:
 - Interface
 wanted:

@@ -1,0 +1,547 @@
+schema: 2
+id: galacticraft
+record_level: full
+name:
+  value: Galacticraft
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Build rockets and travel to the Moon, Mars and other places, with oxygen and space stations.
+people:
+- person: micdoodle8
+  role: author
+  claim:
+    value: micdoodle8
+    confidence: confirmed
+    direct:
+    - D1
+- person: radfast
+  role: author
+  claim:
+    value: radfast
+    confidence: confirmed
+    direct:
+    - D5
+- person: fishtaco
+  role: author
+  claim:
+    value: fishtaco
+    confidence: confirmed
+    direct:
+    - D5
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 2.0.12.1010
+  version:
+    value: 2.0.12.1010
+    confidence: conflicting
+    direct:
+    - D1
+    indirect:
+    - F1
+    alternatives:
+    - value: 2.0.12.1010
+      from: file name
+    - value: 2.0.12
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: about 2014-04-16
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: c62cb56615b3997e1a936559d1ced4575d31939b14ea06b4be94837b43377650
+    original_names:
+    - Galacticraft-1.6.4-2.0.12.1010.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 1220f71a883fb883b0c70ea598bec76c74018c04efb5ec0695cd9c719d9485e0
+    original_names:
+    - Galacticraft-Planets-1.6.4-2.0.12.1010.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 5bdee85876d8733f2c95558acec936874601f4f0e928ff7be28959525f76b08c
+    original_names:
+    - MicdoodleCore-1.6.4-2.0.12.1010.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.0.14.1098
+  version:
+    value: 2.0.14.1098
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2014-12-17
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B4
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 488c698e34505318e8344128a16a9b60893f614014306e4a57484ec992aa489e
+    original_names:
+    - MicdoodleCore-1.6.4-2.0.14.1098.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 3.0.12.504
+  version:
+    value: 3.0.12.504
+    confidence: conflicting
+    direct:
+    - D5
+    indirect:
+    - F1
+    alternatives:
+    - value: 3.0.12.504
+      from: file name
+    - value: 3.0.12
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D5
+  released:
+    value: about 2023-04-20
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B5
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 07309d8d7070b3431b94050c7065844d02b93459954707d0d06619e97042576f
+    original_names:
+    - Galacticraft-1.7-3.0.12.504.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 3.0.12.404
+  version:
+    value: 3.0.12.404
+    confidence: conflicting
+    direct:
+    - D9
+    indirect:
+    - F1
+    alternatives:
+    - value: 3.0.12.404
+      from: file name
+    - value: 3.0.12
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D9
+  released:
+    value: about 2015-11-09
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B6
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B6
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B6
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: c8fa3752a3cdf9364a85ee363f49a666eb53efeb6ace6166e5474df616749d08
+    original_names:
+    - Galacticraft-Planets-1.7-3.0.12.404.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 79e3f4bc69bf55f0f9155edc86b2e3918aa7dec69c90d0116f53969ec0406a6b
+    original_names:
+    - GalacticraftCore-1.7-3.0.12.404.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 9801510879a282e4f7f2e5b36cd90e829be6b9be5ac86e2f14bce3d434930d03
+    original_names:
+    - MicdoodleCore-1.7-3.0.12.404.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 3.0.12.425
+  version:
+    value: 3.0.12.425
+    confidence: conflicting
+    direct:
+    - D12
+    indirect:
+    - F1
+    alternatives:
+    - value: 3.0.12.425
+      from: file name
+    - value: 3.0.12
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D12
+  released:
+    value: about 2016-01-17
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: d86da81105cab91380afaed39e521779ebb1f04f4e81174b91f74adc1b48684f
+    original_names:
+    - Galacticraft-Planets-1.7-3.0.12.425.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: d13b63b67f41c732e5af98a2e7006217eadb27a2b4d4ff6dc65ea40b518d7953
+    original_names:
+    - GalacticraftCore-1.7-3.0.12.425.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 8a89258c70d076173350e0ab864c374108e5fc01cb8de502fcb85c180b8f5801
+    original_names:
+    - MicdoodleCore-1.7-3.0.12.425.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+aliases:
+- Galacticraft Core
+- Galacticraft Mars
+- Galacticraft Planets
+categories:
+- Technology
+- World
+links:
+- type: link-in-the-file
+  url: http://www.micdoodle8.com/
+  state: not-opened

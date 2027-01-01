@@ -1,0 +1,327 @@
+schema: 2
+id: galacticraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Galacticraft-1.6.4-2.0.12.1010.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c62cb56615b3997e1a936559d1ced4575d31939b14ea06b4be94837b43377650
+    notes: 'Version in the code: 2.0.12. Mod ID: GalacticraftCore. Declares: required-after:Forge@[9.10.0.837,);
+      after:ICBM|Explosion; after:IC2; after:BuildCraft|Core; after:BuildCraft|Energy; after:IC2. Uses Forge.'
+  D1:
+    title: mcmod.info, from Galacticraft-1.6.4-2.0.12.1010.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: becfedf13d49ba32046951c55f73ee5511a64009bac0adcb7b546f24729128c3
+    path: research/private/bundled/c62cb56615b3997e/mcmod.info
+  D2:
+    title: mcmod.info, from Galacticraft-1.6.4-2.0.12.1010.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: becfedf13d49ba32046951c55f73ee5511a64009bac0adcb7b546f24729128c3
+    path: research/private/bundled/c62cb56615b3997e/micdoodle8/mods/galacticraft/core/mcmod.info
+  B2:
+    title: Static inspection of Galacticraft-Planets-1.6.4-2.0.12.1010.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1220f71a883fb883b0c70ea598bec76c74018c04efb5ec0695cd9c719d9485e0
+    notes: 'Version in the code: 2.0.12. Mod ID: GalacticraftMars. Declares: required-after:GalacticraftCore;. Uses
+      Forge.'
+  D3:
+    title: mcmod.info, from Galacticraft-Planets-1.6.4-2.0.12.1010.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66eb5ae435c131136d03457f50ab5cd24dd0c01743c1f5aee6a4be74f54d9412
+    path: research/private/bundled/1220f71a883fb883/mcmod.info
+  D4:
+    title: mcmod.info, from Galacticraft-Planets-1.6.4-2.0.12.1010.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66eb5ae435c131136d03457f50ab5cd24dd0c01743c1f5aee6a4be74f54d9412
+    path: research/private/bundled/1220f71a883fb883/micdoodle8/mods/galacticraft/mars/mcmod.info
+  B3:
+    title: Static inspection of MicdoodleCore-1.6.4-2.0.12.1010.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5bdee85876d8733f2c95558acec936874601f4f0e928ff7be28959525f76b08c
+    notes: Uses Forge.
+  B4:
+    title: Static inspection of MicdoodleCore-1.6.4-2.0.14.1098.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 488c698e34505318e8344128a16a9b60893f614014306e4a57484ec992aa489e
+    notes: Uses Forge.
+  B5:
+    title: Static inspection of Galacticraft-1.7-3.0.12.504.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 07309d8d7070b3431b94050c7065844d02b93459954707d0d06619e97042576f
+    notes: 'Version in the code: 3.0.12. Mod ID: GalacticraftMars. Declares: required-after:GalacticraftCore;. Uses
+      Forge.'
+  D5:
+    title: mcmod.info, from Galacticraft-1.7-3.0.12.504.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 925dbb4181473a6d60c89afb6ea0149462ab4c7d4f8f3e0e88ab5c2d8cdd36df
+    path: research/private/bundled/07309d8d7070b343/assets/galacticraftmars/mcmod.info
+  D6:
+    title: LICENSE.txt, from Galacticraft-1.7-3.0.12.504.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70bb6bb412fa60b5095503dd21b1334f5a21568cb7f34e0b6b8fc21069584259
+    path: research/private/bundled/07309d8d7070b343/LICENSE.txt
+  D7:
+    title: mcmod.info, from Galacticraft-1.7-3.0.12.504.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a39bf76387c1823cefd35696d880a0c1e13f7d279086fb2e1d77d8675077ec40
+    path: research/private/bundled/07309d8d7070b343/mcmod.info
+  B6:
+    title: Static inspection of Galacticraft-Planets-1.7-3.0.12.404.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c8fa3752a3cdf9364a85ee363f49a666eb53efeb6ace6166e5474df616749d08
+    notes: 'Version in the code: 3.0.12. Mod ID: GalacticraftMars. Declares: required-after:GalacticraftCore;. Uses
+      Forge.'
+  D8:
+    title: LICENSE.txt, from Galacticraft-Planets-1.7-3.0.12.404.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70bb6bb412fa60b5095503dd21b1334f5a21568cb7f34e0b6b8fc21069584259
+    path: research/private/bundled/c8fa3752a3cdf936/LICENSE.txt
+  D9:
+    title: mcmod.info, from Galacticraft-Planets-1.7-3.0.12.404.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 925dbb4181473a6d60c89afb6ea0149462ab4c7d4f8f3e0e88ab5c2d8cdd36df
+    path: research/private/bundled/c8fa3752a3cdf936/assets/galacticraftmars/mcmod.info
+  D10:
+    title: mcmod.info, from Galacticraft-Planets-1.7-3.0.12.404.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 925dbb4181473a6d60c89afb6ea0149462ab4c7d4f8f3e0e88ab5c2d8cdd36df
+    path: research/private/bundled/c8fa3752a3cdf936/mcmod.info
+  B7:
+    title: Static inspection of Galacticraft-Planets-1.7-3.0.12.425.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d86da81105cab91380afaed39e521779ebb1f04f4e81174b91f74adc1b48684f
+    notes: 'Version in the code: 3.0.12. Mod ID: GalacticraftMars. Declares: required-after:GalacticraftCore;. Uses
+      Forge.'
+  D11:
+    title: LICENSE.txt, from Galacticraft-Planets-1.7-3.0.12.425.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70bb6bb412fa60b5095503dd21b1334f5a21568cb7f34e0b6b8fc21069584259
+    path: research/private/bundled/d86da81105cab913/LICENSE.txt
+  D12:
+    title: mcmod.info, from Galacticraft-Planets-1.7-3.0.12.425.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 925dbb4181473a6d60c89afb6ea0149462ab4c7d4f8f3e0e88ab5c2d8cdd36df
+    path: research/private/bundled/d86da81105cab913/assets/galacticraftmars/mcmod.info
+  D13:
+    title: mcmod.info, from Galacticraft-Planets-1.7-3.0.12.425.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 925dbb4181473a6d60c89afb6ea0149462ab4c7d4f8f3e0e88ab5c2d8cdd36df
+    path: research/private/bundled/d86da81105cab913/mcmod.info
+  B8:
+    title: Static inspection of GalacticraftCore-1.7-3.0.12.404.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 79e3f4bc69bf55f0f9155edc86b2e3918aa7dec69c90d0116f53969ec0406a6b
+    notes: 'Version in the code: 3.0.12. Mod ID: GalacticraftCore. Declares: required-after:Forge@[10.12.2.1147,);
+      required-after:FML@[7.2.217.1147,); required-after:Micdoodlecore; after:IC2; after:BuildCraft|Core; after:BuildCraft|Energy;
+      after:IC2. Uses Forge. Needs Micdoodlecore, which is not in the collection.'
+  D14:
+    title: LICENSE.txt, from GalacticraftCore-1.7-3.0.12.404.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70bb6bb412fa60b5095503dd21b1334f5a21568cb7f34e0b6b8fc21069584259
+    path: research/private/bundled/79e3f4bc69bf55f0/LICENSE.txt
+  D15:
+    title: mcmod.info, from GalacticraftCore-1.7-3.0.12.404.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1946af80bd316e870fe346bededc186654499a76d656f788d8bfd4628235e7c6
+    path: research/private/bundled/79e3f4bc69bf55f0/assets/galacticraftcore/mcmod.info
+  D16:
+    title: mcmod.info, from GalacticraftCore-1.7-3.0.12.404.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1946af80bd316e870fe346bededc186654499a76d656f788d8bfd4628235e7c6
+    path: research/private/bundled/79e3f4bc69bf55f0/mcmod.info
+  B9:
+    title: Static inspection of GalacticraftCore-1.7-3.0.12.425.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d13b63b67f41c732e5af98a2e7006217eadb27a2b4d4ff6dc65ea40b518d7953
+    notes: 'Version in the code: 3.0.12. Mod ID: GalacticraftCore. Declares: required-after:Forge@[10.12.2.1147,);
+      required-after:FML@[7.2.217.1147,); required-after:Micdoodlecore; after:IC2; after:BuildCraft|Core; after:BuildCraft|Energy;
+      after:IC2. Uses Forge. Needs Micdoodlecore, which is not in the collection.'
+  D17:
+    title: LICENSE.txt, from GalacticraftCore-1.7-3.0.12.425.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70bb6bb412fa60b5095503dd21b1334f5a21568cb7f34e0b6b8fc21069584259
+    path: research/private/bundled/d13b63b67f41c732/LICENSE.txt
+  D18:
+    title: mcmod.info, from GalacticraftCore-1.7-3.0.12.425.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1946af80bd316e870fe346bededc186654499a76d656f788d8bfd4628235e7c6
+    path: research/private/bundled/d13b63b67f41c732/assets/galacticraftcore/mcmod.info
+  D19:
+    title: mcmod.info, from GalacticraftCore-1.7-3.0.12.425.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1946af80bd316e870fe346bededc186654499a76d656f788d8bfd4628235e7c6
+    path: research/private/bundled/d13b63b67f41c732/mcmod.info
+  B10:
+    title: Static inspection of MicdoodleCore-1.7-3.0.12.404.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9801510879a282e4f7f2e5b36cd90e829be6b9be5ac86e2f14bce3d434930d03
+    notes: Uses Forge.
+  D20:
+    title: LICENSE.txt, from MicdoodleCore-1.7-3.0.12.404.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70bb6bb412fa60b5095503dd21b1334f5a21568cb7f34e0b6b8fc21069584259
+    path: research/private/bundled/9801510879a282e4/LICENSE.txt
+  B11:
+    title: Static inspection of MicdoodleCore-1.7-3.0.12.425.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8a89258c70d076173350e0ab864c374108e5fc01cb8de502fcb85c180b8f5801
+    notes: Uses Forge.
+  D21:
+    title: LICENSE.txt, from MicdoodleCore-1.7-3.0.12.425.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70bb6bb412fa60b5095503dd21b1334f5a21568cb7f34e0b6b8fc21069584259
+    path: research/private/bundled/8a89258c70d07617/LICENSE.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

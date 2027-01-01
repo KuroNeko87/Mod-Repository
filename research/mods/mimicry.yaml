@@ -1,0 +1,36 @@
+schema: 2
+id: mimicry
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of Mimicry_1.3.8.2_forge 965_mc 1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8de082f20de2b63de7e7bfe7570fa1d9e21147edc5d426bd9c119846cbb5e039
+    notes: 'Version in the code: 1.3.8.2. Mod ID: Mimicry. Declares: after:Thaumcraft;after:arsmagica2;after:IC2;after:AppliedEnergistics;after:ThermalExpansion;after:NetherOres;after:EnderIO;after:RotaryCraft;after:ReactorCraft;after:emashercore;after:eng_toolbox;afte.
+      Uses Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

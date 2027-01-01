@@ -1,0 +1,270 @@
+schema: 2
+id: soul-shards
+record_level: full
+name:
+  value: Soul Shards
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Make custom mob spawners and other soul related items!"'
+people:
+- person: shadwdrgn
+  role: author
+  claim:
+    value: ShadwDrgn
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '1.26'
+  version:
+    value: '1.26'
+    confidence: confirmed
+    direct:
+    - D1
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-01-02
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: f20812ab82bfda233fa0e1f3611453452c1b22402c139d91f1a80e413f56c302
+    original_names:
+    - soulshards.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.0.29
+  version:
+    value: 1.0.29
+    confidence: conflicting
+    direct:
+    - B2
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.0.29
+      from: file name
+    - value: '1.27'
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-05-30
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: b135e880b3c2cbb59eb60d2f530a7dca53aaee98699a688ce34da5e713c9222f
+    original_names:
+    - SoulShards-1.0.29-universal-srg.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.0.15
+  version:
+    value: 2.0.15
+    confidence: probable
+    direct:
+    - D2
+    indirect:
+    - F1
+    note: The file name gives the full number; the mod itself says 2.0.
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2014-01-01
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 077295a6ae99fd6d011ca3371c6724c32eab362c890bb1dd10c53c0e081d9fd0
+    original_names:
+    - SoulShards-2.0.15-universal-srg.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+aliases:
+- Soul Shards 2
+- SoulShards
+links:
+- type: link-in-the-file
+  url: http://forgeirc.com/
+  state: not-opened
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1475847-
+  state: not-opened

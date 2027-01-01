@@ -1,0 +1,36 @@
+schema: 2
+id: glasscraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of GC-v2.95.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d9390b1f0d5e87e9cc4dd15998238c79e4d3cc9e14795160075403235a970c4b
+    notes: 'Version text: GlassCraft v2.2 for MC 1.1. Uses ModLoader. Not fully readable: __MACOSX/GC Releases/GlassCraft
+      (BeGothPrincess)/._MLProp.class: bad magic.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

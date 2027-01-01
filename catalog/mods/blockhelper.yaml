@@ -1,0 +1,258 @@
+schema: 2
+id: blockhelper
+record_level: full
+name:
+  value: Block Helper
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Shows the name and details of the block you look at.
+people:
+- person: hyperspeeed
+  role: author
+  claim:
+    value: HyperSpeeed
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: explicit-permission
+  claim:
+    value: CC-BY-NC-SA-4.0
+    confidence: probable
+    direct:
+    - mr
+    note: License shown on Modrinth today; the terms at the time of release may have differed.
+relations: []
+external_ids:
+  modrinth:
+    slug: block-helper
+    url: https://modrinth.com/mod/block-helper
+  mcarchive:
+    slug: block-helper
+    url: https://mcarchive.net/mods/block-helper
+releases:
+- id: 1.0.0
+  version:
+    value: 1.0.0
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2022-02-13
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: explicit-permission
+    claim:
+      value: CC-BY-NC-SA-4.0
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 76eab9cf605abf81a0a1f5295c407e59cea1bf1c3b2a0b29046c558e61cedbd9
+    original_names:
+    - BlockHelper-1.0.0-1.2.5-client.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/block-helper/version/1mVBWld8
+      hash: sha1:e7394ff0d4f09f22c4e2f46ac677e5b70ecbb588
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/block-helper?gvsn=1.2.5
+      hash: sha256:76eab9cf605abf81a0a1f5295c407e59cea1bf1c3b2a0b29046c558e61cedbd9
+      checked: '2027-01-01'
+      note: Listed there as "BlockHelper-1.0.0-1.2.5-client.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 57b38738b1cf02653366b5db2dcb1eed9cdb9ed7321650dc39e3f7c32ad0878d
+    original_names:
+    - BlockHelper-1.0.0-1.2.5-mcpc.jar
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/block-helper/version/1mVBWld8
+      hash: sha1:d0c225739560e7e26eefe5da8fcecb29c77e8171
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/block-helper?gvsn=1.2.5
+      hash: sha256:57b38738b1cf02653366b5db2dcb1eed9cdb9ed7321650dc39e3f7c32ad0878d
+      checked: '2027-01-01'
+      note: Listed there as "BlockHelper-1.0.0-1.2.5-mcpc.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: d11f2f48e8b95b275b7cefe82704e38319c351d773cf6e9efe32d6105f903e53
+    original_names:
+    - BlockHelper-1.0.0-1.2.5-server.jar
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/block-helper/version/1mVBWld8
+      hash: sha1:beac292286fd21c3dfb3297d12c1d86701712a44
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/block-helper?gvsn=1.2.5
+      hash: sha256:d11f2f48e8b95b275b7cefe82704e38319c351d773cf6e9efe32d6105f903e53
+      checked: '2027-01-01'
+      note: Listed there as "BlockHelper-1.0.0-1.2.5-server.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 0.8.3
+  version:
+    value: 0.8.3
+    confidence: confirmed
+    direct:
+    - B4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2020-08-31
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: explicit-permission
+    claim:
+      value: CC-BY-NC-SA-4.0
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 48ef43721563177bb95dda608e9a20ae6c7c83b0c55c1fe692917420cce43a89
+    original_names:
+    - BlockHelper-1.2.5-0.8.3-client.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/block-helper/version/M3fZXoV1
+      hash: sha1:56d59d8e89eaa7ad50f6c871d655187c6dd56b31
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/block-helper?gvsn=1.2.5
+      hash: sha256:48ef43721563177bb95dda608e9a20ae6c7c83b0c55c1fe692917420cce43a89
+      checked: '2027-01-01'
+      note: Listed there as "BlockHelper-1.2.5-0.8.3-client.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: c144491caae29c8d568d46fe32da4b8cba56309f5984f4bf09f7107a0737e89b
+    original_names:
+    - BlockHelper-1.2.5-0.8.3-mcpc.jar
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/block-helper/version/M3fZXoV1
+      hash: sha1:7f8d1250d20dc398d3f9e94457d28a2c479666a3
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/block-helper?gvsn=1.2.5
+      hash: sha256:c144491caae29c8d568d46fe32da4b8cba56309f5984f4bf09f7107a0737e89b
+      checked: '2027-01-01'
+      note: Listed there as "BlockHelper-1.2.5-0.8.3-mcpc.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+categories:
+- Library
+- Utility
+links:
+- type: link-in-the-file
+  url: https://github.com/ThexXTURBOXx/BlockHelper
+  state: not-opened
+- type: source-code
+  url: https://github.com/ThexXTURBOXx/BlockHelper
+  state: not-opened

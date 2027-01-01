@@ -1,0 +1,43 @@
+schema: 2
+id: dynamic-liquid-tanks-2
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of DynamicTanks2_v0.0.8a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 32b1e0b26c784789ed54a52d42f58056ce96a62bb7616e6df4c123eaf0fa1f3a
+    notes: 'Version in the code: 1.0. Mod ID: dynamictanks. Uses Forge.'
+  D1:
+    title: mcmod.info, from DynamicTanks2_v0.0.8a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d46662c70d7633eb50de4639363016d64b36a09ba80fe979bf0c41d693bd57d8
+    path: research/private/bundled/32b1e0b26c784789/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

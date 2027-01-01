@@ -1,0 +1,62 @@
+schema: 2
+id: switches
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of switches-1.6.4-universal-coremod-1.3.0.25.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 99553633f7549e2f20802e740dc965e6540117ed6047ad20f4a6b0426f3ebf36
+    notes: 'Version in the code: 1.3.0. Mod ID: switches. Declares: required-after:Forge@[9.11.1.924,);required-after:FML@[6.4.25,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from switches-1.6.4-universal-coremod-1.3.0.25.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0f56cdd6a87191ba309f7ad021f3ac5bcee79e1970f4fe3ef2cfd122fc3514cb
+    path: research/private/bundled/99553633f7549e2f/mcmod.info
+  D2:
+    title: LICENSE.txt, from switches-1.6.4-universal-coremod-1.3.0.25.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5c040de3de96bc521fe9dd0627dbcfc17e4b76e581ae9fd8c5e9d14bc7f9e67d
+    path: research/private/bundled/99553633f7549e2f/LICENSE.txt
+  D3:
+    title: README.txt, from switches-1.6.4-universal-coremod-1.3.0.25.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a5717a1c289f35aa124d02436782f2ca134252e38eed3f4eaf650e32a93de9cc
+    path: research/private/bundled/99553633f7549e2f/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,247 @@
+schema: 2
+id: mmmlib
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of MMMLib-1_4_7-6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d2cd4a021cc4c0a4f07988d59648f68f96834f258374eeb762b6f8e3d44e358d
+    notes: 'Version text: 1.4.7-6. Uses ModLoader.'
+  D1:
+    title: readme.txt, from MMMLib-1_4_7-6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5161fa5778679ec2119e4e56ff1b077142e1fb1bbc6275205411c516de377577
+    path: research/private/bundled/d2cd4a021cc4c0a4/readme.txt
+  B2:
+    title: Static inspection of MMMLib-1_5_2-7.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 440b3a600b612d6f2f590f6333e09952d9f72d44691f6df5a2dcf27333735611
+    notes: 'Version text: 1.5.2-7. Uses ModLoader.'
+  D2:
+    title: readme-ModelMulti.txt, from MMMLib-1_5_2-7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c84b1a79f655e09b2b757359a50ae3aff3c713407034b8bef058883e68ad4f0b
+    path: research/private/bundled/440b3a600b612d6f/readme-ModelMulti.txt
+  D3:
+    title: readme-texture.txt, from MMMLib-1_5_2-7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 831bb7eeb8c80dcf3b2a1f30e85fc7829d37164d32a52724d45c89410a4b7adc
+    path: research/private/bundled/440b3a600b612d6f/readme-texture.txt
+  D4:
+    title: readme.txt, from MMMLib-1_5_2-7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1638d087655102731aa2e60e3a02efcde9a869d58080bea64ba6bb0255ae3ac2
+    path: research/private/bundled/440b3a600b612d6f/readme.txt
+  B3:
+    title: Static inspection of MMMLib-1_6_4-kai-3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 08548f932a92ceebc40f049e384cc2344fd9a159d1fe8790f1025b51075717d2
+    notes: 'Version text: 1.6.4-kai-3. Uses ModLoader and Forge.'
+  B4:
+    title: Static inspection of littleMaidMobX-1.7.x_0.1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 42a9098bdc6d3ffb0ef163323e2b84a20fbcbcc736f105a91e1fd4eb39aaa839
+    notes: 'Mod ID: MMMLib. Uses Forge.'
+  D5:
+    title: mcmod.info, from littleMaidMobX-1.7.x_0.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0e77de9c0035defb24521cf7a64e10c63cb9b14c19a6a0566f30a1dea7eff397
+    path: research/private/bundled/42a9098bdc6d3ffb/mcmod.info
+  D6:
+    title: readme_jp.txt, from littleMaidMobX-1.7.x_0.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f460aa86faab3b8a10f1abc003544356f84da8ff70d61d646c21771827b93c74
+    path: research/private/bundled/42a9098bdc6d3ffb/readme_jp.txt
+  D7:
+    title: readme_jp_LMM1.6.2.txt, from littleMaidMobX-1.7.x_0.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1b108a7905836b70deeb640bb34596e7d8e4268216d4abe9f850b0a5b0242cab
+    path: research/private/bundled/42a9098bdc6d3ffb/readme_jp_LMM1.6.2.txt
+  D8:
+    title: readme_jp.txt, from littleMaidMobX-1.7.x_0.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e330bc7e30159017ef16fab58a130c04f48d5f5ae06926309a69016b5dee31e3
+    path: research/private/bundled/42a9098bdc6d3ffb/src/main/readme_jp.txt
+  D9:
+    title: mcmod.info, from littleMaidMobX-1.7.x_0.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ea89e88222c4884420036bf44e87b11a61278583cd9750af0fe6fe19acac2068
+    path: research/private/bundled/42a9098bdc6d3ffb/src/main/resources/mcmod.info
+  D10:
+    title: readme_jp.txt, from littleMaidMobX-1.7.x_0.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d567c808f3e7963abf4f54f3122327a666614bbe712b60a52ce6cf47af5bd75e
+    path: research/private/bundled/42a9098bdc6d3ffb/src/main/resources/readme_jp.txt
+  D11:
+    title: readme_jp_LMM1.6.2.txt, from littleMaidMobX-1.7.x_0.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1b108a7905836b70deeb640bb34596e7d8e4268216d4abe9f850b0a5b0242cab
+    path: research/private/bundled/42a9098bdc6d3ffb/src/main/resources/readme_jp_LMM1.6.2.txt
+  B5:
+    title: Static inspection of littleMaidMobX-1.7.x_0.1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cc96ea67e5e07d5125991ba1acbdc9a1a497878f691da2166124d0693b10b6dc
+    notes: 'Mod ID: MMMLib. Uses Forge.'
+  D12:
+    title: mcmod.info, from littleMaidMobX-1.7.x_0.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da84d205e6ef84ab34b68cbb86b2ad532c0b1df49114413fca6ea83a2d0de311
+    path: research/private/bundled/cc96ea67e5e07d51/mcmod.info
+  D13:
+    title: readme_jp.txt, from littleMaidMobX-1.7.x_0.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a897da9f37a3dc86067c60a6dcb8d1cbf90a24c5cc1b87c69b866312b2070c96
+    path: research/private/bundled/cc96ea67e5e07d51/readme_jp.txt
+  D14:
+    title: readme_jp_LMM1.6.2.txt, from littleMaidMobX-1.7.x_0.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1b108a7905836b70deeb640bb34596e7d8e4268216d4abe9f850b0a5b0242cab
+    path: research/private/bundled/cc96ea67e5e07d51/readme_jp_LMM1.6.2.txt
+  D15:
+    title: readme_jp.txt, from littleMaidMobX-1.7.x_0.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e330bc7e30159017ef16fab58a130c04f48d5f5ae06926309a69016b5dee31e3
+    path: research/private/bundled/cc96ea67e5e07d51/src/main/readme_jp.txt
+  D16:
+    title: mcmod.info, from littleMaidMobX-1.7.x_0.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da84d205e6ef84ab34b68cbb86b2ad532c0b1df49114413fca6ea83a2d0de311
+    path: research/private/bundled/cc96ea67e5e07d51/src/main/resources/mcmod.info
+  D17:
+    title: readme_jp.txt, from littleMaidMobX-1.7.x_0.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a897da9f37a3dc86067c60a6dcb8d1cbf90a24c5cc1b87c69b866312b2070c96
+    path: research/private/bundled/cc96ea67e5e07d51/src/main/resources/readme_jp.txt
+  D18:
+    title: readme_jp_LMM1.6.2.txt, from littleMaidMobX-1.7.x_0.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1b108a7905836b70deeb640bb34596e7d8e4268216d4abe9f850b0a5b0242cab
+    path: research/private/bundled/cc96ea67e5e07d51/src/main/resources/readme_jp_LMM1.6.2.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

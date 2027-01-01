@@ -1,0 +1,80 @@
+schema: 2
+id: soul-shards
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of soulshards.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f20812ab82bfda233fa0e1f3611453452c1b22402c139d91f1a80e413f56c302
+    notes: 'Version in the code: 1.26. Mod ID: SoulShards. Declares: required-after:Forge@[6.5.0.486,]. Uses Forge.'
+  D1:
+    title: mcmod.info, from soulshards.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0184f982f91f11537216c848b5fc11b9facc0e4e083cef786eaada82d58b9ee3
+    path: research/private/bundled/f20812ab82bfda23/mcmod.info
+  B2:
+    title: Static inspection of SoulShards-1.0.29-universal-srg.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b135e880b3c2cbb59eb60d2f530a7dca53aaee98699a688ce34da5e713c9222f
+    notes: 'Version in the code: 1.27. Mod ID: SoulShards. Declares: required-after:Forge@[7.7.2.679,]. Uses Forge.'
+  B3:
+    title: Static inspection of SoulShards-2.0.15-universal-srg.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 077295a6ae99fd6d011ca3371c6724c32eab362c890bb1dd10c53c0e081d9fd0
+    notes: 'Version in the code: 2 (build 2). Mod ID: SS2. Uses Forge.'
+  D2:
+    title: mcmod.info, from SoulShards-2.0.15-universal-srg.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 72ad25dff4abd160e155f5deb7e1af387bf178e581e6c183ba1dfc38fd784a12
+    path: research/private/bundled/077295a6ae99fd6d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

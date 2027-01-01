@@ -1,0 +1,35 @@
+schema: 2
+id: harderdays
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of HarderDays-v2.6-Minecraft-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 513956e3db91abe9ead6483af17fdcb60535f9c3896f93dca4b5d078b632c381
+    notes: 'Version text: 1.2.5. Uses ModLoader. Contains Minecraft classes aja, ajg, cb, jg, xr, yd.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

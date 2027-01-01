@@ -1,0 +1,88 @@
+schema: 2
+id: enviromine
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of EnviroMine-1.3.122.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9ce366f4c69edb7e295d7dee4909a2560cc2974c8cd437da8e9e43ef86168584
+    notes: 'Version in the code: 1.3.122. Mod ID: enviromine. Uses Forge.'
+  D1:
+    title: mcmod.info, from EnviroMine-1.3.122.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33a9ec057e822983019866ee94ec2694b0632581ab8cb86789f36cde6e5aeab5
+    path: research/private/bundled/9ce366f4c69edb7e/mcmod.info
+  B2:
+    title: Static inspection of EnviroMine-1.3.124.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f3d84ebfd570594e58fc7a307bf95d056972f88a4929d78f32bedad784c1363e
+    notes: 'Version in the code: 1.3.124. Mod ID: enviromine. Uses Forge.'
+  D2:
+    title: mcmod.info, from EnviroMine-1.3.124.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 20491f5d4a9fa9595c1d8dbc11492ef930b1a0b0bb2e12c2919e7c15fc3c2c44
+    path: research/private/bundled/f3d84ebfd570594e/mcmod.info
+  B3:
+    title: Static inspection of enviromine-1.3.141.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fd748543346bcde8aefbda9e6d06dc7fc3ba141340ff584ba2191b2ef30b79a1
+    notes: 'Version in the code: 1.3.141 kotmatross edition. Mod ID: enviromine. Uses Forge.'
+  D3:
+    title: mcmod.info, from enviromine-1.3.141.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1c13699eadfd41b845156b305700bb5bc7c3ae35c97dffb14fa1b5f356cc0a32
+    path: research/private/bundled/fd748543346bcde8/mcmod.info
+  mr:
+    title: 'Modrinth: [Deprecated] EnviroMine continuation'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/enviromine-continuation
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

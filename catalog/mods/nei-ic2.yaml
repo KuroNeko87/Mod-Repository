@@ -123,6 +123,146 @@ releases:
     - Exact release date
     - Original terms
     - Version stated by the author
+- id: 1.0.0.0
+  version:
+    value: 1.0.0.0
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-07-12
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: null
+    confidence: unknown
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 324f5c2c17b7d421ff040c9786fa70e6698317e6c472ebd617dc29bac0b59a0c
+    original_names:
+    - NEI_ic2_charge_1.0.0.0.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/nei-industrialcraft²?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: MCArchive lists this mod for 1.2.5. Its page could not be read, so this file was not compared.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 1.0.3.11
+  version:
+    value: 1.0.3.11
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-08-26
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B3
+    note: Forge includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: aa190ef14dba6ed8df216143a46b7a31e6e6c8658dd32253447e279a8a7ba776
+    original_names:
+    - NEI_IC2Plugin 1.0.3.11.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/nei-industrialcraft²?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: MCArchive lists this mod for 1.2.5. Its page could not be read, so this file was not compared.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
 categories:
 - Interface
 wanted:

@@ -1,6 +1,6 @@
 schema: 2
 id: compact-solars
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -46,10 +46,157 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of mod_compactsolars-server-2.3.2.10-bukkit-mcpc-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0e97dd0e8bd60081eec4cae7f4c5021d8002de7d24d61f67a0618b05476e62a8
+    notes: 'Mod ID: mod_CompactSolars. Uses Forge. Contains Minecraft classes net/minecraft/server/mod_CompactSolars.'
+  D3:
+    title: mcmod.info, from mod_compactsolars-server-2.3.2.10-bukkit-mcpc-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9da586163a4c7aa75e504806101bb862ce41f737332aa60962499ef3ad969f23
+    path: research/private/bundled/0e97dd0e8bd60081/mcmod.info
+  B3:
+    title: Static inspection of compactsolars-universal-1.4.7-4.0.3.29.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 331f4acf1c60a7fa51f8f0b8620abc74c2cfa2916fc2a81681cd973885408f5b
+    notes: 'Mod ID: CompactSolars. Declares: required-after:IC2@[1.112,);required-after:Forge@[6.6.1.523,). Uses
+      Forge.'
+  D4:
+    title: mcmod.info, from compactsolars-universal-1.4.7-4.0.3.29.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6ccc459a7b6d3f1b51583187230b47450f5734186465f1082699df131f8ba79a
+    path: research/private/bundled/331f4acf1c60a7fa/mcmod.info
+  B4:
+    title: Static inspection of compactsolars-universal-1.5.1-4.1.6.37.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 917e1a0e6b18988d456a768c58d37279c157e776cd87dc36e54b38ebad7d5251
+    notes: 'Mod ID: CompactSolars. Declares: required-after:IC2@[1.115.304,);required-after:Forge@[7.7,). Uses Forge.'
+  D5:
+    title: mcmod.info, from compactsolars-universal-1.5.1-4.1.6.37.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 87254683e5ca922ccfbfe32c6eb3a5769dd21cb869948cd48df13423a6afaf9b
+    path: research/private/bundled/917e1a0e6b18988d/mcmod.info
+  B5:
+    title: Static inspection of compactsolars-universal-1.6.4-4.4.19.251.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d2bacf62440071e7e5c4060163edef3071b18b50290aa32c749e8137b475d9f2
+    notes: 'Mod ID: CompactSolars. Declares: required-after:IC2@[2.0,);required-after:Forge@[9.10,). Uses Forge.'
+  D6:
+    title: mcmod.info, from compactsolars-universal-1.6.4-4.4.19.251.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 103ad121dfcbd1d9901b76370b26da8c37c52f2fc3221e3ad6648c7f6aab4287
+    path: research/private/bundled/d2bacf62440071e7/mcmod.info
+  B6:
+    title: Static inspection of compactsolars-universal-1.6.4-4.4.19.278.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 081dcad6b2e39da311598e4329bbc12dbe88387724892ce85e83bb669748ee3b
+    notes: 'Mod ID: CompactSolars. Declares: required-after:IC2@[2.0,);required-after:Forge@[9.10,). Uses Forge.'
+  D7:
+    title: mcmod.info, from compactsolars-universal-1.6.4-4.4.19.278.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 178c5d7565af031c7d9e4ddce8d1989aee12683f581d9d862691291cfdec6b3c
+    path: research/private/bundled/081dcad6b2e39da3/mcmod.info
+  B7:
+    title: Static inspection of CompactSolars-1.7.10-4.4.39.315-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e1a065e56d74a2bc6db90865ea6e3a4124d3c1ba4be5b5da6acb395ffc732d5b
+    notes: 'Mod ID: CompactSolars. Declares: required-after:Forge@[10.12,);required-after:IC2@[2.1,). Uses Forge.'
+  D8:
+    title: mcmod.info, from CompactSolars-1.7.10-4.4.39.315-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3c05c7e23e62019d2494830882ac127585b7a770cb07232c9033eef4cdfd2c7a
+    path: research/private/bundled/e1a065e56d74a2bc/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

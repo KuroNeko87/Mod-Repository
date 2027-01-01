@@ -1,0 +1,259 @@
+schema: 2
+id: better-builders-wands
+record_level: full
+name:
+  value: Better Builder's Wands
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Wands that allow placing of multiple blocks at a time"'
+people:
+- person: portablejim
+  role: author
+  claim:
+    value: Portablejim
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: restrictive
+  claim:
+    value: All rights reserved
+    confidence: probable
+    direct:
+    - mr
+    note: As shown on Modrinth today.
+relations: []
+external_ids:
+  modrinth:
+    slug: better-builders-wands
+    url: https://modrinth.com/mod/better-builders-wands
+releases:
+- id: 0.4.1
+  version:
+    value: 0.4.1
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 88eb6b9d5d0600d0ac902f5ae56d184d3981e96ec35299006af5cf79aace1e5b
+    original_names:
+    - BetterBuildersWands-0.4.1-1.7.10r62+87fcd65.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 0.6.1
+  version:
+    value: 0.6.1
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: f99503a4be0adc860c25067ecaf7a8b2b8ea06c28f4496f6f2cf441d662dd282
+    original_names:
+    - BetterBuildersWands-0.6.1-1.7.10r80+358ee26.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 0.8.1
+  version:
+    value: 0.8.1
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: restrictive
+    claim:
+      value: All rights reserved
+      confidence: probable
+      direct:
+      - mr
+      note: As shown on Modrinth today.
+  files:
+  - sha256: 3451a1ffc42159e87ba4f15bdc6aeafb336ebb40f5c40f5a839ac9e4378218bc
+    original_names:
+    - BetterBuildersWands-0.8.1-1.7.10r92+aec06c3.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/better-builders-wands/version/PXOFqDRn
+      hash: sha1:08f2eed4f859f0b359db84f7e0716fd721539e1b
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Decoration
+- Equipment
+- Utility

@@ -1,0 +1,84 @@
+schema: 2
+id: damage-indicators
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of 1.5.2 DamageIndicators v2.7.0.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1273d5643198593c99e62d3a42097dd80c7be2988a3b10cb41611e50fa089eed
+    notes: 'Mod ID: DamageIndicatorsMod. Uses Forge.'
+  D1:
+    title: mcmod.info, from 1.5.2 DamageIndicators v2.7.0.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8970bcc9a5925518521f73ded19ce038986298f4891c708a72188bfe89bed4fb
+    path: research/private/bundled/1273d5643198593c/mcmod.info
+  B2:
+    title: Static inspection of 1.6.4 DamageIndicatorsv2.9.2.3DNS1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1109344217a98e116c607bf929b8a074f9d357b38f44fbb78f82bb102d1b2403
+    notes: 'Mod ID: DamageIndicatorsMod. Uses Forge.'
+  D2:
+    title: mcmod.info, from 1.6.4 DamageIndicatorsv2.9.2.3DNS1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 678cc7b3e6b31fca6aad40633ad9ebef9338ae00b9a764505915dad5626c2f27
+    path: research/private/bundled/1109344217a98e11/mcmod.info
+  B3:
+    title: Static inspection of 1.6.4 DamageIndicatorsv2.9.2.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a0f30db42557a27caba72c2e338605922fd34c2b5ac66aa065fece1aa1125b65
+    notes: 'Mod ID: DamageIndicatorsMod. Uses Forge.'
+  D3:
+    title: mcmod.info, from 1.6.4 DamageIndicatorsv2.9.2.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 678cc7b3e6b31fca6aad40633ad9ebef9338ae00b9a764505915dad5626c2f27
+    path: research/private/bundled/a0f30db42557a27c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,81 @@
+schema: 2
+id: asielib
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of AsieLib-1.7.10-0.4.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 29238b762336e5f6235b904ce1506e0255d4ce8e7c42b1e744b6e3f3e7408e4e
+    notes: 'Version in the code: 0.4.2. Mod ID: asielib. Declares: required-after:Forge@[10.13.2.1236,);after:gregtech@[MC1710];after:CoFHAPI|block@[1.7.10R1.0.0,);after:CoFHAPI|energy@[1.7.10R1.0.0,);after:CoFHAPI|tileentity@[1.7.10R1.0.0,);after:CoFHAPI|item@[1.7.1.
+      Uses Forge.'
+  D1:
+    title: LICENSE.txt, from AsieLib-1.7.10-0.4.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 23e522682b9df4ef1fc2eba9d7ade6867817cc83d2fdbc91e5ba364027c3f593
+    path: research/private/bundled/29238b762336e5f6/LICENSE.txt
+  D2:
+    title: mcmod.info, from AsieLib-1.7.10-0.4.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 660735ab15cf8ee64cafa6983e3b9e6add0c063df38b046a2befe38d183aa640
+    path: research/private/bundled/29238b762336e5f6/mcmod.info
+  B2:
+    title: Static inspection of AsieLib-1.7.10-0.4.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e00abf1f9eb506ea94ecb892062760a10f71e8de8cc9144f936cc5f67de5f160
+    notes: 'Version in the code: 0.4.5. Mod ID: asielib. Declares: required-after:Forge@[10.13.2.1236,);after:gregtech@[MC1710];after:CoFHAPI|block@[1.7.10R1.0.0,);after:CoFHAPI|energy@[1.7.10R1.0.0,);after:CoFHAPI|tileentity@[1.7.10R1.0.0,);after:CoFHAPI|item@[1.7.1.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from AsieLib-1.7.10-0.4.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7cae697137885ba383456f2b54c9ec1cbd91fa7385fa35a68c5b3ed94fd45979
+    path: research/private/bundled/e00abf1f9eb506ea/mcmod.info
+  D4:
+    title: LICENSE.txt, from AsieLib-1.7.10-0.4.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 23e522682b9df4ef1fc2eba9d7ade6867817cc83d2fdbc91e5ba364027c3f593
+    path: research/private/bundled/e00abf1f9eb506ea/LICENSE.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

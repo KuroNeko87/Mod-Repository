@@ -1,0 +1,84 @@
+schema: 2
+id: eirairc
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.7.10.'
+  B1:
+    title: Static inspection of EiraIRC-1.4.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 390cceebe58f107cefc3f212658d8c49e6a545d55ebb92cb8e705064b0e56295
+    notes: 'Mod ID: EiraIRC. Uses Forge.'
+  D1:
+    title: mcmod.info, from EiraIRC-1.4.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0206ae06ed0550864366df7d3c83d09546be15c23555983b508924b71ab2cef8
+    path: research/private/bundled/390cceebe58f107c/mcmod.info
+  B2:
+    title: Static inspection of eirairc-mc1.7.10-2.9.391.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e667401f550ece357c487d1f00a099a57974d51a6d44c9a76a5bc1349c12b215
+    notes: 'Mod ID: eirairc. Uses Forge.'
+  D2:
+    title: mcmod.info, from eirairc-mc1.7.10-2.9.391.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 51074da7aedc9d0601d2bca34f80acbf051be8195d43c1e904e1729309033ab9
+    path: research/private/bundled/e667401f550ece35/mcmod.info
+  B3:
+    title: Static inspection of eirairc-mc1.7.10-2.9.402.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e60f53fb0542900dc92df278840867d659ff5a2060cda62cc64f247c22ae4b58
+    notes: 'Mod ID: eirairc. Uses Forge.'
+  D3:
+    title: mcmod.info, from eirairc-mc1.7.10-2.9.402.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 032327eb6df4f58498b5ff0c66960de693ad84414d51ebe5af1210f2069bf440
+    path: research/private/bundled/e60f53fb0542900d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

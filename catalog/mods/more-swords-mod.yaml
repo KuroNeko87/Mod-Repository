@@ -1,0 +1,265 @@
+schema: 2
+id: more-swords-mod
+record_level: full
+name:
+  value: More Swords Mod
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: No description was found in the file.
+people: []
+licensing:
+  class: restrictive
+  claim:
+    value: All rights reserved
+    confidence: probable
+    direct:
+    - mr
+    note: As shown on Modrinth today.
+relations: []
+external_ids:
+  modrinth:
+    slug: more-swords-mod
+    url: https://modrinth.com/mod/more-swords-mod
+releases:
+- id: 2.4.4
+  version:
+    value: 2.4.4
+    confidence: conflicting
+    direct:
+    - B1
+    indirect:
+    - F1
+    alternatives:
+    - value: 2.4.4
+      from: file name
+    - value: 2.4.2
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2013-05-08
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: restrictive
+    claim:
+      value: All rights reserved
+      confidence: probable
+      direct:
+      - mr
+      note: As shown on Modrinth today.
+  files:
+  - sha256: 308000bf3e079991ffbd75c00f6a9bf67a6e0d7f433ed9c9d6458c992ffb5390
+    original_names:
+    - More Swords Mod 2.4.4 For 1.5.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/more-swords-mod/version/gKHF5WFv
+      hash: sha1:d8d11c33edafd49236366a6f69460c2f03cb0da2
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 2.5.5
+  version:
+    value: 2.5.5
+    confidence: confirmed
+    direct:
+    - B2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.6.2
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name. Kept in the 1.6.4 folder.
+  released:
+    value: about 2013-09-12
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: ffa362b945d2afa4a847b1742384473efaab514b084b18368f1dbd18ca00a134
+    original_names:
+    - More Swords Mod 2.5.5. For 1.6.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.6.0
+  version:
+    value: 2.6.0
+    confidence: confirmed
+    direct:
+    - B3
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2014-02-08
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: restrictive
+    claim:
+      value: All rights reserved
+      confidence: probable
+      direct:
+      - mr
+      note: As shown on Modrinth today.
+  files:
+  - sha256: 7ed90aecf07bf2a52a5026fe7cd809fce8b8b7e779faa2e1c4525593df95e138
+    original_names:
+    - More Swords Mod 2.6.0 For 1.6.4.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/more-swords-mod/version/ShfhRoQc
+      hash: sha1:fe101d0db91839a374f32c8e383f6f94e3bf1d80
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+categories:
+- Adventure
+- Equipment

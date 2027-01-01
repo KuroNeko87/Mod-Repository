@@ -1,0 +1,63 @@
+schema: 2
+id: additional-pipes-for-buildcraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of AdditionalPipes-3.2.0.3-MCPC1.2.5-r2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0f587f4a8ed5de434d6d344b2ae26e66ab2e17d52a1c65c80dd06ea3de73b309
+    notes: 'Version text: 3.2.0 (Minecraft 1.2.5, Buildcraft 3.1.5, Forge 3.2.6.132). Mod ID: mod_AdditionalPipes.
+      Uses Forge. Contains Minecraft classes net/minecraft/server/AdditionalPipesCore, net/minecraft/server/mod_AdditionalPipes.'
+  D1:
+    title: mcmod.info, from AdditionalPipes-3.2.0.3-MCPC1.2.5-r2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16ac8319958044349a0626904f014cfbb9457ffa02ce37b5a9de43f40e020b97
+    path: research/private/bundled/0f587f4a8ed5de43/mcmod.info
+  B2:
+    title: Static inspection of additionalpipes-client-3.2.0.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3c65a288fd402e489538353b2135441ecc2fa1ac4f7f1a95a4b316e0c2df54a3
+    notes: 'Version text: 3.2.0 (Minecraft 1.2.5, Buildcraft 3.1.5, Forge 3.2.6.132). Mod ID: mod_AdditionalPipes.
+      Uses ModLoader and Forge.'
+  D2:
+    title: mcmod.info, from additionalpipes-client-3.2.0.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16ac8319958044349a0626904f014cfbb9457ffa02ce37b5a9de43f40e020b97
+    path: research/private/bundled/3c65a288fd402e48/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

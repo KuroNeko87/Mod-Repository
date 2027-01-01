@@ -1,0 +1,68 @@
+schema: 2
+id: omnitools
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2.'
+  B1:
+    title: Static inspection of omnitools.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1a30bf87a9ef6df11b5873a9af24a28c057c0613014dce447a35a0e8f7ae00bf
+    notes: 'Version in the code: 3.0.4.0. Mod ID: OmniTools. Declares: required-after:Forge;required-after:CoFHCore@[1.4.7.3,);before:IC2.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from omnitools.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: df201e24f4298651ce13e86d160ccd2276442a1fbf3085245f6a5599a6e0d636
+    path: research/private/bundled/1a30bf87a9ef6df1/mcmod.info
+  B2:
+    title: Static inspection of OmniTools-3.1.4.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d1544747b36c5315908d5522f7633fee4f09a0e4d4d835f4e2575500ac03ec69
+    notes: 'Version in the code: 3.1.4.0. Mod ID: OmniTools. Declares: required-after:Forge@[7.8.0.688,);required-after:CoFHCore@[1.5.2.2,);after:*.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from OmniTools-3.1.4.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e4705332d1eed09e94dff9c33f19e9e90ded5fb366a099bf80cdeb86d2f25919
+    path: research/private/bundled/d1544747b36c5315/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

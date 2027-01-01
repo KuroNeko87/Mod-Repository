@@ -1,0 +1,173 @@
+schema: 2
+id: headcrumbs
+record_level: full
+name:
+  value: Headcrumbs
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Adds heads (and stuff)!"'
+people:
+- person: ganymedes01
+  role: author
+  claim:
+    value: ganymedes01
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 1.5.4
+  version:
+    value: 1.5.4
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 6e9beed25e0685c30922f824fec86627bfdf5c4c3a5a828734709ba4c33f8f13
+    original_names:
+    - Headcrumbs-1.5.4.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.7.4
+  version:
+    value: 1.7.4
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 36c5f648bafa3df3d089b275150caf6d3b6e1ac71d30cfb227d62fb3386387f9
+    original_names:
+    - Headcrumbs-1.7.4.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms

@@ -1,0 +1,44 @@
+schema: 2
+id: balkons-metallurgy-compatability
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Zombiebear -Compatability for Balkans-1.7.10 - 0.1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8b761bf611478d93f52ad0310f61881ac66fb916f27919c040e6f3be8910bb49
+    notes: 'Version in the code: 0.1.0. Mod ID: zombiebearbalkons. Declares: required-after:weaponmod;required-after:Metallurgy;required-after:MetallurgyCore.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Zombiebear -Compatability for Balkans-1.7.10 - 0.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 03b2e263f13f1d922ba89c78c1a38b16552702d74bc89e3d3f67dbefb8c5a1cd
+    path: research/private/bundled/8b761bf611478d93/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

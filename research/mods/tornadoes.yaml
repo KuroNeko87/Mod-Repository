@@ -1,0 +1,46 @@
+schema: 2
+id: tornadoes
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of tornadoes-v1.0-for-mc-v1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e80eb67d57ed61a9b5c1c5394228dce77407dde68b1ebbc9b8cf3181a12fe2ce
+    notes: 'Version text: ModLoader 1.2.5; Version 1.0 for MC ; v1.0 for MC . Uses ModLoader. Contains Minecraft
+      classes sd. Packed inside: put contents in .minecraft folder/mods/Weather v1.0 for MC 1.2.5.zip.'
+  B2:
+    title: Static inspection of tornadoes_v1.1_for_MC_v1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2464f7fc7acf287ac4d7374d397cf0e0303ddeabdaa693acbada246f570ae80e
+    notes: 'Version text: ModLoader 1.2.5; Version 1.0 for MC ; v1.1 for MC . Uses ModLoader. Packed inside: put
+      contents in .minecraft folder/mods/Weather v1.1 for MC 1.2.5.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

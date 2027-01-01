@@ -1,0 +1,43 @@
+schema: 2
+id: magical-decorations
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MagicalDecorations-0.3.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: baf5dd7eba381e15af0c31704df9b608889416fbec6ca6d705aac64348dff7d1
+    notes: 'Version in the code: 0.3.5. Mod ID: mdeco. Declares: required-after:Thaumcraft@[4.2.3.5,). Uses Forge.'
+  D1:
+    title: mcmod.info, from MagicalDecorations-0.3.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5e3f297b77c3aad0559a67453ec5b41657faf3c715e0c975d101d7c49e8d2480
+    path: research/private/bundled/baf5dd7eba381e15/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

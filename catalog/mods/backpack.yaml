@@ -1,0 +1,334 @@
+schema: 2
+id: backpack
+record_level: full
+name:
+  value: Backpack
+  confidence: confirmed
+  direct:
+  - D2
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Provides the player with multiple, colored backpacks, which each has the space
+  of a…"'
+people:
+- person: eydamos
+  role: author
+  claim:
+    value: Eydamos
+    confidence: confirmed
+    direct:
+    - D2
+licensing:
+  class: restrictive
+  claim:
+    value: The bundled terms include the wording "Minecraft Mod Public License".
+    confidence: confirmed
+    direct:
+    - D1
+relations: []
+external_ids: {}
+releases:
+- id: 1.7.8
+  version:
+    value: 1.7.8
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  released:
+    value: about 2013-03-14
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: restrictive
+    claim:
+      value: The bundled terms include the wording "Minecraft Mod Public License".
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: b089bda901973ec40d72163c14c72d172661cf0007f1995e1031cf55c9420099
+    original_names:
+    - backpack-1.7.8-1.4.7.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 1.9.11
+  version:
+    value: 1.9.11
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  released:
+    value: about 2013-05-24
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: ed328c4b12f532b1d1611e4deb9229191738e7d4b7ed0c140cb4c71d6ebfd059
+    original_names:
+    - backpack-1.9.11-1.5.2.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.28.37
+  version:
+    value: 1.28.37
+    confidence: confirmed
+    direct:
+    - D6
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 1bede0ef50178d119102857a059b7492daf8e0675b663e32fa7eb128b69b5875
+    original_names:
+    - backpack-1.28.37-1.6.x.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.0.1-1.7.x
+  version:
+    value: 2.0.1-1.7.x
+    confidence: confirmed
+    direct:
+    - D7
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B4
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: fc35dc5886da434e11be07d923baa16741bc0d7ea0d81fb9989aa8ea96fd0143
+    original_names:
+    - backpack-2.0.1-1.7.x.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1492661-147-backpacks-v-178/
+  state: not-opened
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1492661-
+  state: not-opened

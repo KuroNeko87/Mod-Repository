@@ -1,0 +1,35 @@
+schema: 2
+id: braincore
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BrainCore-1.7.10-0.3.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5357428a68898be3fa599dd0805c6060df276ec6e3d3f504d5aeb17a6a924c87
+    notes: 'Version in the code: 0.3.3. Mod ID: BrainCore. Declares: after:BiomesOPlenty;after:Mekanism@[8.0.0,);after:MekanismGenerators;after:MekanismTools;after:MineFactoryReloaded;after:harvestcraft@[1.7.10d,);after:witchery;after:Mariculture;after:terrafirmacraft;.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

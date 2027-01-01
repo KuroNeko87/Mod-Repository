@@ -1,0 +1,146 @@
+schema: 2
+id: advanced-power-management
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of AdvancedPowerManagement-1.1.55-IC2_1.112.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 655b4992656689a287cc10a8200eab04525ccf506ed6216d9a1c38a0efd4e165
+    notes: 'Version in the code: 1.1.55-IC2_1.112. Mod ID: AdvancedPowerManagement. Declares: required-after:IC2@[1.112,);required-after:Forge@[6.5.0.471,).
+      Uses Forge.'
+  D1:
+    title: LICENSE.txt, from AdvancedPowerManagement-1.1.55-IC2_1.112.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9f8ca1b2b80c4a4e094ce7083a8b63c523e945274a8021f68e69c06967fd1691
+    path: research/private/bundled/655b4992656689a2/LICENSE.txt
+  D2:
+    title: README, from AdvancedPowerManagement-1.1.55-IC2_1.112.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 76e9599cbe475809c6a2d170aaf9b7ad51706b1c45be83e9ed7b4e492ebd75f7
+    path: research/private/bundled/655b4992656689a2/README
+  D3:
+    title: mcmod.info, from AdvancedPowerManagement-1.1.55-IC2_1.112.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 15c15b0dcdaa804125ec565404b594a2894f42efc8917ff78435dbfb1f50872f
+    path: research/private/bundled/655b4992656689a2/mcmod.info
+  B2:
+    title: Static inspection of AdvancedPowerManagement-1.2.68-IC2-1.115.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 263c781c8028f09d37f584a9a4ef6978aaaa033352aa7a3f14c1128da0486873
+    notes: 'Version in the code: 1.2.68-IC2-1.115. Mod ID: AdvancedPowerManagement. Declares: required-after:IC2@[1.115,);required-after:Forge@[7.7.1.666,).
+      Uses Forge.'
+  D4:
+    title: LICENSE.txt, from AdvancedPowerManagement-1.2.68-IC2-1.115.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a0bfd21371a2a7126d2db306dbeb66d60dbaed2909ab94f28c4fac0ad152df74
+    path: research/private/bundled/263c781c8028f09d/LICENSE.txt
+  D5:
+    title: README, from AdvancedPowerManagement-1.2.68-IC2-1.115.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 76e9599cbe475809c6a2d170aaf9b7ad51706b1c45be83e9ed7b4e492ebd75f7
+    path: research/private/bundled/263c781c8028f09d/README
+  D6:
+    title: mcmod.info, from AdvancedPowerManagement-1.2.68-IC2-1.115.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d5f350b643fb36e77c1594eed5fa1c48c86d954852d67c5ce01e30c569bd5be2
+    path: research/private/bundled/263c781c8028f09d/mcmod.info
+  B3:
+    title: Static inspection of APM-IC2-Ex-1.2.1-IC2-2.0.238-experimental.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c6dc36840429627d7b25e1df15f686e145952cf080b86dbc658122c161de20b3
+    notes: 'Version in the code: 1.2.1-IC2-2.0.238-experimental. Mod ID: AdvancedPowerManagement. Declares: required-after:IC2@[2.0.153,);required-after:Forge@[9.10.1.858,).
+      Uses Forge.'
+  D7:
+    title: LICENSE.txt, from APM-IC2-Ex-1.2.1-IC2-2.0.238-experimental.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a0bfd21371a2a7126d2db306dbeb66d60dbaed2909ab94f28c4fac0ad152df74
+    path: research/private/bundled/c6dc36840429627d/LICENSE.txt
+  D8:
+    title: README, from APM-IC2-Ex-1.2.1-IC2-2.0.238-experimental.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d25a024524dfffe61e8153b4d6209c2fcb1f56985f31a0454cba8f246308930
+    path: research/private/bundled/c6dc36840429627d/README
+  D9:
+    title: mcmod.info, from APM-IC2-Ex-1.2.1-IC2-2.0.238-experimental.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5272282b09ce56bb52df5db3078e5db0af553d70701700a76c5d0d212423b15a
+    path: research/private/bundled/c6dc36840429627d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

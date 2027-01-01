@@ -1,0 +1,79 @@
+schema: 2
+id: armourers-workshop
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Armourers-Workshop-1.7.10-0.37.0.94.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c499e5dc055f128badca6f7ffa3d96266616cfecc68b0091fd7b62105b466ce1
+    notes: 'Version in the code: 1.7.10-0.37.0.94. Mod ID: armourersWorkshop. Uses Forge.'
+  D1:
+    title: mcmod.info, from Armourers-Workshop-1.7.10-0.37.0.94.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 79b755d2d5c40a1b42bd56ad6e915ec029836cbd758bc5881bf268b70b01ca64
+    path: research/private/bundled/c499e5dc055f128b/mcmod.info
+  B2:
+    title: Static inspection of Armourers-Workshop-1.7.10-0.42.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e63ae96349c39c0ed4cbd8f8b9ba3a70109daabe0d968ce936027b1d9075631b
+    notes: 'Version in the code: 1.7.10-0.42.5. Mod ID: armourersWorkshop. Uses Forge.'
+  D2:
+    title: mcmod.info, from Armourers-Workshop-1.7.10-0.42.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3e48f700d9ab86adb0883342af103fe5500b8db6c8baa92bf909381e0c17c0ae
+    path: research/private/bundled/e63ae96349c39c0e/mcmod.info
+  B3:
+    title: Static inspection of Armourers-Workshop-1.7.10-0.48.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d87c67ec7ac7adf910176e2b927ce572a79602b4bc25d46bcbe88744d670f0fc
+    notes: 'Version in the code: 1.7.10-0.48.5. Mod ID: armourersWorkshop. Uses Forge.'
+  D3:
+    title: mcmod.info, from Armourers-Workshop-1.7.10-0.48.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 60b1eb7e09e79538b1f3e53248c957ae1ff47501e3b7ab151df56ea9ea4dd6cb
+    path: research/private/bundled/d87c67ec7ac7adf9/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

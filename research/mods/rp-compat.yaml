@@ -1,0 +1,53 @@
+schema: 2
+id: rp-compat
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of redpowercompat.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 123a97ce6081a71b4badd9513774efa2a018df514760af3b9ff77f3e78d9a3f5
+    notes: 'Version in the code: 2.0pr6. Mod ID: RedPowerCompat. Declares: required-after:RedPowerBase;required-after:RedPowerMachine;after:BuildCraftBase.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from redpowercompat.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b27c42b38b050e43817a3cd5f8ea4e1e4866da7b692c7f9be23116538fbf142e
+    path: research/private/bundled/123a97ce6081a71b/mcmod.info
+  mr:
+    title: 'Modrinth: RedPower 2 Compat'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/redpower2-compat
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

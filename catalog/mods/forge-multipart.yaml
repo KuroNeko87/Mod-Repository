@@ -1,0 +1,347 @@
+schema: 2
+id: forge-multipart
+record_level: full
+name:
+  value: Forge Multipart
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Open source library for facilitation of multiple functional parts in the one
+  block space."'
+people:
+- person: chickenbones
+  role: author
+  claim:
+    value: ChickenBones
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: open-source
+  claim:
+    value: LGPL-2.1-only
+    confidence: probable
+    direct:
+    - mr
+    note: License shown on Modrinth today; the terms at the time of release may have differed.
+relations: []
+external_ids:
+  modrinth:
+    slug: cb-multipart
+    url: https://modrinth.com/mod/cb-multipart
+releases:
+- id: 1.0.0.250
+  version:
+    value: 1.0.0.250
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: about 2014-02-23
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 674842f66bff1cd7ab86571dc4de4bb716acb8823b0a0f473cc78d65b3a1b018
+    original_names:
+    - ForgeMultipart-universal-1.6.4-1.0.0.250.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.0.1.268
+  version:
+    value: 1.0.1.268
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  released:
+    value: about 2014-06-15
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: open-source
+    claim:
+      value: LGPL-2.1-only
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 2ea67486cbb7d6060da9fed3f053e32e2e09dc71fb37d5932ef9d17c05eb8703
+    original_names:
+    - ForgeMultipart-universal-1.6.4-1.0.1.268.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/cb-multipart/version/5OGuyvoC
+      hash: sha1:7c956644c6ddbfe258b60467aad04769d2dea13d
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 1.1.1.325
+  version:
+    value: 1.1.1.325
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: e41f665f50e93aa744dba269d40fe3b04a15f8f15a30ffab31b89b01994096ee
+    original_names:
+    - ForgeMultipart-1.7.10-1.1.1.325-universal.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.2.0.345
+  version:
+    value: 1.2.0.345
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B4
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: open-source
+    claim:
+      value: LGPL-2.1-only
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 6ff759efc10f9ea0deabb4aed7c1f61408d9bb9bce278949544c0a613f7ae4c8
+    original_names:
+    - ForgeMultipart-1.7.10-1.2.0.345-universal.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/cb-multipart/version/fl9jer5i
+      hash: sha1:34d4354ef1692be305511537c6a9b2ac18b69d7a
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Decoration
+- Library
+links:
+- type: link-in-the-file
+  url: https://github.com/Chicken-Bones/ForgeMultipart
+  state: not-opened
+- type: source-code
+  url: https://github.com/TheCBProject/CBMultipart
+  state: not-opened

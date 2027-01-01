@@ -1,0 +1,79 @@
+schema: 2
+id: notenoughids
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of NotEnoughIDs-1.4.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d188a031ee9eb43d1253a5fb9ad23a01fb1a4782cbdf7e99cefd9f2dd0e0f5e9
+    notes: 'Version in the code: 1.4.2. Mod ID: notenoughIDs. Uses Forge.'
+  D1:
+    title: mcmod.info, from NotEnoughIDs-1.4.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d1f7133bd69ecad946ce936ff291d4848e64a917c9b333181396355821fdebf1
+    path: research/private/bundled/d188a031ee9eb43d/mcmod.info
+  B2:
+    title: Static inspection of NotEnoughIDs-1.4.3.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 437d8faad1c5524ac0dc2224bfe57eb793f8d96fcff71d1278fa0b92f81c6419
+    notes: 'Version in the code: 1.4.3.4. Mod ID: notenoughIDs. Uses Forge.'
+  D2:
+    title: mcmod.info, from NotEnoughIDs-1.4.3.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 615692bad287b05894f22048e8763e1e513d834eceb74a3e486bb6c5ee7b35d4
+    path: research/private/bundled/437d8faad1c5524a/mcmod.info
+  B3:
+    title: Static inspection of NotEnoughIDs-1.4.3.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2b66366d175c744599fd681d1415254ad4f8b9e9414854bf41a6216c9b394947
+    notes: 'Version in the code: 1.4.3.5. Mod ID: notenoughIDs. Uses Forge.'
+  D3:
+    title: mcmod.info, from NotEnoughIDs-1.4.3.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 555915e1c53d2be8086df1c0800d21d279eb65b1b3f5c821ec3b1b5134a74014
+    path: research/private/bundled/2b66366d175c7445/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

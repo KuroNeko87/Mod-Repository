@@ -56,10 +56,136 @@ sources:
     url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1281180-daftpvfs-mods-treecapitator-crystalwing
     notes: Later state of the thread. CC BY-NC-SA 3.0; packs allowed with credit; asks people not to repost on other
       sites.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.6.4, 1.7.10.'
+  B4:
+    title: Static inspection of [1.2.5]Treecapitator+1.2.5.a+FML+Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 557912eeb855baecf2586ed00bea38934dbe5b35e5ea5a2060e7096d3e042545
+    notes: 'Version text: 1.2.5.a SMP for Forge ModLoader ported by bspkrs. Uses ModLoader and Forge.'
+  B5:
+    title: Static inspection of [1.2.5]Treecapitator+1.2.5.b+FML+Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1220df46f58b7efd32832e93b1cc01bbf4a50f7e18916b96bc471970f3d44910
+    notes: 'Version text: 1.2.5.b for Forge ModLoader ported by bspkrs. Uses ModLoader and Forge.'
+  B6:
+    title: Static inspection of [1.4.6]TreeCapitator.Forge.1.4.6.r07.Uni.CoreMod.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 457bcb53abaf5d9b0851695644e0de579d74fa72eb07552af3d47dffa44e047b
+    notes: 'Version in the code: Forge 1.4.6.r07. Mod ID: TreeCapitator. Declares: after:mod_bspkrsCore. Uses ModLoader
+      and Forge.'
+  D1:
+    title: mcmod.info, from [1.4.6]TreeCapitator.Forge.1.4.6.r07.Uni.CoreMod.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3f1c4821e2c41af60b0266d8496dd9e03e45383d3f68a59dca3ced01e519a16e
+    path: research/private/bundled/457bcb53abaf5d9b/mcmod.info
+  B7:
+    title: Static inspection of [1.6.4]TreeCapitator.Forge.1.6.4.r06.Universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 67629c8d401c872267f1b6b2da10719089ffa599412bc104aa7d8cbd531892fb
+    notes: 'Version in the code: Forge 1.6.4.r06. Mod ID: TreeCapitator. Declares: required-after:bspkrsCore. Uses
+      Forge.'
+  D2:
+    title: LICENSE, from [1.6.4]TreeCapitator.Forge.1.6.4.r06.Universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de93cbda4d52dfe4b443634dcbaa41bb0782f8d8d17c2fb5e6565069df8dd8a0
+    path: research/private/bundled/67629c8d401c8722/LICENSE
+  D3:
+    title: mcmod.info, from [1.6.4]TreeCapitator.Forge.1.6.4.r06.Universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3c908608cf152cc5e87eea56451ee07eda151860f871a65eb78379f2426c14a4
+    path: research/private/bundled/67629c8d401c8722/mcmod.info
+  B8:
+    title: Static inspection of [1.7.10]Treecapitator-universal-2.0.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 88e1314554b9fb24356d6629b65512c0080c80ae98d9bb275ebdf299ab13241b
+    notes: 'Version in the code: 1.7.10. Mod ID: Treecapitator. Declares: required-after:bspkrsCore@[6.15,). Uses
+      Forge.'
+  D4:
+    title: LICENSE, from [1.7.10]Treecapitator-universal-2.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 98aae51f37f41d1f2cf3e538fd38cd52823ef59bf5db2c5d3c0971c8e1af20c4
+    path: research/private/bundled/88e1314554b9fb24/LICENSE
+  D5:
+    title: mcmod.info, from [1.7.10]Treecapitator-universal-2.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 18b3bad314023716831a87c0dde0de49163c04f772faa9ae00cdd7a1b23ada6d
+    path: research/private/bundled/88e1314554b9fb24/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions:

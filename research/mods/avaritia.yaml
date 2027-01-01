@@ -1,0 +1,43 @@
+schema: 2
+id: avaritia
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Avaritia-1.13.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d104fc45d811d6e8ecf77287dc87010137b8eaf03852f616b0a75490ee2f71bc
+    notes: 'Mod ID: Avaritia. Declares: after:Thaumcraft;after:AWWayofTime;after:Botania. Uses Forge.'
+  D1:
+    title: mcmod.info, from Avaritia-1.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 027733d8e797eaa3304198968c6ace0ec558f542677c19268f0a918ff5d6c32c
+    path: research/private/bundled/d104fc45d811d6e8/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

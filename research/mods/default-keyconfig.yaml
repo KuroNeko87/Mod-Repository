@@ -1,0 +1,61 @@
+schema: 2
+id: default-keyconfig
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of defaultkeys-mc1.7.10-1.0.24.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1d377eb1010644c0fd90d79879605f17657966daf6e0b5365707a1c78441097f
+    notes: 'Mod ID: defaultkeys. Uses Forge.'
+  D1:
+    title: mcmod.info, from defaultkeys-mc1.7.10-1.0.24.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f470249d0be80ac69f48dad60e1f9a2b2553afa9264f2a0cef28c692543bf834
+    path: research/private/bundled/1d377eb1010644c0/mcmod.info
+  B2:
+    title: Static inspection of defaultkeys-mc1.7.10-1.0.28.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 755f2f5b1a0e4ecbf92a5906f309e09bce5cdf86dcbbf76e13d36411b90a7f97
+    notes: 'Mod ID: defaultkeys. Uses Forge.'
+  D2:
+    title: mcmod.info, from defaultkeys-mc1.7.10-1.0.28.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d0a68663e84823a7c3437ccefd724453930ea4472b27d86da23420d5fc7dcb3d
+    path: research/private/bundled/755f2f5b1a0e4ecb/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

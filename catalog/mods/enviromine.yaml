@@ -1,0 +1,293 @@
+schema: 2
+id: enviromine
+record_level: full
+name:
+  value: EnviroMine
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Adds more realism to Minecraft with environmental effects, physics, gases and
+  a cave dimension."'
+people:
+- person: funwayguy
+  role: author
+  claim:
+    value: Funwayguy
+    confidence: confirmed
+    direct:
+    - D1
+- person: timbucktato
+  role: author
+  claim:
+    value: TimbuckTato
+    confidence: confirmed
+    direct:
+    - D1
+- person: gendeathrow
+  role: author
+  claim:
+    value: GenDeathrow
+    confidence: confirmed
+    direct:
+    - D1
+- person: thislooksfun
+  role: author
+  claim:
+    value: thislooksfun
+    confidence: confirmed
+    direct:
+    - D1
+- person: astrotibs
+  role: author
+  claim:
+    value: AstroTibs
+    confidence: confirmed
+    direct:
+    - D3
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  modrinth:
+    slug: enviromine-continuation
+    url: https://modrinth.com/mod/enviromine-continuation
+releases:
+- id: 1.3.122
+  version:
+    value: 1.3.122
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 9ce366f4c69edb7e295d7dee4909a2560cc2974c8cd437da8e9e43ef86168584
+    original_names:
+    - EnviroMine-1.3.122.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.3.124
+  version:
+    value: 1.3.124
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: f3d84ebfd570594e58fc7a307bf95d056972f88a4929d78f32bedad784c1363e
+    original_names:
+    - EnviroMine-1.3.124.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.3.141
+  version:
+    value: 1.3.141
+    confidence: confirmed
+    direct:
+    - B3
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F1
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2024-07-08
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: fd748543346bcde8aefbda9e6d06dc7fc3ba141340ff584ba2191b2ef30b79a1
+    original_names:
+    - enviromine-1.3.141.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/enviromine-continuation/version/ycwSr3cv
+      hash: sha1:0241dead9435f70fdc7719ff4b024256cac4d5f9
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Gameplay
+links:
+- type: link-in-the-file
+  url: https://enviromine.wordpress.com/
+  state: not-opened
+- type: link-in-the-file
+  url: https://www.curseforge.com/minecraft/mc-mods/enviromine-for-galaxy-odyssey
+  state: not-opened
+- type: source-code
+  url: https://github.com/kotmatross28729/EnviroMine-continuation
+  state: not-opened

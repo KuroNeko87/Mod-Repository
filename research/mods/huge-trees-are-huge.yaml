@@ -48,6 +48,23 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B2:
+    title: Static inspection of HTv2.1-Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 39624e20856ebd9bdab12a32c042568ad39cc99579d9156b7a6b603cc01a6948
+    notes: Contains Minecraft classes it, yb.
 searches:
 - where: Web search
   query: HTv2.1 TPManager TreePref huge trees mod 1.2.5
@@ -64,6 +81,16 @@ searches:
   query: Full mod list
   date: '2026-12-27'
   result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
   language: en
 questions:
 - Is HTv2.1.zip the file name of the author's 1.2.5 client download?

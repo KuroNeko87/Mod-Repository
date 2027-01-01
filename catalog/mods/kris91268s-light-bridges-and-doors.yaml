@@ -1,0 +1,114 @@
+schema: 2
+id: kris91268s-light-bridges-and-doors
+record_level: full
+name:
+  value: kris91268's Light Bridges and Doors
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Adds bridges and doors made of light! as well as a couple of other…"'
+people:
+- person: kris91268
+  role: author
+  claim:
+    value: kris91268
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '1.7'
+  version:
+    value: '1.7'
+    confidence: conflicting
+    direct:
+    - D1
+    indirect:
+    - F1
+    alternatives:
+    - value: '1.7'
+      from: file name
+    - value: 0.1.7
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-09-24
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7a760530b11ffdb9070352c3f38c1a45b7c4307a529a15b7f9387f3f9b759f9e
+    original_names:
+    - Light bridges and doors V1.7.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1852335-sspsmpforge-kris91268s-light-bridges-and-doors-version-12-mc-152-create-bridges-and-doors-of-light/
+  state: not-opened

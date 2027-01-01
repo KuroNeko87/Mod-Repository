@@ -1,0 +1,89 @@
+schema: 2
+id: obsidianingots
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of ObsidianIngots-1.2.5-3.1.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 83ce85e3f01cefbd82e4a778e3bd3a706423ff90ea39031b917ef5ce248ff9db
+    notes: 'Version text: 3.1.5. Uses ModLoader and Forge.'
+  D1:
+    title: Readme.txt, from ObsidianIngots-1.2.5-3.1.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 01bcb59806acdb3fc3118ebeb177870a8081dbccd04d2fdc819221836b80f452
+    path: research/private/bundled/83ce85e3f01cefbd/Obsidian Ingots 3.1.5/SMP or Multiplayer/Readme.txt
+  D2:
+    title: Readme.txt, from ObsidianIngots-1.2.5-3.1.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c40a26eaf29fed9cf25aab8c76d2897bbb18b7c061fb1cbe5aba7460e6fba868
+    path: research/private/bundled/83ce85e3f01cefbd/Obsidian Ingots 3.1.5/SSP or Singleplayer/Readme.txt
+  B2:
+    title: Static inspection of ObsidianIngots-1.2.5-3.1.5-Client.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2c11244adc9ed6d8522b461233777b765b15b34e308f955d8b75a5d20fc8bae7
+    notes: 'Version text: 3.1.5. Uses ModLoader and Forge.'
+  D3:
+    title: Readme.txt, from ObsidianIngots-1.2.5-3.1.5-Client.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c40a26eaf29fed9cf25aab8c76d2897bbb18b7c061fb1cbe5aba7460e6fba868
+    path: research/private/bundled/2c11244adc9ed6d8/Readme.txt
+  B3:
+    title: Static inspection of ObsidianIngots-1.2.5-3.1.5-server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4e93d71092231c7a8797c741f26606b5c41a878614cc1166ad8c257b278a8a53
+    notes: 'Version text: 3.1.5. Uses ModLoader and Forge.'
+  D4:
+    title: Readme.txt, from ObsidianIngots-1.2.5-3.1.5-server.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 01bcb59806acdb3fc3118ebeb177870a8081dbccd04d2fdc819221836b80f452
+    path: research/private/bundled/4e93d71092231c7a/Readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

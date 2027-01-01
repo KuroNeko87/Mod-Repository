@@ -1,0 +1,35 @@
+schema: 2
+id: snail-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Snail Mod 1.2.0 for Minecraft 1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dd2fec6135889ce1ef4a41f5de53298c34d1de7e58699094f5aaba26a9568e5f
+    notes: 'Version text: [Snail Mod 1.1.0 for Minecraft 1.2.5]. Uses ModLoader.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

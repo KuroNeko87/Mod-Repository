@@ -1,0 +1,290 @@
+schema: 2
+id: iron-tank
+record_level: full
+name:
+  value: Iron Tank
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "New tanks with larger sizes, with in-place upgrade items."'
+people:
+- person: indemnity83
+  role: author
+  claim:
+    value: Indemnity83
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: open-source
+  claim:
+    value: MIT
+    confidence: probable
+    direct:
+    - mr
+    note: License shown on Modrinth today; the terms at the time of release may have differed.
+relations: []
+external_ids:
+  modrinth:
+    slug: iron-tanks
+    url: https://modrinth.com/mod/iron-tanks
+releases:
+- id: 1.0.1.50
+  version:
+    value: 1.0.1.50
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: buildcraft
+    claim:
+      value: Required ([7.0.0,))
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 1ec0d7751446e276f6619417c938ad039a51416c4d03c81ce5ff36ceb13d75f6
+    original_names:
+    - irontank-1.7.10-1.0.1.50.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/iron-tanks/version/B44FypSj
+      hash: sha1:6fa5eba4417861048e4d961edc3b552ee14d46f9
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 1.0.2.54-beta
+  version:
+    value: 1.0.2.54-beta
+    confidence: conflicting
+    direct:
+    - D2
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.0.2.54-beta
+      from: file name
+    - value: 1.0.2.54
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: buildcraft
+    claim:
+      value: Required ([7.0.0,))
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 89492b58cdfee7ff0906c05f1f927f1ec9f70afad53bfb65a8007927b3fbbd1d
+    original_names:
+    - irontank-1.7.10-1.0.2.54-beta.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.1.16.16
+  version:
+    value: 1.1.16.16
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  - mod: buildcraft
+    claim:
+      value: Required ([7.0.0,))
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 191be470c0f7c78c8b07744bacf69ff5e556babc03181f502810a60b5e8fcb10
+    original_names:
+    - irontanks-1.7.10-1.1.16.16.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/iron-tanks/version/k3sUI8hR
+      hash: sha1:a26da580ab8ac3a5d878dc2591c16d14c5e8467e
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Storage
+links:
+- type: link-in-the-file
+  url: https://github.com/indemnity83/irontank
+  state: not-opened
+- type: source-code
+  url: https://github.com/Indemnity83/irontanks
+  state: not-opened

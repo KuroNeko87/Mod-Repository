@@ -1,0 +1,65 @@
+schema: 2
+id: denpipes
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of DenPipes-1.6.4-2.1.18.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f58f231627a78e1acfa8362931cfc4eeec56ea3d98644bde3b259abcaa13dd5d
+    notes: 'Version in the code: 2.1.18. Mod ID: DenPipes. Declares: required-after:denLib;required-after:BuildCraft|Core;after:BuildCraft|Factory;after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Transport;after:xreliquary.
+      Uses Forge. Needs denLib, which is not in the collection.'
+  B2:
+    title: Static inspection of DenPipes-Emerald-1.6.4-1.1.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0299b42bfb1f758d83de1597c4ad160d12befeb4351f83ecfd2f6cdf6f3eceba
+    notes: 'Version in the code: 1.1.6. Mod ID: DenPipes-Emerald. Declares: required-before:DenPipes;after:DenPipes-Forestry;required-after:BuildCraft|Core;after:BuildCraft|Factory;after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Transport.
+      Uses Forge.'
+  B3:
+    title: Static inspection of DenPipes-Forestry-1.6.4-1.1.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e955745ea2ed171ac7a1812993eba519434cbec3e267e4568143ac74b7667ff8
+    notes: 'Version in the code: 1.1.8. Mod ID: DenPipes-Forestry. Declares: required-before:DenPipes;required-after:Forestry.
+      Uses Forge.'
+  D1:
+    title: credits.txt, from DenPipes-Forestry-1.6.4-1.1.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cc68e10777a536978e210ebcfef207c532e7150a8d9688ba4563511bff578a15
+    path: research/private/bundled/e955745ea2ed171a/credits.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

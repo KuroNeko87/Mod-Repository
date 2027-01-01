@@ -1,0 +1,194 @@
+schema: 2
+id: crystal-wing
+record_level: full
+name:
+  value: Crystal Wing
+  confidence: confirmed
+  direct:
+  - D2
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Crafted using 3 gold ingots, 2 feathers, and an ender pearl, this magical wing…"'
+people:
+- person: daftpvf
+  role: author
+  claim:
+    value: DaftPVF
+    confidence: confirmed
+    direct:
+    - D2
+- person: bspkrs
+  role: author
+  claim:
+    value: bspkrs
+    confidence: confirmed
+    direct:
+    - D2
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: unversioned
+  version:
+    value: null
+    confidence: unknown
+    note: No version text was found in the name or the file.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2012-04-04
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 8d2eac93e9b2d419ebf693bc33140e5193ea85f08df692a3f0538c50497609d0
+    original_names:
+    - Crystal Wing 1.2.5.a.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: unversioned-mc1.6.4
+  version:
+    value: null
+    confidence: unknown
+    note: Only a Minecraft version was found.
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  released:
+    value: about 2013-10-16
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: bspkrscore
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a7166e54f10c4d13a848968e7832434fd8819a4bc185fafa3c4a6bc1d360756e
+    original_names:
+    - '[1.6.4]CrystalWing.Forge.1.6.4.r04.Universal.zip'
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+aliases:
+- CrystalWing
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1009577-/
+  state: not-opened

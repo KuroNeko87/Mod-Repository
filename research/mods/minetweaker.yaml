@@ -1,0 +1,52 @@
+schema: 2
+id: minetweaker
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of zMineTweaker-1.6.4-2.3.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f2d32832d1c9a28fd44ecfb062d9c022bfd1e3ba82f4053c4251ee8559d58f92
+    notes: 'Version in the code: 1.6.4-2.1.2. Mod ID: MineTweaker. Uses ModLoader and Forge.'
+  D1:
+    title: changelog.txt, from zMineTweaker-1.6.4-2.3.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dd7ced87c0ffb2aaf6824b0cae6c3ed089624c3920b5ec98853beca517abb774
+    path: research/private/bundled/f2d32832d1c9a28f/changelog.txt
+  D2:
+    title: mcmod.info, from zMineTweaker-1.6.4-2.3.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70e0140bc4aef555244f4b6947cd487d6d333c5eff0c65241345533f7af9d92c
+    path: research/private/bundled/f2d32832d1c9a28f/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

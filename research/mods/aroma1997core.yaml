@@ -1,0 +1,102 @@
+schema: 2
+id: aroma1997core
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Aroma1997Core MC.1.6.4 v.1.0.1.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f0d999fa4e9690dbb70fc68112a853329d55d42c8af5b6439ed76edd93ca8f1b
+    notes: 'Version in the code: 1.0.1.3. Mod ID: Aroma1997Core. Uses Forge.'
+  D1:
+    title: mcmod.info, from Aroma1997Core MC.1.6.4 v.1.0.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 264cfcbdac1764b60b8f9acb20a7ba1f919f09017435b035be0438dece7bd098
+    path: research/private/bundled/f0d999fa4e9690db/mcmod.info
+  B2:
+    title: Static inspection of Aroma1997Core MC.1.6.4 v.1.0.1.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7f063da14c3dde467428a18e1ddcff8abe871d99e173c401087b09c666d24d9f
+    notes: 'Version in the code: 1.0.1.5. Mod ID: Aroma1997Core. Uses Forge.'
+  D2:
+    title: mcmod.info, from Aroma1997Core MC.1.6.4 v.1.0.1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: df658fa1988c7d1534596bc7632f897c302de14431cd3f7eceeb6fadd13b4b1d
+    path: research/private/bundled/7f063da14c3dde46/mcmod.info
+  B3:
+    title: Static inspection of Aroma1997Core-1.7.10-1.0.2.14.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 21cb20298d70bc0b08aa7b4b2a8f1b58aa81f7d5989509770492667fb3b05d20
+    notes: 'Mod ID: Aroma1997Core. Uses Forge.'
+  D3:
+    title: mcmod.info, from Aroma1997Core-1.7.10-1.0.2.14.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dcefaef8ac4d1586aa958798be51bee1daefbf359e5db6a89c429bf2fd907e1c
+    path: research/private/bundled/21cb20298d70bc0b/mcmod.info
+  B4:
+    title: Static inspection of Aroma1997Core-1.7.10-1.0.2.16.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 18099a0fd57d57a8157ce864acb293bf19fc5767ae39a64a167ce3d35a21f1a6
+    notes: 'Mod ID: Aroma1997Core. Uses Forge.'
+  D4:
+    title: mcmod.info, from Aroma1997Core-1.7.10-1.0.2.16.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3a661223a994b38f5a3c15b147a5f3db67bf516506eb797a9ffa3833bac0621e
+    path: research/private/bundled/18099a0fd57d57a8/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

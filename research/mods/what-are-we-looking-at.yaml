@@ -1,0 +1,70 @@
+schema: 2
+id: what-are-we-looking-at
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Wawla-1.0.5.120.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7dd1a08c97a7b453eb761a75006f56e6acfa841d3eb723792f0ee5710bff5829
+    notes: 'Version in the code: 1.3.1. Mod ID: wawla. Declares: required-after:Waila. Uses Forge.'
+  D1:
+    title: mcmod.info, from Wawla-1.0.5.120.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c6d92238045217e9c36b946d8db2a27adc9dcde7e0981b6f7c3006c5ff021c74
+    path: research/private/bundled/7dd1a08c97a7b453/mcmod.info
+  B2:
+    title: Static inspection of Wawla-1.3.3-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 11a9edff3f6fe49443507f879dff1780d9a859cd5409cbba318cef09671ff503
+    notes: 'Version in the code: 1.3.3. Mod ID: wawla. Declares: required-after:Waila. Uses Forge.'
+  D2:
+    title: mcmod.info, from Wawla-1.3.3-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dc3d6148f343cc21646eeda83a2f2f52561178b6f53f5ab50310115db6870701
+    path: research/private/bundled/11a9edff3f6fe494/mcmod.info
+  mr:
+    title: 'Modrinth: Wawla - What Are We Looking At'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/wawla
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

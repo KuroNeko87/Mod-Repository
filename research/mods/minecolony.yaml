@@ -1,6 +1,6 @@
 schema: 2
 id: minecolony
-status: complete
+status: active
 sources:
   F1:
     title: File name, folder and stored dates
@@ -70,6 +70,33 @@ sources:
     url: https://mcarchive.net/mods/minecolony
     group: mcarchive
     notes: Lists only version 0.26 for Beta 1.2_02, credited to Tomasso Lacozzini.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B2:
+    title: Static inspection of MineColony rc19.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4219b274173e58f6fa72a726b847096f6df95a3361f5629feda61602ebb859cb
+    notes: 'Version text: MineColony rc18a for Minecraft 1.2.5. Uses ModLoader. Packed inside: MineColony rc19/Put
+      into mods folder/MineColony rc19.zip.'
+  D1:
+    title: README.TXT, from MineColony rc19.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 35b9bbb2aac1e532d91b32f47c6d4ea43dfb504693e380b17843fc13e17c0834
+    path: research/private/bundled/4219b274173e58f6/MineColony rc19/README.TXT
 searches:
 - where: Web search
   query: MineColony mod Minecraft 1.2.5 rc20 original forum thread author
@@ -86,6 +113,16 @@ searches:
   query: Full mod list
   date: '2026-12-27'
   result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
   language: en
 questions:
 - Does the default block ID range (97-110) work without MineColony.properties? Those IDs belong to Minecraft 1.2.5

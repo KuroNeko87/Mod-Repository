@@ -1,0 +1,53 @@
+schema: 2
+id: tale-of-kingdoms
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Tale-of-Kingdoms-v1.3.0-rus.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d8909742a5dde2eb4efde09e79e308f82b317b644a7530a8684090b4281c1c19
+    notes: 'Version text: 1.3.0. Uses ModLoader.'
+  B2:
+    title: Static inspection of Tale_of_Kingdoms.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 41e6f6dd4d9a52be6ed349c3e316af90de23922fd18e17f071e09c9d96175844
+    notes: 'Version text: 1.3.0. Uses ModLoader.'
+  B3:
+    title: Static inspection of Unofficial Tale of Kingdoms v1.3.0 - Updated by arkonick.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a5211208af2386943084e99093d3122cd04d158f4cdac8cb5c60cbad82668d90
+    notes: 'Version text: 1.3.0. Uses ModLoader.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

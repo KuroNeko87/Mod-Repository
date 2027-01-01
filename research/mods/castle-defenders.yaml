@@ -1,0 +1,44 @@
+schema: 2
+id: castle-defenders
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of castle-defenders-v2.4-Client.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 45af7af0f39f88db2aa94c94f16c7a9b62d68bca8dedfee3cd269fea94fd70e9
+    notes: 'Version text: 1.0.0; 1.2.3. Uses ModLoader.'
+  B2:
+    title: Static inspection of castle-defenders-v2.4-Server.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: aa5af0343b8ca8d0a6b906cc050d0fb4a367e5d2094c5286ab13f7433b123196
+    notes: 'Version text: 1.0.0. Uses ModLoader.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,97 @@
+schema: 2
+id: recurrent-complex
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of RecurrentComplex-0.9.6.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 72d5ce0ad74f2791054a72ecae4d78ba31f9d5c992f36bf5fdfcfc2f3601aad4
+    notes: 'Version in the code: 0.9.6.3. Mod ID: reccomplex. Declares: required-after:ivtoolkit. Uses Forge.'
+  D1:
+    title: mcmod.info, from RecurrentComplex-0.9.6.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bbd827024d722081a34cd51b0161f895b5dfd80e7008a5f85eb9cd36bf70e07e
+    path: research/private/bundled/72d5ce0ad74f2791/mcmod.info
+  B2:
+    title: Static inspection of RecurrentComplex-0.9.6.3.n297.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5ae6b7e90993bb17350402a3e03e27580839ffacd5700037b2c032f90dde3fd8
+    notes: 'Version in the code: 0.9.6.3. Mod ID: reccomplex. Declares: required-after:ivtoolkit. Uses Forge.'
+  D2:
+    title: mcmod.info, from RecurrentComplex-0.9.6.3.n297.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b17cd5e4e280825dc02e9d8f60526b31beb4ffd83b5f971cdd98dc1b1cec7c91
+    path: research/private/bundled/5ae6b7e90993bb17/mcmod.info
+  B3:
+    title: Static inspection of RecurrentComplex-0.9.7.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 035a8471b0e59b483f9680be8458332dc1b2f30847e785422de059fae05ea366
+    notes: 'Version in the code: 0.9.7.1. Mod ID: reccomplex. Declares: required-after:ivtoolkit. Uses Forge.'
+  D3:
+    title: mcmod.info, from RecurrentComplex-0.9.7.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a93755cc716b8b36f8fca3e51647938460cc1bfad8410f38a7117f674ef84eb3
+    path: research/private/bundled/035a8471b0e59b48/mcmod.info
+  B4:
+    title: Static inspection of RecurrentComplex-0.9.7.1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 207716fa6017f0f64e086cf36677a905d2686e592ba0d5517f497b0928f67422
+    notes: 'Version in the code: 0.9.7.1.1. Mod ID: reccomplex. Declares: required-after:ivtoolkit. Uses Forge.'
+  D4:
+    title: mcmod.info, from RecurrentComplex-0.9.7.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 60ccf800aca5a69cca28f508be4ca9f15cc53fb74b7859576cf9cd27d1097d24
+    path: research/private/bundled/207716fa6017f0f6/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

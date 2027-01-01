@@ -1,0 +1,45 @@
+schema: 2
+id: cmip
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CMIP-1.7.10-1.0Beta.23.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 25c6b59097d4a73e3dae682df73b0a53f0ebb46b1a179fce87920b17b0b8fbdb
+    notes: 'Mod ID: CMIP. Declares: required-after:Forge@[10.13.0.1230,);required-after:ElecCore@[#ELECCORE_VER#,);after:Waila;after:NotEnoughItems.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from CMIP-1.7.10-1.0Beta.23.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 10b65e8afe528ab8a1837b51a8b3638d1fc3407b322e605fcb892f6c43c78f40
+    path: research/private/bundled/25c6b59097d4a73e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

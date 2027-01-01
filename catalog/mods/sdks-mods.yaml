@@ -1,0 +1,101 @@
+schema: 2
+id: sdks-mods
+record_level: full
+name:
+  value: SDKs Mods
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: SDK's guns, grappling hook, parachute and other mods in one download.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: sdkgun
+    url: https://mcarchive.net/mods/sdkgun
+releases:
+- id: '1'
+  version:
+    value: '1'
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+    note: MCArchive holds the same file as "SDKs Mods 1.2.5 v1.zip".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2012-04-12
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: ba58111410ae760dff424b2875ff2349a8e7aa0af10538c19f3f551977bbfe8a
+    original_names:
+    - SDKs Mods 1.2.5 v1.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/sdkgun?gvsn=1.2.5
+      hash: sha256:ba58111410ae760dff424b2875ff2349a8e7aa0af10538c19f3f551977bbfe8a
+      checked: '2027-01-01'
+      note: Listed there as "SDKs Mods 1.2.5 v1.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author

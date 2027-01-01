@@ -1,0 +1,44 @@
+schema: 2
+id: fireworks-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Fireworks-Mod-Client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f51849b66af124e2b9b951c3c22b7bdea45eef40ffa2fe5ef628925101b6340b
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of Fireworks-Mod-Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4e7598e2bc96e4f4199ba7dca34ca6afd8a0ab07a2b5e1ae020158292d7d096f
+    notes: No descriptive text found.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

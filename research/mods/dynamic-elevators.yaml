@@ -46,10 +46,37 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B2:
+    title: Static inspection of DynamicElevators_Clientv1.5.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 89f8ba7d541afba3c6eb07871e5f779f93a1e3e9e8521e6152337f4dedadfbdc
+    notes: 'Version text: 1.5.0. Uses ModLoader.'
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

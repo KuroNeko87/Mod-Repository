@@ -1,0 +1,88 @@
+schema: 2
+id: d3core
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of D3Core-1.7.10-1.1.0.29.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: abc3087dd342d7447cad3758439b1b8b8e29b48f8839dd6baa529d08235d2932
+    notes: 'Mod ID: D3Core. Uses Forge.'
+  D1:
+    title: mcmod.info, from D3Core-1.7.10-1.1.0.29.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 83b99f409961398a6b5e86e763a21c7dd54ad4251db5eaa00f55db039e4ffe47
+    path: research/private/bundled/abc3087dd342d744/mcmod.info
+  B2:
+    title: Static inspection of D3Core-1.7.10-1.1.0.31.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f1ba3c3e6b0ca8d5c75596248e80a064677bf4dc693d30b70597816fc1d3f356
+    notes: 'Mod ID: D3Core. Uses Forge.'
+  D2:
+    title: mcmod.info, from D3Core-1.7.10-1.1.0.31.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 085e04fb6ca7e918bbf1a02911b756e81ba40cf43ba3cf76c6008a795d44c7df
+    path: research/private/bundled/f1ba3c3e6b0ca8d5/mcmod.info
+  B3:
+    title: Static inspection of D3Core-1.7.10-1.1.2.41.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 38aee4a10b90180c32fb8c5dc425c1e20e44c1737eab893969d2a4249381bfb1
+    notes: 'Mod ID: D3Core. Uses Forge.'
+  D3:
+    title: mcmod.info, from D3Core-1.7.10-1.1.2.41.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: df9fbc9ff2d6de6343bbc3e7cf4131a431261e1c70aa2a1910ed2eb99a09ff8b
+    path: research/private/bundled/38aee4a10b90180c/mcmod.info
+  D4:
+    title: LICENSE.txt, from D3Core-1.7.10-1.1.2.41.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3daa4965289216027acc3735f5d4857caae6fc2f63526d4519990b4db27075b0
+    path: research/private/bundled/38aee4a10b90180c/LICENSE.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

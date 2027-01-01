@@ -1,0 +1,43 @@
+schema: 2
+id: roadblocks
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Roadblocks-1.7.10-2.1.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fcee488f5b2e72f4ace6ce7a5413b0426b090ce9445ec7f009a0744fcfafe026
+    notes: 'Version in the code: 1.7.10-2.1.8-. Mod ID: roadblock. Declares: after:chisel;after:Botania. Uses Forge.'
+  D1:
+    title: mcmod.info, from Roadblocks-1.7.10-2.1.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 991bf99b997d3082e06a80be2cf5e22b2a0a5fad2e298c70c7c32809a62f8205
+    path: research/private/bundled/fcee488f5b2e72f4/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

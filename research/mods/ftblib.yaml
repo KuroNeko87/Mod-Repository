@@ -1,0 +1,63 @@
+schema: 2
+id: ftblib
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of FTBLib-1.7.10-1.0.11.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f27ab09d48f561f89caedd380d65d083f2fdbaa866a6774e2e889d963e3eb657
+    notes: 'Version in the code: 1.0.11.3. Mod ID: FTBL. Declares: required-after:Forge@[10.13.4.1448,);after:Baubles;;after:NotEnoughItems;after:Waila.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from FTBLib-1.7.10-1.0.11.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 10c161163716ec762567b0e848173a41f927f2d3be653b55c978c212b69b59f0
+    path: research/private/bundled/f27ab09d48f561f8/mcmod.info
+  B2:
+    title: Static inspection of FTBLib-1.7.10-1.0.18.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cde5ea6cac1df49a070eb4c59e36b08b4c06594d81d7f5d8c6242713d7a80649
+    notes: 'Version in the code: 1.0.18.2. Mod ID: FTBL. Declares: required-after:Forge@[10.13.4.1558,);after:Baubles;after:NotEnoughItems;after:Waila;after:MineTweaker3.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from FTBLib-1.7.10-1.0.18.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc32d8692fca3bd61940c3dbf13ab09abeb1857d21d442b4f754a9ba4efc89f9
+    path: research/private/bundled/cde5ea6cac1df49a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

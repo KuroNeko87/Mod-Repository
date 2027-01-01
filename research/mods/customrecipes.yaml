@@ -1,0 +1,44 @@
+schema: 2
+id: customrecipes
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of CustomRecipes_3-7_mc1-2-5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3d1137fc39e9c04a05eae9c1a699ba85c6d4c74ce2c9b385ded1f26695c7649f
+    notes: 'Version text: 1.2.5_v3-6. Uses ModLoader.'
+  mc:
+    title: 'MCArchive: custom-recipes'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/custom-recipes
+    group: mcarchive
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

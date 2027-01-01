@@ -55,10 +55,224 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/ic2?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of Industrial-Craft-2-v1.97-Bukkit-1.2.5.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3702775001f6b09f8b5ec232f5b9c5ed65a60bbb60296bdbc2627b29d7836923
+    notes: 'Version text: v1.97. Uses Forge.'
+  B4:
+    title: Static inspection of industrialcraft-2-client_1.95b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5346a2189af3c4c1c21fd1cb201db84e2a8661a7dd7c0c24a92a51d156a98f95
+    notes: 'Version text: v1.95. Uses ModLoader and Forge.'
+  B5:
+    title: Static inspection of industrialcraft-2-server_1.103.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 578a3e8c7d780f46716c88665585a89f15aa736c52267dce22653291ab9d7cad
+    notes: 'Version text: v1.103. Mod ID: mod_IC2. Uses ModLoader and Forge.'
+  D3:
+    title: mcmod.info, from industrialcraft-2-server_1.103.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cd7c2e580ba180aa0d4c457da1bf2c50df2b151a4bcdf20700766660d2721e1d
+    path: research/private/bundled/578a3e8c7d780f46/mcmod.info
+  B6:
+    title: Static inspection of industrialcraft2-1.97-mcpc1.2.5-r7.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bdcc67716099ecd73d3be0fc75a2ed0697876c621b2449583268f8f6927331e6
+    notes: 'Version text: v1.97. Uses Forge. Contains Minecraft classes net/minecraft/server/ic2_ServerTeleportHelper,
+      net/minecraft/server/mod_IC2, net/minecraft/server/mod_IC2$1.'
+  B7:
+    title: Static inspection of IC2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: db0dacaf4b7d4a98c62c8b60cfa6bad0af6ff28fa7572f8533fae28eb9fee513
+    notes: 'Version in the code: 1.115.231-lf. Mod ID: IC2. Uses ModLoader and Forge.'
+  D4:
+    title: mcmod.info, from IC2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d4751625ca6fdc57ec88934c81e9f273f055202bf9bcc4e899735deb2f009323
+    path: research/private/bundled/db0dacaf4b7d4a98/mcmod.info
+  B8:
+    title: Static inspection of industrialcraft-2_1.115.348-lf.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7d6c00433269d07522048634150c9bd56066a4ed8b19e103586676f7248784a2
+    notes: 'Version in the code: 1.115.348-lf. Mod ID: IC2. Uses Forge.'
+  D5:
+    title: mcmod.info, from industrialcraft-2_1.115.348-lf.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 17f30184aa6b089f28d675c7d29307dde313cfc4d8577744f7ea327628c2e035
+    path: research/private/bundled/7d6c00433269d075/mcmod.info
+  B9:
+    title: Static inspection of industrialcraft-2_2.0.397-experimental.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2fb73831900540187af5f63e0da23d2c099ea0491db1a165733207049578bfe0
+    notes: 'Version in the code: 2.0.397-experimental. Mod ID: IC2. Uses Forge. Packed inside: lib/ejml-0.23.jar.'
+  D6:
+    title: mcmod.info, from industrialcraft-2_2.0.397-experimental.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fccaf6cad1c1f2995511f16030c00bf45fff32f0720688b307a61b3dcb34d862
+    path: research/private/bundled/2fb7383190054018/mcmod.info
+  B10:
+    title: Static inspection of industrialcraft-2-2.2.802-experimental.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b6de7c510aa7e4fdd171c79e2f1799bc6701060e8a4c9f788d95d3d30a7e7f22
+    notes: 'Version in the code: 2.2.802-experimental. Mod ID: IC2. Declares: required-after:Forge@[10.13.0.1200,).
+      Uses Forge. Packed inside: lib/EJML-core-0.26.jar.'
+  D7:
+    title: mcmod.info, from industrialcraft-2-2.2.802-experimental.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 099f302d91c6f5281130d9de674ecb969322e23bf3dbb3af8831bf2098a9c6bc
+    path: research/private/bundled/b6de7c510aa7e4fd/mcmod.info
+  B11:
+    title: Static inspection of industrialcraft-2-2.2.821-experimental.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2fc759afa5445617c9ce3c62e533f4914aca9a830c52b3e1a3228a346b6a9e8d
+    notes: 'Version in the code: 2.2.821-experimental. Mod ID: IC2. Declares: required-after:Forge@[10.13.0.1200,).
+      Uses Forge. Packed inside: lib/EJML-core-0.26.jar.'
+  D8:
+    title: mcmod.info, from industrialcraft-2-2.2.821-experimental.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3e92f73693acb64238f7d31a68a9c21fd5b7f4d4a4bd0afdfcb540ead6bff63e
+    path: research/private/bundled/2fc759afa5445617/mcmod.info
+  B12:
+    title: Static inspection of industrialcraft-2-2.2.823-experimental.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3f661d132061a1880310fa408e78c43407150ed5c89fb6a0fe02629f9c1b7582
+    notes: 'Version in the code: 2.2.823-experimental. Mod ID: IC2. Declares: required-after:Forge@[10.13.0.1200,).
+      Uses Forge. Packed inside: lib/EJML-core-0.26.jar.'
+  D9:
+    title: mcmod.info, from industrialcraft-2-2.2.823-experimental.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cf27a9de0662ba28ebd9f2947c7c07e8c9c13ab7a26180932e6b1a36931440a0
+    path: research/private/bundled/3f661d132061a188/mcmod.info
+  B13:
+    title: Static inspection of industrialcraft-2-2.2.828-experimental.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: de1d4597972be036eccd1c3b37e9980c3c9d9cdb92f52df2bf470971873893f6
+    notes: 'Version in the code: 2.2.828-experimental. Mod ID: IC2. Declares: required-after:Forge@[10.13.0.1200,).
+      Uses Forge. Packed inside: lib/EJML-core-0.26.jar.'
+  D10:
+    title: mcmod.info, from industrialcraft-2-2.2.828-experimental.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0ff990659cbe3bccc056747c2fe568bc3cbbe30d09a2e263ba0892fc08f21245
+    path: research/private/bundled/de1d4597972be036/mcmod.info
 searches:
 - where: MCArchive
   query: ic2, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

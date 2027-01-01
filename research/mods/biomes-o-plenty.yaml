@@ -1,0 +1,247 @@
+schema: 2
+id: biomes-o-plenty
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of biomes-o-plenty-0.4.6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8caf89415271874798031d03f890cf38c02c6dbc6c2e4c5c87fc24d73ed1903b
+    notes: 'Version in the code: 0.4.6. Mod ID: BiomesOPlenty. Uses Forge.'
+  D1:
+    title: mcmod.info, from biomes-o-plenty-0.4.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4d3a90173b5808dca8c0c777a2e50b68974fd1844e962d84c292e40e1c4a2eac
+    path: research/private/bundled/8caf894152718747/mcmod.info
+  B2:
+    title: Static inspection of Biomes-O-Plenty-0.5.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f7cc02fc8f54c6cd49ec5979f7a06dc70e753417b8d0023d1e2fc12ec4d52194
+    notes: 'Version in the code: 0.5.5. Mod ID: BiomesOPlenty. Declares: after:Natura. Uses Forge.'
+  D2:
+    title: mcmod.info, from Biomes-O-Plenty-0.5.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0b534c4c1cf9c3d0bb1b42d058c73d17bae07fb3b30d58c8ab3fdcce11d4e131
+    path: research/private/bundled/f7cc02fc8f54c6cd/mcmod.info
+  B3:
+    title: Static inspection of BiomesOPlenty-universal-1.6.4-1.2.1.416.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8477198d3e69a141b7fcf55895ab72c37867eff4039350d63764a13e2d6fbd01
+    notes: 'Mod ID: BiomesOPlenty. Declares: after:Natura; required-after:Forge@[9.11.1.952,). Uses Forge.'
+  D3:
+    title: mcmod.info, from BiomesOPlenty-universal-1.6.4-1.2.1.416.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 264ea8c8839082df88bee8255fbbb0d5ab92833d18733b2eee2f56b91c2738af
+    path: research/private/bundled/8477198d3e69a141/mcmod.info
+  B4:
+    title: Static inspection of BiomesOPlenty-universal-1.6.4-1.2.1.434.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b8b74757671d06234e3870096f2bd05fd6dc3fb3f76142d3dc7009f93da56078
+    notes: 'Mod ID: BiomesOPlenty. Declares: after:Natura; required-after:Forge@[9.11.1.952,). Uses Forge.'
+  D4:
+    title: mcmod.info, from BiomesOPlenty-universal-1.6.4-1.2.1.434.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 264ea8c8839082df88bee8255fbbb0d5ab92833d18733b2eee2f56b91c2738af
+    path: research/private/bundled/b8b74757671d0623/mcmod.info
+  B5:
+    title: Static inspection of BiomesOPlenty-1.7.10-2.1.0.1465-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2bac14ee0b7235a80a0bddfa6f33a783649d58ac8ee0d1acc2d365ffbf6abdb7
+    notes: 'Mod ID: BiomesOPlenty. Declares: after:Natura; required-after:Forge@[10.12.2.1147,). Uses Forge.'
+  D5:
+    title: mcmod.info, from BiomesOPlenty-1.7.10-2.1.0.1465-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b7a02a7078235833427fdc2b92b4643b1a0acfcf9c4c8cf121bb69989b5c06d
+    path: research/private/bundled/2bac14ee0b7235a8/mcmod.info
+  B6:
+    title: Static inspection of BiomesOPlenty-1.7.10-2.1.0.1548-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3b0842d8b11449f0c294cfd329a62043fd94d9821751364e2baaa5e7d7b36ae0
+    notes: 'Mod ID: BiomesOPlenty. Declares: after:Natura; required-after:Forge@[10.12.2.1147,). Uses Forge.'
+  D6:
+    title: mcmod.info, from BiomesOPlenty-1.7.10-2.1.0.1548-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b7a02a7078235833427fdc2b92b4643b1a0acfcf9c4c8cf121bb69989b5c06d
+    path: research/private/bundled/3b0842d8b11449f0/mcmod.info
+  B7:
+    title: Static inspection of BiomesOPlenty-1.7.10-2.1.0.1640-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1b355c90ac7e6d53cbfa77e4029e95080eaccb75536e56a2b891cb3b00f56aa5
+    notes: 'Mod ID: BiomesOPlenty. Declares: after:Natura; required-after:Forge@[10.13.4.1566,). Uses Forge.'
+  D7:
+    title: mcmod.info, from BiomesOPlenty-1.7.10-2.1.0.1640-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b7a02a7078235833427fdc2b92b4643b1a0acfcf9c4c8cf121bb69989b5c06d
+    path: research/private/bundled/1b355c90ac7e6d53/mcmod.info
+  B8:
+    title: Static inspection of BiomesOPlenty-1.7.10-2.1.0.1832-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 860a7b7c1f47fbdb2d153c86b90ceee7df26914cef46c95791e2cf953ee90652
+    notes: 'Mod ID: BiomesOPlenty. Declares: after:Natura; required-after:Forge@[10.13.4.1566,). Uses Forge.'
+  D8:
+    title: mcmod.info, from BiomesOPlenty-1.7.10-2.1.0.1832-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b7a02a7078235833427fdc2b92b4643b1a0acfcf9c4c8cf121bb69989b5c06d
+    path: research/private/bundled/860a7b7c1f47fbdb/mcmod.info
+  B9:
+    title: Static inspection of BiomesOPlenty-1.7.10-2.1.0.1860-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e95f65f700331fa89e5f005c5f1184073d7a1de13b3a2c7128a6cab667f48052
+    notes: 'Mod ID: BiomesOPlenty. Declares: after:Natura; required-after:Forge@[10.13.4.1566,). Uses Forge.'
+  D9:
+    title: mcmod.info, from BiomesOPlenty-1.7.10-2.1.0.1860-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b7a02a7078235833427fdc2b92b4643b1a0acfcf9c4c8cf121bb69989b5c06d
+    path: research/private/bundled/e95f65f700331fa8/mcmod.info
+  B10:
+    title: Static inspection of BiomesOPlenty-1.7.10-2.1.0.2027-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 33a6fda0043d7f19bb72902b22001a0fcd950f39279683945b8c1135717f55fa
+    notes: 'Mod ID: BiomesOPlenty. Declares: after:Natura; required-after:Forge@[10.13.4.1566,). Uses Forge.'
+  D10:
+    title: mcmod.info, from BiomesOPlenty-1.7.10-2.1.0.2027-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b7a02a7078235833427fdc2b92b4643b1a0acfcf9c4c8cf121bb69989b5c06d
+    path: research/private/bundled/33a6fda0043d7f19/mcmod.info
+  B11:
+    title: Static inspection of BiomesOPlenty-1.7.10-2.1.0.2308-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5382d1c156c871c896b6cebd036b80f58ceaff36b09d416b113f32884b7b4a2a
+    notes: 'Mod ID: BiomesOPlenty. Declares: after:Natura; required-after:Forge@[10.13.4.1566,). Uses Forge.'
+  D11:
+    title: mcmod.info, from BiomesOPlenty-1.7.10-2.1.0.2308-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b7a02a7078235833427fdc2b92b4643b1a0acfcf9c4c8cf121bb69989b5c06d
+    path: research/private/bundled/5382d1c156c871c8/mcmod.info
+  mr:
+    title: 'Modrinth: Biomes O'' Plenty'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/biomes-o-plenty
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

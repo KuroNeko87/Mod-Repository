@@ -1,0 +1,43 @@
+schema: 2
+id: fast-leaf-decay
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of FastLeafDecay-1.7.10-1.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 17cf47a96cd31da7bd13f72d1afe97f35df601297446b21e30e051e9ae2107e2
+    notes: 'Version in the code: 1.4. Mod ID: fastleafdecay. Uses Forge.'
+  D1:
+    title: mcmod.info, from FastLeafDecay-1.7.10-1.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5a5afe1f1c0d6cab66883bc3fe454d820acd86e3937dc190b7cfcea420ffad40
+    path: research/private/bundled/17cf47a96cd31da7/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,52 @@
+schema: 2
+id: animationapi
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of AnimationAPI-1.7.10-1.2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 57e68a303740e7b09ee05ed1fd6da342a1c2dc7d3f14ae283d71cbd35673f7b6
+    notes: 'Version in the code: 1.2.4. Mod ID: AnimationAPI. Uses Forge.'
+  D1:
+    title: mcmod.info, from AnimationAPI-1.7.10-1.2.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c67299a602e444d7edee5f5c71e8f4d485984cbce3352bf0a27d2b267228b559
+    path: research/private/bundled/57e68a303740e7b0/mcmod.info
+  D2:
+    title: readme.txt, from AnimationAPI-1.7.10-1.2.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c67176d008c12a6463acb9b1011268f416cac0e2bf0490744e95789dde435a1e
+    path: research/private/bundled/57e68a303740e7b0/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

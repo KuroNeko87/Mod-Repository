@@ -1,0 +1,63 @@
+schema: 2
+id: equivalent-energistics
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of EquivalentEnergistics - 0.6 - 1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1d62cafb84f42796838f9a90b4b89388525dfb84bcd0cb3172cab3f61b4b41ae
+    notes: 'Version in the code: 0.6. Mod ID: equivalentenergistics. Declares: required-after:appliedenergistics2;after:EE3;after:ProjectE.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from EquivalentEnergistics - 0.6 - 1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7a853b23d1c2ed475f3061aa1c9d42ad0303aa66744b045ad8c4be474795cc46
+    path: research/private/bundled/1d62cafb84f42796/mcmod.info
+  B2:
+    title: Static inspection of EquivalentEnergistics-1.7.10-0.8.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 70cccdc7f078560a715006af86f1b0d9ea577a49c4ea3bcab281ca2d459a9523
+    notes: 'Version in the code: 0.8.3. Mod ID: equivalentenergistics. Declares: required-after:appliedenergistics2;after:EE3;after:ProjectE.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from EquivalentEnergistics-1.7.10-0.8.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 093a3bf39b4c813fb569f84f6366231dd728480ed11815907566208cd6449611
+    path: research/private/bundled/70cccdc7f078560a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,79 @@
+schema: 2
+id: chance-cubes
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ChanceCubes-1.7.10-1.5.4.52.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 860784b64dc0a36fb27c7e9f62e37b85417d6e2363aa0fdaad7a569ae8fefa93
+    notes: 'Version in the code: 1.7.10-1.5.4.52. Mod ID: chancecubes. Uses Forge.'
+  D1:
+    title: mcmod.info, from ChanceCubes-1.7.10-1.5.4.52.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5b543f17fd4f33eb1d633a38bc05751bebe783ee1812a18b18f5a59986a8912d
+    path: research/private/bundled/860784b64dc0a36f/mcmod.info
+  B2:
+    title: Static inspection of ChanceCubes-1.7.10-2.3.2.126.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6e2da7508025c157e6309f1a3783327a1030a78bb688e70226ddea228e5a4efc
+    notes: 'Version in the code: 1.7.10-2.3.2.126. Mod ID: chancecubes. Uses Forge.'
+  D2:
+    title: mcmod.info, from ChanceCubes-1.7.10-2.3.2.126.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0d669b1618f8c78dff9cefd451f70fea1a19c8ace88a75affe53635578e39100
+    path: research/private/bundled/6e2da7508025c157/mcmod.info
+  B3:
+    title: Static inspection of ChanceCubes-1.7.10-2.4.1.182.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 37089effc36051f54efc7f88d55d5570517ef747d5e7872490a2033762845a5b
+    notes: 'Version in the code: 1.7.10-2.4.1.0. Mod ID: chancecubes. Uses Forge.'
+  D3:
+    title: mcmod.info, from ChanceCubes-1.7.10-2.4.1.182.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6df356ec6e1d80edbf06400f1b14e25b74b6176f701b7d50c282187202bec28a
+    path: research/private/bundled/37089effc36051f5/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,231 @@
+schema: 2
+id: rotarycraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of RotaryCraft 1.6 v23b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 28459f3d73707a3b76c1e41ab2e6afd473fb0c8ae93ccb5beeef81d4140a554b
+    notes: 'Version in the code: Gamma. Mod ID: RotaryCraft. Declares: required-after:DragonAPI. Uses Forge. Packed
+      inside: Reika/RotaryCraft/Textures/GUI/Handbook/Unused.rar.'
+  B2:
+    title: Static inspection of RotaryCraft 1.6 v25z.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a16e70fe95c7ad070299408b26e43a213464efb68b8806e47c48a25ac34f9950
+    notes: 'Version in the code: Gamma. Mod ID: RotaryCraft. Declares: required-after:DragonAPI. Uses Forge. Packed
+      inside: Reika/RotaryCraft/Textures/GUI/Handbook/Unused.rar.'
+  B3:
+    title: Static inspection of RotaryCraft 1.7.10 V12e.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0cc165019e0a9c08cbca63601cba7cd1d9180354e0aeedcd0695f86ca108c44d
+    notes: 'Mod ID: RotaryCraft. Declares: required-after:DragonAPI. Uses Forge.'
+  D1:
+    title: license.txt, from RotaryCraft 1.7.10 V12e.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/0cc165019e0a9c08/license.txt
+  D2:
+    title: mcmod.info, from RotaryCraft 1.7.10 V12e.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eab5b84a0b96dc3b39aae38c828eda37aefee7f2d7d0d1287b4aa1dfbc819369
+    path: research/private/bundled/0cc165019e0a9c08/mcmod.info
+  D3:
+    title: License.txt, from RotaryCraft 1.7.10 V12e.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/0cc165019e0a9c08/Reika/RotaryCraft/License.txt
+  D4:
+    title: README.md, from RotaryCraft 1.7.10 V12e.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2c7ceb6e3cb7160ccba3ace7766fee8d30ba00f4db490aa6d2b215bb3477970
+    path: research/private/bundled/0cc165019e0a9c08/Reika/RotaryCraft/README.md
+  B4:
+    title: Static inspection of RotaryCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3d1638386b62edd8a74b196dc95b5efa554123fd23ee289834695183c7329810
+    notes: 'Mod ID: RotaryCraft. Declares: required-after:DragonAPI. Uses Forge.'
+  D5:
+    title: license.txt, from RotaryCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/3d1638386b62edd8/license.txt
+  D6:
+    title: mcmod.info, from RotaryCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d268045f36e73555c7dc46d30324bc915a9aaf90638c2252b4a6b082ea4238e
+    path: research/private/bundled/3d1638386b62edd8/mcmod.info
+  D7:
+    title: License.txt, from RotaryCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/3d1638386b62edd8/Reika/RotaryCraft/License.txt
+  D8:
+    title: README.md, from RotaryCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d17e37357a46acd9a9eecd714d8857246d805906ba609bc427a7147d3dad756e
+    path: research/private/bundled/3d1638386b62edd8/Reika/RotaryCraft/README.md
+  B5:
+    title: Static inspection of RotaryCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 792eb967d53c9c98589d58d8c5e7424d3e40bb26631c228ae079889d86085ce9
+    notes: 'Mod ID: RotaryCraft. Declares: required-after:DragonAPI. Uses Forge.'
+  D9:
+    title: license.txt, from RotaryCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/792eb967d53c9c98/license.txt
+  D10:
+    title: mcmod.info, from RotaryCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f70e798ca727fc14e71ca45b91108ae91972a8c049b08a9eecc2c8da62ca185
+    path: research/private/bundled/792eb967d53c9c98/mcmod.info
+  D11:
+    title: License.txt, from RotaryCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/792eb967d53c9c98/Reika/RotaryCraft/License.txt
+  D12:
+    title: README.md, from RotaryCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d17e37357a46acd9a9eecd714d8857246d805906ba609bc427a7147d3dad756e
+    path: research/private/bundled/792eb967d53c9c98/Reika/RotaryCraft/README.md
+  B6:
+    title: Static inspection of RotaryCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 16492870433e0f1da8df1dfd1a5927432c453fe80ca7ded1c704cc5e8789ead9
+    notes: 'Mod ID: RotaryCraft. Declares: required-after:DragonAPI. Uses Forge.'
+  D13:
+    title: license.txt, from RotaryCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/16492870433e0f1d/license.txt
+  D14:
+    title: mcmod.info, from RotaryCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 83562a61c4f657966917debf850deee4ba6f1516a2b66ded66940ae949573e55
+    path: research/private/bundled/16492870433e0f1d/mcmod.info
+  D15:
+    title: License.txt, from RotaryCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/16492870433e0f1d/Reika/RotaryCraft/License.txt
+  D16:
+    title: README.md, from RotaryCraft 1.7.10 V9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2c7ceb6e3cb7160ccba3ace7766fee8d30ba00f4db490aa6d2b215bb3477970
+    path: research/private/bundled/16492870433e0f1d/Reika/RotaryCraft/README.md
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

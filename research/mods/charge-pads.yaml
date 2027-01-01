@@ -1,0 +1,113 @@
+schema: 2
+id: charge-pads
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.6.4.'
+  B1:
+    title: Static inspection of ChargePads.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4e82cf0fc0c907dd31b81812db6a826543e6769836cda28aab6520823ced57d0
+    notes: 'Version in the code: 2.4.1. Mod ID: ChargePads. Declares: required-after:Forge@[6.5.0,);required-after:FML@[4.6.15,);required-after:IC2@[1.115,);after:mod_NotEnoughItems@[1.4.5,).
+      Uses Forge.'
+  D1:
+    title: LICENSE.txt, from ChargePads.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 695efc52ef7440954c9949c44602fe127c43117f6cb5ca647c49abdd6f3033fb
+    path: research/private/bundled/4e82cf0fc0c907dd/LICENSE.txt
+  D2:
+    title: mcmod.info, from ChargePads.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8f66c96ab3130b046675179925da9f9a4bde5121f1401d8436d177ef9f689f64
+    path: research/private/bundled/4e82cf0fc0c907dd/mcmod.info
+  D3:
+    title: README.ChargePads.txt, from ChargePads.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5cc0861a16ad53ff2d4b1e71509a5798448548993153bb54d4bfc1da73af3d83
+    path: research/private/bundled/4e82cf0fc0c907dd/README.ChargePads.txt
+  B2:
+    title: Static inspection of chargepads-1.6.2-universal-3.0.0.94-experimental.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3d73b27dbdfd6ed4061d0ba2d093836bf7e153a164662ab60ad28ebc1d8f9983
+    notes: 'Version in the code: 3.0.0. Mod ID: ChargePads. Declares: required-after:Forge@[9.10.0.844,);required-after:FML@[6.2.57,);required-after:IC2@[2.0.113,);after:mod_NotEnoughItems@[1.6.1,).
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from chargepads-1.6.2-universal-3.0.0.94-experimental.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 79e7ed83928d27da43ebcf54919fbfbb9fa4c9a7791c98d1e682aa28cf34b163
+    path: research/private/bundled/3d73b27dbdfd6ed4/mcmod.info
+  D5:
+    title: CHANGELOG.txt, from chargepads-1.6.2-universal-3.0.0.94-experimental.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 02b243b46c98696d27986af41665977cf95d54e18b9560cf509b1caf798eda10
+    path: research/private/bundled/3d73b27dbdfd6ed4/CHANGELOG.txt
+  D6:
+    title: LICENSE.txt, from chargepads-1.6.2-universal-3.0.0.94-experimental.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 695efc52ef7440954c9949c44602fe127c43117f6cb5ca647c49abdd6f3033fb
+    path: research/private/bundled/3d73b27dbdfd6ed4/LICENSE.txt
+  D7:
+    title: README.txt, from chargepads-1.6.2-universal-3.0.0.94-experimental.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: efe94aa49d1a5e9952ee30f6e444c364a916d69114cd571c6ee32ede8ddd9207
+    path: research/private/bundled/3d73b27dbdfd6ed4/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

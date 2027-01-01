@@ -1,0 +1,82 @@
+schema: 2
+id: et-futurum
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Et Futurum-1.5.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5f7a47a03f7fa980fa93e1d228243228a5c5826ec765636ed8a6e96b23ae04e8
+    notes: 'Version in the code: 1.5.2. Mod ID: etfuturum. Declares: required-after:Forge@[10.13.4.1558,);. Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from Et Futurum-1.5.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bd1b10dd0109a737a59d0c1b07629d99b2f352df71d328608b7d8684d32cf81f
+    path: research/private/bundled/5f7a47a03f7fa980/mcmod.info
+  B2:
+    title: Static inspection of Et Futurum-1.5.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 772a35d3111192a768223877efd692a967d2a630f1e995740757c9c34038bbc4
+    notes: 'Version in the code: 1.5.4. Mod ID: etfuturum. Declares: required-after:Forge@[10.13.4.1558,);. Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from Et Futurum-1.5.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 493546c58cf7fd03ad952cb733605379800ed7b611f401817fb1e0af269a4656
+    path: research/private/bundled/772a35d3111192a7/mcmod.info
+  B3:
+    title: Static inspection of Et Futurum-1.5.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 89e6d879f0a8a39f3c37b5222472af4940bad414a473a600a6ffbd378b103262
+    notes: 'Version in the code: 1.5.5. Mod ID: etfuturum. Declares: required-after:Forge@[10.13.4.1558,);. Uses
+      Forge.'
+  D3:
+    title: mcmod.info, from Et Futurum-1.5.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 339ad813abec900631f54243b00b9edbf4cd1c00c333393face09ad9a59de21e
+    path: research/private/bundled/89e6d879f0a8a39f/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

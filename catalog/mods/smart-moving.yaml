@@ -117,7 +117,289 @@ releases:
     - Exact release date
     - Original terms
     - Version stated by the author
+- id: '9.5'
+  version:
+    value: '9.5'
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-07-31
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B2
+    note: Forge includes a replacement for ModLoader.
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 324a30f8210ce933e810e83a1dd8e0a25e62eb452771b1161b9f35b6a5a55a56
+    original_names:
+    - MC 1.2.5 - Smart Moving 9.5.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/smart-moving?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 3bb45d563f4f39796d5e525a2dfd4b2c785a9e4d6758e536e51a434a4dc16d61
+    original_names:
+    - Smart Moving Server 9.5 for Minecraft Forge.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/smart-moving?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 3b9892f31ad695b25551e34eed403594f637cc0d5e89e2ceafe4ff706ebc3cc4
+    original_names:
+    - Smart Moving Server 9.5 for ModLoaderMp.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/smart-moving?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 7bdc959c7ce08f21d2e8fbf281b809bbbf70dd76a319a64904e0dd598a7efbb8
+    original_names:
+    - Smart-Moving-9.5-Bukkit.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/smart-moving?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 13.9.1-mc1.5.2
+  version:
+    value: 13.9.1
+    confidence: confirmed
+    direct:
+    - D9
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D9
+  released:
+    value: about 2013-05-13
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B6
+    note: Forge includes a replacement for ModLoader.
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B6
+      note: Or Forge, which replaces it.
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 75a149dc63603ad596da9051e4f760c70485b15d924a07ca5f7aff051b474619
+    original_names:
+    - Smart Moving Universal for ModLoader or Minecraft Forge or MCPC+.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/smart-moving?gvsn=1.5.2
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 15.6-mc1.7.10
+  version:
+    value: '15.6'
+    confidence: confirmed
+    direct:
+    - B7
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - B7
+    indirect:
+    - F2
+  released:
+    value: about 2015-07-25
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: open-source
+    claim:
+      value: GNU GPL
+      confidence: confirmed
+      direct:
+      - D11
+  files:
+  - sha256: 36011f95a991630580bc0c9524926d3b441e1ca1cacf4a8757796ad3dbe2eaf5
+    original_names:
+    - MC 1.7.10 - Smart Moving 15.6.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/smart-moving?gvsn=1.7.10
+      hash: sha256:36011f95a991630580bc0c9524926d3b441e1ca1cacf4a8757796ad3dbe2eaf5
+      checked: '2027-01-01'
+      note: Listed there as "MC 1.7.10 - Smart Moving 15.6.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
 categories:
 - Movement
 wanted:
 - Complete packages (on MCArchive)
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/361430-
+  state: not-opened

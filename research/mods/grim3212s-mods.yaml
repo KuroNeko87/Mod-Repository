@@ -1,0 +1,37 @@
+schema: 2
+id: grim3212s-mods
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of grim3212.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9f45b3d90fd746f86211f91345aff88b8f4c6340028c247c4252c8057eac4ed4
+    notes: 'Version text: V1 - 1.2.5. Uses ModLoader and Forge. Contains Minecraft classes aer, kr. Packed inside:
+      Automatic Item Replacer V1 - 1.2.5.zip, Black Diamond V1 - 1.2.5.zip, CactusCraft V1 - 1.2.5.zip, Calendar
+      V1 - 1.2.5.zip, Call Of Duty Knives V1 - 1.2.5.zip and more.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

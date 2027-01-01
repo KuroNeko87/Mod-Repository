@@ -1,0 +1,43 @@
+schema: 2
+id: miscutilities
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MiscUtils-universal-1.7.10-1.0.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4118f1cf46f147dd4f98cf731aecf01efc718f8f8c6ae79f58026ac82d2b75a8
+    notes: 'Mod ID: MicsUtils. Uses Forge.'
+  D1:
+    title: mcmod.info, from MiscUtils-universal-1.7.10-1.0.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a108161ae55e7e5b560eb7f6d7c70c0901e03989be1c582b5a7ebccf49e0f8ad
+    path: research/private/bundled/4118f1cf46f147dd/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

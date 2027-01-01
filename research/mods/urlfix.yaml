@@ -1,0 +1,44 @@
+schema: 2
+id: urlfix
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of URLFix for v25z.jar.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6435a3a82e2fe02cee0bd8d54c8e7aab8836f96cb12a791cc7310a3c513e61cd
+    notes: 'Mod ID: URLFix. Declares: required-after:DragonAPI.'
+  D1:
+    title: mcmod.info, from URLFix for v25z.jar.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 14ec1b886418bf4c59ad375877229de24bf95719d53a66f9608dd50bef381f1d
+    path: research/private/bundled/6435a3a82e2fe02c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

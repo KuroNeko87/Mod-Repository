@@ -1,0 +1,53 @@
+schema: 2
+id: inpurecore
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of INpureCore-[1.7.10]1.0.0B9-62.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 231a8fbffba0980af44471dd8801190375462e2d5a4331a071ba7b823810147d
+    notes: 'Version in the code: 1.7.10R1.0.0B9. Mod ID: inpure|core. Declares: after:ExtraUtilities. Uses Forge.'
+  D1:
+    title: LICENSE.txt, from INpureCore-[1.7.10]1.0.0B9-62.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 08cb8e35be835f8be88ea253639b6cdd60979792bb4c2e51f0e762e5cb08c2f5
+    path: research/private/bundled/231a8fbffba0980a/LICENSE.txt
+  D2:
+    title: mcmod.info, from INpureCore-[1.7.10]1.0.0B9-62.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cc29de7cf2816b92b01c756e0da2bc309e947655a3032667fdea61d16a832ef2
+    path: research/private/bundled/231a8fbffba0980a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

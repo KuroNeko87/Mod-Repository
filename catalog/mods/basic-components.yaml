@@ -1,0 +1,110 @@
+schema: 2
+id: basic-components
+record_level: full
+name:
+  value: Basic Components
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Basic Components is a mod that adds some basic items and blocks to serve…"'
+people:
+- person: calclavia
+  role: author
+  claim:
+    value: Calclavia
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 1.2.6.339
+  version:
+    value: 1.2.6.339
+    confidence: probable
+    direct:
+    - D1
+    indirect:
+    - F1
+    note: The file name gives the full number; the mod itself says 1.2.6.
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-02-15
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 3ab4bd1c93ee3b5015199b9c86c46cd53c8a7d5b8b672560bf214ae44fa218f8
+    original_names:
+    - BasicComponents_v1.2.6.339.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+links:
+- type: link-in-the-file
+  url: http://universalelectricity.com
+  state: not-opened

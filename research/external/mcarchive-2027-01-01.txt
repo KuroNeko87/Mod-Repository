@@ -1,0 +1,179 @@
+# Files of this collection that MCArchive also holds, read from its mod pages on 2027-01-01.
+# Compared by the first 10 characters of the SHA-256. slug | name there | full hash of our copy | our file
+# NEI IC2 Plugin page (nei-industrialcraft²) was not read.
+advanced-genetics|advancedgenetics-1.4.3-1.6.jar|9cc447d14830ef299569369430f14b2f8dbaefd43d8e7fac9dfa2ab8b72f6b35|1.6.4/advancedgenetics-1.4.3-1.6.jar
+advanced-machines|AdvancedMachines Original v1.8a.zip|c08266e187541048c898aa732011aaf66460b4eaa7fabbb8b326199d69780f21|1.4.7/AdvancedMachines Original v1.8a.zip
+advanced-machines|AdvancedMachines_1.4.6.zip|0ccd2e0177f77053f4c2b03b384c6fa7e6846dc151ede71629bea4a779b4d229|1.4.7/advancedmachines.zip
+advanced-machines|AdvancedMachines_4.0_client.zip|097cbe55413f7b11ec06ec0e3d0a445e2c1db5eb7b6bb5f6befdf2c2d5b74761|1.2.5/AdvancedMachines_4.0_client.zip
+advancedsolarpanels|AdvancedSolarPanel-1.7.10-3.5.1.jar|55dfd86410fae33ac968682b46bac63a30fe2cf379dc13d5dd0af7cb021787c2|1.7.10/AdvancedSolarPanel-1.7.10-3.5.1.jar
+advancedsolarpanels|mod_AdvancedSolarPanels_3_3_4.zip|190a2986ccd9494db89509a1a671c7de9bd4e18ac517375ad488833ab719050e|1.4.7/advancedsolarpanel.zip
+advancedsolarpanels|mod_AdvancedSolarPanels_3_3_8.zip|bae555da78515074f395a615b508e816a11c2b67db2c70bdd57ddadceb0594d4|1.6.4/mod_AdvancedSolarPanels_3_3_8.zip
+advancedsolarpanels|mod_zAdvancedSolarPanel_3_0_0_server.zip|325f751fe52a3cade32deae88542d2600f95bedebe13998956d9f4197caf8c2d|1.2.5/mod_zAdvancedSolarPanel_3_0_0_server.zip
+aether1|Aether_1.9_Pre-Release 2.rar|b4e1c11f9723b3fad25ff8a7c390b2a6f3195777bbbca93eab5ceb2db8475f11|1.2.5/Aether_1.9_Pre-Release 2.rar
+aether1|Aether_1.9_Pre-Release.rar|e03d3eade3dba600daf86a14f8653c7df35ffccc7e6b13bdc45ece3f014ef41c|1.2.5/Aether_1.9_Pre-Release.rar
+aether1|Aether_v1.9_Pre-release_3_Minecraft_1.2.5.rar|acdfee2bc00c161c50bd0e03a5cc3ac70487f3633dca02dff412c3d29c8632ca|1.2.5/Aether_v1.9_Pre-release_3_Minecraft_1.2.5.rar
+aether2|aether-1.7.10-1.6.jar|8e6221100a87fe1d0170d94360a0b33bc18fe1bac207fa03ab6df5197b34bd14|1.7.10/aether-1.7.10-1.6.jar
+ailen-vs-predator|[1.2.5-3.4.9.171][1.6.0] AliensVsPredator.jar|60af16dd1d9c6413c6cb9bb411eec1fdb4f62592f287b285a0380fbff66cdff6|1.2.5/[1.2.5-3.4.9.171][1.6.0] AliensVsPredator.jar
+applied-energistics|appeng-rv11-c.zip|b8ff220248ee216d6182e80ed0a6e72e5a4e6fa7808892cdfb611d4e2fe4aed6|1.5.2/appeng-rv11-c.zip
+applied-energistics|appeng-rv14-finale3-mc16x.jar|9616979adf7887d36316d9c08203487d15de6eb0e5144313d575dfe43c4a817c|1.6.4/appeng-rv14-finale3-mc16x.jar
+applied-energistics|appeng-rv9-i.zip|33c0376e3b88b844629fb37c1a046d4e378314c809ef7329756d620546393e02|1.4.7/appeng-rv9-i.zip
+audiomod|AudioMod 1.2.5.zip|c5b7883983fe807e92687ea262b5cd0c7598705a4ac38f081e0deff3724da62c|1.2.5/AudioMod 1.2.5.zip
+balkon-weaponmod|WeaponMod v1.10.3.zip|55b0a3e4db6377e140c8885ab3825e2ca71502c8d165d73d3c526e9abbc22b20|1.4.7/WeaponMod v1.10.3.zip
+balkon-weaponmod|WeaponMod v8.6.0 Server.zip|501b4b4c9fd828ae87074a21a8a6ef7a75a38581abcf3b0b709495e0a5cd5db3|1.2.5/WeaponMod v8.6.0 Server.zip
+balkon-weaponmod|WeaponMod+v1.13.6.zip|566230f9a4345a147bbd54272defb7180451208981e6d08796250674299ada8d|1.6.4/WeaponMod v1.13.6.zip
+balkon-weaponmod|weaponmod-1.14.3.jar|30a231213f594d060f638d4ea4fb0b39da18e7cd97e3e8ef7f62011aa86a185c|1.7.10/weaponmod-1.14.3.jar
+battle-towers|BattleTowers_1.6.4.zip|284e8ac3bd8d5e3e7c29a007b4214893e9f49d8f94400cacc758dfaa241f3f76|1.6.4/BattleTowers_1.6.4.zip
+block-helper|BlockHelper-1.0.0-1.2.5-client.jar|76eab9cf605abf81a0a1f5295c407e59cea1bf1c3b2a0b29046c558e61cedbd9|1.2.5/BlockHelper-1.0.0-1.2.5-client.jar
+block-helper|BlockHelper-1.0.0-1.2.5-mcpc.jar|57b38738b1cf02653366b5db2dcb1eed9cdb9ed7321650dc39e3f7c32ad0878d|1.2.5/BlockHelper-1.0.0-1.2.5-mcpc.jar
+block-helper|BlockHelper-1.0.0-1.2.5-server.jar|d11f2f48e8b95b275b7cefe82704e38319c351d773cf6e9efe32d6105f903e53|1.2.5/BlockHelper-1.0.0-1.2.5-server.jar
+block-helper|BlockHelper-1.2.5-0.8.3-client.jar|48ef43721563177bb95dda608e9a20ae6c7c83b0c55c1fe692917420cce43a89|1.2.5/BlockHelper-1.2.5-0.8.3-client.jar
+block-helper|BlockHelper-1.2.5-0.8.3-mcpc.jar|c144491caae29c8d568d46fe32da4b8cba56309f5984f4bf09f7107a0737e89b|1.2.5/BlockHelper-1.2.5-0.8.3-mcpc.jar
+buildcraft|buildcraft-A-1.6.4-4.2.2.jar|f38995580db06b60b2bd9770ad92805bf5a0a48a8b1bf92a79cbb70a3b2f1005|1.6.4/buildcraft-A-1.6.4-4.2.2.jar
+buildcraft|buildcraft-bukkit-3.1.6.25-r3.zip|1707bbc79dd60cb687f7ef9c1b2f40b35746494c751d5d1c7ad8c27309843e9d|1.2.5/buildcraft-bukkit-3.1.6.25-r3.zip
+buildcraft|buildcraft-client-3.1.6.25.jar|9e42f2c404ad93a1ade8645e6611591558e76575e55a06d02566fdf6adeeff1b|1.2.5/buildcraft-client-3.1.6.25.jar
+buildcraft|buildcraft-client-A-core-2.2.14.zip|6485943acfd42eaa0968912424ccd35c7da57823d9c61a7ba10027980f037ea8|1.2.5/buildcraft-client-A-core-2.2.14.zip
+buildcraft|buildcraft-client-B-builders-2.2.14.zip|11570f4c6a316d0a6ea8bf2c18ae69ca64d4cb383fe22933b60d1302c752886c|1.2.5/buildcraft-client-B-builders-2.2.14.zip
+buildcraft|buildcraft-client-B-energy-2.2.14.zip|412f36ec44f66fddaeecc78f8b342d209a8f5723b3da84e3a6d833f2b4fb1a98|1.2.5/buildcraft-client-B-energy-2.2.14.zip
+buildcraft|buildcraft-client-B-factory-2.2.14.zip|ba54e5b865b94484d901c952b65f549cd27ea17a03a4b2895bb6706132c40324|1.2.5/buildcraft-client-B-factory-2.2.14.zip
+buildcraft|buildcraft-client-B-transport-2.2.14.zip|a49ba6e230821061d2e8721a4932e4c29a099a52e6a61f7c05d0d4e7d1a69c18|1.2.5/buildcraft-client-B-transport-2.2.14.zip
+buildcraft|buildcraft-server-3.1.6.102.jar|bd94dd9f38082464994e50f2ed3c42349e9d7c4109fe92390599f2ad0731eaf5|1.2.5/buildcraft-server-3.1.6.102.jar
+cofh-core|CoFHCore-1.4.7.3.zip|a45cecc8bb559a6bd536bb7d66893caa2b9eb82ef8e3fc6676c7ed38063c99ce|1.4.7/CoFHCore.zip
+cofh-core|CoFHCore-1.5.2.4.jar|ffb65d8b6520a4368c72f4f14d456ff69752265d1be5a0d85dc61a2f292916db|1.5.2/Core Mods/CoFHCore-1.5.2.4.jar
+cofh-core|CoFHCore-2.0.0.5.jar|dca4d8e39cd9231f5b39bca6653e15997f022b16d8c9e13edd063ee62a97fd1f|1.6.4/CoFHCore-2.0.0.5.jar
+computer-craft|ComputerCraft1.5.zip|4fde47d700af7ef436c0033bc044e2033761936944d7532ef1d62a077310dacb|1.4.7/computercraft.zip
+computer-craft|ComputerCraft1.53.zip|e39b81d1d57a734e73015608d69fe9a69a674ec053a06fd42e0cf07770c11e8b|1.5.2/ComputerCraft1.53.zip
+computer-craft|ComputerCraft1.75.jar|8b69b73e2a7095ada0c11ad1e98c5a75cc377f1bcd5fec83ca6963bc12290d87|1.7.10/ComputerCraft1.75.jar
+computer-craft|ComputerCraftServer1.41.zip|3f8c077323f8f3822bbb72380f4e7438cc7fbd28f7dd2cbc79408eb8fb6f95a1|1.2.5/ComputerCraftServer1.41.zip
+craftable-spawners|CraftableSpawners_1-2-5.zip|1bf1f8864bf9070a58811594db6ee08e61c3672dfa76554ca1f594e028157a5e|1.2.5/CraftableSpawners_1-2-5.zip
+custom-recipes|CustomRecipes_3-7_mc1-2-5.zip|3d1137fc39e9c04a05eae9c1a699ba85c6d4c74ce2c9b385ded1f26695c7649f|1.2.5/CustomRecipes_3-7_mc1-2-5.zip
+dartcraft|DartCraft Beta 0.2.20v2.jar|1ceb7767ce1ad33dfa8435ea5dfd7ef2a584022cf1cfa134b2f702df65cee7d4|1.6.4/DartCraft Beta 0.2.20v2.jar
+dartpatch|dartpatch-2.3.jar|fd2fa64bb7585e50ed30af4b56a304465cb8d56c41eee6368b92a3645d2de21e|1.6.4/dartpatch-2.3.jar
+death-chest|Death Chest 1.2.5.zip|e7e5a7a480e493170a69c23de284d019ba5d3273bacef0dbb587501cb62ca179|1.2.5/Death Chest 1.2.5.zip
+ee2|EE2ClientV1.4.6.5.jar|0fbd1de0a62fc8ab3ca7c80802b9184cbb548fba77dd2d4920244d2c1ccd31d3|1.2.5/EE2ClientV1.4.6.5.jar
+ee2|EE2ServerV1.4.6.5-bukkit-mcpc-1.2.5-r5.zip|d7ee1a045bd747683fbc29ece2c924a6fea4053b986d077866729c49a8d94fcc|1.2.5/EE2ServerV1.4.6.5-bukkit-mcpc-1.2.5-r5.zip
+ee2|EE2ServerV1.4.6.7.jar|e0826c53ff07951dc5bd77961a328812e7da475edc270fd1782bf48ff165c1f9|1.2.5/EE2ServerV1.4.6.7.jar
+ee3|EquivalentExchange3-1.5.2-0.0.16.jar|8fe726396b42c16709d0ca4efae0d62fb5ae0253ce3bcfdb7045bde6f2a769ee|1.5.2/ee3-universal-pre1h-16.jar
+ee3|ee3-universal-pre1f.jar|a047d8033e76badac909fb9a80171742dd065e1056342e3dfb5fce6488cba2c9|1.4.7/ee3.jar
+elemental-creepers|ElementalCreepers-v2.3-mcpc1.2.5-r2.zip|596467e44b87feaaa9bf9c2fc77d8dadf4d6739b3d494dc1e64c03a116c75b84|1.2.5/ElementalCreepers-v2.3-mcpc1.2.5-r2.zip
+elemental-creepers|ElementalCreepers-v2.3-mcpc1.2.5.zip|1966dda87c4925ab6bccdd5833fc1af0a2707dcaf5476cbf0a3c3575f87fca98|1.2.5/ElementalCreepers-v2.3-mcpc1.2.5.zip
+elemental-creepers|ElementalCreepers_v2.3_server_MC1.2.5.zip|25085554a4ca6db69f30180705aa34cef409c6c47edd557b3352ef6e46ebe180|1.2.5/ElementalCreepers_v2.3_server_MC1.2.5.zip
+elemental-creepers|ElementalCreepers_v2.3_sp_MC1.2.5.zip|72e1a07dbf15628582c2929b89da7d5e750414cd5c0e111c369283812456e6d7|1.2.5/ElementalCreepers_v2.3_sp_MC1.2.5.zip
+elemental-creepers|ElementalCreepers_v2.3r2_mp_MC1.2.5.zip|c06b47860e6e313c4fc09b10e675cc863ace82271c5e362fc7fbf4d7315c9f92|1.2.5/ElementalCreepers_v2.3r2_mp_MC1.2.5.zip
+eternal-frost|The Eternal Frost Mod v1.2 .rar|ccf662d29a1994ee450e49c2e8f854e4d7aeb5aa7613534974d044b933ead50f|1.2.5/The Eternal Frost Mod v1.2 .rar
+falling-meteors|Meteors Mod V2.10.2a.zip|3505afb42aa07c3d358b230681d631e1c9849de9312228410d43938218fe52f4|1.5.2/Meteors Mod V2.10.2.zip
+forestry|forestry-A-2.0.0.11.jar|2ec08d94442183135b4d6398d4c2f02698f3f64cf4030edca4112eb62ae8d642|1.4.7/forestry.jar
+forestry|forestry-A-2.2.8.4.jar|bae3390da624575d727a849422370a3fa57f5bbf17492c7ae48f7f1661c50573|1.5.2/forestry-A-2.2.8.4.jar
+forestry|forestry-client-A-1.4.8.4.jar|4c03065ff636c384e2cb9efb02e7df99a70213bdb371239b902eea3f5a059ced|1.2.5/forestry-client-A-1.4.8.4.jar
+forestry|forestry-client-A-1.4.8.6_bc2.2.jar|524b8d91cc148bdf9bf8b9edc49bd654a805313e2898dd382c7c3d41226718e0|1.2.5/forestry-client-A-1.4.8.6_bc2.2.jar
+forestry|forestry-server-A-1.4.8.6_bc2.2.jar|c1cd16d4f9f042ec67daad80795408b0ab54ef7642a694f2c5a3d3572f7cb581|1.2.5/forestry-server-A-1.4.8.6_bc2.2.jar
+game-of-life|GOL_1-2-5.zip|9e7385a5dee27f41fe9c619582357d937ea72bdb7626c2e78b2dacfb52ade605|1.2.5/GOL_1-2-5.zip
+gildedgamesutil|gilded-games-util-1.7.10-1.3.1.jar|77e3a2d7c87a43178a720ed889ca319b1a50c254bb92c17f1a7d96c5cf4a069f|1.7.10/gilded-games-util-1.7.10-1.8.jar
+gildedgamesutil|gilded-games-util-1.7.10-1.9.jar|b2c44f48e8e90d2f4aeacabb38c04ac6e985f683cb9e4b1b50f6b55aab5e795d|1.7.10/gilded-games-util-1.7.10-1.9.jar
+glslshaders|Shaders-Windows.zip|a5720a9f94af09be735575fedebdec7bfb0d194529eff84b3dc83257de360032|1.2.5/Shaders-Windows.zip
+goblins-mod|Goblins Mod V 3.8.7(Minecraft 1.2.5).rar|3ee1de8e06b5263df0b6c370dd8f44781a777d020e65755edcdbe97737dfafee|1.2.5/Goblins Mod V 3.8.7(Minecraft 1.2.5).rar
+gravitycraft|GravityCraft_Beta3.zip|6609f542ea2e79bf6ed965e4d5793273ef5aae9087f7dbf015fdc914f7b1dc1b|1.2.5/GravityCraft_Beta3.zip
+guiapi|GuiAPI-0.14.3-1.2.5.zip|b7d32ca134dd940d0bfdeb8eb890fe925401542fa322b5e9c452ef79184b5275|1.2.5/243_GuiAPI-0.14.3-1.zip
+guiapi|GuiAPI-0.15.6-1.5.2.jar|5fca479a444248f86e30171d8bc17186084f7e828134d4338da8ab8ed6a331e3|1.5.2/Core Mods/GuiAPI-0.15.6-1.5.2.jar
+herobrine-mod|herobrine2.3.zip|daaeeb2ac8da652323b621a06cacc8822a6738b5e5e6f9af5665790043f709ac|1.2.5/herobrine2.3.zip
+ic2|industrialcraft-2-2.2.828-experimental.jar|de1d4597972be036eccd1c3b37e9980c3c9d9cdb92f52df2bf470971873893f6|1.7.10/industrialcraft-2-2.2.828-experimental.jar
+ic2|industrialcraft-2-client_1.95b.jar|5346a2189af3c4c1c21fd1cb201db84e2a8661a7dd7c0c24a92a51d156a98f95|1.2.5/industrialcraft-2-client_1.95b.jar
+ic2|industrialcraft-2-server_1.103.jar|578a3e8c7d780f46716c88665585a89f15aa736c52267dce22653291ab9d7cad|1.2.5/industrialcraft-2-server_1.103.jar
+ic2|industrialcraft-2_1.115.231-lf.jar|db0dacaf4b7d4a98c62c8b60cfa6bad0af6ff28fa7572f8533fae28eb9fee513|1.4.7/IC2.jar
+ic2|industrialcraft-2_2.0.397-experimental.jar|2fb73831900540187af5f63e0da23d2c099ea0491db1a165733207049578bfe0|1.6.4/industrialcraft-2_2.0.397-experimental.jar
+invtweaks|InvTweaks-1.50-1.4.7.zip|38d245c9bfc659f7dd0905e2c55c0ebb0b62e0f50d6b027a5913b1c0076d3f69|1.4.7/InvTweaks.zip
+invtweaks|InventoryTweaks-1.58-147.jar|d66851394ccb3458246f8375f2153b548f12b40980c11d73c3f1a416e73906a2|1.7.10/InventoryTweaks-1.58-147.jar
+invtweaks|InventoryTweaks-1.59-dev-152.jar|03aa8f9a012c2a34748648b8556c4391ca985bce744c4a589001c222f978ba04|1.7.10/InventoryTweaks-1.59-dev-152.jar
+invtweaks|InventoryTweaks-MC1.6.2-1.56-b77.jar|b1aee12ee1558c238d40fbcf16d5e88a808ba0d50d7d920e1f2fe0b8c3a3f40f|1.6.4/InventoryTweaks-MC1.6.2-1.56-b77.jar
+lava-decay|LavaDecay125.zip|9449d22eb4782d6932d67b724cd3d3cebb78f6ec0022090b936028fb9d6af758|1.2.5/LavaDecay125.zip
+lava-decay|Lavadecayserver125.zip|a50cde7e0bc50c67dfa2aa49f74fc5a694de96f2a02eb0d5e911479cb393971f|1.2.5/Lavadecayserver125.zip
+legacy-java-fixer|legacyjavafixer-1.0.jar|056720325ac2c5031691fc2dbf9bd175cb0bc95d9ab6583b23fbace5b25c564a|1.6.4/legacyjavafixer-1.0.jar
+logipipes|LogisticsPipes-bukkit-0.4.5.67.zip|5e9f90919687dc156d8f05917186ce77ed9b716db5d694b0e69011167ee7c7b8|1.2.5/LogisticsPipes-bukkit-0.4.5.67.zip
+logipipes|LogisticsPipes-client-0.4.5.67.jar|4a59b839b9567d0211ee6afe7f756af9a68ca407c145dcf894d7fe5fd1bdc87b|1.2.5/LogisticsPipes-client-0.4.5.67.jar
+logipipes|LogisticsPipes-server-0.5.0.101.jar|3146f6a9d7e285f7fd597e1adbe4f3dc2c699765d3e20cf4ef5c3aca521794b8|1.2.5/LogisticsPipes-server-0.5.0.101.jar
+logipipes|logisticspipes-0.8.3.123.jar|a1de6a4349fcc2131360072a40c246fd5a2797ec23ec5db5122bec894e13c780|1.7.10/logisticspipes-0.8.3.123.jar
+magic-wands|MagicWands_Client_1.2.5_v1.zip|5a502f46bf3c7baa548d905fd118a10f37e93ccd9ac63dbaab804dac4f4ba888|1.2.5/MagicWands_Client_1.2.5_v1.zip
+magic-wands|MagicWands_Server_1.2.5_v1.zip|209f39f31133a5ba711cb913c454ca931fa6475a195fa0ac3e445d26012a2631|1.2.5/MagicWands_Server_1.2.5_v1.zip
+mekanism|Mekanism-1.6.4-6.0.5.46.jar|76cfa8011f18cfaa935157c147b9392c562a1aa5869f227242dc8459a047a810|1.6.4/Mekanism-6.0.5.46.jar
+mekanism|Mekanism-v5.4.1.jar|460041111145a5d92d2e6616296b768938c3a7c9ebb2509374f8368f4c790d24|1.4.7/Mekanism-v5.4.1.jar
+mekanism|MekanismGenerators-1.6.4-6.0.5.46.jar|8ff8ed12ff93987b235fd6d3dbf35946f73e10be84012d3931bb8ca499ab1e37|1.6.4/MekanismGenerators-6.0.5.46.jar
+mekanism|MekanismGenerators-v5.4.1.jar|8fb2eb9446e65fce81452787f344c5d71c246f5a38b1b3a09c88b4fd7b4905c4|1.4.7/MekanismGenerators-v5.4.1.jar
+mekanism|MekanismTools-1.6.4-6.0.5.46.jar|6d824c861804151cca11db9a88702dc981409a91397a9f93ac9fb1f92a3fa7ab|1.6.4/MekanismTools-6.0.5.46.jar
+mekanism|MekanismTools-v5.4.1.jar|b3be4210540ad26ec3ef2f8e25e7f75157a63e9fb84ecd67b16cb6ed75d5d16f|1.4.7/MekanismTools-v5.4.1.jar
+mightypork-backpacks|Backpack_SERVER_1-2-5.zip|7250755d759db0581bb0b295a15992eb36ce963b6441f41d3e2a6218429ded99|1.2.5/Backpack_SERVER_1-2-5.zip
+minefactory-reloaded|MineFactoryReloaded-2.3.2-287.jar|1ebe360d30ea10592d6a7eb4871a2d6e47ea6dcdadb77c15fbf888d05d26d5bc|1.4.7/MineFactoryReloaded.jar
+minefactory-reloaded|MineFactoryReloaded-2.6.4-975.jar|66da03564dce5fda1747e360974d965501ff2f15146e2b84f44a5a67a4b39aa7|1.5.2/MineFactoryReloaded-2.6.4-975.jar
+minefactory-reloaded|MineFactoryReloaded-2.7.9-final.jar|4802060cecf4354c11b8b459502bbb61230f82c99fa6265503b3c177d67fae93|1.6.4/MineFactoryReloaded-2.7.9-final.jar
+minefactory-reloaded|MineFactoryReloaded-[1.7.10]2.8.0-104.jar|50b9df8c41ce1298446cadf0fc2492b58f4ffde251285a167d788ca6826fba0c|1.7.10/MineFactoryReloaded-[1.7.10]2.8.0-104.jar
+minefactory-reloaded|MineFactoryReloaded-[1.7.10]2.8.0RC8-86.jar|b16aaea05c6b46e9a005d327d2bb3831042f639205cb4ca8ee33c9f3add15615|1.7.10/MineFactoryReloaded-[1.7.10]2.8.0RC8-86.jar
+minefactory-reloaded|MineFactoryReloaded-[1.7.10]2.8.1-174.jar|d59fb424c6fcdb312b7910691df81e0e6d781779358ac368ddb6da706d25adc0|1.7.10/MineFactoryReloaded-[1.7.10]2.8.1-174.jar
+modloader|ModLoader 1.2.5.zip|219370a86a15bfef8ff91f51fdd151e99391b771759183b19f72197452a28b79|1.2.5/ModLoader 1.2.5.zip
+modloadermp|ModLoaderMP 1.2.5 v1.zip|493be83295687720978dda7ae449913e618605c711f3d1b508d3df4df2ec4962|1.2.5/ModLoaderMP 1.2.5 v1.zip
+modloadermp|ModLoaderMP Server 1.2.5 v1.zip|7cd89ee3d4839c03d621e2308a21bae0c824d1f408a055f16d1ce0cd7d6f198e|1.2.5/ModLoaderMP Server 1.2.5 v1.zip
+more-creative|MoreCreative2.5.zip|00cc58b77d0a59fd9ba92c01cf6a94b0a82876bd8551aae5c0203f36ba67b59b|1.2.5/MoreCreative2.5.zip
+more-pistons|More Pistons - 1.5.2 - 1.3.3 build Smeagol.zip|23c3af8a90c1770191c601d95db9566093234baff8cb93e2870388c1e6cb47ca|1.5.2/More Pistons - 1.5.2 - 1.3.3 build Smeagol.zip
+more-pistons|More Pistons Bukkit v1.0.zip|fa2526a2274627f4856a9cd29ebbd51c8b9e3c1c34aac678ffdc16f56a6758c8|1.2.5/More Pistons Bukkit v1.0.zip
+more-pistons|More Pistons Server v1.0.zip|8a3135d8d17f59d046d356b2954ab5365c85a6e5c28d3acc8155203244c379d9|1.2.5/More Pistons Server v1.0.zip
+more-pistons|More Pistons v0.9.6.zip|1dd72504fada9db4f5b01d7f1bc44a88db559d834900e0effec8302755e3811b|1.2.5/more-pistons-v0.9.6.zip
+more-pistons|More Pistons v0.9.9.zip|2398084f81a9ff80383d6df6dceba608a1b8d433678444fb48583c10eb787c12|1.2.5/More-Pistons-v0.9.9.zip
+more-pistons|More Pistons v1.2.4 for [1.4.7].zip|68f525a8bb25bb1e0f621d558a1fc47586f5eebb6b40900ac03551ed2234eea7|1.4.7/More Pistons v1.2.4 for [1.4.7].zip
+morecreepsandweirdos|MoreCreepsv2.62a.rar|fb1615d327f28f9622e736f7aa134e5ed2eb2a8de60469e9a62a0abfa79390b8|1.2.5/MoreCreepsv2.62a.rar
+mrcrayfishfurniture|MrCrayfishFurnitureModv3.4.7(1.7.10).jar|6cc11b93914c7ec84036cd5922cf1cbad9a6da663fdfe82a809b2ec737707729|1.7.10/MrCrayfishFurnitureModv3.4.7(1.7.10).jar
+mystcraft|mystcraft-client-1.2.5-0.9.1.02-Forge-3.3.8.152.jar|84b728a62422962f4ceb3bd431929eda16e9eaedeb47a3c4cdaeb76d7d200f5a|1.2.5/mystcraft-client-1.2.5-0.9.1.02-Forge-3.3.8.152.jar
+mystcraft|mystcraft-client-1.2.5-0.9.1.02-NoForge.jar|033eb058bbc3dd76ff217933d749994d96ba0cc5afec2c4ac3d0d45bf56b3b30|1.2.5/mystcraft-client-1.2.5-0.9.1.02-NoForge.jar
+mystcraft|mystcraft-server-1.2.5-0.9.1.02-Forge-3.3.8.152.jar|23f136464b2dd11b07abac3ff0d1a4d91ccb8f21e229bd8d1c5d657dd7d31655|1.2.5/mystcraft-server-1.2.5-0.9.1.02-Forge-3.3.8.152.jar
+mystcraft|mystcraft-server-1.2.5-0.9.1.02-NoForge.jar|cacdc25943a7f10d948df6e2a1737ed4264830717fcdbd7a207bfe76a9f13983|1.2.5/mystcraft-server-1.2.5-0.9.1.02-NoForge.jar
+mystcraft|mystcraft-uni-1.4.7-0.10.1.00.zip|3ecf53b469bc48fdbd686e81625c163e21dc6db7edc272242dc8a96ecc64d65b|1.4.7/mystcraft-uni-1.4.7-0.10.1.00.zip
+mystcraft|mystcraft-uni-1.5.2-0.10.4.00.zip|6df0dded553841253ae9221d9f03fb56db9ad5ada2e6409f4d629d911787595a|1.5.2/mystcraft-uni-1.5.2-0.10.4.00.zip
+mystcraft|mystcraft-uni-1.6.4-0.10.12.01.zip|58cf16e3181c3ae4188647c75b405414d4b67987347035ccbe6eb89f12fdf263|1.6.4/mystcraft-uni-1.6.4-0.10.12.01.zip
+mystcraft|mystcraft-uni-1.6.4-0.10.13.01.zip|9cfddb7321fe1e9f80b8a062e163cd3a52af50e28c78e95303469daaea27a69d|1.6.4/mystcraft-uni-1.6.4-0.10.13.01.zip
+nei|NotEnoughItems-Bukkit 1.2.2.3r3.zip|da31e8d4c4202eb2b381ac567057efe9a8b04a167e667dc1a0ad8c30731f4e51|1.2.5/notenoughitems-server-1.2.2.3-bukkit-mcpc-1.2.5-r3.zip
+nei|NotEnoughItems-Client 1.3.zip|8156eafd2aac91a308de6e8d2c9379a7e640aa959b40648f11cc46e61e229903|1.2.5/NotEnoughItems-Client 1.3.zip
+nei|NotEnoughItems-Server 1.3.zip|d695baca90aad9ebf3f3b70d024eb0bd58390de749f458a978ff21ab288c0702|1.2.5/NotEnoughItems-Server+1.3.zip
+nei-forestry|NEI_ForestryPlugin 1.0.5.17.zip|7abcc9b88eb15ecd28afb8a556136ad56a9776ebb78448aa57c3c5362fb4d9e7|1.2.5/NEI_ForestryPlugin 1.0.5.17.zip
+nei-railcraft|NEI_RailCraftPlugin 1.2.2.2_mistaqur.zip|e3b8dbf04ac9d568c78b634d415bc5b79a7f1cbb568b307f9f041ea0563bad24|1.2.5/NEI_RailCraftPlugin 1.2.2.2_mistaqur.zip
+nei-railcraft|NEI_RailCraftPlugin 1.2.2.zip|012002a311b099cc64647aa43ef4bf56f0a095d89c7f2f937ce652875cb1e027|1.2.5/NEI_RailCraftPlugin 1.2.2.zip
+nei-redpower2|NEI_RedPowerPlugin 1.2.2.3.zip|752e5c52e97596e33a867af67aa40089479eefb84f87e5ee150808aed733f813|1.2.5/NEI_RedPowerPlugin 1.2.2.3.zip
+nei-thaumcraft|NEI_ThaumcraftPlugin 1.1.0.18.zip|ce1311f3b7389cd7174163019a14ed02e9e2607fa7eb4a951d08bc22b2cf3372|1.2.5/NEI_ThaumcraftPlugin 1.1.0.18.zip
+neomelaphyre|NeoMelaphyre_1-2-5.zip|ee554de7465762d8a91026afa786feaab9bad1aa84d6efd01e7a4c30e2b3f00b|1.2.5/NeoMelaphyre_1-2-5.zip
+newton-gravity-editor|Newton Gravity Enabler 1.2.5.zip|7729a47ec8e3e8e25f9f1336f68fc86acac2e01511b77b44da59850bd903ad09|1.2.5/Newton Gravity Enabler 1.2.5.zip
+no-infinite-water|WaterNoJoin125.zip|681453feb845a10ca9bfb3c0de5d19a56cdfc4f8d4ae5b77da89280e02d8f97b|1.2.5/WaterNoJoin125.zip
+no-infinite-water|WaterNoJoinserver125.zip|69db2d1df63cdbeb6f2fe63b40a899a45ae55513c4645f5e35590e9d96d9865a|1.2.5/WaterNoJoinserver125.zip
+playerapi|MC 1.7.10 - Player API core 1.4.zip|3748474d5d619b0826f3509bd1d0492fab997f36a5ed54a7534d5b0c1a91497c|1.7.10/MC 1.7.10 - Player API core 1.4.zip
+portalgun|PortalGun-4.0.0-beta-6-fix-1.jar|1374895f32445f20e8eec428e4a36a581ad2072d98d616a2d4cb13841066a891|1.7.10/PortalGun-4.0.0-beta-6-fix-1.jar
+portalgun|PortalGun-4.0.0-beta-6.jar|456efda1ebea9302022a5fb661767847dac05a8e36d8277decc739530e9b7435|1.7.10/PortalGun-4.0.0-beta-6.jar
+portalgun|PortalGun1.4.7v5.zip|52528539170507bd248a63ff25e3433675d54e87458843a5877f7496e18a03c6|1.4.7/PortalGun1.4.7v5.zip
+portalgun|PortalGun1.5.2.zip|3ec2679655b666aedf6204295dfd449817b17e0a1bcacaead934bc6d3b7e7336|1.5.2/PortalGun1.5.2.zip
+portalgun|PortalGun2.0.1.zip|862e8827cb075a54cb021ddb930eeaa5d3f2fc32ff5a2f05244d675d07f551fe|1.6.4/PortalGun2.0.1.zip
+portalgun|PortalGun2.0.2.zip|5c625d84ce540114715bc23f4a6229981c5c398dfa0bca46b6674d69a11916ad|1.6.4/PortalGun2.0.2.zip
+portalgun|portalgun1.2.5v3_bukkit.zip|7938e501afd1455ec8318a08e76683ccf9d860ff9e1dd9bd79f3fb08e6ea3d93|1.2.5/portalgun1.2.5v3_bukkit.zip
+portalgun|portalgun1.2.5v3_server.zip|19a4e533b383aca5dc3c12ec9db3653e70342509da38ca477aede47e79ef7de3|1.2.5/portalgun1.2.5v3_server.zip
+railcraft|Railcraft_API_5.3.3.zip|98b9ea6d8db25a8e53efb966578432006d61e07099e767aa73eac95c39af9ff0|1.2.5/Railcraft_API_5.3.3.zip
+railcraft|Railcraft_Client_5.3.3.zip|18fd1d5af9d086bd8ad5a4af8de0e7009990177309e654a529aef6d26d7e708e|1.2.5/Railcraft_Client_5.3.3.zip
+railcraft|Railcraft_Server_5.3.3.zip|d10f0bcd96501d51e6ba9515fe9c64070e351cd7824aafca36d80df91400c7ce|1.2.5/Railcraft_Server_5.3.3.zip
+rp2|RedPower-2.0pr7-dirty.jar|453b1413b0ce8a96efccd0d7bdc369567406acfa4f23062b5c2e549dc5650465|1.7.10/RedPower-2.0pr7-dirty.jar
+rp2|RedPowerControl-Server-2.0pr5b2.zip|1801c4742077821364890360d8effca8a2c58d1d656e6aae8282e3c7bb19547f|1.2.5/RedPowerControl-Server-2.0pr5b2.zip
+rp2|RedPowerCore-Server-2.0pr5b2.zip|e917fd15366b15dbfe75a776ad8e2b0d4bd712ea97a2ef73397dd13ee12ae4a6|1.2.5/RedPowerCore-Server-2.0pr5b2.zip
+rp2|RedPowerLighting-Server-2.0pr5b2.zip|aa68f84add412b8c767a948215dd993d51efd276bd3b5e53e754fee4dc47f84a|1.2.5/RedPowerLighting-Server-2.0pr5b2.zip
+rp2|RedPowerLogic-Server-2.0pr5b2.zip|6d89e74e40e846695a33864d232b4aed41041bfc685c539b17b009d2132858bb|1.2.5/RedPowerLogic-Server-2.0pr5b2.zip
+rp2|RedPowerMachine-Server-2.0pr5b2.zip|f8dc8cad60fd0671e46fe00d1350e77bd4e1962776ed349021f5297a74b08b50|1.2.5/RedPowerMachine-Server-2.0pr5b2.zip
+rp2|RedPowerWiring-Server-2.0pr5b2.zip|89a801826204d15b8f606b748ea2b46265840ba865fa41d0f7b1fc11c9d14849|1.2.5/RedPowerWiring-Server-2.0pr5b2.zip
+rp2|RedPowerWorld-Server-2.0pr5b2.zip|4b7fa9ea71fbc7ea2c54e7d1ab02399718531bf575c799df6f66fbd1f283cfac|1.2.5/RedPowerWorld-Server-2.0pr5b2.zip
+sdkgun|SDKs Mods 1.2.5 v1.zip|ba58111410ae760dff424b2875ff2349a8e7aa0af10538c19f3f551977bbfe8a|1.2.5/SDKs Mods 1.2.5 v1.zip
+singleplayercommands|SinglePlayerCommands-MC1.2.5_V3.2.2.jar|a81fe41aa7e9f1ebcc13a114e12b5c1688c0ed92514d547be3585ba06542af15|1.2.5/SinglePlayerCommands-MC1.2.5_V3.2.2.jar
+singleplayercommands|SinglePlayerCommands-MC1.2.5_V3.2.2.zip|a1019f934d61d1d3f21628d88da179ceed62802936597ac69c163936bdcdd8b4|1.2.5/SinglePlayerCommands-MC1.2.5_V3.2.2.zip
+smart-moving|MC 1.7.10 - Smart Moving 15.6.zip|36011f95a991630580bc0c9524926d3b441e1ca1cacf4a8757796ad3dbe2eaf5|1.7.10/MC 1.7.10 - Smart Moving 15.6.zip
+smoking-chimney|SmokingChimney_1-2-5.zip|35934959d8fb1c5627df512c4c9f3b2b10db8c543b19c24720a040be8e72cea0|1.2.5/SmokingChimney_1-2-5.zip
+tales-of-kingdumb|Unofficial Tale of Kingdoms v1.3.0 - Updated by arkonick.zip|a5211208af2386943084e99093d3122cd04d158f4cdac8cb5c60cbad82668d90|1.2.5/Unofficial Tale of Kingdoms v1.3.0 - Updated by arkonick.zip
+thaumcraft|ThaumCraft-2.1.2.zip|a1727f0832fd9020484d3e33720069b90a3bfd0f2e69ff09ab84c2fd74c27115|1.2.5/Thaumcraft2.1.2.zip
+thermal-expansion|ThermalExpansion-server-1.0.4.3.zip|276a512debc75160f988c46911ffd67b980fc8c8bb26922399d2882ccae62ee0|1.2.5/ThermalExpansion-server-1.0.4.3.zip
+thermal-expansion|thermalexpansion-1.0.2.1_bc2-mcpc-r1.zip|a0bf7b1f2cc4a37f31c88a95a305a8f58993d5446d67536b6ff500aa62f567ca|1.2.5/thermalexpansion-1.0.2.1_bc2-mcpc-r1.jar
+thermal-expansion-2|ThermalExpansion-2.2.2.2.zip|f24d706c37e525d8e7804968b7019b57b571cba98b4ffc0c32a9521731f69d4c|1.4.7/thermalexpansion.zip
+thermal-expansion-2|ThermalExpansion-2.4.4.1.jar|d3fa67db7ace576d8dbb575ff7b6f7b08da101f772122c0c4599a293ccccdd66|1.5.2/ThermalExpansion-2.4.4.1.jar
+thermal-expansion-3|ThermalExpansion-3.0.0.7.jar|b549205dad80a65e1ac60a7f034ac1817f4658def8d0a51514929f312f37e2b2|1.6.4/ThermalExpansion-3.0.0.7.jar
+timber|Timber_1.2.5.zip|e648ab54d935bded359bd4da230332d279194a2694bb7a93f9fde0340fe94073|1.2.5/Timber! (1.2.4).zip
+toomanyitems|TooManyItems2012_04_13_1.2.5.zip|eb2a56c22160cca7d5f1212e5ab2333bfe6b147256d58b6f3851597fd80cc4be|1.2.5/TooManyItems2012_04_13_1.2.5.zip
+twilight-forest|twilightforest-1.15.4.zip|266bead77d46f17b4c8a33f2c9a14b797030b5f6c88ee557bfa4328376eb7aff|1.4.7/TwilightForest.zip
+twilight-forest|twilightforest-1.20.3.jar|8028d03b9de7a3a58c68d2e32995f914370bb706dbd1b337a97e3fb5387e6768|1.6.4/twilightforest-1.20.3.jar
+village-biomes|VillageBiomes125.zip|99b24407ed0adbf6a16117c24cb7dfb9429a33454063aa78074cec32ea8887ec|1.2.5/VillageBiomes125.zip
+world-state-checkpoints|Checkpoints_v1-2-5.zip|e6c8be5f65ec4cb00de25b5cffeb25ef08c131c6434f1c86a4f3879be00bd565|1.2.5/Checkpoints_v1-2-5.zip
+xycraft|xycraft-1.4.7-0.10.18.zip|ed07abe0c990d38bff58f21d383acb448f3938a93da49df74e17a90313ec0157|1.4.7/xycraft.zip

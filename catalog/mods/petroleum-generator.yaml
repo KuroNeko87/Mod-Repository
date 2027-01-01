@@ -1,0 +1,108 @@
+schema: 2
+id: petroleum-generator
+record_level: full
+name:
+  value: Petroleum Generator
+  confidence: confirmed
+  direct:
+  - D2
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "BC/IC crossover mod. Adds a Petroleum Generator that produces EU directly from
+  Buildcraft Fuel/Oil…"'
+people:
+- person: drceph
+  role: author
+  claim:
+    value: DrCeph
+    confidence: confirmed
+    direct:
+    - D2
+licensing:
+  class: open-source
+  claim:
+    value: GNU GPL
+    confidence: confirmed
+    direct:
+    - D1
+relations: []
+external_ids: {}
+releases:
+- id: 1.2.1
+  version:
+    value: 1.2.1
+    confidence: confirmed
+    direct:
+    - D2
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2013-01-12
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: GNU GPL
+      confidence: confirmed
+      direct:
+      - D1
+  files:
+  - sha256: 453772af8b3419fd436c8efaed7709bb36a1b13ddfcd00153f78947dc1f04541
+    original_names:
+    - petrogen.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+links:
+- type: link-in-the-file
+  url: https://github.com/chrisduran/petroleumgenerator
+  state: not-opened

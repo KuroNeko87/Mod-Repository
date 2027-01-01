@@ -1,0 +1,52 @@
+schema: 2
+id: skc-core
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of SKC Core 1.0.1.0 - MC 1.6.4 - Forge (9.11.0.880).jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2b0c897c36722871b6dd72277b68f2b951abd9deea8d5ac93418406b9fa6139c
+    notes: 'Version in the code: 1.0.1.0. Mod ID: SKC-Core. Uses Forge.'
+  D1:
+    title: changelog.txt, from SKC Core 1.0.1.0 - MC 1.6.4 - Forge (9.11.0.880).jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1c5afbbacf2425f9bcaafafa37e39155aef05bc91be6fe406c6932667886f6f5
+    path: research/private/bundled/2b0c897c36722871/changelog.txt
+  D2:
+    title: mcmod.info, from SKC Core 1.0.1.0 - MC 1.6.4 - Forge (9.11.0.880).jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5dbfe403a0c758a5df8224e45e9173d307034843fc412a4c73a99873b3fe4d9d
+    path: research/private/bundled/2b0c897c36722871/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

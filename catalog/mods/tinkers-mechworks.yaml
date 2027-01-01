@@ -1,0 +1,327 @@
+schema: 2
+id: tinkers-mechworks
+record_level: full
+name:
+  value: Tinkers' Mechworks
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: No description was found in the file.
+people:
+- person: mdiyo
+  role: author
+  claim:
+    value: mDiyo
+    confidence: confirmed
+    direct:
+    - D1
+- person: pillbox
+  role: author
+  claim:
+    value: Pillbox
+    confidence: confirmed
+    direct:
+    - D1
+- person: fuj1n
+  role: author
+  claim:
+    value: fuj1n
+    confidence: confirmed
+    direct:
+    - D2
+- person: progwml6
+  role: author
+  claim:
+    value: ProgWML6
+    confidence: confirmed
+    direct:
+    - D2
+- person: sunstrike
+  role: author
+  claim:
+    value: Sunstrike
+    confidence: confirmed
+    direct:
+    - D2
+licensing:
+  class: open-source
+  claim:
+    value: CC-BY-3.0
+    confidence: probable
+    direct:
+    - mr
+    note: License shown on Modrinth today; the terms at the time of release may have differed.
+relations: []
+external_ids:
+  modrinth:
+    slug: tinkers-mechworks
+    url: https://modrinth.com/mod/tinkers-mechworks
+releases:
+- id: 0.1.6
+  version:
+    value: 0.1.6
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: about 2014-04-13
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: tinkers-construct
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: CC-BY-3.0
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: e8e599a8c657f192ff50f579393ce071bfd798f8921cb3cee87ab41391f20013
+    original_names:
+    - TMechworks_mc1.6.4_0.1.6.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/tinkers-mechworks/version/OHXZX09u
+      hash: sha1:a94ad282a2b05d6b3f6eeaa8348723b322027efe
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.6.4 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 0.2.14.100
+  version:
+    value: 0.2.14.100
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: tinkers-construct
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: mantle
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: open-source
+    claim:
+      value: CC-BY-3.0
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: b8ef3cec785d5221af9a9234dc42971bac70b6050ca44446a0b915a1851b4953
+    original_names:
+    - TMechworks-1.7.10-0.2.14.100.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/tinkers-mechworks/version/zW3kYfka
+      hash: sha1:02cf8e9384df787c914328dc7d932501deda58fc
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 0.2.15.106
+  version:
+    value: 0.2.15.106
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  - mod: tinkers-construct
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  - mod: mantle
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: open-source
+    claim:
+      value: CC-BY-3.0
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: a91a1848197b29b6e6547ca7200bdd47a9ae1bf96ef06446844d21fdfe172851
+    original_names:
+    - TMechworks-1.7.10-0.2.15.106.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/tinkers-mechworks/version/SmhdI64V
+      hash: sha1:74f095b26d2667f4700ea57133fd382436899119
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Technology
+- Utility
+links:
+- type: source-code
+  url: https://github.com/SlimeKnights/TinkersMechworks
+  state: not-opened

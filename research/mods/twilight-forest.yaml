@@ -37,10 +37,183 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/twilight-forest?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of twilightforest-1.9.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fb98a5b8f5c1e4d1400a7531180c3fa8ea312a0b7ba0c1eb6e6287bb56da6519
+    notes: 'Version text: 1.9.0. Uses ModLoader and Forge.'
+  B3:
+    title: Static inspection of twilightforest-v1.8.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0afed853187af061951d151eb8ac008ec3d75883dbf63420dd1d527fa088f160
+    notes: 'Version text: 1.8.0. Uses ModLoader and Forge.'
+  B4:
+    title: Static inspection of TwilightForest.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 266bead77d46f17b4c8a33f2c9a14b797030b5f6c88ee557bfa4328376eb7aff
+    notes: 'Version in the code: 1.15.4. Mod ID: TwilightForest. Uses Forge.'
+  D2:
+    title: mcmod.info, from TwilightForest.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f619e3a630b727973f7c50dd12c46558401d3aaf05c1a260b48ab48a4dd021d5
+    path: research/private/bundled/266bead77d46f17b/mcmod.info
+  D3:
+    title: mcmod.info, from TwilightForest.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cf20a659c39451af5103c325fd49c81aed7aee904e26ccd8d2dab8f4643d70fa
+    path: research/private/bundled/266bead77d46f17b/twilightforest/mcmod.info
+  B5:
+    title: Static inspection of twilightforest-1.18.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 813ae87acbe26e69806b1d5fee5cd4f9c83a9399accbcf5ae7db9498a69ca6dc
+    notes: 'Version in the code: 1.18.1. Mod ID: TwilightForest. Uses Forge.'
+  D4:
+    title: mcmod.info, from twilightforest-1.18.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d6088052b55a8d1d4602a41c6bb9c995fb64460a6291d995dc7de6022c91518f
+    path: research/private/bundled/813ae87acbe26e69/mcmod.info
+  B6:
+    title: Static inspection of Twilight Forest - MC 1.6.4 - 1.20.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 34b4d75c23ad51c42e3370461b2cad5893a3e03ecd32902075437a224144a361
+    notes: 'Version in the code: 1.20.5. Mod ID: TwilightForest. Uses Forge.'
+  D5:
+    title: mcmod.info, from Twilight Forest - MC 1.6.4 - 1.20.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 634339723cc9f79bb92ea657409e791fcd8dcb49b7b75e260446b3c7b96794f6
+    path: research/private/bundled/34b4d75c23ad51c4/mcmod.info
+  B7:
+    title: Static inspection of twilightforest-1.20.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8028d03b9de7a3a58c68d2e32995f914370bb706dbd1b337a97e3fb5387e6768
+    notes: 'Version in the code: 1.20.3. Mod ID: TwilightForest. Uses Forge.'
+  D6:
+    title: mcmod.info, from twilightforest-1.20.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9c8d51c5ece7cc4c2702a733abbb522b9757fc746f6820b59e0bd04305b0c63f
+    path: research/private/bundled/8028d03b9de7a3a5/mcmod.info
+  B8:
+    title: Static inspection of twilightforest-1.7.10-2.3.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a985c0712e195bef958d94fb74e3f5132398caa46a1b727faeda9baad6ab8784
+    notes: 'Version in the code: 2.3.7. Mod ID: TwilightForest. Uses Forge.'
+  D7:
+    title: mcmod.info, from twilightforest-1.7.10-2.3.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f084fcbf241a0b5aba7feff1602b95503d033763c61b6f00e06eb987f373bc2c
+    path: research/private/bundled/a985c0712e195bef/mcmod.info
+  B9:
+    title: Static inspection of TwilightForest-2.4.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1b2fde1a60832af141022fdefdb17ce29790029514ddd0578754db1e9ea8ddc5
+    notes: 'Version in the code: 2.4.3. Mod ID: TwilightForest. Uses Forge.'
+  D8:
+    title: mcmod.info, from TwilightForest-2.4.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 90916f0ee3052835a9763658b06330e483de326e36f832e1b1266395f9d310ce
+    path: research/private/bundled/1b2fde1a60832af1/mcmod.info
 searches:
 - where: MCArchive
   query: twilight-forest, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

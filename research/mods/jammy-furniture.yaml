@@ -28,10 +28,65 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.5.2.'
+  B2:
+    title: Static inspection of 1.2.5_Jammy_Furniture_Mod_(SMP_Client).zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bbf9b131f90c49a0493ae339b657e90182bd708783b73540639a45791c89c019
+    notes: 'Version text: Version: 2, Author: Jammy780. Uses ModLoader.'
+  B3:
+    title: Static inspection of 1.5.2_Jammy_Furniture_Mod_V4.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9a5dd1bc25c049068533c1190eac2a9ad33b6a81bd17ad1b28b35b9106fae7b2
+    notes: 'Version in the code: 4.4. Mod ID: jammyfurniture. Uses Forge. Contains Minecraft classes net/minecraft/client/jammy780/furniture/gui/jfm_GuiBathroomCupboard,
+      net/minecraft/client/jammy780/furniture/gui/jfm_GuiClockMiddle, net/minecraft/client/jammy780/furniture/gui/jfm_GuiCooker,
+      net/minecraft/client/jammy780/furniture/gui/jfm_GuiCrafingSide, net/minecraft/client/jammy780/furniture/gui/jfm_GuiDishwasher,
+      net/minecraft/client/jammy780/furniture/gui/jfm_GuiFriFre, net/minecraft/client/jammy780/furniture/gui/jfm_GuiKitchenCupboard,
+      net/minecraft/client/jammy780/furniture/gui/jfm_GuiRubbishBin, net/minecraft/client/jammy780/furniture/gui/jfm_GuiWashingMachine,
+      net/minecraft/client/jammy780/furniture/jfm_ClientProxy.'
+  D1:
+    title: mcmod.info, from 1.5.2_Jammy_Furniture_Mod_V4.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4134892819110309af59011d9275729d652c7250ad0035bbfbed2e1b668c940c
+    path: research/private/bundled/9a5dd1bc25c04906/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

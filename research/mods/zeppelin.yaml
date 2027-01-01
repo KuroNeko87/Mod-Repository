@@ -1,0 +1,53 @@
+schema: 2
+id: zeppelin
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of mod_Zeppelin-client-1.2.5.0.30.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ade61a7bf6009a05b72b644a02611146bac096dfeea010c027c13f866b3c9059
+    notes: 'Version text: 1.2.5.0.30. Uses ModLoader. Contains Minecraft classes wu.'
+  B2:
+    title: Static inspection of mod_Zeppelin-client-1.2.5.0.31.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bc1e41b6cb7d2c4538be700eece6b7f23e21395cf0aa7b7cc3fff97c23f117c7
+    notes: 'Version text: 1.2.5.0.30. Uses ModLoader. Contains Minecraft classes wu.'
+  B3:
+    title: Static inspection of mod_Zeppelin-guiControls-1.2.5.0.31.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cfe432593c80ddde01c61b7feccb0a84850018ce4322747d47a59a260ed28f20
+    notes: Contains Minecraft classes oz.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

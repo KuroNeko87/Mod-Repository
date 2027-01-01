@@ -1,0 +1,62 @@
+schema: 2
+id: squidutils
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SquidUtils-1.7.10-3.1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4fd0c5c1be894e2fe90b0134a950efffdff001d4ce79eff52523e084324a4717
+    notes: 'Version in the code: 3.1.0. Mod ID: SquidUtils.'
+  D1:
+    title: mcmod.info, from SquidUtils-1.7.10-3.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 92cb612750ea036919c762acb594c56dad5b64ebae31cd483c7e5740ee798433
+    path: research/private/bundled/4fd0c5c1be894e2f/mcmod.info
+  B2:
+    title: Static inspection of SquidUtils-2.1.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: aeb925e728aa303d3fb43de841bb5f246ad39683a0fea48d18b23988f33af773
+    notes: 'Version in the code: 2.1.3. Mod ID: SquidUtils. Declares: required-after:SquidAPI;after:AppleCore;after:MineTweaker3.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from SquidUtils-2.1.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4489405185e08f503832983d0842c16fce610954caaedb9f9c6fad936d6bce74
+    path: research/private/bundled/aeb925e728aa303d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,97 @@
+schema: 2
+id: classes-of-warcraft
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of 1.7.10-ClassesOfWarcraft-0.1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5603fcd50a0fb0fc483458e945731ce8c872fd3b7e05bdadfcfffa9238b495db
+    notes: 'Version in the code: 0.1.1. Mod ID: battleclasses. Uses Forge.'
+  D1:
+    title: LICENCE, from 1.7.10-ClassesOfWarcraft-0.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89dd90f5e6d6620507dcd0ad249a70e254e3939fccb84bf20cfb256c568ac321
+    path: research/private/bundled/5603fcd50a0fb0fc/LICENCE
+  D2:
+    title: mcmod.info, from 1.7.10-ClassesOfWarcraft-0.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d058e6afcf1ba1a22ad8123d47af5ff43a2d26c183106e0181dd953a0cb9c648
+    path: research/private/bundled/5603fcd50a0fb0fc/mcmod.info
+  D3:
+    title: README.md, from 1.7.10-ClassesOfWarcraft-0.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a8e81df10c14e4144b5f908957bfd5b22ed5a237b500d1d0bb7c329ca4a4b831
+    path: research/private/bundled/5603fcd50a0fb0fc/README.md
+  B2:
+    title: Static inspection of 1.7.10-ClassesOfWarcraft-0.2.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7d28472fe2f5837bf87adace25912b5d39ba120b586fb12a5020b626fdd3f70b
+    notes: 'Version in the code: 0.2.0. Mod ID: battleclasses. Uses Forge.'
+  D4:
+    title: LICENCE, from 1.7.10-ClassesOfWarcraft-0.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89dd90f5e6d6620507dcd0ad249a70e254e3939fccb84bf20cfb256c568ac321
+    path: research/private/bundled/7d28472fe2f5837b/LICENCE
+  D5:
+    title: mcmod.info, from 1.7.10-ClassesOfWarcraft-0.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: aeb867d3cdd47a065554080d14e3f44f7daa28fcffa2ac1103f41014c31d23b4
+    path: research/private/bundled/7d28472fe2f5837b/mcmod.info
+  D6:
+    title: README.md, from 1.7.10-ClassesOfWarcraft-0.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 13a300c8b8fecb01d5ee84656519cc898679219ea22d393c4d1a4a66016b84ec
+    path: research/private/bundled/7d28472fe2f5837b/README.md
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

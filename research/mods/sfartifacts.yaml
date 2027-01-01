@@ -1,0 +1,61 @@
+schema: 2
+id: sfartifacts
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SFArtifacts-1.7.10-1.2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 188e153848af818ec59baca4480121ac9e56a8e1f419eb9342b3d68af31af622
+    notes: 'Version in the code: 1.2.4. Mod ID: sfartifacts. Uses Forge.'
+  D1:
+    title: mcmod.info, from SFArtifacts-1.7.10-1.2.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2ae11da3c61c5965153d04a929ddb9f0706672f4a0e0538ebd9674c0bbb746f
+    path: research/private/bundled/188e153848af818e/mcmod.info
+  B2:
+    title: Static inspection of SFArtifacts-1.7.10-1.5.2.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e51cd2135897cb46277b55cb61786bed1a76a05f5036fe74bdb5993af6586802
+    notes: 'Version in the code: 1.5.2.1. Mod ID: sfartifacts. Uses Forge.'
+  D2:
+    title: mcmod.info, from SFArtifacts-1.7.10-1.5.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4bff16699904eefb2a8f09d8591991492cde53052add0ba4aacce82e04938f0c
+    path: research/private/bundled/e51cd2135897cb46/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

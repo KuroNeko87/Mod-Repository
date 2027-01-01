@@ -1,0 +1,43 @@
+schema: 2
+id: metallurgy-classic-machines
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MetallurgyClassicMachines-1.7.10-1.0.3.75.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1c817bef8b3f4cfac96fd69acad4a08c1d90a50f8bfe12536718e3f9f0662474
+    notes: 'Version in the code: 0.1.0. Mod ID: metallurgycm. Declares: required-after:Metallurgy. Uses Forge.'
+  D1:
+    title: mcmod.info, from MetallurgyClassicMachines-1.7.10-1.0.3.75.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: db5062215d740f69fe5fa922f7a3b2b058413024807e8689ee2dc790082e0dd5
+    path: research/private/bundled/1c817bef8b3f4cfa/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

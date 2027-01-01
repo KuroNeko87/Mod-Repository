@@ -1,0 +1,52 @@
+schema: 2
+id: reborncore
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of RebornCore-1.1.0.15-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 90a097186f1878611e4848ba45918f31566820afdfb5a9eb944c161b54bac4d9
+    notes: 'Version in the code: 1.1.0.15. Mod ID: reborncore. Uses Forge.'
+  D1:
+    title: mcmod.info, from RebornCore-1.1.0.15-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 20afe867ef0e3fd4871f93efe259f4f2f1108c8b5de04ad65ab6ebd222866a98
+    path: research/private/bundled/90a097186f187861/mcmod.info
+  mr:
+    title: 'Modrinth: Reborn Core'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/reborncore
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

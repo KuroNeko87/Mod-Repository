@@ -1,0 +1,35 @@
+schema: 2
+id: minegicka
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Minegicka-v1.0-Beta-1.2.5.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 587b770fd29e5fa21e97418b3228dca8fd146401e3718a12226e87a4951c9775
+    notes: 'Version text: Minegicka 1B0. Mod ID: mod_Minegicka. Uses ModLoader and Forge. Packed inside: Minegicka
+      v1.0 Beta [1.2.5]/Minegicka v1.0 Beta [1.2.5].zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

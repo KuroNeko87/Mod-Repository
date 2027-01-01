@@ -1,0 +1,43 @@
+schema: 2
+id: plant-mega-pack
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of Plant Mega Pack-1.6.4-3.00.09.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 755434baa2ea38a3cc7aecdbec90c5ae3212d15dd97e56438c6b26ffec31a2f9
+    notes: 'Version in the code: 3.00.09. Mod ID: plantmegapack. Uses Forge.'
+  D1:
+    title: mcmod.info, from Plant Mega Pack-1.6.4-3.00.09.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1bd489e5f510f9ebe8f58f1c3ee260789995c549a9f3d243112f4cdef260f66e
+    path: research/private/bundled/755434baa2ea38a3/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

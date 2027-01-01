@@ -1,0 +1,71 @@
+schema: 2
+id: mekanism-community-edition
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Mekanism-Community-Edition-1.7.10-9.10.45-Generators.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a96b464c0d8f7e8fd9a575343d7e91ff9b138f0ed8d7eed0bbc19e5575989b7a
+    notes: 'Version in the code: 9.10.45. Mod ID: MekanismGenerators. Declares: required-after:Mekanism. Uses Forge.'
+  D1:
+    title: mcmod.info, from Mekanism-Community-Edition-1.7.10-9.10.45-Generators.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9a3d5fadc7ccf156334b6d62c64aad2cb864f1ad5c6f49d863535df6db416f06
+    path: research/private/bundled/a96b464c0d8f7e8f/mcmod.info
+  B2:
+    title: Static inspection of Mekanism-Community-Edition-1.7.10-9.10.46-Core.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: eeb43c1db1003678a9a3a5f67905ea327e93a9c8eb1c5e13fe519bcedd792090
+    notes: 'Version in the code: 9.10.46. Mod ID: Mekanism. Declares: after:ForgeMultipart;after:BuildCraft;after:BuildCraftAPI;after:IC2;after:CoFHCore;after:ComputerCraft;after:Galacticraft;after:MineTweaker3;after:etfuturum.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from Mekanism-Community-Edition-1.7.10-9.10.46-Core.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bff8db8ec321700802d60f7036b707dc08f063399c589fb93bfcbabe7978648c
+    path: research/private/bundled/eeb43c1db1003678/mcmod.info
+  mr:
+    title: 'Modrinth: Mekanism Community Edition CORE'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/mekanism-community-edition
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: bunker-mod
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BunkerMod-1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fe7d6badba91815aa0e4456118bbc0ed5f57210029979acb6b45f3d95be8078f
+    notes: 'Version in the code: 1.1. Mod ID: bunkermod. Uses Forge.'
+  D1:
+    title: mcmod.info, from BunkerMod-1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 65c428d7f78584e498531c2bfe5b8dc37b57910aaa3a828987db1cc3738f1a63
+    path: research/private/bundled/fe7d6badba91815a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

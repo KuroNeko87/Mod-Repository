@@ -1,0 +1,63 @@
+schema: 2
+id: simply-jetpacks
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SimplyJetpacks-MC1.7.10-1.5.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f7cd78f9ad90cc311af1d36eff6b34d828092a34aa1c89564a46323d8b20d948
+    notes: 'Version in the code: 1.5.1. Mod ID: simplyjetpacks. Declares: required-after:Forge@[10.13.2.1291,);after:ThermalExpansion;after:RedstoneArsenal;after:RArm;after:EnderIO@[1.7.10-2.1.3.243,);after:BuildCraft|Core@[6.4.15,7.0.0),[7.0.4,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from SimplyJetpacks-MC1.7.10-1.5.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 415802d0a033e8bb69b833b238c546a2510b3f495d6ece6577c85b2cdd7f2b9d
+    path: research/private/bundled/f7cd78f9ad90cc31/mcmod.info
+  B2:
+    title: Static inspection of SimplyJetpacks-MC1.7.10-1.5.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1f46280d33c1c41b4a73054dd70286b740a1f18c7a4d5e857e4a63b8193d2cd5
+    notes: 'Version in the code: 1.5.3. Mod ID: simplyjetpacks. Declares: required-after:Forge@[10.13.2.1291,);after:ThermalExpansion;after:RedstoneArsenal;after:RArm;after:EnderIO@[1.7.10-2.1.3.243,);after:BuildCraft|Core@[6.4.15,7.0.0),[7.0.4,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from SimplyJetpacks-MC1.7.10-1.5.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8865f93f7eb134e112c7b6e1d340f548bc8edece5cb158c6eb8e04e101a7441c
+    path: research/private/bundled/1f46280d33c1c41b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

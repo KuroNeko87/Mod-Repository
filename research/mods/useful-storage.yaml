@@ -1,0 +1,53 @@
+schema: 2
+id: useful-storage
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Useful Storage (6-27) v.1.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c5ab9d4612c7d5cbcf7efa33fb967ff225963058c6c4a69a5c1e29268b1f413a
+    notes: 'Version text: v.1.0 [1.2.5]. Uses ModLoader. Contains Minecraft classes bc, xa.'
+  D1:
+    title: _README.txt, from Useful Storage (6-27) v.1.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77f3822713babbd8ec93ae008a16904c960856871504d2cc6b9d01818bc129cc
+    path: research/private/bundled/c5ab9d4612c7d5cb/_README.txt
+  B2:
+    title: Static inspection of Useful-Storage-6-27-v.1.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bbbabea272ad40bde617b81f6e89c2fdb5da02b20125ca3ec204afa7e41c6055
+    notes: 'Version text: v.1.0 [1.2.5]. Uses ModLoader. Contains Minecraft classes bc, xa.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

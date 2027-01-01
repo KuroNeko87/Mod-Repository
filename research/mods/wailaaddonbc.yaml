@@ -1,0 +1,63 @@
+schema: 2
+id: wailaaddonbc
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of [1.7.10]WailaAddonBC-1.0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 10802643cb7d8c4c372927a7cabcab72943266b33e2224f0541a3ed272e07c54
+    notes: 'Version in the code: 1.0.1. Mod ID: WailaAddonBC. Declares: required-after:Waila;required-after:BuildCraft|Transport@[7.0.3,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from [1.7.10]WailaAddonBC-1.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 24cd1e3d1e26e1cb1da0ea903a00ad0d985f179f6cb669b8647c14aa1cfc50e7
+    path: research/private/bundled/10802643cb7d8c4c/mcmod.info
+  B2:
+    title: Static inspection of [1.7.10]WailaAddonBC-1.0.5.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2c1155a9b1c2c6fd83279f1b09a97b93c1d086fd14500eccc597abe48be8ac27
+    notes: 'Version in the code: 1.0.5.1. Mod ID: WailaAddonBC. Declares: required-after:Waila;after:BuildCraft|Transport@[7.0.3,);after:BuildCraft|Silicon@[7.0.3,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from [1.7.10]WailaAddonBC-1.0.5.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fccad6e7b2debd2f37304da48ef187f91c4f7c58a01d90bc97558df53e056cfc
+    path: research/private/bundled/2c1155a9b1c2c6fd/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

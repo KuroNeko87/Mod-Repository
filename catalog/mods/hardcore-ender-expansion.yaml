@@ -1,0 +1,184 @@
+schema: 2
+id: hardcore-ender-expansion
+record_level: full
+name:
+  value: Hardcore Ender Expansion
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: Rebuilds the End with new islands, mobs and a harder dragon fight.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  modrinth:
+    slug: hardcore-ender-expansion
+    url: https://modrinth.com/mod/hardcore-ender-expansion
+releases:
+- id: 1.8.5
+  version:
+    value: 1.8.5
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 34035825a967b34d9b130c19d462e993e789660dd35804aab2357d1fc95c5bbf
+    original_names:
+    - HardcoreEnderExpansion  MC-1.7.10  v1.8.5.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/hardcore-ender-expansion/version/rb3lNTmR
+      hash: sha1:383948e16547900abf83358baa02bade683dbc35
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.8.6
+  version:
+    value: 1.8.6
+    confidence: confirmed
+    direct:
+    - D2
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 2884bb70ba5edaa133981bbf6dae087c47bcef655f93567252f18421138a9693
+    original_names:
+    - HardcoreEnderExpansion  MC-1.7.10  v1.8.6.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/hardcore-ender-expansion/version/VCY8Cw5j
+      hash: sha1:2de02e510fc31e81132c3a510b27137bf1112fc0
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Adventure
+- Magic
+links:
+- type: link-in-the-file
+  url: http://hee.chylex.com
+  state: not-opened
+- type: link-in-the-file
+  url: https://hee.chylex.com
+  state: not-opened
+- type: source-code
+  url: https://github.com/chylex/Hardcore-Ender-Expansion
+  state: not-opened

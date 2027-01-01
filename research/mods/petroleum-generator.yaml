@@ -1,0 +1,52 @@
+schema: 2
+id: petroleum-generator
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of petrogen.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 453772af8b3419fd436c8efaed7709bb36a1b13ddfcd00153f78947dc1f04541
+    notes: 'Version in the code: 1.2.1. Mod ID: drceph.petrogen. Uses Forge.'
+  D1:
+    title: LICENCE, from petrogen.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0ae0485a5bd37a63e63603596417e4eb0e653334fa6c7f932ca3a0e85d4af227
+    path: research/private/bundled/453772af8b3419fd/LICENCE
+  D2:
+    title: mcmod.info, from petrogen.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6362a1ba2cad227120d37fe981830abfe0f52bf3626fb99c54260db5e2a9831a
+    path: research/private/bundled/453772af8b3419fd/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,133 @@
+schema: 2
+id: skinport
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SkinPort-1.7.10-v10d.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6f5d80220e6f763623ef16802c991da2cec6396099915f6137f6b41b483e939b
+    notes: 'Mod ID: skinport. Uses Forge.'
+  D1:
+    title: license.txt, from SkinPort-1.7.10-v10d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ce5b3920706fdd8136a431fe99a7dd2430a0916975e5bc977b79cf588941b6d6
+    path: research/private/bundled/6f5d80220e6f7636/license.txt
+  D2:
+    title: mcmod.info, from SkinPort-1.7.10-v10d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b0a58ac9da9d4b487e3e8b50401c2633aa15bf06786d0d2b18a804da95fb9498
+    path: research/private/bundled/6f5d80220e6f7636/mcmod.info
+  B2:
+    title: Static inspection of SkinPort-1.7.10-v4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d83894f2d14710f051ce3b0a36c0e7076fb16a1cf1ce7e4db3d82793bf5a2aad
+    notes: 'Mod ID: skinport. Uses Forge.'
+  D3:
+    title: LICENSE.txt, from SkinPort-1.7.10-v4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a6274c42286747474789d93b49c75243bc0702a085649a26b49ec4d228a2cece
+    path: research/private/bundled/d83894f2d14710f0/LICENSE.txt
+  D4:
+    title: mcmod.info, from SkinPort-1.7.10-v4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77dbe61d9d3c95351e222118e42853c17e2ee4a907fe77a3be89bffa67a18d93
+    path: research/private/bundled/d83894f2d14710f0/mcmod.info
+  B3:
+    title: Static inspection of SkinPort-1.7.10-v6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7b308fef346973a1cf265809c99058b56380c02d0fef0b32fda8af998c67d105
+    notes: 'Mod ID: skinport. Uses Forge.'
+  D5:
+    title: LICENSE.txt, from SkinPort-1.7.10-v6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a6274c42286747474789d93b49c75243bc0702a085649a26b49ec4d228a2cece
+    path: research/private/bundled/7b308fef346973a1/LICENSE.txt
+  D6:
+    title: mcmod.info, from SkinPort-1.7.10-v6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6b8afde0674d9857a3556364b572f3506fc3815b6a150e3ab37d74bd0fd37c47
+    path: research/private/bundled/7b308fef346973a1/mcmod.info
+  B4:
+    title: Static inspection of SkinPort-1.7.10-v8c.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7d4e243a82b8a693509bea62b67ab2f7418b136ddc1f39b105fcc0d238b591ec
+    notes: 'Mod ID: skinport. Uses Forge.'
+  D7:
+    title: LICENSE.txt, from SkinPort-1.7.10-v8c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a6274c42286747474789d93b49c75243bc0702a085649a26b49ec4d228a2cece
+    path: research/private/bundled/7d4e243a82b8a693/LICENSE.txt
+  D8:
+    title: mcmod.info, from SkinPort-1.7.10-v8c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b3240e1497f635a455c7f9a30c75666c2a6e7c0bb012acce4212f29969a153e1
+    path: research/private/bundled/7d4e243a82b8a693/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

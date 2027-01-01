@@ -1,0 +1,62 @@
+schema: 2
+id: infinitiesloop-controlpack
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of InfinitiesLoop.ControlPack.5.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1b0717e2843de18503367894b44dffbceea2b7a6e154027d25f7f17dc61cb239
+    notes: 'Version text: 5.0. Uses ModLoader.'
+  D1:
+    title: ControlPack.License.txt, from InfinitiesLoop.ControlPack.5.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b49d9fe12035597e740b8d650e1208e78a153ea1050c11a9fb008df8030ace2e
+    path: research/private/bundled/1b0717e2843de185/ControlPack.License.txt
+  D2:
+    title: README.txt, from InfinitiesLoop.ControlPack.5.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1159be3f4074e45245575d2c34fa3f70d5531e2f0576b131d7487b113928967d
+    path: research/private/bundled/1b0717e2843de185/README.txt
+  D3:
+    title: _1- Read the README file or you will not_, from InfinitiesLoop.ControlPack.5.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+    path: research/private/bundled/1b0717e2843de185/_1- Read the README file or you will not_
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

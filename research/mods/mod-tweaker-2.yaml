@@ -1,0 +1,71 @@
+schema: 2
+id: mod-tweaker-2
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ModTweaker2-0.9.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6dd3edac64bdde32ec4698204835b2f4bbdc0f095e310a04990947f14d3c0d79
+    notes: 'Version in the code: 0.9.4. Mod ID: modtweaker2. Declares: required-after:MineTweaker3. Uses Forge.'
+  D1:
+    title: mcmod.info, from ModTweaker2-0.9.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7bb70188223f8745ca129826b54b75b51bade12d224b0a80c55a05be72793903
+    path: research/private/bundled/6dd3edac64bdde32/mcmod.info
+  B2:
+    title: Static inspection of ModTweaker2-0.9.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dee791c989e12cda1a32cb65081e24d40d727b9b6d99a38750fe6b9478983669
+    notes: 'Version in the code: 0.9.6. Mod ID: modtweaker2. Declares: required-after:MineTweaker3;after:Forestry@[4.1.0,);.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from ModTweaker2-0.9.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de0e44706d88a79b823f6f6b84bbd610594fcd2513143e5958bc4a291b865167
+    path: research/private/bundled/dee791c989e12cda/mcmod.info
+  mr:
+    title: 'Modrinth: ModTweaker'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/modtweaker
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

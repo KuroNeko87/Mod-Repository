@@ -1,0 +1,141 @@
+schema: 2
+id: betterstorage
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of [1.4.7]BetterStorage_0.4.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8fa2c3a140ebf577e551aac92f7686472ad73b59a04a2742ec6c5eff3a5355d5
+    notes: 'Version in the code: 0.4.2. Mod ID: mod_BetterStorage. Uses Forge.'
+  D1:
+    title: mcmod.info, from [1.4.7]BetterStorage_0.4.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3d6ee4bf131b4bcc8842c8e20e3fedbde905e1af94645ea0fd07f6eed5361373
+    path: research/private/bundled/8fa2c3a140ebf577/mcmod.info
+  B2:
+    title: Static inspection of [1.5.2]BetterStorage_0.6.2.23-hotfix2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 97fe145448c54e6398daed8baa22b80c3704347232e2412f7631b1a54cf42d64
+    notes: 'Version in the code: 0.6.2.23-hotfix2. Mod ID: BetterStorage. Declares: after:Thaumcraft. Uses Forge.'
+  D2:
+    title: mcmod.info, from [1.5.2]BetterStorage_0.6.2.23-hotfix2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a4981292cf026044bd2fc057c28ee50796aded1cd6116a360950deeee303a0cf
+    path: research/private/bundled/97fe145448c54e63/mcmod.info
+  B3:
+    title: Static inspection of BetterStorage-1.6.4-0.8.0.45.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b496d02909b011d55a51caa1b3b4ccb80e73f53971cb2d975abe9f7f1b4eda39
+    notes: 'Mod ID: betterstorage. Declares: required-after:Forge; after:Thaumcraft. Uses Forge.'
+  D3:
+    title: mcmod.info, from BetterStorage-1.6.4-0.8.0.45.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d44c27b8a11e30422b31335f2bdbbe2b763f88a929b9d1f9db4c90b5702ddd2
+    path: research/private/bundled/b496d02909b011d5/mcmod.info
+  B4:
+    title: Static inspection of BetterStorage-1.6.4-0.8.0.47.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7f5511360f473ce471b28f6c175fb4bce4080c5abc6f2a654f5001b47cdcd118
+    notes: 'Version in the code: 0.8.0.47. Mod ID: betterstorage. Declares: required-after:Forge; after:Thaumcraft.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from BetterStorage-1.6.4-0.8.0.47.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 559c29d29c46514704f3c13695a9c674c86354374bae36d1e0d8033842908e54
+    path: research/private/bundled/7f5511360f473ce4/mcmod.info
+  B5:
+    title: Static inspection of BetterStorage-1.7.10-0.13.1.126.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3157621385420f533a50bdc51f13be94f53302ac1bf7fa14b2eaacd28044d462
+    notes: 'Mod ID: betterstorage. Declares: required-after:Forge; after:Thaumcraft; after:NotEnoughItems;. Uses
+      Forge.'
+  D5:
+    title: mcmod.info, from BetterStorage-1.7.10-0.13.1.126.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 623a6ff69dc6007993cd520751f1f68d4bf53e4c43289468ffa24a1d7ac02eba
+    path: research/private/bundled/3157621385420f53/mcmod.info
+  B6:
+    title: Static inspection of BetterStorage-1.7.10-0.13.1.128-api.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7a0ad0e91eedc4018907e72c5f9117d4936b4f609f0dc54c8b4085afebc475a5
+    notes: Uses Forge.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

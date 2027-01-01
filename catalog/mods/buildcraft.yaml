@@ -34,6 +34,20 @@ people:
     confidence: confirmed
     direct:
     - D1
+- person: buildcraft-team
+  role: author
+  claim:
+    value: BuildCraft Team
+    confidence: confirmed
+    direct:
+    - D13
+- person: asie
+  role: author
+  claim:
+    value: asie
+    confidence: confirmed
+    direct:
+    - D114
 licensing:
   class: unknown
   claim:
@@ -45,6 +59,9 @@ external_ids:
   mcarchive:
     slug: buildcraft
     url: https://mcarchive.net/mods/buildcraft
+  modrinth:
+    slug: buildcraft-core
+    url: https://modrinth.com/mod/buildcraft-core
 releases:
 - id: 3.1.5
   version:
@@ -258,11 +275,1924 @@ releases:
     - Exact release date
     - Original terms
     - Version stated by the author
+- id: 2.2.14
+  version:
+    value: 2.2.14
+    confidence: confirmed
+    direct:
+    - B8
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-10-03
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B8
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B8
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B8
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: afac8bb9db083f3e30bbfa20d633b8746cff370eea239c486d5728f560a3399c
+    original_names:
+    - buildcraft-2.2.14-mcpc1.2.5-r9.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 6485943acfd42eaa0968912424ccd35c7da57823d9c61a7ba10027980f037ea8
+    original_names:
+    - buildcraft-client-A-core-2.2.14.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-core/version/e2KIFsll
+      hash: sha1:b049af49e97d75ece2a01d8f365e7e8421e18437
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:6485943acfd42eaa0968912424ccd35c7da57823d9c61a7ba10027980f037ea8
+      checked: '2027-01-01'
+      note: Listed there as "buildcraft-client-A-core-2.2.14.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 11570f4c6a316d0a6ea8bf2c18ae69ca64d4cb383fe22933b60d1302c752886c
+    original_names:
+    - buildcraft-client-B-builders-2.2.14.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-builders/version/UsVNFTUv
+      hash: sha1:bc931df0816f22661db50bfdda816ab1515b7483
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:11570f4c6a316d0a6ea8bf2c18ae69ca64d4cb383fe22933b60d1302c752886c
+      checked: '2027-01-01'
+      note: Listed there as "buildcraft-client-B-builders-2.2.14.zip". Compared by the first 10 characters of the
+        hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 412f36ec44f66fddaeecc78f8b342d209a8f5723b3da84e3a6d833f2b4fb1a98
+    original_names:
+    - buildcraft-client-B-energy-2.2.14.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-energy/version/1Y1JQHXA
+      hash: sha1:5a92ab265b2dcd51f75b3cb8eeb5c326b4c14dbb
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:412f36ec44f66fddaeecc78f8b342d209a8f5723b3da84e3a6d833f2b4fb1a98
+      checked: '2027-01-01'
+      note: Listed there as "buildcraft-client-B-energy-2.2.14.zip". Compared by the first 10 characters of the
+        hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: ba54e5b865b94484d901c952b65f549cd27ea17a03a4b2895bb6706132c40324
+    original_names:
+    - buildcraft-client-B-factory-2.2.14.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-factory/version/bFMCptGq
+      hash: sha1:2302739d770ea3a552426ce77c935e98a269b46b
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:ba54e5b865b94484d901c952b65f549cd27ea17a03a4b2895bb6706132c40324
+      checked: '2027-01-01'
+      note: Listed there as "buildcraft-client-B-factory-2.2.14.zip". Compared by the first 10 characters of the
+        hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: a49ba6e230821061d2e8721a4932e4c29a099a52e6a61f7c05d0d4e7d1a69c18
+    original_names:
+    - buildcraft-client-B-transport-2.2.14.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-transport/version/GeIHUe56
+      hash: sha1:1d3acb69b90d0a7cf6054059c727bc1c23579ec7
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:a49ba6e230821061d2e8721a4932e4c29a099a52e6a61f7c05d0d4e7d1a69c18
+      checked: '2027-01-01'
+      note: Listed there as "buildcraft-client-B-transport-2.2.14.zip". Compared by the first 10 characters of the
+        hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 4ec4bb0c944deaea846157333a90f06931ca958a1975a8d84d47a7515d5857e5
+    original_names:
+    - BuildCraft-v2.2.14-Bukkit-1.2.5.rar
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 3.1.6.25
+  version:
+    value: 3.1.6.25
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F2
+    note: MCArchive holds the same file as "buildcraft-bukkit-3.1.6.25-r3.zip".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-07-30
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B9
+  side:
+    value: client and server, separate files
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B9
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B9
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 1707bbc79dd60cb687f7ef9c1b2f40b35746494c751d5d1c7ad8c27309843e9d
+    original_names:
+    - buildcraft-bukkit-3.1.6.25-r3.zip
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:1707bbc79dd60cb687f7ef9c1b2f40b35746494c751d5d1c7ad8c27309843e9d
+      checked: '2027-01-01'
+      note: Listed there as "buildcraft-bukkit-3.1.6.25-r3.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 9e42f2c404ad93a1ade8645e6611591558e76575e55a06d02566fdf6adeeff1b
+    original_names:
+    - buildcraft-client-3.1.6.25.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:9e42f2c404ad93a1ade8645e6611591558e76575e55a06d02566fdf6adeeff1b
+      checked: '2027-01-01'
+      note: Listed there as "buildcraft-client-3.1.6.25.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 3.1.6.51
+  version:
+    value: 3.1.6.51
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-07-18
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B11
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B11
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 72b014e34ec734dc020d213db18874dc01fb59bc7d74b945a3b5450bb24de020
+    original_names:
+    - buildcraft-client-3.1.6.51.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 2.1.3
+  version:
+    value: 2.1.3
+    confidence: confirmed
+    direct:
+    - B17
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-04-18
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B17
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B17
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 821b01335a495cbbd1558612c82e3e0d54e802105fafab3ca6998e349d3e2b6b
+    original_names:
+    - buildcraft-client-DA-additionalpipes-2.1.3.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 3.1.6.102-mc1.2.5
+  version:
+    value: 3.1.6.102
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F2
+    note: MCArchive holds the same file as "buildcraft-server-3.1.6.102.jar".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-08-09
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B18
+  side:
+    value: server
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B18
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: bd94dd9f38082464994e50f2ed3c42349e9d7c4109fe92390599f2ad0731eaf5
+    original_names:
+    - buildcraft-server-3.1.6.102.jar
+    role: server
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.2.5
+      hash: sha256:bd94dd9f38082464994e50f2ed3c42349e9d7c4109fe92390599f2ad0731eaf5
+      checked: '2027-01-01'
+      note: Listed there as "buildcraft-server-3.1.6.102.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 3.4.3-mc1.4.7
+  version:
+    value: 3.4.3
+    confidence: confirmed
+    direct:
+    - B20
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F2
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2013-02-04
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B20
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B20
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B20
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 26abfb21512681abd472e58c1e4928262802b2786690611fe7691399034d7e1b
+    original_names:
+    - buildcraft.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft/version/bjZPAwI3
+      hash: sha1:8fdba24847e77d35bbb77663b8677893ec8b1def
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.4.7
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 3.7.2-mc1.5.2
+  version:
+    value: 3.7.2
+    confidence: confirmed
+    direct:
+    - D15
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F2
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2013-07-10
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B21
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B21
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B21
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: c62dbabc0a8f6d5c2f63f92b1b91f1bc1fec16b7f397cd594bfe34a9e7dd89ca
+    original_names:
+    - buildcraft-A-3.7.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft/version/JQWMCbDb
+      hash: sha1:9dd2923a2138423d0e6cadbd974a6384ebf756b5
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 4.2.2-mc1.6.4
+  version:
+    value: 4.2.2
+    confidence: confirmed
+    direct:
+    - D17
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.6.4
+    confidence: confirmed
+    direct:
+    - D17
+    indirect:
+    - F2
+  released:
+    value: about 2014-01-04
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B22
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B22
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B22
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: f38995580db06b60b2bd9770ad92805bf5a0a48a8b1bf92a79cbb70a3b2f1005
+    original_names:
+    - buildcraft-A-1.6.4-4.2.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft/version/j8bGKK98
+      hash: sha1:494b9334012ba65c969556197bee7915350f81ab
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.6.4
+      hash: sha256:f38995580db06b60b2bd9770ad92805bf5a0a48a8b1bf92a79cbb70a3b2f1005
+      checked: '2027-01-01'
+      note: Listed there as "buildcraft-A-1.6.4-4.2.2.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 7.1.10-mc1.7.10
+  version:
+    value: 7.1.10
+    confidence: confirmed
+    direct:
+    - D19
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D19
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B23
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B23
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B23
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D21
+  files:
+  - sha256: e441ef1881d9f0bbcbe60d47a02b76120210764562deb609f175b8ee40b574be
+    original_names:
+    - buildcraft-7.1.10.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft/version/N6QNGqeM
+      hash: sha1:8897bcb078238d2444f862cf02d777236da905d3
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 7.1.14-mc1.7.10
+  version:
+    value: 7.1.14
+    confidence: confirmed
+    direct:
+    - D25
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D25
+  released:
+    value: about 2015-11-28
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B24
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B24
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B24
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D21
+  files:
+  - sha256: 59465c0bbd970ad187489baaa75f24d88670d875ac065c7be6ca6842701f344d
+    original_names:
+    - buildcraft-7.1.14.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft/version/eF8mOxyf
+      hash: sha1:707b3c8d64ef920e155f41ef89eba3b7c2c806f2
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 19704dad4a0f2cdf1b0b0d7e7912c50749f1632ae15b926f14589146bdf71df2
+    original_names:
+    - buildcraft-7.1.14-builders.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-builders/version/JrKu9AUy
+      hash: sha1:e9b66853c19e8b7a70e7b35fc820f45b747fc611
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: c9fa189f43d49743a254559fb233d61e7401ef207ef0350935178dd4f3b887eb
+    original_names:
+    - buildcraft-7.1.14-core.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-core/version/xMfYNmpd
+      hash: sha1:e8ae2d6e889257ae7a24ac43345c7bc70f6e47f5
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 1739b8b199abf0ddbb7f8e80bc477d28d3482dbe23c24f2d0824f2d900581710
+    original_names:
+    - buildcraft-7.1.14-energy.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-energy/version/KSIRAG32
+      hash: sha1:79fb3056671b6d4e72b81bbf229346e17523c37f
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 8e68033e50c224fe63effe3c912441d4daddf7f722f4f970d81915a865a2ebf2
+    original_names:
+    - buildcraft-7.1.14-factory.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-factory/version/Ti3MN5h1
+      hash: sha1:13900885dca930c5c6e093fce493f3b521a33d22
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 633a5fb46dea0772a97119cc4ca216b701d234fd9d22844d3ead8fed727d63d1
+    original_names:
+    - buildcraft-7.1.14-robotics.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-robotics/version/7PFFn2BQ
+      hash: sha1:fc3123135bd7cd781e66f2650d338e4f37056fb6
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 65a41b572066a70b1161d72a1c9c045cee777f31fbdf7fa01782d0a09fa9c21b
+    original_names:
+    - buildcraft-7.1.14-silicon.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-silicon/version/gka411vK
+      hash: sha1:a75fa35b1f766dbdc167c4882cda2dbc03dd493e
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: a6aad3a60d45d2423184533621606142e111698057d3f2bc44640521d3555bb0
+    original_names:
+    - buildcraft-7.1.14-transport.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-transport/version/B8gfywJc
+      hash: sha1:784a03250a9b196604ad85b886384ca97dda390a
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 7.1.16-mc1.7.10
+  version:
+    value: 7.1.16
+    confidence: confirmed
+    direct:
+    - B32
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F2
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2016-03-18
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B32
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B32
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B32
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D21
+  files:
+  - sha256: 3783d6786961f8394721e0afc6758c4b590031b01de280e29af4d623f7334825
+    original_names:
+    - buildcraft-7.1.16-builders.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-builders/version/imUzKp7O
+      hash: sha1:f060c089c306bfed40a2bb4fb7acc57a222f4cf2
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 1752a7572e0e646bb7a02fb216314cf81b0dca87aa11dfdfa6831cbb9c50d96b
+    original_names:
+    - buildcraft-7.1.16-core.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-core/version/MrOFK3uX
+      hash: sha1:f6f23d971cc6bf48f55791eed786722e90aae109
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: d4cdbcb071fd7bd6c400a35b5467bf7cc088a5516e7306b393f9ec829f31db25
+    original_names:
+    - buildcraft-7.1.16-energy.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-energy/version/4LPDrtQv
+      hash: sha1:7f37a9ff2eaf4d8583b85c3dd051d72cc921c401
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 49b665617bd0002d74fbdedf4b0b521fe7166fd1575668cc0d3321855fdb4e30
+    original_names:
+    - buildcraft-7.1.16-factory.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-factory/version/EL2W8jLz
+      hash: sha1:719ad9a01b1368825fba41a371a6b3e3e47f76a7
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: fca59e970cf14350653f8d49a215646c6eda0ecd977f77a6540ff751ee36704e
+    original_names:
+    - buildcraft-7.1.16-robotics.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-robotics/version/w8C1VSww
+      hash: sha1:1e6a540b6afc7b31d73fe19a87f830aa13f9183c
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: cd277a034ee2b2093f37b2d64b4a4a8bd1521c70d6a6896f65e0f99e80243712
+    original_names:
+    - buildcraft-7.1.16-silicon.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-silicon/version/sMbgWfSF
+      hash: sha1:d63fdb0184a54c01244f00f2e77b294687fc6ee1
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 4fb492e505cb310b93422e7a5761fd156e9e7c9be90d770403656a83954fdaf0
+    original_names:
+    - buildcraft-7.1.16-transport.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-transport/version/ByflQM3l
+      hash: sha1:4d88f34cbbf219082298769bc67a7a3ca3a59e58
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 7.1.17-mc1.7.10
+  version:
+    value: 7.1.17
+    confidence: confirmed
+    direct:
+    - B39
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F2
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2016-06-28
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B39
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B39
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B39
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D21
+  files:
+  - sha256: e4033c90fb5d40bd2c63c83a543eb11281fb74d0f96bb28d49c618e688edcd63
+    original_names:
+    - buildcraft-7.1.17-builders.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-builders/version/6jhzOkKT
+      hash: sha1:c481d7c50caaabfed051db1e71e322305ffa84b1
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: fbbfe7a9ab6047ebff798dbb6a7363617690707f92e54835d8ecdf9af1ee3759
+    original_names:
+    - buildcraft-7.1.17-core.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-core/version/a4G550Gb
+      hash: sha1:3e18897567e0934eb86cf7ea81c9289b7952d9e5
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: e927931848e84bc0289e4063c9afbee1d4114f2ed6657f23faac74fc321a47d7
+    original_names:
+    - buildcraft-7.1.17-energy.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-energy/version/vSyPhglR
+      hash: sha1:edd64a3748c0c7e6b354e2052b4c660d7d2a5885
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 313d6d02588f1a0dc27315008ecdaa944ae8cddce3eda675e185e7afe329ab93
+    original_names:
+    - buildcraft-7.1.17-factory.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-factory/version/55Kwzbk3
+      hash: sha1:0cc9b3f4ac88e8e793e658caf5a9353b87de37e0
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: f4c7574d2912b11c370f9b50e7f3a439debec2818c188a57a95177d9cb438c8c
+    original_names:
+    - buildcraft-7.1.17-robotics.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-robotics/version/qDsd7Xuj
+      hash: sha1:f64ea3dcf8b398b343dcc669d4c4e138ec990ef6
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 3d2def178998756a758f0328de3247403968205b4e26edcca7411683ee2221a3
+    original_names:
+    - buildcraft-7.1.17-silicon.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-silicon/version/zJhN7uhr
+      hash: sha1:108933019289c359238d5ff2e56142e314435404
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 64d0422ca05d5e6aec2e43d68492ca22dd46fd7733cdeac5dd22d4f5052708ee
+    original_names:
+    - buildcraft-7.1.17-transport.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-transport/version/ZNRgILCe
+      hash: sha1:e143b3b8160ecf10378bb60470d2a2735862594a
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 7.1.18-mc1.7.10
+  version:
+    value: 7.1.18
+    confidence: confirmed
+    direct:
+    - D85
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D85
+  released:
+    value: about 2016-09-10
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B46
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B46
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B46
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D21
+  files:
+  - sha256: 9795ce722b8ade04d59bdc3ff02e779a601e90528ad271938a5ed0aecd1bb45e
+    original_names:
+    - buildcraft-7.1.18.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft/version/Fr64SDED
+      hash: sha1:a9cc5274fb5a76f3b24e2d50c10d157933b05115
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: ad4d26657ca3db78db543553407157fca666bcc4f46e6d7808c4710b096488cc
+    original_names:
+    - buildcraft-7.1.18-builders.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-builders/version/UBvxTpAw
+      hash: sha1:d0ade44ae9194f42cb767366b8662d0e91d3f035
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 9b0af1faa0e382e40167608122a27995ba0427cd349d6ef504af3337a2cbfc5c
+    original_names:
+    - buildcraft-7.1.18-core.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-core/version/wZe1Oe03
+      hash: sha1:b410d345ac191ad4a68f8b4ce9fd3b9c2e96e17b
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: e0ddefd7dee23c764238995836ddd63e04573c41c0bbebd3ab2b76119554b6dc
+    original_names:
+    - buildcraft-7.1.18-energy.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-energy/version/2goJVBTF
+      hash: sha1:8ccee512617abd835ce140e19f1a7675c1f95fed
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: e4fada40b831558730c47bff132ba0bc5aa21ffaf120cf336d236e75e34aac0f
+    original_names:
+    - buildcraft-7.1.18-robotics.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-robotics/version/TKmxTEe5
+      hash: sha1:4e6b782514b2331a90053c0af492149f45cbe1a4
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: f8b9f9312c5905a039ab3aa0bba3bab874bd274aec197d023163c19447297c03
+    original_names:
+    - buildcraft-7.1.18-silicon.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-silicon/version/ephLjHM2
+      hash: sha1:687ddbc4d0cb19ab741269a0bb80a3e4344ae3d4
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 4fca48991d1c5c021ab60f70e357c4a686ee7283b56823114b6c6fe6b0d3b493
+    original_names:
+    - buildcraft-7.1.18-transport.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-transport/version/8KN3cPcR
+      hash: sha1:daa723ca9b617eaa8f6f0f54b64d41601f5517c7
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 7.1.27-mc1.7.10
+  version:
+    value: 7.1.27
+    confidence: confirmed
+    direct:
+    - D106
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D106
+  released:
+    value: about 2025-01-05
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B53
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B53
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B53
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D21
+  files:
+  - sha256: 7a0b4c6b394c5caf7adf72fe93493d63e7bc6851ccc432381f8e5319034f0bd0
+    original_names:
+    - buildcraft-7.1.27.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft/version/piN3RkPa
+      hash: sha1:2519edb9bbee1ea841829057265d683764f13c79
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: a9cbe47e93166e67570b9bf2de2bc34ae2dfdb1c6a2577f70ee9da2781df7ec3
+    original_names:
+    - buildcraft-7.1.27-core.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-core/version/sV9cH15x
+      hash: sha1:f29d98541d76b456b0c65d6eec41c9b04e26cbde
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: db6a64d8f328bc4243fca9aa5a2b1623b1e96c16826860f50bb36cdd85dbace1
+    original_names:
+    - buildcraft-7.1.27-transport.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-transport/version/hkfZwMGY
+      hash: sha1:7e7d206bca2f4ccadeebbcffbf33cca01b3e5c83
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 7.1.2-mc1.7.10
+  version:
+    value: 7.1.2
+    confidence: confirmed
+    direct:
+    - B56
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D114
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B56
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B56
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B56
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D21
+  files:
+  - sha256: e0459baa058a62765ecb15cb654cb83652a4b65872b2ca6cd0535fe7dccc2bcf
+    original_names:
+    - buildcraft-compat-7.1.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-compat/version/d4F0PIHG
+      hash: sha1:b569571a12906e36252e3a12b0423f3b1cd7e581
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 7.1.3-mc1.7.10
+  version:
+    value: 7.1.3
+    confidence: confirmed
+    direct:
+    - D116
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D116
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B57
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B57
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B57
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D21
+  files:
+  - sha256: b9d98ea8dc96ebf2df21bf6f363dadf95941671037c5cb7257f8dbe481f8d755
+    original_names:
+    - buildcraft-compat-7.1.3.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-compat/version/pyASFsJL
+      hash: sha1:7ed293697f4cff25492884601bb0acd26da00a97
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 7.1.5-mc1.7.10
+  version:
+    value: 7.1.5
+    confidence: confirmed
+    direct:
+    - D118
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D118
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B58
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B58
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B58
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D21
+  files:
+  - sha256: 0ace9823b7ea35adbcce57b5d674dff238650f77639eaaaee67851eee775730b
+    original_names:
+    - buildcraft-compat-7.1.5.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/buildcraft-compat/version/JyrgrtPP
+      hash: sha1:194871b49d541b8271f584ac0e220f4e3cb2dce9
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/buildcraft?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
 categories:
 - Technology
 links:
 - type: project-site
   url: http://www.mod-buildcraft.com
+  state: not-opened
+- type: link-in-the-file
+  url: http://www.mod-buildcraft.com/
+  state: not-opened
+- type: source-code
+  url: https://github.com/BuildCraft/BuildCraft
   state: not-opened
 wanted:
 - 3.1.5 and 3.1.6 server files

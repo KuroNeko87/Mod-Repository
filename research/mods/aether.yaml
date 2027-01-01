@@ -1,6 +1,6 @@
 schema: 2
 id: aether
-status: complete
+status: active
 sources:
   F1:
     title: File name, folder and stored dates
@@ -76,6 +76,149 @@ sources:
     capture: notes-only
     rights: private-research
     url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1279775-1-2-5-forge-mine-blade-battlegear-discontinued
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.7.10.'
+  B2:
+    title: Static inspection of Aether-Mod-1.2.5.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a04b258a080aa9d5a05717da905e5595664621652191bde9f1c8b8a1a3e172de
+    notes: 'Version text: MC 1.0.0 Aether Edition; MC 1.2.5 Version 1.9 Pre-release 2. Uses ModLoader and Forge.'
+  B3:
+    title: Static inspection of Aether_1.9_Pre-Release.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e03d3eade3dba600daf86a14f8653c7df35ffccc7e6b13bdc45ece3f014ef41c
+    notes: 'Version text: MC 1.0.0 Aether Edition; MC 1.2.5 Version 1.9. Uses ModLoader and Forge.'
+  D1:
+    title: README.html, from Aether_1.9_Pre-Release.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5c9ca172a3b30dcfa6b47ab080c49265189ede88155533f530d4dccbf118314d
+    path: research/private/bundled/e03d3eade3dba600/Aether_1.9_Pre-Release/README.html
+  B4:
+    title: Static inspection of Aether_1.9_Pre-Release 2.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b4e1c11f9723b3fad25ff8a7c390b2a6f3195777bbbca93eab5ceb2db8475f11
+    notes: 'Version text: MC 1.0.0 Aether Edition; MC 1.2.5 Version 1.9 Pre-release 2. Uses ModLoader and Forge.'
+  D2:
+    title: README.htm, from Aether_1.9_Pre-Release 2.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 14845678b8a1cb08e369bcec6484727d3eb74555b638f9d6ea7c765a39a1bd5d
+    path: research/private/bundled/b4e1c11f9723b3fa/Aether_1.9_Pre-Release 2/README.htm
+  B5:
+    title: Static inspection of Aether_v1.9_Pre-release_3_Minecraft_1.2.5.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: acdfee2bc00c161c50bd0e03a5cc3ac70487f3633dca02dff412c3d29c8632ca
+    notes: 'Version text: MC 1.0.0 Aether Edition; MC 1.2.5 Version 1.9 Pre-release 3. Uses ModLoader and Forge.'
+  D3:
+    title: README.htm, from Aether_v1.9_Pre-release_3_Minecraft_1.2.5.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c47b2d7351774af959ed5ce4c3d090d2877fdd416b473492d1d40f78be21fef9
+    path: research/private/bundled/acdfee2bc00c161c/README.htm
+  B6:
+    title: Static inspection of aether-1.7.10-1.5.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3b9eb1eccbcb4bac0afea92d9e2f12fe0816ba48d0564d8730079ba4fa4b2dbc
+    notes: 'Version in the code: 1.7.10-1.5.2. Mod ID: aether. Uses Forge.'
+  D4:
+    title: mcmod.info, from aether-1.7.10-1.5.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5ee17b44e9c0dee62477f0e35225fc58679ec6094cee4b33eace123ef62d0298
+    path: research/private/bundled/3b9eb1eccbcb4bac/mcmod.info
+  B7:
+    title: Static inspection of aether-1.7.10-1.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8e6221100a87fe1d0170d94360a0b33bc18fe1bac207fa03ab6df5197b34bd14
+    notes: 'Version in the code: 1.7.10-1.6. Mod ID: aether. Uses Forge.'
+  D5:
+    title: mcmod.info, from aether-1.7.10-1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a84047c0aa8720491769e5fbfe78d7530cf4cebfee7b1a5b2ca6b5c4d2433398
+    path: research/private/bundled/8e6221100a87fe1d/mcmod.info
+  B8:
+    title: Static inspection of aether-1.7.10-v1.1.2.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a5a1036ef9f163509cdd17b1e1ccb5c47f5822be514b356aaa0b580e7fb5566e
+    notes: 'Version in the code: v1.1.2.5. Mod ID: aether_legacy. Uses Forge.'
+  D6:
+    title: mcmod.info, from aether-1.7.10-v1.1.2.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d5618cfacedb9ccb5c26e6b727a50465994b13fcd7ee64dcc4bb1a994a1ce94e
+    path: research/private/bundled/a5a1036ef9f16350/mcmod.info
+  mc:
+    title: 'MCArchive: aether1'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/aether1
+    group: mcarchive
+  mr:
+    title: 'Modrinth: The Aether'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/aether
+    group: modrinth
 searches:
 - where: Web search
   query: Aether mod 1.9 Pre-Release Minecraft 1.2.5
@@ -85,6 +228,21 @@ searches:
 - where: MCArchive
   query: aether1
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions:

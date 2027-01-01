@@ -1,0 +1,43 @@
+schema: 2
+id: legacy-resource-fixer
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of LRF-2.0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8f2e854021da1eeac875403669c2148196dfde37440d5d778baa47dd67c14326
+    notes: 'Version text: 2.0.1. Mod ID: mod_resourcefixer. Uses ModLoader.'
+  D1:
+    title: mcmod.info, from LRF-2.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89d9ce3b0b7e4bcb76e231bb5b1d1ab558f56a35f48aa5771bd5ac02adb6476f
+    path: research/private/bundled/8f2e854021da1eea/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

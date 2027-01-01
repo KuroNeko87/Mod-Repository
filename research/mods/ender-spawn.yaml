@@ -1,0 +1,43 @@
+schema: 2
+id: ender-spawn
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of enderspawn-1.7.10-1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 13e006b7e666bce9aedc45ba82a174976b95a92a5cccd8b426e2cb536d80dac7
+    notes: 'Version in the code: 1.0.0. Mod ID: enderspawn.'
+  D1:
+    title: mcmod.info, from enderspawn-1.7.10-1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7809c8a7c9188eeae51a34d2317ac64968a553ee9157c1e21de1ca36a970fc8f
+    path: research/private/bundled/13e006b7e666bce9/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

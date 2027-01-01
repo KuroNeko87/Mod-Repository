@@ -1,0 +1,44 @@
+schema: 2
+id: absorbingchestsetc
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of AbsorbingChestsEtc_1.2.5_SMP_v2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 24e1c28865622b3fdf35097d131cb1f0e158762d0dab33699ef912825ff745f2
+    notes: Contains Minecraft classes f, gd, gu, uf, zz.
+  B2:
+    title: Static inspection of AbsorbingChestsEtc_1.2.5_SSP_v2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9acbe3a3f14cdaee66c65b809aa8f643e4383b064473ffe0d57331fb8c103cb6
+    notes: Contains Minecraft classes aho, alj, sn, xc, xl.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

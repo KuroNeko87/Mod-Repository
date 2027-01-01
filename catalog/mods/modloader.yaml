@@ -1,6 +1,6 @@
 schema: 2
 id: modloader
-record_level: stub
+record_level: full
 name:
   value: Risugami's ModLoader
   confidence: probable
@@ -28,7 +28,76 @@ external_ids:
   mcarchive:
     slug: modloader
     url: https://mcarchive.net/mods/modloader
-releases: []
+releases:
+- id: unversioned
+  version:
+    value: null
+    confidence: unknown
+    note: No version text was found in the name or the file.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-04-02
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F2
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 219370a86a15bfef8ff91f51fdd151e99391b771759183b19f72197452a28b79
+    original_names:
+    - ModLoader 1.2.5.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/modloader?gvsn=1.2.5
+      hash: sha256:219370a86a15bfef8ff91f51fdd151e99391b771759183b19f72197452a28b79
+      checked: '2027-01-01'
+      note: Listed there as "ModLoader 1.2.5.zip". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
 categories:
 - Loader
 links:

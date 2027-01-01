@@ -1,0 +1,79 @@
+schema: 2
+id: iron-backpacks
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of IronBackpacks-1.7.10-1.2.18.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9e9c6fdff26afa1f514bec5c73325bc836889740cf545f00c0cd070a4f58073b
+    notes: 'Version in the code: 1.7.10-1.2.18. Mod ID: ironbackpacks. Uses Forge.'
+  D1:
+    title: mcmod.info, from IronBackpacks-1.7.10-1.2.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6f2c1fac15d234a096d82e46cb85cbb50402bcd1fc2f898a3c006b6dda0a66f5
+    path: research/private/bundled/9e9c6fdff26afa1f/mcmod.info
+  B2:
+    title: Static inspection of IronBackpacks-1.7.10-1.2.19.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a49d2e0845c4cd1dc017562c465a13a326bda273f8f5a9c86c8b81da96b75b70
+    notes: 'Version in the code: 1.7.10-1.2.19. Mod ID: ironbackpacks. Uses Forge.'
+  D2:
+    title: mcmod.info, from IronBackpacks-1.7.10-1.2.19.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6f2c1fac15d234a096d82e46cb85cbb50402bcd1fc2f898a3c006b6dda0a66f5
+    path: research/private/bundled/a49d2e0845c4cd1d/mcmod.info
+  B3:
+    title: Static inspection of IronBackpacks-1.7.10-1.2.20.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 26e84f517c7ed856df3aa711d2d749ee8757d60ee6f5da1dc0741456b0b9b457
+    notes: 'Version in the code: 1.7.10-1.2.20. Mod ID: ironbackpacks. Uses Forge.'
+  D3:
+    title: mcmod.info, from IronBackpacks-1.7.10-1.2.20.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6f2c1fac15d234a096d82e46cb85cbb50402bcd1fc2f898a3c006b6dda0a66f5
+    path: research/private/bundled/26e84f517c7ed856/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

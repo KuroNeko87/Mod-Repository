@@ -1,0 +1,75 @@
+schema: 2
+id: fossils-and-archeology-revival
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Fossils_Archeology_Revival-1.6.4_Build-6.4.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 315e9b7ef73eea60d453adb255ff996ab794da6c3a0a665f8a02729b3e450933
+    notes: 'Version in the code: 1.6.4 Build 6.4.1. Mod ID: fossil. Uses Forge.'
+  D1:
+    title: mcmod.info, from Fossils_Archeology_Revival-1.6.4_Build-6.4.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d9aeac7bfc1b091143ab1b3de2b997519d681feff6ba1620a7baa2944f17a6a2
+    path: research/private/bundled/315e9b7ef73eea60/mcmod.info
+  B2:
+    title: Static inspection of fossilsarcheology-7.3.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 67d7d1ab70d4de28b625418ea257caca54485fe258ea10c75123052a20254d89
+    notes: 'Version in the code: 7.3.2. Mod ID: fossil. Declares: required-after:llibrary@[1.5.1,). Uses Forge.'
+  D2:
+    title: mcmod.info, from fossilsarcheology-7.3.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ff83bababfc4889cdd73f50e3cf22cf981f1d586cb8d7858c8fed57832e71d49
+    path: research/private/bundled/67d7d1ab70d4de28/mcmod.info
+  mr:
+    title: 'Modrinth: Fossils and Archeology: Revival'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/fossils-and-archeology-revival
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

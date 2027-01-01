@@ -1,0 +1,63 @@
+schema: 2
+id: openprinter
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of OpenPrinter-MC1.7.10-0.1.0.130.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e011f99c862e12b35f4e4db17dd8fdd752b24ea933b00a1630bd3d06946cef65
+    notes: 'Version in the code: 0.1.0.130. Mod ID: openprinter. Declares: required-after:OpenComputers@[1.4.0,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from OpenPrinter-MC1.7.10-0.1.0.130.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c748e6e8fc64d7e8cf68daef63a52d06b8bc0da56187c0a0245f564046ecb6a2
+    path: research/private/bundled/e011f99c862e12b3/mcmod.info
+  B2:
+    title: Static inspection of OpenPrinter-MC1.7.10-0.1.0.132.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cd85a2e1b1d839384d03bd978400563227802a893284757a5ad365e574d79879
+    notes: 'Version in the code: 0.1.0.132. Mod ID: openprinter. Declares: required-after:OpenComputers@[1.4.0,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from OpenPrinter-MC1.7.10-0.1.0.132.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c748e6e8fc64d7e8cf68daef63a52d06b8bc0da56187c0a0245f564046ecb6a2
+    path: research/private/bundled/cd85a2e1b1d83938/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

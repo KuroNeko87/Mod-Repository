@@ -1,0 +1,106 @@
+schema: 2
+id: better-than-wolves
+record_level: full
+name:
+  value: Better Than Wolves
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: FlowerChild's overhaul with windmills, hemp, soulforged steel and wolves.
+people: []
+licensing:
+  class: open-source
+  claim:
+    value: CC-BY-4.0
+    confidence: probable
+    direct:
+    - mr
+    note: License shown on Modrinth today; the terms at the time of release may have differed.
+relations: []
+external_ids:
+  modrinth:
+    slug: better-than-wolves
+    url: https://modrinth.com/mod/better-than-wolves
+releases:
+- id: '59'
+  version:
+    value: '59'
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F1
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2012-04-08
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: CC-BY-4.0
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 8dae06c158ae3da0f406b965735cc83d4f0ebd0263c1e2c841ce5cacaceecfe3
+    original_names:
+    - BTWMod3-59.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/better-than-wolves/version/GFCFPemH
+      hash: sha1:0ca110ec5a278424f81e869b1195e8f4733ca8f3
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+categories:
+- Gameplay
+- Technology

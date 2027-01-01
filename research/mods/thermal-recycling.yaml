@@ -1,0 +1,63 @@
+schema: 2
+id: thermal-recycling
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ThermalRecycling-1.7.10-1.0.4.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 521c61b3b6d76081204f981c9abe3434b635e8531a908c3b908908097e90bc60
+    notes: 'Version in the code: 1.0.4.2. Mod ID: recycling. Declares: required-after:ThermalExpansion;after:*;.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ThermalRecycling-1.7.10-1.0.4.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1f9ae67e497de5ec8f42749e015c7f36d6742eb27f592ba41d730ca809e9bfcf
+    path: research/private/bundled/521c61b3b6d76081/mcmod.info
+  B2:
+    title: Static inspection of ThermalRecycling-1.7.10-1.1.0.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8c478a4cf3b9a656a9be69c8352e0957543e1ff080e87ab97344db77faf44fcc
+    notes: 'Version in the code: 1.1.0.5. Mod ID: recycling. Declares: required-after:ThermalExpansion;after:*;.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from ThermalRecycling-1.7.10-1.1.0.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 36441de81009166e179af196cfedc3054a5ba108ec742db588bca2a87bd6e46a
+    path: research/private/bundled/8c478a4cf3b9a656/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: garden-stuff
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of GardenStuff-1.7.10-1.7.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a1cfba20d02ea5ba5f5a646a85caca9e23aca777f4ed47707657bc0f83a45831
+    notes: 'Version in the code: 1.7.10-1.7.0. Mod ID: GardenStuff. Declares: required-after:GardenCore. Uses Forge.'
+  D1:
+    title: mcmod.info, from GardenStuff-1.7.10-1.7.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 50cc015c27c751c684b2b0d799572b9acdfd63ed579990e8215ee7c4364e21a2
+    path: research/private/bundled/a1cfba20d02ea5ba/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,64 @@
+schema: 2
+id: redstone-in-motion
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of RedstoneInMotion_2.3.0.0_mc1.6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1ab4c2759d931483d88f2b51301fb3757a1c9556a2700068a98fa1961b5b972d
+    notes: 'Version in the code: 2.3.0.0. Mod ID: JAKJ_RedstoneInMotion. Uses Forge. Packed inside: assets/jakj_redstoneinmotion/textures/src/Sets/cubemelon.zip,
+      assets/jakj_redstoneinmotion/textures/src/Sets/JustHev.zip, assets/jakj_redstoneinmotion/textures/src/Sets/Lethosos.zip,
+      assets/jakj_redstoneinmotion/textures/src/Sets/uberifix_1.zip, assets/jakj_redstoneinmotion/textures/src/Sets/uberifix_2.zip
+      and more.'
+  D1:
+    title: License.txt, from RedstoneInMotion_2.3.0.0_mc1.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5a7e5f49b3bbc1dd669e65c0afd887179d43773d35a36a248a645de6e3bee855
+    path: research/private/bundled/1ab4c2759d931483/License.txt
+  D2:
+    title: License_WTFPL.txt, from RedstoneInMotion_2.3.0.0_mc1.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0f3b15d7de25f67f9ba5a96b048713adb54aa279a58c41f263e8aed3b13d69c1
+    path: research/private/bundled/1ab4c2759d931483/License_WTFPL.txt
+  D3:
+    title: mcmod.info, from RedstoneInMotion_2.3.0.0_mc1.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ab74a72973acd78fca623adbee574ae5e9e9608c0d4d4d57dbe4ca59052f96ed
+    path: research/private/bundled/1ab4c2759d931483/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

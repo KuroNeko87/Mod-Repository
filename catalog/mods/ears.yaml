@@ -1,0 +1,559 @@
+schema: 2
+id: ears
+record_level: full
+name:
+  value: Ears
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Faithful fancy fashion features for fuzzy folk."'
+people:
+- person: unascribed
+  role: author
+  claim:
+    value: unascribed
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: open-source
+  claim:
+    value: MIT
+    confidence: probable
+    direct:
+    - mr
+    note: License shown on Modrinth today; the terms at the time of release may have differed.
+relations: []
+external_ids:
+  modrinth:
+    slug: ears
+    url: https://modrinth.com/mod/ears
+releases:
+- id: '1.2'
+  version:
+    value: '1.2'
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.3
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name. Kept in the 1.2.5 folder.
+  released:
+    value: about 2022-01-21
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 491824ed479ab293fa782c77c95e2d1a66a9bd722383f93de03d4c1455610aa3
+    original_names:
+    - ears-forge-1.2-1.2.3.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: bb44182179def84c9b4640ed9d4d233ef2443445d176f1578f82a556125410e2
+    original_names:
+    - ears-forge-1.2-1.2.4.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 4275b3de3314ca7823467ec13a047b98d1f22f1fa945b8e4ca482f2ef10e7605
+    original_names:
+    - ears-forge-1.2-1.4.4.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/ears/version/uSc7MTk2
+      hash: sha1:2c18b73d2fa2c913f344fd1a7e45bdd058b6b59e
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 58635352f2c090c370d3a5f9a8a7e19e4dbdfa467ec62edd0babf86056a1c0b4
+    original_names:
+    - ears-forge-1.2-1.4.5.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/ears/version/zlMYwKBi
+      hash: sha1:8e7e50eca46ac10779ec6970a4bd6118e0aa8a8b
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.3.0
+  version:
+    value: 1.3.0
+    confidence: confirmed
+    direct:
+    - D3
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F1
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2021-10-20
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 5583c650428c3585b4b9057e11ec64274255ef0b535fc88652d5527e13d13e90
+    original_names:
+    - ears-forge-1.2-1.3.0.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/ears/version/TaVgYwhU
+      hash: sha1:f2982e13923e4fc090f0a178df78ccf4c5ca42f9
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.4.0
+  version:
+    value: 1.4.0
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F1
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2021-10-25
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B4
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 130667ccb20e4b487fb116cef499018657e47c0691bc6024d25260b58cd00505
+    original_names:
+    - ears-forge-1.2-1.4.0.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/ears/version/6UpFQn6f
+      hash: sha1:6fea051ab591342fb5607fad20060d1915f1513d
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.4.1
+  version:
+    value: 1.4.1
+    confidence: confirmed
+    direct:
+    - D5
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F1
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2021-11-17
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B5
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: d8a24ebef93ef358c814c23a852c75483a6c23d5a9991138a14a319e7c207160
+    original_names:
+    - ears-forge-1.2-1.4.1.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/ears/version/m1RayfTh
+      hash: sha1:cbe9e54472ed01a22ae3d40e4f237f873f819b58
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.4.2
+  version:
+    value: 1.4.2
+    confidence: confirmed
+    direct:
+    - D6
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F1
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2021-11-28
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B6
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B6
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B6
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 3b6d79e83e954dc010173515071a78698e4c17375141ba95a376ceb1dd542000
+    original_names:
+    - ears-forge-1.2-1.4.2.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/ears/version/UGTo7ipt
+      hash: sha1:1cdf3c10b8f1383fde11fc012c93037a72eae018
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+- id: 1.4.3
+  version:
+    value: 1.4.3
+    confidence: confirmed
+    direct:
+    - D7
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    direct:
+    - mr
+    indirect:
+    - F1
+    note: Listed for this version on Modrinth with the same hash.
+  released:
+    value: about 2021-12-23
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: minecraft.jar
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F1
+    note: It includes Minecraft classes, which the game only picks up from minecraft.jar.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: open-source
+    claim:
+      value: MIT
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 405788f0adf1146fcf9a6eca0e5ed286d0236cfc5838098ade8bd66b10cafe47
+    original_names:
+    - ears-forge-1.2-1.4.3.jar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/ears/version/G4jwIfpw
+      hash: sha1:b92036d4eb23dd1c7503ce2a8e19f31bc93d74f5
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+categories:
+- Decoration
+- Social
+links:
+- type: link-in-the-file
+  url: https://www.curseforge.com/minecraft/mc-mods/ears
+  state: not-opened
+- type: source-code
+  url: https://git.sleeping.town/exa.mods/Ears-Fifth-Edition
+  state: not-opened

@@ -1,0 +1,43 @@
+schema: 2
+id: uniq
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of uniq-1.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 97cb20ba07d3bb37b152f20fecedfb9c2efd354c8aa4cb1465b8dcb90f185dd8
+    notes: 'Mod ID: uniq. Declares: after:*. Uses Forge.'
+  D1:
+    title: mcmod.info, from uniq-1.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7a7d5cc2b930be5c6500494f2f1fde4c5997f08e5202eacfce9aafa541bd5ffe
+    path: research/private/bundled/97cb20ba07d3bb37/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

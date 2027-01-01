@@ -1,0 +1,133 @@
+schema: 2
+id: malisiscore
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of malisiscore-1.7.10-0.12.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0aed7d57a3208fa8b20a1cd87fa070b1780095befa55606bfe204f32ced70107
+    notes: 'Version in the code: 1.7.10-0.12.10. Mod ID: malisiscore. Uses Forge.'
+  D1:
+    title: LICENSE.txt, from malisiscore-1.7.10-0.12.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 09d4f57cf2fd5a4145673a60470c4e11232ed902b55f41c3085926ab5390aca0
+    path: research/private/bundled/0aed7d57a3208fa8/LICENSE.txt
+  D2:
+    title: mcmod.info, from malisiscore-1.7.10-0.12.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5565adf58b3f01313a3ac5b4b3c3acde3b10802bac9797f80c20cb63156a0b4d
+    path: research/private/bundled/0aed7d57a3208fa8/mcmod.info
+  B2:
+    title: Static inspection of malisiscore-1.7.10-0.14.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c1fad21be279b016824398bd106a72863b387ce05f5c9787f4125420da40d1e6
+    notes: 'Version in the code: 1.7.10-0.14.0. Mod ID: malisiscore. Uses Forge.'
+  D3:
+    title: LICENSE.txt, from malisiscore-1.7.10-0.14.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 09d4f57cf2fd5a4145673a60470c4e11232ed902b55f41c3085926ab5390aca0
+    path: research/private/bundled/c1fad21be279b016/LICENSE.txt
+  D4:
+    title: mcmod.info, from malisiscore-1.7.10-0.14.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 45f724732911fc2b6294e1dbb41e49e7c54261cab4334dfc4439849a885b587f
+    path: research/private/bundled/c1fad21be279b016/mcmod.info
+  B3:
+    title: Static inspection of malisiscore-1.7.10-0.14.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f735d5ba766c6448adb98a1ef297669b31a0ad3d266dc2a75e13b6fee999ff70
+    notes: 'Version in the code: 1.7.10-0.14.1. Mod ID: malisiscore. Uses Forge.'
+  D5:
+    title: LICENSE.txt, from malisiscore-1.7.10-0.14.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 09d4f57cf2fd5a4145673a60470c4e11232ed902b55f41c3085926ab5390aca0
+    path: research/private/bundled/f735d5ba766c6448/LICENSE.txt
+  D6:
+    title: mcmod.info, from malisiscore-1.7.10-0.14.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b381bfc381f14b4552656c025650f2c18274fc029821fad8d841287073f4503a
+    path: research/private/bundled/f735d5ba766c6448/mcmod.info
+  B4:
+    title: Static inspection of malisiscore-1.7.10-0.14.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bb1185aa0a21396830f212e3acba63134f6304a334689849a907a9ccadab5ade
+    notes: 'Version in the code: 1.7.10-0.14.3. Mod ID: malisiscore. Uses Forge.'
+  D7:
+    title: LICENSE.txt, from malisiscore-1.7.10-0.14.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 09d4f57cf2fd5a4145673a60470c4e11232ed902b55f41c3085926ab5390aca0
+    path: research/private/bundled/bb1185aa0a213968/LICENSE.txt
+  D8:
+    title: mcmod.info, from malisiscore-1.7.10-0.14.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 874f005cddd1ccff095428cfa570257c9c1098f3bed1dee1fa9d457dc077a34c
+    path: research/private/bundled/bb1185aa0a213968/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

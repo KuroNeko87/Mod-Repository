@@ -28,10 +28,46 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/nei-railcraft?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B2:
+    title: Static inspection of NEI_RailCraftPlugin 1.2.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 012002a311b099cc64647aa43ef4bf56f0a095d89c7f2f937ce652875cb1e027
+    notes: No descriptive text found.
+  B3:
+    title: Static inspection of NEI_RailCraftPlugin 1.2.2.2_mistaqur.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e3b8dbf04ac9d568c78b634d415bc5b79a7f1cbb568b307f9f041ea0563bad24
+    notes: Uses Forge.
 searches:
 - where: MCArchive
   query: nei-railcraft, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
   result: found
   language: en
 questions:

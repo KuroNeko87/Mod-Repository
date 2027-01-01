@@ -1,0 +1,43 @@
+schema: 2
+id: spatial-io-compat
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of spatialiocompat-build-9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e4d6f749154faf8ef5bd78a09c365c28ad746ba11bbb80da6eafacab0573beb9
+    notes: 'Version in the code: build-9. Mod ID: spatialio-compat. Declares: required-after:appliedenergistics2.'
+  D1:
+    title: mcmod.info, from spatialiocompat-build-9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0a3b0aec9c6cf237425436028692b8cbc63816270cf2f9a895b992a865459dde
+    path: research/private/bundled/e4d6f749154faf8e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

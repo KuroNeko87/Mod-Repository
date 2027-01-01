@@ -1,0 +1,88 @@
+schema: 2
+id: blockhelper
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of BlockHelper-1.0.0-1.2.5-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 76eab9cf605abf81a0a1f5295c407e59cea1bf1c3b2a0b29046c558e61cedbd9
+    notes: 'Version text: 1.0.0. Mod ID: mod_BlockHelper. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from BlockHelper-1.0.0-1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c7182da5723038d3b00d162bb71f411508db4bba1ad1c2dda84cf8d2d8afc64f
+    path: research/private/bundled/76eab9cf605abf81/mcmod.info
+  B2:
+    title: Static inspection of BlockHelper-1.0.0-1.2.5-mcpc.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 57b38738b1cf02653366b5db2dcb1eed9cdb9ed7321650dc39e3f7c32ad0878d
+    notes: 'Version text: 1.0.0. Uses Forge. Contains Minecraft classes net/minecraft/server/mod_BlockHelper.'
+  B3:
+    title: Static inspection of BlockHelper-1.0.0-1.2.5-server.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d11f2f48e8b95b275b7cefe82704e38319c351d773cf6e9efe32d6105f903e53
+    notes: 'Version text: 1.0.0. Uses ModLoader and Forge.'
+  B4:
+    title: Static inspection of BlockHelper-1.2.5-0.8.3-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 48ef43721563177bb95dda608e9a20ae6c7c83b0c55c1fe692917420cce43a89
+    notes: 'Version text: 0.8.3. Uses ModLoader and Forge.'
+  B5:
+    title: Static inspection of BlockHelper-1.2.5-0.8.3-mcpc.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c144491caae29c8d568d46fe32da4b8cba56309f5984f4bf09f7107a0737e89b
+    notes: 'Version text: 0.8.3. Uses Forge.'
+  mr:
+    title: 'Modrinth: Block Helper'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/block-helper
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

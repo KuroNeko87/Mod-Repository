@@ -1,0 +1,53 @@
+schema: 2
+id: ymtlib
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B1:
+    title: Static inspection of YMTLib_152v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cd8f085dac53968cb47f82a2c66dadea171872feb3fe2f17cc91d8ca791c0146
+    notes: 'Version text: 152v1. Uses ModLoader.'
+  D1:
+    title: LICENSE.txt, from YMTLib_152v1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5
+    path: research/private/bundled/cd8f085dac53968c/LICENSE.txt
+  D2:
+    title: README_YMTLib.txt, from YMTLib_152v1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 648038522f3c1278a4b444fdaa30b2268fb7baaf2ed7789847ac470f1812322f
+    path: research/private/bundled/cd8f085dac53968c/README_YMTLib.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

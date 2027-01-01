@@ -1,0 +1,768 @@
+schema: 2
+id: projectred
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of ProjectRedBase-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a654345dc8e5879815822dc5a8486ddaf5b1c7e4754b805547aef3580e27a950
+    notes: 'Mod ID: ProjRed|Core. Uses Forge.'
+  D1:
+    title: Changelog, from ProjectRedBase-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 42839fd83ea008a96bbd3b5945622b6b4faabd3d974fcdb656b4201d52f7fe7b
+    path: research/private/bundled/a654345dc8e58798/Changelog
+  D2:
+    title: mcmod.info, from ProjectRedBase-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2245138456f1cb55e24f0f536ad2e15219a4e181d6d3049cee63b9b20cae7dd8
+    path: research/private/bundled/a654345dc8e58798/mcmod.info
+  B2:
+    title: Static inspection of ProjectRedBase-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cd6e5b75a63718cd17aae9135963e2601d386a45e29713fda20e0e08934a5698
+    notes: 'Mod ID: ProjRed|Core. Uses Forge.'
+  D3:
+    title: Changelog, from ProjectRedBase-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eeef5a07943fe373668b03646387cab2fa9b27b9f29b5e4963baab170aa58656
+    path: research/private/bundled/cd6e5b75a63718cd/Changelog
+  D4:
+    title: mcmod.info, from ProjectRedBase-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5ab757591ec87a923744eb368f72025f0b9882b7e814134778fd2fb0e9c29542
+    path: research/private/bundled/cd6e5b75a63718cd/mcmod.info
+  B3:
+    title: Static inspection of ProjectRedCompat-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 30b7d8187a428dca74e778d3e27e927f751d46005794631377ab11cbe9573c3f
+    notes: 'Mod ID: ProjRed|Core. Declares: after:ProjRed|Core. Uses Forge.'
+  D5:
+    title: mcmod.info, from ProjectRedCompat-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2245138456f1cb55e24f0f536ad2e15219a4e181d6d3049cee63b9b20cae7dd8
+    path: research/private/bundled/30b7d8187a428dca/mcmod.info
+  B4:
+    title: Static inspection of ProjectRedCompat-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9c9b82a8ae590d5ce21b570f4016ce21962937f4600cff39a9515caedfb71c45
+    notes: 'Mod ID: ProjRed|Core. Declares: after:ProjRed|Core. Uses Forge.'
+  D6:
+    title: mcmod.info, from ProjectRedCompat-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5ab757591ec87a923744eb368f72025f0b9882b7e814134778fd2fb0e9c29542
+    path: research/private/bundled/9c9b82a8ae590d5c/mcmod.info
+  B5:
+    title: Static inspection of ProjectRedIntegration-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3f6c7fb8a5a05e1ef38945a63417e866777cb4f2b9ccab9ebc9ecd2d218b285f
+    notes: 'Mod ID: ProjRed|Integration. Uses Forge.'
+  D7:
+    title: mcmod.info, from ProjectRedIntegration-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2245138456f1cb55e24f0f536ad2e15219a4e181d6d3049cee63b9b20cae7dd8
+    path: research/private/bundled/3f6c7fb8a5a05e1e/mcmod.info
+  B6:
+    title: Static inspection of ProjectRedIntegration-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: db3ef73baef73b1f9d6a46a582dcd5a208be0b16542a42736782fbc4fc9aaaa9
+    notes: 'Mod ID: ProjRed|Integration. Uses Forge.'
+  D8:
+    title: mcmod.info, from ProjectRedIntegration-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5ab757591ec87a923744eb368f72025f0b9882b7e814134778fd2fb0e9c29542
+    path: research/private/bundled/db3ef73baef73b1f/mcmod.info
+  B7:
+    title: Static inspection of ProjectRedLighting-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 200476624c207e29f2a8376d3111a879a3fc43b286147e8f55bd6c6c66e12045
+    notes: 'Mod ID: ProjRed|Core. Uses Forge.'
+  D9:
+    title: mcmod.info, from ProjectRedLighting-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2245138456f1cb55e24f0f536ad2e15219a4e181d6d3049cee63b9b20cae7dd8
+    path: research/private/bundled/200476624c207e29/mcmod.info
+  B8:
+    title: Static inspection of ProjectRedLighting-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 98358474c0be818b925d28d282b81a3f2307f372f1dd71eab968c0c35fdee335
+    notes: 'Mod ID: ProjRed|Core. Uses Forge.'
+  D10:
+    title: mcmod.info, from ProjectRedLighting-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5ab757591ec87a923744eb368f72025f0b9882b7e814134778fd2fb0e9c29542
+    path: research/private/bundled/98358474c0be818b/mcmod.info
+  B9:
+    title: Static inspection of ProjectRedMechanical-BETA-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a2e8909cd5f0f4afa002dda261645aaf5ed2a0018b00c1a5eddf87fd3ef71186
+    notes: 'Mod ID: ProjRed|Core. Uses Forge.'
+  D11:
+    title: mcmod.info, from ProjectRedMechanical-BETA-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2245138456f1cb55e24f0f536ad2e15219a4e181d6d3049cee63b9b20cae7dd8
+    path: research/private/bundled/a2e8909cd5f0f4af/mcmod.info
+  B10:
+    title: Static inspection of ProjectRedMechanical-BETA-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f3db6941c95f5c456a0391f0006d28c2e342230bd8aa55a05ccbf1792bfbaaf0
+    notes: 'Mod ID: ProjRed|Core. Uses Forge.'
+  D12:
+    title: mcmod.info, from ProjectRedMechanical-BETA-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5ab757591ec87a923744eb368f72025f0b9882b7e814134778fd2fb0e9c29542
+    path: research/private/bundled/f3db6941c95f5c45/mcmod.info
+  B11:
+    title: Static inspection of ProjectRedWorld-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 89ebd47adb06c57c01f97a5973461edb94c11cc8d0e12c27e9a7d2a5ba868389
+    notes: 'Mod ID: ProjRed|Core. Uses Forge.'
+  D13:
+    title: mcmod.info, from ProjectRedWorld-1.6.4-4.3.5.30.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2245138456f1cb55e24f0f536ad2e15219a4e181d6d3049cee63b9b20cae7dd8
+    path: research/private/bundled/89ebd47adb06c57c/mcmod.info
+  B12:
+    title: Static inspection of ProjectRedWorld-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b6cc8b30bc0629e5d82409781cff3c45571506083396506567a428fd566829c7
+    notes: 'Mod ID: ProjRed|Core. Uses Forge.'
+  D14:
+    title: mcmod.info, from ProjectRedWorld-1.6.4-4.3.7.32.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5ab757591ec87a923744eb368f72025f0b9882b7e814134778fd2fb0e9c29542
+    path: research/private/bundled/b6cc8b30bc0629e5/mcmod.info
+  B13:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre10.93-Base.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c1f3c64c74fc163f36c3e756868333fee3dc06b1da4999ba9e1177df9223a828
+    notes: 'Mod ID: ProjRed|Core. Uses Forge.'
+  D15:
+    title: Changelog, from ProjectRed-1.7.10-4.7.0pre10.93-Base.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3e1f30988b0b90b753bb152d565ef2df5a27502bd5be520e858d1101ef900016
+    path: research/private/bundled/c1f3c64c74fc163f/Changelog
+  D16:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre10.93-Base.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66c2c3ed5456ca42412fa88b1c5f56613eaaf383f6715e264f872fc7af418ab5
+    path: research/private/bundled/c1f3c64c74fc163f/mcmod.info
+  B14:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre10.93-Compat.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f0b292cc33cf76275912f14925dcbf52bdcefe2a8de56d05e0a18d49fdd48e09
+    notes: 'Mod ID: ProjRed|Compatibility. Declares: after:ProjRed|Core. Uses Forge.'
+  D17:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre10.93-Compat.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89df60006dd2e15a3e1882f5e02d2b50437b1a0f87766b2dd1b5e65f2cbb831d
+    path: research/private/bundled/f0b292cc33cf7627/mcmod.info
+  B15:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre10.93-Fabrication.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0f635891fb033efb7e9e3bfb3055cb7c2a4b96c03e1363be69b84d3d8838def8
+    notes: 'Mod ID: ProjRed|Fabrication. Uses Forge.'
+  D18:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre10.93-Fabrication.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 792cfb733bd554d6c276a0a29cc10bdfffbdbe02b5d6dac15ea6c9fabdf74b5b
+    path: research/private/bundled/0f635891fb033efb/mcmod.info
+  B16:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre10.93-Integration.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4e81ef99d8655184bc360ea39da8588d09eabcdd41db435fb5d2478df61d33f7
+    notes: 'Mod ID: ProjRed|Transmission. Uses Forge.'
+  D19:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre10.93-Integration.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9b2b4eb7c02fbb05f1ec75011fd6cf886a85a3ed965b9915fd5355b4e6807662
+    path: research/private/bundled/4e81ef99d8655184/mcmod.info
+  B17:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre10.93-Lighting.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8f3d528c77bb84ec944a799da39a8f9bf151e2f5e5fea14daed6047fa64244aa
+    notes: 'Mod ID: ProjRed|Illumination. Uses Forge.'
+  D20:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre10.93-Lighting.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 368bda3706183fcec4024f923d0d4bd4907aa3e616b4da1cb81524ba9e802d2c
+    path: research/private/bundled/8f3d528c77bb84ec/mcmod.info
+  B18:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre10.93-Mechanical.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 41e68defd76174c117f130da9454f360931b6743aeac3ca73a3626d072575e69
+    notes: 'Mod ID: ProjRed|Expansion. Uses Forge.'
+  D21:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre10.93-Mechanical.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fa3764cc84f2c92a1dc8e1a9e532d9bd57ca9097cc722d49069798e091037ea8
+    path: research/private/bundled/41e68defd76174c1/mcmod.info
+  B19:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre10.93-World.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 65993301b40d412962da0abcbd1496c3e1a7a9684679bcb5a5aa61505010dd5c
+    notes: 'Mod ID: ProjRed|Exploration. Uses Forge.'
+  D22:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre10.93-World.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d4b850457795be73514074fb97ee69e9cdfb2029d65291450f74add5a6d52a43
+    path: research/private/bundled/65993301b40d4129/mcmod.info
+  B20:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre11.94-Base.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f1a594bd3783e96c227f0f9747a15f9989af644a4654235111992aa9f765001e
+    notes: 'Mod ID: ProjRed|Core. Uses Forge.'
+  D23:
+    title: Changelog, from ProjectRed-1.7.10-4.7.0pre11.94-Base.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 53f4a7e1608890bbaa65436ad9fda1b92e9d9cd75da412c3dbfdce16e19e7d2d
+    path: research/private/bundled/f1a594bd3783e96c/Changelog
+  D24:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre11.94-Base.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6b3b5dc555a56e3d72b5c50c81d8a7b6d57a9697185b99b928ef3033a29c92b8
+    path: research/private/bundled/f1a594bd3783e96c/mcmod.info
+  B21:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre11.94-Compat.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 742e0e6d715613bae0d3db2a89ec67d10413a42e4d30d3c77af953b14317d355
+    notes: 'Mod ID: ProjRed|Compatibility. Declares: after:ProjRed|Core. Uses Forge.'
+  D25:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre11.94-Compat.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3fa9bf28fd924bbbce1a9f79012909470010850f73fe281e47ab42b1a12e2fb3
+    path: research/private/bundled/742e0e6d715613ba/mcmod.info
+  B22:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre11.94-Fabrication.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 42514994cb09e8eaaaf4ef25eb1bd383cae6093a031c0ea06322c77fcf27e410
+    notes: 'Mod ID: ProjRed|Fabrication. Uses Forge.'
+  D26:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre11.94-Fabrication.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3b2472a8d2b23f4f9a3912e2871c73156876eab7fb5ed5cdfbe7b4a81a2e56b7
+    path: research/private/bundled/42514994cb09e8ea/mcmod.info
+  B23:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre11.94-Integration.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 85f6b5637145bb7ee69f11b296f81b9155f97d575f73004dfd13a660efffffe0
+    notes: 'Mod ID: ProjRed|Transmission. Uses Forge.'
+  D27:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre11.94-Integration.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 496508bb90cab79c106c35078e885cc055a66d6060851370c9cc9629a574be5f
+    path: research/private/bundled/85f6b5637145bb7e/mcmod.info
+  B24:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre11.94-Lighting.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7e73690044d3307e0341f1ab05efb10ce0434fafbba838238bf56841da1fcf65
+    notes: 'Mod ID: ProjRed|Illumination. Uses Forge.'
+  D28:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre11.94-Lighting.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 02b946776d5b0d865ce83b2ae4802e71b3cbe90da0ccb04fc2c9d97af627d40d
+    path: research/private/bundled/7e73690044d3307e/mcmod.info
+  B25:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre11.94-Mechanical.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fb9d6dfef59c4715017e610ba6a6e7c4ab9777615d5a2b023885a41584e4ede2
+    notes: 'Mod ID: ProjRed|Expansion. Uses Forge.'
+  D29:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre11.94-Mechanical.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 73a8ac180ed0bbd48dbeec0e4d30e38829456e650907eaf2b914cb66cbcbc8d3
+    path: research/private/bundled/fb9d6dfef59c4715/mcmod.info
+  B26:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre11.94-World.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8f7d3901a25ec403680a4616828d84e9a5b2640fad5e4603624fd153587256f6
+    notes: 'Mod ID: ProjRed|Exploration. Uses Forge.'
+  D30:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre11.94-World.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a11f81af4efbf07e3015ccfaf9b7740949c193873d76781a544453fc8b07800c
+    path: research/private/bundled/8f7d3901a25ec403/mcmod.info
+  B27:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre12.95-Base.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: deed2cf71c90829729d764bdaa1a09a64dec97f7e98655f1f4c87ec90f19c465
+    notes: 'Mod ID: ProjRed|Core. Uses Forge.'
+  D31:
+    title: Changelog, from ProjectRed-1.7.10-4.7.0pre12.95-Base.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4ce9c21e388b8dc0d77897b926e74de6e5afc0849fb6bbae440d4081225be304
+    path: research/private/bundled/deed2cf71c908297/Changelog
+  D32:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre12.95-Base.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 65ad1877807b1eacb248559a3268e41ccb8220f066ffa88342d7a19ddc61d207
+    path: research/private/bundled/deed2cf71c908297/mcmod.info
+  B28:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre12.95-Compat.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 166a8e633bcf25eb2f0dfa743f2ffed07a1694d4d078fab0ede3a62cc1e57259
+    notes: 'Mod ID: ProjRed|Compatibility. Declares: after:ProjRed|Core. Uses Forge.'
+  D33:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre12.95-Compat.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4796836415079fd0f0035ac15a386ee9322265ac97f93aaf3c27a5f72605fb59
+    path: research/private/bundled/166a8e633bcf25eb/mcmod.info
+  B29:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre12.95-Fabrication.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3269227562cb875f1ae9067508d1ad3eee284cce6ec5734b2461d946a8d32aff
+    notes: 'Mod ID: ProjRed|Fabrication. Uses Forge.'
+  D34:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre12.95-Fabrication.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 52807fece8cea34feecd3a835d606443c10ab1533605bd570dc48735dff2fd03
+    path: research/private/bundled/3269227562cb875f/mcmod.info
+  B30:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre12.95-Integration.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 534d95523c092d6c5036538328fbe022448546dc77fadaf039308d2a9455d546
+    notes: 'Mod ID: ProjRed|Transmission. Uses Forge.'
+  D35:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre12.95-Integration.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da85d192b6a0267009e3f6f00262a2f6742501b95b4f83f11bb896ecbb01db18
+    path: research/private/bundled/534d95523c092d6c/mcmod.info
+  B31:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre12.95-Lighting.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d1f96e4d0e100a7c44e1c063acf897a12588953fb355544ee3de9ef1970bbd5e
+    notes: 'Mod ID: ProjRed|Illumination. Uses Forge.'
+  D36:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre12.95-Lighting.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2568bbad2ffe279de01e87a6e1c8e539980d76495f24460070cc18d2faab2ab1
+    path: research/private/bundled/d1f96e4d0e100a7c/mcmod.info
+  B32:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre12.95-Mechanical.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0f0cb3ad332e39cb47b6e445a816a17d2a43d4c5075a6008d619bd236e31d8da
+    notes: 'Mod ID: ProjRed|Expansion. Uses Forge.'
+  D37:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre12.95-Mechanical.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1e1c9a17473531645beba50d140e945f306beab316887965a3c986df4d67643d
+    path: research/private/bundled/0f0cb3ad332e39cb/mcmod.info
+  B33:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre12.95-World.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3d7981ab6e4b0162bd3d6d98a048461d7b7066b72b16eeb79c4648fcb76b2137
+    notes: 'Mod ID: ProjRed|Exploration. Uses Forge.'
+  D38:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre12.95-World.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 41e3cf05bf8c1edd59b9cac278dbd4f6b7e7b85c7ac9e791d7f8acd71958994c
+    path: research/private/bundled/3d7981ab6e4b0162/mcmod.info
+  B34:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre9.92-Base.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7305df9ad76f40347c6d2821501db48b80e3b90802c0df55496e3e81bdba7606
+    notes: 'Mod ID: ProjRed|Core. Uses Forge.'
+  D39:
+    title: Changelog, from ProjectRed-1.7.10-4.7.0pre9.92-Base.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 273bc48e9b1fe180a0d41c9e9fd2698b2b40e7e2d0e8c09e079ba9cedf1ed837
+    path: research/private/bundled/7305df9ad76f4034/Changelog
+  D40:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre9.92-Base.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3c70093d862f76cf6184995900efa94f7d2253120fdd27e8dd8d769dd305d832
+    path: research/private/bundled/7305df9ad76f4034/mcmod.info
+  B35:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre9.92-Compat.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b43f1fe68fa9b2fe12079ffca56a4b094c2f1c22069cd3045eec4bc829d41db5
+    notes: 'Mod ID: ProjRed|Compatibility. Declares: after:ProjRed|Core. Uses Forge.'
+  D41:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre9.92-Compat.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6cbfa3a92a7ee6b3d8a018497c70cad977f50e801322ca77b07ccec07c8b3431
+    path: research/private/bundled/b43f1fe68fa9b2fe/mcmod.info
+  B36:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre9.92-Fabrication.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 666bacf4b7f014cc6603a383bf3b43e93344545c88c76118720ac5f233551843
+    notes: 'Mod ID: ProjRed|Fabrication. Uses Forge.'
+  D42:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre9.92-Fabrication.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70802c5a001f84b511db04893324744e984a2453582ab2c980ffb11330c72025
+    path: research/private/bundled/666bacf4b7f014cc/mcmod.info
+  B37:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre9.92-Integration.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e8a27898e639dd93233f35a66f7c4109edc1bd7e5d4c621854b83a38c646b6dc
+    notes: 'Mod ID: ProjRed|Transmission. Uses Forge.'
+  D43:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre9.92-Integration.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2c06280c70a86aafd85039910eb45d621a909fd79d5d1172218259338aa32ec4
+    path: research/private/bundled/e8a27898e639dd93/mcmod.info
+  B38:
+    title: Static inspection of ProjectRed-1.7.10-4.7.0pre9.92-Lighting.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dc74b915f46fc35f6a925af3e1331f9c817187cd98bae78d36f934d4456b980f
+    notes: 'Mod ID: ProjRed|Illumination. Uses Forge.'
+  D44:
+    title: mcmod.info, from ProjectRed-1.7.10-4.7.0pre9.92-Lighting.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 04fc8d7001e123121f963382ab27413bbefdfc2c34313ec311b1bd4b5ee62857
+    path: research/private/bundled/dc74b915f46fc35f/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

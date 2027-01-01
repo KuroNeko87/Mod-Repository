@@ -1,0 +1,113 @@
+schema: 2
+id: aliens-vs-predator
+record_level: full
+name:
+  value: Aliens Vs Predator
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "This is a pre-release copy of the Aliens Vs Predator mod for Minecraft. Please…"'
+people:
+- person: ri5ux
+  role: author
+  claim:
+    value: Ri5ux
+    confidence: probable
+    direct:
+    - B1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids:
+  mcarchive:
+    slug: ailen-vs-predator
+    url: https://mcarchive.net/mods/ailen-vs-predator
+releases:
+- id: 3.4.9.171
+  version:
+    value: 3.4.9.171
+    confidence: probable
+    direct:
+    - mc
+    indirect:
+    - F1
+    note: MCArchive holds the same file as "[1.2.5-3.4.9.171][1.6.0] AliensVsPredator.jar".
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2012-07-30
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 60af16dd1d9c6413c6cb9bb411eec1fdb4f62592f287b285a0380fbff66cdff6
+    original_names:
+    - '[1.2.5-3.4.9.171][1.6.0] AliensVsPredator.jar'
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/ailen-vs-predator?gvsn=1.2.5
+      hash: sha256:60af16dd1d9c6413c6cb9bb411eec1fdb4f62592f287b285a0380fbff66cdff6
+      checked: '2027-01-01'
+      note: Listed there as "[1.2.5-3.4.9.171][1.6.0] AliensVsPredator.jar". Compared by the first 10 characters
+        of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1219678-aliens-vs-predator/
+  state: not-opened

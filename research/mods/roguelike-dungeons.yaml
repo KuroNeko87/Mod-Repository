@@ -1,0 +1,43 @@
+schema: 2
+id: roguelike-dungeons
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of roguelike-v1.3.2-forge-1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c7e056b7f2be7425d2bfe623e0dcb7f1610c12ac60e629d40c21cb5119574fe4
+    notes: 'Version in the code: 1.3.2. Mod ID: Roguelike. Uses Forge.'
+  D1:
+    title: mcmod.info, from roguelike-v1.3.2-forge-1.6.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16958e75d08bcdcbad5295914eeed11c3d6a832ee993ca98d7ec892a4b359ffd
+    path: research/private/bundled/c7e056b7f2be7425/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

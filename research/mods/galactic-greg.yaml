@@ -1,0 +1,44 @@
+schema: 2
+id: galactic-greg
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of GalacticGreg-1.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 523f1614a2c9fa4829cbb66ada4b5d16d36a5f6613330fbcdd5b09382cdfb1fe
+    notes: 'Version in the code: 1.9. Mod ID: galacticgreg. Declares: required-after:GalacticraftCore; required-after:gregapi;
+      required-after:gregtech; required-after:GalacticraftMars;.'
+  D1:
+    title: mcmod.info, from GalacticGreg-1.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ce25bab633913327172f1267481f81d8e0a05165f28edc2500e3d0cd1762d5a2
+    path: research/private/bundled/523f1614a2c9fa48/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

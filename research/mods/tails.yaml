@@ -1,0 +1,61 @@
+schema: 2
+id: tails
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Tails-1.7.10-1.3.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 11e9c8a462855189abca022b576dfed67f156a219a5da8c368d92448e9ee3016
+    notes: 'Version in the code: 1.7.10-1.3.1. Mod ID: Tails. Declares: after:foxlib. Uses Forge.'
+  D1:
+    title: mcmod.info, from Tails-1.7.10-1.3.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4205e43a0ba6e7025e7eafb5ca8516b69b4077fa252439246842c5f6b7dcd9ba
+    path: research/private/bundled/11e9c8a462855189/mcmod.info
+  B2:
+    title: Static inspection of Tails-1.7.10-1.4.1a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e13d3f91d91b1c73a46e47b90562b519e12c77d7275add19bc1cdab5b3a75400
+    notes: 'Version in the code: 1.7.10-1.4.1a. Mod ID: Tails. Declares: after:foxlib. Uses Forge.'
+  D2:
+    title: mcmod.info, from Tails-1.7.10-1.4.1a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0fbcbc1aa3248c21f0d4653dcd15a466a7b89343f8ce90c65e6b181ba595c0ed
+    path: research/private/bundled/e13d3f91d91b1c73/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

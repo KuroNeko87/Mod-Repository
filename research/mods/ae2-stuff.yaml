@@ -1,0 +1,63 @@
+schema: 2
+id: ae2-stuff
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ae2stuff-0.5.0.56-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 73b3f9b2fbf06296aba84404daf1f0975f841f42707069587755c1f8850b4b12
+    notes: 'Version in the code: 0.5.0.56. Mod ID: ae2stuff. Declares: required-after:appliedenergistics2;required-after:bdlib@[1.9.2.104,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ae2stuff-0.5.0.56-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 35de65958c932e298e4d6cbecdd37e1977129b32bcec4bf617e14c88ecbd4ad5
+    path: research/private/bundled/73b3f9b2fbf06296/mcmod.info
+  B2:
+    title: Static inspection of ae2stuff-0.5.1.61-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 89cf0cd16e8e0b8be0f8b511e2075873eef77d42b20a490ab56429721993b3e0
+    notes: 'Version in the code: 0.5.1.61. Mod ID: ae2stuff. Declares: required-after:appliedenergistics2;required-after:bdlib@[1.9.4.109,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from ae2stuff-0.5.1.61-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 920e628b4a115c786b81c838a3d49a97ee51958f24722a8a7841091095bdf4f9
+    path: research/private/bundled/89cf0cd16e8e0b8b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

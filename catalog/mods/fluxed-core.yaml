@@ -1,0 +1,113 @@
+schema: 2
+id: fluxed-core
+record_level: full
+name:
+  value: Fluxed-Core
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: library
+summary: 'In the author''s words: "Mod that holds methods that are used in all GetFluxed mods."'
+people:
+- person: jaredlll08
+  role: author
+  claim:
+    value: Jaredlll08
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: restrictive
+  claim:
+    value: All rights reserved
+    confidence: probable
+    direct:
+    - mr
+    note: As shown on Modrinth today.
+relations: []
+external_ids:
+  modrinth:
+    slug: fluxed-core
+    url: https://modrinth.com/mod/fluxed-core
+releases:
+- id: 1.0.9
+  version:
+    value: 1.0.9
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: restrictive
+    claim:
+      value: All rights reserved
+      confidence: probable
+      direct:
+      - mr
+      note: As shown on Modrinth today.
+  files:
+  - sha256: 60dffdeab9a35d44d538f780fdeb018616d06c836832f6ad5fd0afbd2d1c64a9
+    original_names:
+    - Fluxed-Core-MC1710-1.0.9.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/fluxed-core/version/fQthxbi0
+      hash: sha1:54e4d5b5bd54d2e102397ac0e527deb5926dcdd9
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Library
+links:
+- type: source-code
+  url: https://github.com/jaredlll08/Fluxed-Core
+  state: not-opened

@@ -1,0 +1,44 @@
+schema: 2
+id: solar-apocalypse
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Solar-Apocalypse.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a13e0f40f597fbff1a9ce8c9e2ea60103394380d7c14f08fe2de777d0d2fd31c
+    notes: 'Version text: 3.5. Uses ModLoader.'
+  B2:
+    title: Static inspection of solar-apocalypse-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ce2adfcd7519fec9e29d3de5dca864a58f6bad57be11dd0bd0fa4e1f5ac736c3
+    notes: 'Version text: 3.5. Uses ModLoader.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

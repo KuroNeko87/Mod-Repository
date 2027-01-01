@@ -1,0 +1,66 @@
+schema: 2
+id: super-crafting-frame
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of SuperCraftingFrame-1.6.2.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6686046aca685824213b2c0fbc1639d39bbfc2f396fead9bd50ca4d6aa1e71a9
+    notes: 'Version in the code: 1.6.2.7. Mod ID: SuperCraftingFrame. Uses Forge.'
+  D1:
+    title: mcmod.info, from SuperCraftingFrame-1.6.2.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 53804908c350bfb61e2161e97d7c435912ac277146e2b9786c288af4f88115a1
+    path: research/private/bundled/6686046aca685824/mcmod.info
+  B2:
+    title: Static inspection of supercraftingframe-1.7.10.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9bf5f1509c3c7fb5147caf6b2adecb76ac08252092075aa6177cc30e2bba5907
+    notes: 'Version in the code: 1.7.10.3. Mod ID: supercraftingframe. Uses Forge.'
+  D2:
+    title: mcmod.info, from supercraftingframe-1.7.10.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c3f76d7c3185d3b2eb90a6981b9e03492fe3f8157ca69d5547ac3a69b83a857e
+    path: research/private/bundled/9bf5f1509c3c7fb5/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

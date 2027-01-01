@@ -1,0 +1,54 @@
+schema: 2
+id: dartcraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of DartCraft Beta 0.2.20v2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1ceb7767ce1ad33dfa8435ea5dfd7ef2a584022cf1cfa134b2f702df65cee7d4
+    notes: 'Version in the code: Beta 0.2.20. Mod ID: DartCraft. Declares: after:IC2;after:Railcraft;after:Thaumcraft;after:BuildCraft|Core;after:EnderStorage;after:factorization;after:ThermalExpansion;after:TwilightForest;after:ArsMagica;after:TC;after:mmmPowersuits;after:g.
+      Uses Forge.'
+  D1:
+    title: DartCraft_Changelog.txt, from DartCraft Beta 0.2.20v2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a0401e684eec8456de5d10915b414c3516f9d6f37831ae26b6c3592d1aff77f6
+    path: research/private/bundled/1ceb7767ce1ad33d/DartCraft_Changelog.txt
+  mc:
+    title: 'MCArchive: dartcraft'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/dartcraft
+    group: mcarchive
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

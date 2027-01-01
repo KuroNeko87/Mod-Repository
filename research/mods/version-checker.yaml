@@ -1,0 +1,43 @@
+schema: 2
+id: version-checker
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of VersionChecker-1.1.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2c6fa3ac91558b0c6ecd42191cb0a7feb7cf92fd9d27ee5a357dbaf67a683548
+    notes: 'Version in the code: 1.1.9. Mod ID: VersionChecker. Uses Forge.'
+  D1:
+    title: mcmod.info, from VersionChecker-1.1.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bde59f02493dafcd47af4e8380bb8f9cfffdba46229b62394556f82463b1fc1a
+    path: research/private/bundled/2c6fa3ac91558b0c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

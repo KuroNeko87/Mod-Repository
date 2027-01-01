@@ -1,0 +1,84 @@
+schema: 2
+id: pet-bat
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of PetBat_1.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5885d12929dc2d55dd434edbef3325dae2c28077f0b318995cc822ed9285c787
+    notes: 'Version in the code: 1.1.9. Mod ID: PetBat. Uses Forge.'
+  D1:
+    title: changelog.txt, from PetBat_1.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5276b966d3e235aa86f04692b85965f3036b6286624396c7ca78ed79ac39f416
+    path: research/private/bundled/5885d12929dc2d55/changelog.txt
+  D2:
+    title: mcmod.info, from PetBat_1.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e8c59671a7e5dafc95bc75ad5583712143a5d6b5fe12b1f1544ebc8426fba8b2
+    path: research/private/bundled/5885d12929dc2d55/mcmod.info
+  B2:
+    title: Static inspection of PetBat_1.6.4_2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7d0078da3597e36b086827b2045c29ae4069c284f9b345c141fbcdb8b6c1a4b6
+    notes: 'Version in the code: 1.2.7. Mod ID: PetBat. Uses Forge.'
+  D3:
+    title: changelog.txt, from PetBat_1.6.4_2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16ca57ba0d6154b1a315f81c32a91d28da12ce967caa8c406285d75dab974139
+    path: research/private/bundled/7d0078da3597e36b/changelog.txt
+  D4:
+    title: mcmod.info, from PetBat_1.6.4_2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b3948ee902469043eafb526e63589caeb2a47d7e332014492f53486855203127
+    path: research/private/bundled/7d0078da3597e36b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

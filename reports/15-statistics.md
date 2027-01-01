@@ -2,36 +2,37 @@
 
 | Measure | Count |
 | --- | --- |
-| Files in the collection | 235 |
-| Distinct files cataloged | 233 |
-| Megabytes | 103.3 |
-| Records for files held | 187 |
-| Short records for mods referred to but not held | 3 |
-| Releases | 222 |
-| People and teams credited | 116 |
-| Records with no known author | 9 |
-| Files matching another archive or the official source | 48 |
-| Documents saved from inside the files | 161 |
+| Files in the collection | 3150 |
+| Distinct files cataloged | 3135 |
+| Megabytes | 4556.7 |
+| Records for files held | 1416 |
+| Short records for mods referred to but not held | 0 |
+| Releases | 2791 |
+| People and teams credited | 694 |
+| Records with no known author | 653 |
+| Files matching another archive or the official source | 446 |
+| Documents saved from inside the files | 2961 |
 | Web pages saved | 0 |
-| Web pages waiting to be saved | 118 |
+| Web pages waiting to be saved | 690 |
 | Missing releases listed | 96 |
 
 ## Research status
 
 | Status | Records |
 | --- | --- |
-| In progress | 105 |
-| Core facts done | 78 |
-| Needs review | 4 |
+| In progress | 996 |
+| Core facts done | 413 |
+| Needs review | 6 |
+| Not started | 1 |
 
 ## Certainty of recorded facts
 
 | Level | Facts |
 | --- | --- |
-| Probable | 1245 |
-| Confirmed | 1007 |
-| Unknown | 292 |
-| Sources conflict | 23 |
+| Probable | 11058 |
+| Confirmed | 10507 |
+| Unknown | 5061 |
+| Sources conflict | 242 |
 
 ## Original terms
 
@@ -39,8 +40,8 @@ Recorded for accuracy; they do not decide what is archived.
 
 | Terms | Records |
 | --- | --- |
-| Not established | 119 |
-| Restrictive terms | 39 |
-| Redistribution allowed | 17 |
+| Not established | 1226 |
+| Open source | 95 |
+| Restrictive terms | 69 |
+| Redistribution allowed | 20 |
 | No terms found | 6 |
-| Open source | 6 |

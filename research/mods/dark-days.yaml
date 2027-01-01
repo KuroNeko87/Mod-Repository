@@ -1,0 +1,44 @@
+schema: 2
+id: dark-days
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of dark-days_1.2.5.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ae229bad16f9dc16881f68cbef8aee877abd55bca80f9b18cc6a70c8a9c9d7fd
+    notes: No descriptive text found.
+  D1:
+    title: Readme.txt, from dark-days_1.2.5.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fea956c154308a9ba3322eb2f6a56b81a9b87e0589a373d6cc84da10fe8f3a78
+    path: research/private/bundled/ae229bad16f9dc16/Dark Days/Readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

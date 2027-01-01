@@ -1,0 +1,43 @@
+schema: 2
+id: forge-endertech
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ForgeEndertech-1.7.10-1.9.2.0-build.0061.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 61edd01a95302c5e92c911b1863b7cfd0bc2828d1e55bdbc3f59daa705642ee7
+    notes: 'Version in the code: 1.7.10-1.9.2.0. Mod ID: ForgeEndertech. Uses Forge.'
+  D1:
+    title: mcmod.info, from ForgeEndertech-1.7.10-1.9.2.0-build.0061.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0c793e2ac2aa22a7b410210fa335d6d3584510e09e24d48157c041fb13650546
+    path: research/private/bundled/61edd01a95302c5e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

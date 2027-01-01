@@ -1,0 +1,132 @@
+schema: 2
+id: the-spice-of-life-carrot-edition
+record_level: full
+name:
+  value: The Spice of Life - Carrot Edition
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Encourages dietary variety through rewards and diminishing returns."'
+people:
+- person: squeek
+  role: author
+  claim:
+    value: squeek
+    confidence: confirmed
+    direct:
+    - D1
+- person: mitchej123
+  role: author
+  claim:
+    value: mitchej123
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: open-source
+  claim:
+    value: LGPL-3.0-only
+    confidence: probable
+    direct:
+    - mr
+    note: License shown on Modrinth today; the terms at the time of release may have differed.
+relations: []
+external_ids:
+  modrinth:
+    slug: spice-of-life-carrot-edition-unofficial
+    url: https://modrinth.com/mod/spice-of-life-carrot-edition-unofficial
+releases:
+- id: 2.2.3-carrot
+  version:
+    value: 2.2.3-carrot
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2025-09-24
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: applecore
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: LGPL-3.0-only
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 6849b96a32095f82eb13af781bbee9f8de47003201a3c10c23b1145e7fd344e6
+    original_names:
+    - SpiceOfLife-2.2.3-carrot.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/spice-of-life-carrot-edition-unofficial/version/xX05oPFC
+      hash: sha1:f705e33d2442b99b785a0a6a8a62f5b685c35826
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Food
+links:
+- type: link-in-the-file
+  url: https://github.com/GTNewHorizons/SpiceOfLife
+  state: not-opened
+- type: source-code
+  url: https://github.com/GTNewHorizons/SpiceOfLife
+  state: not-opened

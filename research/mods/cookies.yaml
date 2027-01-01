@@ -1,0 +1,44 @@
+schema: 2
+id: cookies
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Cookies-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e609a76a9075f361f4225fb6a8fdb8c7f5d1c949d823f203f4fa62696a47c38e
+    notes: 'Version text: 1.2.5. Uses ModLoader.'
+  D1:
+    title: README.rtf, from Cookies-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4ecfa75e1af6434b9a47f7755c8912d4fd89eb638f6a54b6f63157d52848db49
+    path: research/private/bundled/e609a76a9075f361/Cookies 1.2.5/README.rtf
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

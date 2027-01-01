@@ -1,0 +1,88 @@
+schema: 2
+id: better-builders-wands
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BetterBuildersWands-0.4.1-1.7.10r62+87fcd65.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 88eb6b9d5d0600d0ac902f5ae56d184d3981e96ec35299006af5cf79aace1e5b
+    notes: 'Mod ID: betterbuilderswands. Uses Forge.'
+  D1:
+    title: mcmod.info, from BetterBuildersWands-0.4.1-1.7.10r62+87fcd65.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a067533a10912fc3713919a7d9457ea4229b246593d46a161c91354e3e590178
+    path: research/private/bundled/88eb6b9d5d0600d0/mcmod.info
+  B2:
+    title: Static inspection of BetterBuildersWands-0.6.1-1.7.10r80+358ee26.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f99503a4be0adc860c25067ecaf7a8b2b8ea06c28f4496f6f2cf441d662dd282
+    notes: 'Mod ID: betterbuilderswands. Uses Forge.'
+  D2:
+    title: mcmod.info, from BetterBuildersWands-0.6.1-1.7.10r80+358ee26.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f74d2b9d33f637bce715623258ce154112a2012995dbee53ef624712a7e48cb9
+    path: research/private/bundled/f99503a4be0adc86/mcmod.info
+  B3:
+    title: Static inspection of BetterBuildersWands-0.8.1-1.7.10r92+aec06c3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3451a1ffc42159e87ba4f15bdc6aeafb336ebb40f5c40f5a839ac9e4378218bc
+    notes: 'Mod ID: betterbuilderswands. Uses Forge.'
+  D3:
+    title: mcmod.info, from BetterBuildersWands-0.8.1-1.7.10r92+aec06c3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d1b716672d76f8690197765f6d98bc69b67e4c4cb4ede77bea855c8da394f9f7
+    path: research/private/bundled/3451a1ffc42159e8/mcmod.info
+  mr:
+    title: 'Modrinth: Better Builders Wands'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/better-builders-wands
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

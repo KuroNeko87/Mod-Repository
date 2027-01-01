@@ -1,0 +1,104 @@
+schema: 2
+id: seus
+record_level: full
+name:
+  value: Sonic Ether's Unbelievable Shaders (SEUS)
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: pack
+summary: Sonic Ether's shader files for the GLSL Shaders Mod.
+people: []
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 08
+  version:
+    value: 08
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-04-05
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: none
+    confidence: probable
+    direct:
+    - B1
+    note: No code inside.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: null
+    confidence: unknown
+  requires: []
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 50871feb93531926e7705e34514e547003cb695f040be29f0c66b609a551773a
+    original_names:
+    - SEUS_v08_Lite_shaderpack.zip
+    role: data
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 3ada1e3c31afc973f49450b43c36958fdff2b0ed40a1f90a1f41d9fd74310f0e
+    original_names:
+    - Sonic Ethers Unbelievable Shaders v08 1.2.4 and 1.2.5 (Windows).zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+categories:
+- Graphics

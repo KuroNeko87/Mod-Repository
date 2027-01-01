@@ -1,6 +1,6 @@
 schema: 2
 id: atmosmobs
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -37,10 +37,46 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B2:
+    title: Static inspection of AtmosMobs.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c66f155090eb2d68e35fe56f67581fdb8aae3748144f9093c0ab541b6da40cf3
+    notes: 'Version in the code: 1.3.2. Mod ID: AtmosMobs. Uses Forge.'
+  D2:
+    title: mcmod.info, from AtmosMobs.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: abd74e46ad5ff4ccc23ab5e7dd0970aae65787cab24ecde7cda3a5b82aee3601
+    path: research/private/bundled/c66f155090eb2d68/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

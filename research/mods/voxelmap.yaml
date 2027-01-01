@@ -1,0 +1,152 @@
+schema: 2
+id: voxelmap
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of voxelMap.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 99364942c9b37b1159d55483cabdf8f5544690e0230aa4087ff1a42aa34f74ff
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of mod_voxelMap_1.4.9_for_1.6.4.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 92bcc14198a87de91e7e72f02d9cf6a2480b50ceb25b5db35da94cd3fb7d7102
+    notes: No descriptive text found.
+  D1:
+    title: litemod.json, from mod_voxelMap_1.4.9_for_1.6.4.litemod
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 768640b5715f97e8ba4b06f123f56e3a126f74a9edc9d092758e37115f893f6c
+    path: research/private/bundled/92bcc14198a87de9/litemod.json
+  B3:
+    title: Static inspection of mod_voxelMap_1.5.19_for_1.7.10.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6f8187876ac2be2a2252f3d4fd140091d1e38877185576e665f32892de6a89b6
+    notes: No descriptive text found.
+  D2:
+    title: litemod.json, from mod_voxelMap_1.5.19_for_1.7.10.litemod
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 02e339fcff41077163231d0b77ed45ceeca1001ea5d35223f53c7609560e4267
+    path: research/private/bundled/6f8187876ac2be2a/litemod.json
+  B4:
+    title: Static inspection of mod_voxelMap_1.6.15_for_1.7.10.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 844b4ced0af6eb6c68a5a1393a8da002377f509e01b5d3dfbb5f3c8820a8a77f
+    notes: No descriptive text found.
+  D3:
+    title: litemod.json, from mod_voxelMap_1.6.15_for_1.7.10.litemod
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66010733eb1a0739e028d698c2fd65fa9a59643f4e769bf20d58c902ff256053
+    path: research/private/bundled/844b4ced0af6eb6c/litemod.json
+  B5:
+    title: Static inspection of mod_voxelMap_1.6.17_for_1.7.10.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0eceec3d8d66094abef6b74f5f50e7e06abcce9d15fe009d208f9c344b6309d0
+    notes: No descriptive text found.
+  D4:
+    title: litemod.json, from mod_voxelMap_1.6.17_for_1.7.10.litemod
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dc89b2dcd87a9acf0369e77ebe72c0d39acf9dc04cf3a5e51f32cd223642942d
+    path: research/private/bundled/0eceec3d8d66094a/litemod.json
+  B6:
+    title: Static inspection of mod_voxelMap_1.7.0b_for_1.7.10.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 58b8265643ea6bc5e7a596bc6722ab819d83a558f83c14779478a2aee5f4cbee
+    notes: No descriptive text found.
+  D5:
+    title: litemod.json, from mod_voxelMap_1.7.0b_for_1.7.10.litemod
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 733a693c3380e96b03a60e87feaa88663a5aa03ad7512dcc64fa6b9f1e5322d2
+    path: research/private/bundled/58b8265643ea6bc5/litemod.json
+  B7:
+    title: Static inspection of voxelmapNoRadar-1.7.10-1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 07d44f165e1820b137de33a633e78266d7ac01e33eb64f04836b215a59447720
+    notes: 'Version in the code: 1.7.10. Mod ID: voxelmap. Uses Forge.'
+  D6:
+    title: mcmod.info, from voxelmapNoRadar-1.7.10-1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 66fcec27684921f6c8cca8979998be375251a9585e79f12c85c367fa56bf6d21
+    path: research/private/bundled/07d44f165e1820b1/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

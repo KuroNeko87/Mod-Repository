@@ -1,0 +1,79 @@
+schema: 2
+id: enhanced-inventories
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of EnhancedInventories-1.7.10-1.1.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8a361b19cec76210bec9455a221c6107e294f676699aa5c70a8818e92277baef
+    notes: 'Version in the code: 1.7.10-1.1.9. Mod ID: EnhancedInventories. Uses Forge.'
+  D1:
+    title: mcmod.info, from EnhancedInventories-1.7.10-1.1.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 92cb5cafc38bdfacb5e14ee9e93c8ddebb8c445e7b8508f549cdedc5460d46ff
+    path: research/private/bundled/8a361b19cec76210/mcmod.info
+  B2:
+    title: Static inspection of EnhancedInventories-1.7.10-1.1.11.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dc1fde3aa52088feb5c06d075b9b8bf6d295259592f045665b881120a7775061
+    notes: 'Version in the code: 1.7.10-1.1.11. Mod ID: EnhancedInventories. Uses Forge.'
+  D2:
+    title: mcmod.info, from EnhancedInventories-1.7.10-1.1.11.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1db86d24be4d8986c857871256016a55b225b4cf7ab3c7263e81c1ef1892449a
+    path: research/private/bundled/dc1fde3aa52088fe/mcmod.info
+  B3:
+    title: Static inspection of EnhancedInventories-1.7.10-1.1.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 877328b3fe5837d7b3d465bbd525ffea382cf348f753b3956b5e088cb735af7c
+    notes: 'Version in the code: 1.7.10-1.1.8. Mod ID: EnhancedInventories. Uses Forge.'
+  D3:
+    title: mcmod.info, from EnhancedInventories-1.7.10-1.1.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 14aff1e7a54f14ad75f7f1864f125ffa1897d507b7438b25774d789fa526e490
+    path: research/private/bundled/877328b3fe5837d7/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

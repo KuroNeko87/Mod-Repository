@@ -1,0 +1,109 @@
+schema: 2
+id: ichunutil
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of iChunUtil1.0.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8c5c1e3f4f68313fe66a6d1044493ce24538da1ad67331e0e97ec7006bbb398b
+    notes: 'Version in the code: 1.0.1. Mod ID: iChunUtil. Declares: required-after:Forge@[7.7.0.582,). Uses Forge.'
+  D1:
+    title: mcmod.info, from iChunUtil1.0.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c9f9b3b5a3787ba4782f403e99dfb9b96d290d5bfc020d7a4a802c5752e86717
+    path: research/private/bundled/8c5c1e3f4f68313f/mcmod.info
+  B2:
+    title: Static inspection of iChunUtil2.4.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a0893a585af28f8d8b087af6e37633310131d591ca19c08e170ea13cd16b7730
+    notes: 'Version in the code: 2.4.0. Mod ID: iChunUtil. Declares: required-after:Forge@[9.10.0.810,). Uses Forge.'
+  D2:
+    title: mcmod.info, from iChunUtil2.4.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ed77e12bd052f99e3124aec84179ee12e5dfd4a786d1610b0224f06beeb50a92
+    path: research/private/bundled/a0893a585af28f8d/mcmod.info
+  B3:
+    title: Static inspection of iChunUtil-4.2.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 35e007551dc19dbcded8a0476e0cff20d34b42f4b71273772ac1b8382dd245c2
+    notes: 'Version in the code: 4.2.2. Mod ID: iChunUtil. Declares: required-after:Forge@[10.13.2.1291,). Uses
+      Forge.'
+  D3:
+    title: mcmod.info, from iChunUtil-4.2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b6be8852ce58754bb23e453837cd462ae7dc134b32b5e988d714dd25057fce36
+    path: research/private/bundled/35e007551dc19dbc/mcmod.info
+  B4:
+    title: Static inspection of iChunUtil-4.2.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 18236a63620280880ccac38f216c126573784bdd101f41e929f0bc92da057a6b
+    notes: 'Version in the code: 4.2.3. Mod ID: iChunUtil. Declares: required-after:Forge@[10.13.2.1291,). Uses
+      Forge.'
+  D4:
+    title: mcmod.info, from iChunUtil-4.2.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 729f40d0dc75a1dad2740a9dc7fae99353fc3231aab4edc73bc474b6ed1ab592
+    path: research/private/bundled/18236a6362028088/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

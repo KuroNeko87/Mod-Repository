@@ -1,0 +1,61 @@
+schema: 2
+id: archmagus
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Archmagus-1.7.10-0.6.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5ea4356b3dae9935f10ddea297a434030436a7ad117876edf9cd720387367c80
+    notes: 'Version in the code: 0.6.0. Mod ID: archmagus. Uses Forge.'
+  D1:
+    title: mcmod.info, from Archmagus-1.7.10-0.6.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9dc018e82d5d448fc1d55820514a5bf9991fa0e554f8bcf6e8c3a68355337101
+    path: research/private/bundled/5ea4356b3dae9935/mcmod.info
+  B2:
+    title: Static inspection of Archmagus-1.7.10-0.7.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0f09f4fa37d78381368c71865228607fbbd7f9c75b0ddbd90e42d6ff574b959c
+    notes: 'Version in the code: 0.7.0. Mod ID: archmagus. Uses Forge.'
+  D2:
+    title: mcmod.info, from Archmagus-1.7.10-0.7.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: aec9fd98684594001ed7297e411cd03e68189f0a603d2d7313f1927ca53b28f4
+    path: research/private/bundled/0f09f4fa37d78381/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

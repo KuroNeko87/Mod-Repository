@@ -1,0 +1,79 @@
+schema: 2
+id: torchtools
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of TorchTools-1.7.10-1.2.0.26.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 456a3d42c0124355897e3444133e129e284b178192c2f5b76479f77043f14a11
+    notes: 'Mod ID: TorchTools. Uses Forge.'
+  D1:
+    title: mcmod.info, from TorchTools-1.7.10-1.2.0.26.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5d9c901fa090c2cba22265a23d5a0b97e29cd269739f99d6e2161a881357b932
+    path: research/private/bundled/456a3d42c0124355/mcmod.info
+  D2:
+    title: LICENSE.txt, from TorchTools-1.7.10-1.2.0.26.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6a3d47ff25897d1f9bdcade316bba6c0b809b9c73a4447bc27f0bb2af5781973
+    path: research/private/bundled/456a3d42c0124355/LICENSE.txt
+  B2:
+    title: Static inspection of TorchTools-1.7.10-1.2.0.27.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3415216135d8e6aa09aa32d5113f02e11fd68b9e4b995af30467b95ceb25b915
+    notes: 'Mod ID: TorchTools. Uses Forge.'
+  D3:
+    title: mcmod.info, from TorchTools-1.7.10-1.2.0.27.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 63eb924c7730f67e8b41778842a9c88b6fea5899f29ae61dbabfad50751b387c
+    path: research/private/bundled/3415216135d8e6aa/mcmod.info
+  D4:
+    title: LICENSE.txt, from TorchTools-1.7.10-1.2.0.27.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6a3d47ff25897d1f9bdcade316bba6c0b809b9c73a4447bc27f0bb2af5781973
+    path: research/private/bundled/3415216135d8e6aa/LICENSE.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

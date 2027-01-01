@@ -37,10 +37,37 @@ sources:
     rights: private-research
     url: https://www.curseforge.com/minecraft/modpacks/full-retro
     notes: Compiled years later by the pack maker, Rsge.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B2:
+    title: Static inspection of DoggyTalents223.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ba23976cc3cea033c4c2f16975d754c789ab656c05754f0340bb3ef57e38465e
+    notes: 'Version text: 1.2.5. Uses ModLoader.'
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

@@ -1,0 +1,44 @@
+schema: 2
+id: peacefulhelper
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of PeacefulHelper v1.0.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: eb5453eed8e5f22e2e0c1a8ef69cd9928d99a805daf6bfd1397852687afc5b38
+    notes: Contains Minecraft classes td.
+  D1:
+    title: README.txt, from PeacefulHelper v1.0.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d9ed018ab5f368f810c66a720a79f0be606700e54a7bf3c8b3c15acc610346c9
+    path: research/private/bundled/eb5453eed8e5f22e/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: arcane-ascension-2
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of aa2-1.7.10-PR-8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8d40418e3ac46631c12946bb891050f4f10d5cd57a04c4922f12bc03b9705d61
+    notes: 'Version in the code: PR-8. Mod ID: aa2. Uses Forge.'
+  D1:
+    title: mcmod.info, from aa2-1.7.10-PR-8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bd89765452b2ee76a8c764ee671e1f082bc55df8c1dd518484caec8bf48944e8
+    path: research/private/bundled/8d40418e3ac46631/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

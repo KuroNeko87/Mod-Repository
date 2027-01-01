@@ -1,0 +1,88 @@
+schema: 2
+id: hardcore-wither
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Hardcore Wither-1.7.10-1.0.0-3-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0008c8f010299e72f33adcdfbfd81720352280ca8129ba457fed34f1338bf2df
+    notes: 'Version in the code: 1.0.0. Mod ID: hardcorewither. Declares: after:TConstruct. Uses Forge.'
+  D1:
+    title: mcmod.info, from Hardcore Wither-1.7.10-1.0.0-3-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5be21a6dd5be561dec0a7e1c45c5a485591964b3c0cb2ae93241d030c4384b91
+    path: research/private/bundled/0008c8f010299e72/mcmod.info
+  B2:
+    title: Static inspection of Hardcore Wither-1.7.10-1.0.1-4-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7bad088fbb689c7568fe474c81fe84304bec999266770cbbb0a67e28680ce7b2
+    notes: 'Version in the code: 1.0.1. Mod ID: hardcorewither. Declares: after:TConstruct. Uses Forge.'
+  D2:
+    title: mcmod.info, from Hardcore Wither-1.7.10-1.0.1-4-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7de315e0516dd702777401300b2ce27d121e252a090f682059d250e9c7caa5ec
+    path: research/private/bundled/7bad088fbb689c75/mcmod.info
+  B3:
+    title: Static inspection of Hardcore Wither-1.7.10-1.1.3-21-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9031d1cf2e35835a0a63d0d6e7e23da954f08b771d7bd9ef7550d905c73cf64a
+    notes: 'Version in the code: 1.1.3. Mod ID: hardcorewither. Declares: after:TConstruct. Uses Forge.'
+  D3:
+    title: mcmod.info, from Hardcore Wither-1.7.10-1.1.3-21-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4ca15eb233aeb114d6f2547def386862f30375c01f4912aab7182d00fcc09a13
+    path: research/private/bundled/9031d1cf2e35835a/mcmod.info
+  mr:
+    title: 'Modrinth: Hardcore Wither'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/hardcore-wither
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

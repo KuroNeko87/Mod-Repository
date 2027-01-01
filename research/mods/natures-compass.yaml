@@ -1,0 +1,52 @@
+schema: 2
+id: natures-compass
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of NaturesCompass-1.7.10-1.3.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4dab9da15163ea2592f689f32080eac1ce5b3c5ea23c88450b96c1c99b091aeb
+    notes: 'Version in the code: 1.3.1. Mod ID: naturescompass. Uses Forge.'
+  D1:
+    title: mcmod.info, from NaturesCompass-1.7.10-1.3.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1aa842e90c3b9cda7b5c50e650bd7954c3333bc0072b4645c74fbb499f08d9f8
+    path: research/private/bundled/4dab9da15163ea25/mcmod.info
+  mr:
+    title: 'Modrinth: Nature''s Compass'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/natures-compass
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

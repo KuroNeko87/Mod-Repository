@@ -1,0 +1,61 @@
+schema: 2
+id: waystones
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Waystones-mc1.7.10-1.0.12.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1df803b6ee61661428e3a964be862ea4f8cd0ca20712df2cffd972581a04aa93
+    notes: 'Mod ID: waystones. Uses Forge.'
+  D1:
+    title: mcmod.info, from Waystones-mc1.7.10-1.0.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2cfdf2b8d0d9d2766c728e01d2137a2affbc83e754f7e0568028a0ac48f1c7ff
+    path: research/private/bundled/1df803b6ee616614/mcmod.info
+  B2:
+    title: Static inspection of Waystones_Jawsawn_Fork-mc1.7.10-1.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8be0a1ff15eb4393b0f34a62ae840c9451f6e81935be0e28f85e1c73e464f835
+    notes: 'Mod ID: waystones. Uses Forge.'
+  D2:
+    title: mcmod.info, from Waystones_Jawsawn_Fork-mc1.7.10-1.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a14be83103fcc06dee18000a4fc98e1ebecf37b47ff1525f653bc3638582c462
+    path: research/private/bundled/8be0a1ff15eb4393/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

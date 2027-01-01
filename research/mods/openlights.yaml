@@ -1,0 +1,66 @@
+schema: 2
+id: openlights
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of OpenLights-0.1.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 27c038c2ada921377e0f40c2547fd4ac09c523f9baa8ae3db8cc44d4aefa53e4
+    notes: 'Version in the code: 0.1.0.0. Mod ID: openlights. Declares: after:OpenComputers. Uses Forge.'
+  D1:
+    title: mcmod.info, from OpenLights-0.1.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e02566acbea31ada8776da981d2da7aa1a3ff659a3e648c6a600c636ab3fb7d
+    path: research/private/bundled/27c038c2ada92137/mcmod.info
+  B2:
+    title: Static inspection of OpenLights-MC1.7.10-OC1.4-0.1.0.22.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 533c03799a9113c29a1d1cd63720c099aeb12442c7196fc64eb3c6833eeedbea
+    notes: 'Version in the code: 0.1.0.22. Mod ID: openlights. Declares: after:OpenComputers. Uses Forge.'
+  D2:
+    title: mcmod.info, from OpenLights-MC1.7.10-OC1.4-0.1.0.22.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e75f447cba4f3ff6aa7105b02bf3e232f2ed20b5c7b0a57bafdf098a6e1125b0
+    path: research/private/bundled/533c03799a9113c2/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

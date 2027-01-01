@@ -1,0 +1,1369 @@
+schema: 2
+id: growthcraft
+record_level: full
+name:
+  value: Growthcraft
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'Farming and brewing: grapes, apples, hops, rice, bamboo and the cellar to process them.'
+people:
+- person: gwafu
+  role: author
+  claim:
+    value: Gwafu
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: open-source
+  claim:
+    value: MIT License
+    confidence: confirmed
+    direct:
+    - D20
+relations: []
+external_ids: {}
+releases:
+- id: '4.2'
+  version:
+    value: '4.2'
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: about 2013-06-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7a32fdab6181e682df38554b9a701b01e356f284024c83b2747e73361f14f576
+    original_names:
+    - growthcraft-apples-1.5.2-4.2.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: '1.2'
+  version:
+    value: '1.2'
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  released:
+    value: about 2013-06-30
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 7e02babec0f49687547d75e73496e37944057ab3837ccb81f086ed92ed0bcbbb
+    original_names:
+    - growthcraft-bamboo-1.5.2-1.2.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: '2.1'
+  version:
+    value: '2.1'
+    confidence: confirmed
+    direct:
+    - D6
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D6
+    indirect:
+    - F1
+  released:
+    value: about 2013-06-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 0de1def75a333bd7608fc9d1c2d40d22d439659ea87f76ffb52f44d33be20fe5
+    original_names:
+    - growthcraft-core-1.5.2-2.1.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: ca4594d0d93dc4395845d07d7070c2400601a22f724cd2c4f9f4e1d793310639
+    original_names:
+    - growthcraft-core-cellar-1.5.2-2.1.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: '4.3'
+  version:
+    value: '4.3'
+    confidence: confirmed
+    direct:
+    - D9
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D9
+    indirect:
+    - F1
+  released:
+    value: about 2013-06-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B5
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B5
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B5
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 07577053d1627b543afac935bf7eaed05787a17230b957d1bc55c918114a5c29
+    original_names:
+    - growthcraft-fishnet-1.5.2-4.3.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: '5.4'
+  version:
+    value: '5.4'
+    confidence: confirmed
+    direct:
+    - D11
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D11
+    indirect:
+    - F1
+  released:
+    value: about 2013-06-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B6
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B6
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B6
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a7550ab0534678cbf4331e43d8f1a0734c15d8e63e4360b5be3641bd6362dca6
+    original_names:
+    - growthcraft-flowers-1.5.2-5.4.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: '5.1'
+  version:
+    value: '5.1'
+    confidence: confirmed
+    direct:
+    - D13
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D13
+    indirect:
+    - F1
+  released:
+    value: about 2013-06-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 6db4028ba3f6a9915b6bbff01e9ceab172b00d0af4463f4223c9e67ea98cbab9
+    original_names:
+    - growthcraft-grapes-1.5.2-5.1.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: '3.1'
+  version:
+    value: '3.1'
+    confidence: confirmed
+    direct:
+    - D15
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D15
+    indirect:
+    - F1
+  released:
+    value: about 2013-06-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B8
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B8
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B8
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 978100e396cffa705e5440d8a9898f3b5ed2e8c426586b2115115114102a016d
+    original_names:
+    - growthcraft-hops-1.5.2-3.1.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: '1.1'
+  version:
+    value: '1.1'
+    confidence: confirmed
+    direct:
+    - D17
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.5.2
+    confidence: confirmed
+    direct:
+    - D17
+    indirect:
+    - F1
+  released:
+    value: about 2013-06-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B9
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B9
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B9
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 55164239e3b6334cf2d0385b1e4902e875e855325be821d29a6e816898ca3c9f
+    original_names:
+    - growthcraft-rice-1.5.2-1.1.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.5.2 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 2.6.2
+  version:
+    value: 2.6.2
+    confidence: confirmed
+    direct:
+    - D19
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D19
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B10
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B10
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B10
+  - mod: applecore
+    claim:
+      value: Required ([1.3.0,))
+      confidence: confirmed
+      direct:
+      - B10
+  - mod: forestry
+    claim:
+      value: Required ([4.2.8,))
+      confidence: confirmed
+      direct:
+      - B10
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D20
+  files:
+  - sha256: 17fe26cbaa5480011ac6f2d1b7d882f54fbac87a102b0fd68226962f73aad7e1
+    original_names:
+    - growthcraft-1.7.10-2.6.2-complete.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 2.6.3
+  version:
+    value: 2.6.3
+    confidence: confirmed
+    direct:
+    - D22
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D22
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B11
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B11
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B11
+  - mod: applecore
+    claim:
+      value: Required ([1.3.0,))
+      confidence: confirmed
+      direct:
+      - B11
+  - mod: forestry
+    claim:
+      value: Required ([4.2.8,))
+      confidence: confirmed
+      direct:
+      - B11
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D20
+  files:
+  - sha256: 58da2ea654a787fe2e03482c58b3708e13d8e53277623e191e81e799d37362f1
+    original_names:
+    - growthcraft-1.7.10-2.6.3-complete.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 2.7.0
+  version:
+    value: 2.7.0
+    confidence: confirmed
+    direct:
+    - D25
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D25
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B12
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B12
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B12
+  - mod: applecore
+    claim:
+      value: Required ([1.3.0,))
+      confidence: confirmed
+      direct:
+      - B12
+  - mod: forestry
+    claim:
+      value: Required ([4.2.8,))
+      confidence: confirmed
+      direct:
+      - B12
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D20
+  files:
+  - sha256: e58e302129cd3998f0cd8cc2a468de1e239bd9105b386aef55a6973f53b8699a
+    original_names:
+    - growthcraft-1.7.10-2.7.0-complete.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 2.7.3
+  version:
+    value: 2.7.3
+    confidence: confirmed
+    direct:
+    - D28
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D28
+    indirect:
+    - F1
+  released:
+    value: about 2023-03-29
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B13
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B13
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B13
+  - mod: applecore
+    claim:
+      value: Required ([1.3.0,))
+      confidence: confirmed
+      direct:
+      - B13
+  - mod: forestry
+    claim:
+      value: Required ([4.2.8,))
+      confidence: confirmed
+      direct:
+      - B13
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D20
+  files:
+  - sha256: fcb7409ea0026e33dc17ce5cfb9285a7c9320552021c5c1daec65daece4e0399
+    original_names:
+    - growthcraft-1.7.10-2.7.3-complete.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 2.4.0
+  version:
+    value: 2.4.0
+    confidence: confirmed
+    direct:
+    - B14
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - B14
+  released:
+    value: about 2015-12-31
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B14
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B14
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B14
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D20
+  files:
+  - sha256: 6134eec408bee8a7739492fb1b67396ad161effde52b2d4588c17eb6a10f31a7
+    original_names:
+    - growthcraft-1.7.10.2.4.0-bundle.zip
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 2.1.0
+  version:
+    value: 2.1.0
+    confidence: confirmed
+    direct:
+    - D29
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D29
+    indirect:
+    - F1
+  released:
+    value: about 2014-07-15
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B15
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B15
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B15
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D20
+  files:
+  - sha256: b80e839601530083f174ce44caa4f3fc315b5770a2acc2ac13373633dce44ef4
+    original_names:
+    - growthcraft-bamboo-1.7.10-2.1.0.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 8e280c14b410457b9262f69936cc10aae67dc6182b9173eb53e020ae052a9e36
+    original_names:
+    - growthcraft-grapes-1.7.10-2.1.0.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 38775b41f49129f0e798baf14dfa1a6ebfa20e03a55aa86c11bb0dc1581dec66
+    original_names:
+    - growthcraft-hops-1.7.10-2.1.0.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 2.1.0b
+  version:
+    value: 2.1.0b
+    confidence: confirmed
+    direct:
+    - D30
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D30
+    indirect:
+    - F1
+  released:
+    value: about 2015-07-05
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B16
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B16
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B16
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D20
+  files:
+  - sha256: b5e6851008a791a2b6c10e7f39147b1637ea69ff8a0ec5f5054fdc9afedce40e
+    original_names:
+    - growthcraft-cellar-1.7.10-2.1.0b.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 2.1.0a
+  version:
+    value: 2.1.0a
+    confidence: confirmed
+    direct:
+    - D31
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D31
+    indirect:
+    - F1
+  released:
+    value: about 2014-07-15
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B17
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B17
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B17
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D20
+  files:
+  - sha256: ab2cf2247420af5c4424700e1c316f12126bcc968f5888e32feb5d8f75710cfa
+    original_names:
+    - growthcraft-core-1.7.10-2.1.0a.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: 65eb28c0743b811d63ac262294b963a45a92b2ff98900ed298d9c6ae7afa5a9f
+    original_names:
+    - growthcraft-rice-1.7.10-2.1.0a.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+aliases:
+- GrowthCraft Apples
+- GrowthCraft Bamboo
+- GrowthCraft Core
+- 'GrowthCraft Core: Cellar'
+- GrowthCraft Fishnet
+- GrowthCraft Flowers
+- GrowthCraft Grapes
+- GrowthCraft Hops
+- GrowthCraft Rice
+- Growthcraft Bamboo
+- Growthcraft Cellar
+- Growthcraft Grapes
+categories:
+- Food
+links:
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/topic/1510394-/
+  state: not-opened
+- type: link-in-the-file
+  url: http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/wip-mods/2505072-growthcraft-community-edition-proper-1-7-10
+  state: not-opened

@@ -1,0 +1,52 @@
+schema: 2
+id: the-spice-of-life-carrot-edition
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SpiceOfLife-2.2.3-carrot.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6849b96a32095f82eb13af781bbee9f8de47003201a3c10c23b1145e7fd344e6
+    notes: 'Version in the code: 2.2.3-carrot. Mod ID: SpiceOfLife. Declares: required-after:AppleCore. Uses Forge.'
+  D1:
+    title: mcmod.info, from SpiceOfLife-2.2.3-carrot.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d1637cc8d48329254f927a838ac7923403c2c9c9e4321e52bb029847c2240c79
+    path: research/private/bundled/6849b96a32095f82/mcmod.info
+  mr:
+    title: 'Modrinth: Spice of Life - Carrot Edition - Unofficial 1.7.10'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/spice-of-life-carrot-edition-unofficial
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

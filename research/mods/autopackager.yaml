@@ -1,0 +1,61 @@
+schema: 2
+id: autopackager
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of autopackager-1.5.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 004fc54dcad016c0580915316128f7e14d017ff60e59aa66305cdef021419239
+    notes: 'Mod ID: autopackager. Uses Forge.'
+  D1:
+    title: mcmod.info, from autopackager-1.5.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c021d4348ce02f2a37bbba52b8fb1d6a189b5f19fed30e5cd7a30986f7c4c2db
+    path: research/private/bundled/004fc54dcad016c0/mcmod.info
+  B2:
+    title: Static inspection of autopackager-1.5.9a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e2e5250aef06d7e3644ce8bbbbf23f7730299eb21f92af1998a8a1003261667e
+    notes: 'Mod ID: autopackager. Uses Forge.'
+  D2:
+    title: mcmod.info, from autopackager-1.5.9a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9fdb0c784b8e723d5b2ae7fd9bbbea18e865ead07f9f9cd3480a839433d7ec4e
+    path: research/private/bundled/e2e5250aef06d7e3/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

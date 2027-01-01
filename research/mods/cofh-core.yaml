@@ -1,0 +1,208 @@
+schema: 2
+id: cofh-core
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of CoFHCore.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a45cecc8bb559a6bd536bb7d66893caa2b9eb82ef8e3fc6676c7ed38063c99ce
+    notes: 'Version in the code: 1.4.7.3. Mod ID: CoFHCore. Declares: required-after:Forge. Uses Forge.'
+  D1:
+    title: mcmod.info, from CoFHCore.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 983e96433e3cf932ff15860cbd518e51c9c58d19b5b63dd6c82125c39aa3ad62
+    path: research/private/bundled/a45cecc8bb559a6b/mcmod.info
+  B2:
+    title: Static inspection of CoFHCore-1.5.2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ffb65d8b6520a4368c72f4f14d456ff69752265d1be5a0d85dc61a2f292916db
+    notes: 'Version in the code: 1.5.2.4. Mod ID: CoFHCore. Uses Forge.'
+  D2:
+    title: mcmod.info, from CoFHCore-1.5.2.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b53672b9ca5c162c32cec4454125a689557d7ea8357780151563c0bdfa1d6eda
+    path: research/private/bundled/ffb65d8b6520a436/mcmod.info
+  B3:
+    title: Static inspection of CoFHCore-2.0.0.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dca4d8e39cd9231f5b39bca6653e15997f022b16d8c9e13edd063ee62a97fd1f
+    notes: 'Version in the code: 2.0.0.5. Mod ID: CoFHCore. Uses Forge.'
+  D3:
+    title: mcmod.info, from CoFHCore-2.0.0.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4985a8d0a14ec17555a631b26fc1897a27f98b054f61dec318ae6f5a10aca24d
+    path: research/private/bundled/dca4d8e39cd9231f/mcmod.info
+  B4:
+    title: Static inspection of CoFHCore-[1.7.10]3.0.3-303.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 09a5dae689d48fde66cae9108250fde903b42a6699a03ebf19dd462357fd812b
+    notes: 'Version in the code: 1.7.10R3.0.3. Mod ID: CoFHCore. Declares: required-after:Forge@[10.13.3.1448,10.14);.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from CoFHCore-[1.7.10]3.0.3-303.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 808b85330593e0c679ad968cbd4f9f1d521d97dc0006a9b28fdaa6d1224b46ba
+    path: research/private/bundled/09a5dae689d48fde/mcmod.info
+  B5:
+    title: Static inspection of CoFHCore-[1.7.10]3.0.4B1-308.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 75b03631d17bdd5f6c03d25730a3086e5f6059321fe5b4bc5688ad53ecd7e109
+    notes: 'Version in the code: 1.7.10R3.0.4B1. Mod ID: CoFHCore. Declares: required-after:Forge@[10.13.3.1448,10.14);.
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from CoFHCore-[1.7.10]3.0.4B1-308.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 326fd4c16244c2796f3d9b18ff26640c0c72e8ec6b20263709f40f66d8c38dad
+    path: research/private/bundled/75b03631d17bdd5f/mcmod.info
+  B6:
+    title: Static inspection of CoFHCore-[1.7.10]3.1.0-323.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fa49fa8e0ba5d97166ccdab2ff675c879407cb6bd2020e7ba14fb158b150cad9
+    notes: 'Version in the code: 1.7.10R3.1.0. Mod ID: CoFHCore. Declares: required-after:Forge@[10.13.4.1448,10.14);.
+      Uses Forge.'
+  D6:
+    title: mcmod.info, from CoFHCore-[1.7.10]3.1.0-323.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b5131cbfd124b3db5e0f1bafeeb48d18243f5cd9e045d53d2c93bc72f1b4f136
+    path: research/private/bundled/fa49fa8e0ba5d971/mcmod.info
+  B7:
+    title: Static inspection of CoFHCore-[1.7.10]3.1.1-324.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e9b52d6f5f1bd8c8d85b0de97433dc8150c07488eb4a2c0c7be875ae4b97931e
+    notes: 'Version in the code: 1.7.10R3.1.1. Mod ID: CoFHCore. Declares: required-after:Forge@[10.13.4.1448,10.14);.
+      Uses Forge.'
+  D7:
+    title: mcmod.info, from CoFHCore-[1.7.10]3.1.1-324.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a0c94a039d55e61973a75852f6a782ca88aac160b241aafafc338f2e9e73e729
+    path: research/private/bundled/e9b52d6f5f1bd8c8/mcmod.info
+  B8:
+    title: Static inspection of CoFHCore-[1.7.10]3.1.3-327.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bc4e2143ec4b0cdb7da624c2e13688a5fd40e2cd99e0628dbf1799d9cd0d7921
+    notes: 'Version in the code: 1.7.10R3.1.3. Mod ID: CoFHCore. Declares: required-after:Forge@[10.13.4.1448,10.14);.
+      Uses Forge.'
+  D8:
+    title: mcmod.info, from CoFHCore-[1.7.10]3.1.3-327.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 918f0fb47a20c90e309fe23b2d9286b65bc30bbde55b3c2d9f48ef162a249457
+    path: research/private/bundled/bc4e2143ec4b0cdb/mcmod.info
+  B9:
+    title: Static inspection of CoFHCore-[1.7.10]3.1.4-329.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: acefa71392eff745dcfd6d6d5e49b6586e2e4e103d1260f4674f622152ef6f60
+    notes: 'Version in the code: 1.7.10R3.1.4. Mod ID: CoFHCore. Declares: required-after:Forge@[10.13.4.1448,10.14);.
+      Uses Forge.'
+  D9:
+    title: mcmod.info, from CoFHCore-[1.7.10]3.1.4-329.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6194b284c53aca467021353df79a2dff5d813aa926c9098ca79d1eb9c4c28684
+    path: research/private/bundled/acefa71392eff745/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

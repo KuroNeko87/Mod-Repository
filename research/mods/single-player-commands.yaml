@@ -1,0 +1,80 @@
+schema: 2
+id: single-player-commands
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of SinglePlayerCommands-MC1.2.5_V3.2.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a81fe41aa7e9f1ebcc13a114e12b5c1688c0ed92514d547be3585ba06542af15
+    notes: 'Contains Minecraft classes vq. Packed inside: WorldEdit.jar.'
+  D1:
+    title: readme.txt, from SinglePlayerCommands-MC1.2.5_V3.2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 02e0523dd31355769e67d53a0eedfa67a62513980b9ad99d57801b356c6d0a99
+    path: research/private/bundled/a81fe41aa7e9f1eb/readme.txt
+  D2:
+    title: terms.txt, from SinglePlayerCommands-MC1.2.5_V3.2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7a5272bd284c2861b87ce677677e1297a37808379e744672a32bd99ae82c9f18
+    path: research/private/bundled/a81fe41aa7e9f1eb/terms.txt
+  B2:
+    title: Static inspection of SinglePlayerCommands-MC1.2.5_V3.2.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a1019f934d61d1d3f21628d88da179ceed62802936597ac69c163936bdcdd8b4
+    notes: 'Contains Minecraft classes vq. Packed inside: WorldEdit.jar.'
+  D3:
+    title: readme.txt, from SinglePlayerCommands-MC1.2.5_V3.2.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 02e0523dd31355769e67d53a0eedfa67a62513980b9ad99d57801b356c6d0a99
+    path: research/private/bundled/a1019f934d61d1d3/readme.txt
+  mc:
+    title: 'MCArchive: singleplayercommands'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/singleplayercommands
+    group: mcarchive
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,6 +1,6 @@
 # Legacy Mod Archive
 
-An independent, noncommercial archive that preserves the history of Minecraft modding, starting with Minecraft 1.2.5. Maintained by KuroNeko87.
+An independent, noncommercial archive that preserves the history of Minecraft modding, covering Minecraft 1.2.5, 1.4.7, 1.5.2, 1.6.4 and 1.7.10. Maintained by KuroNeko87.
 
 This repository holds the catalog, the research, the tools and the website. It holds no mod files; those will live in a separate repository.
 
@@ -32,7 +32,7 @@ This repository holds the catalog, the research, the tools and the website. It h
 
 ## License
 
-The tools and website code are MIT. The catalog, research ledgers and inventory are CC0. See [LICENSE](LICENSE). Neither covers any mod, artwork or original document.
+The tools and website code are MIT. The catalog, research ledgers and inventory are CC0. See [LICENSE](LICENSE). Neither covers any mod, artwork or original document, nor the short quotes from authors' own descriptions, which stay theirs.
 
 ## Ownership
 

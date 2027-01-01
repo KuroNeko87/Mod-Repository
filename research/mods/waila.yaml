@@ -1,0 +1,116 @@
+schema: 2
+id: waila
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Waila_1.0.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f99bb8e3358ee1e0577e8cac0ca90d5b845952aa4c6f596b0cc6df33219d4da1
+    notes: 'Version in the code: 1.0.0. Mod ID: Waila. Uses Forge.'
+  D1:
+    title: mcmod.info, from Waila_1.0.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d03393e717ac99cfda103fd2e640af2a56d050580ce512cffdb6edc22545dd0a
+    path: research/private/bundled/f99bb8e3358ee1e0/mcmod.info
+  B2:
+    title: Static inspection of Waila_1.5.2a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9edbfce97618a9eb78f8b8e1cc8025fbd5084d9f5ab30444dcc81d0ccc15eff4
+    notes: 'Version in the code: 1.5.2a. Mod ID: Waila. Declares: required-after:NotEnoughItems. Uses Forge.'
+  D2:
+    title: LICENSE.txt, from Waila_1.5.2a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6976c88ee62b19950a70022bd8fbcc51f576fd9d7753fb3b8d10a485c624a389
+    path: research/private/bundled/9edbfce97618a9eb/LICENSE.txt
+  D3:
+    title: mcmod.info, from Waila_1.5.2a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9c8ca9c44db093aef9d6ee653a00e8dd613147f67cd38b362d63462562283492
+    path: research/private/bundled/9edbfce97618a9eb/mcmod.info
+  D4:
+    title: LICENSE-2.0.txt, from Waila_1.5.2a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    path: research/private/bundled/9edbfce97618a9eb/au/LICENSE-2.0.txt
+  B3:
+    title: Static inspection of Waila-1.5.10_1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 44423d7c43bde9274e1dbc1b00d6bd14ec7cb2572326eeefa9c6dd6fab47930b
+    notes: 'Version in the code: 1.5.10. Mod ID: waila. Declares: after:NotEnoughItems@[1.0.4.0,). Uses Forge.'
+  D5:
+    title: mcmod.info, from Waila-1.5.10_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9ac5c9fc9b8241429e822386d8d8a8442290c3df10a9dd133abaaaec96ca6681
+    path: research/private/bundled/44423d7c43bde927/mcmod.info
+  D6:
+    title: LICENSE.txt, from Waila-1.5.10_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b23dec4d09a070a40e3572aac8a3f51799a24c9117d5f87974925adc3ccf2982
+    path: research/private/bundled/44423d7c43bde927/LICENSE.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

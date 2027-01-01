@@ -1,0 +1,118 @@
+schema: 2
+id: neat
+record_level: full
+name:
+  value: Neat
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Minimalistic Functional Unit Plates for the modern Minecrafter"'
+people:
+- person: vazkii
+  role: author
+  claim:
+    value: Vazkii
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: explicit-permission
+  claim:
+    value: CC-BY-NC-SA-3.0
+    confidence: probable
+    direct:
+    - mr
+    note: License shown on Modrinth today; the terms at the time of release may have differed.
+relations: []
+external_ids:
+  modrinth:
+    slug: neat
+    url: https://modrinth.com/mod/neat
+releases:
+- id: '1.0'
+  version:
+    value: '1.0'
+    confidence: probable
+    direct:
+    - D1
+    indirect:
+    - F1
+    note: The file name gives the full number; the mod itself says 1.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: explicit-permission
+    claim:
+      value: CC-BY-NC-SA-3.0
+      confidence: probable
+      direct:
+      - mr
+      note: License shown on Modrinth today; the terms at the time of release may have differed.
+  files:
+  - sha256: 40431f50a6dd02164a14e05f1422ead34e5a7f54a44f7feff475c4334a1be278
+    original_names:
+    - Neat 1.0-1.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/neat/version/NOwFHZBU
+      hash: sha1:efb6219d83e6ec1fdb5a9625acc79b1fad723248
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+categories:
+- Utility
+links:
+- type: link-in-the-file
+  url: http://www.vazkii.us
+  state: not-opened
+- type: source-code
+  url: https://github.com/VazkiiMods/Neat/
+  state: not-opened

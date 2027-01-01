@@ -1,0 +1,139 @@
+schema: 2
+id: backpack
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of backpack-1.7.8-1.4.7.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b089bda901973ec40d72163c14c72d172661cf0007f1995e1031cf55c9420099
+    notes: 'Version in the code: 1.7.8. Mod ID: Backpack. Uses Forge.'
+  D1:
+    title: LICENSE.txt, from backpack-1.7.8-1.4.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/b089bda901973ec4/LICENSE.txt
+  D2:
+    title: mcmod.info, from backpack-1.7.8-1.4.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0196e77ec9ca48b2e6996af077b4cb21d31e904162d63b34dd81f6c491cec46d
+    path: research/private/bundled/b089bda901973ec4/mcmod.info
+  B2:
+    title: Static inspection of backpack-1.9.11-1.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ed328c4b12f532b1d1611e4deb9229191738e7d4b7ed0c140cb4c71d6ebfd059
+    notes: 'Version in the code: 1.9.11. Mod ID: Backpack. Uses Forge.'
+  D3:
+    title: LICENSE.txt, from backpack-1.9.11-1.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/ed328c4b12f532b1/LICENSE.txt
+  D4:
+    title: mcmod.info, from backpack-1.9.11-1.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 98ced1d316a95744a1e7de44e899aeee2f35d5947019099eab047b763f910ea9
+    path: research/private/bundled/ed328c4b12f532b1/mcmod.info
+  B3:
+    title: Static inspection of backpack-1.28.37-1.6.x.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1bede0ef50178d119102857a059b7492daf8e0675b663e32fa7eb128b69b5875
+    notes: 'Version in the code: 1.28.37. Mod ID: Backpack. Uses Forge.'
+  D5:
+    title: LICENSE.txt, from backpack-1.28.37-1.6.x.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 293c3061b3117b59622c9f331833d5f941eeffbd6ae73dff1ec9ec821b3cb38f
+    path: research/private/bundled/1bede0ef50178d11/LICENSE.txt
+  D6:
+    title: mcmod.info, from backpack-1.28.37-1.6.x.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 00dbe9492b7802a85f0c124e3f664c7a9a4cd78f527c690654b9f69037185be7
+    path: research/private/bundled/1bede0ef50178d11/mcmod.info
+  B4:
+    title: Static inspection of backpack-2.0.1-1.7.x.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fc35dc5886da434e11be07d923baa16741bc0d7ea0d81fb9989aa8ea96fd0143
+    notes: 'Version in the code: 2.0.1. Mod ID: Backpack. Uses Forge.'
+  D7:
+    title: mcmod.info, from backpack-2.0.1-1.7.x.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1632634bcad2b672afb752038a5483756f79102d2bb05052e2207621718ecf04
+    path: research/private/bundled/fc35dc5886da434e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

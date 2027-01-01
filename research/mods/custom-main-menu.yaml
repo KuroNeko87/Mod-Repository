@@ -1,0 +1,61 @@
+schema: 2
+id: custom-main-menu
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CustomMainMenu-MC1.7.10-1.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 61d2d8ffdfeb84b915e6256b880dc0a11191cbeb5bf20a530e97b9ab59cb3595
+    notes: 'Version in the code: 1.6. Mod ID: CustomMainMenu. Uses Forge.'
+  D1:
+    title: mcmod.info, from CustomMainMenu-MC1.7.10-1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f6fa4e37146b7afbddaf0449602a2abd6835a8ce8d1d6f16b1d753316218f80
+    path: research/private/bundled/61d2d8ffdfeb84b9/mcmod.info
+  B2:
+    title: Static inspection of CustomMainMenu-MC1.7.10-1.9.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6bf9159226ee1fd21741c72ede559bcc26045bf538d66cba398807fcb2187bbf
+    notes: 'Version in the code: 1.9.2. Mod ID: CustomMainMenu. Uses Forge.'
+  D2:
+    title: mcmod.info, from CustomMainMenu-MC1.7.10-1.9.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5ee53c72396153fd7a8f40b8b44fc21fdfdd49bbc93396a33726476dfd951374
+    path: research/private/bundled/6bf9159226ee1fd2/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -28,10 +28,223 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/smart-moving?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.5.2, 1.7.10.'
+  B2:
+    title: Static inspection of MC 1.2.5 - Smart Moving 9.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 324a30f8210ce933e810e83a1dd8e0a25e62eb452771b1161b9f35b6a5a55a56
+    notes: 'Uses ModLoader. Contains Minecraft classes adl, hu, ki, net/minecraft/client/Minecraft, oe, rk, vq.
+      Packed inside: Smart Moving Standalone Minecraft-adl-ki-rk.zip, Smart Moving Standalone hu-oe-vq.zip, Smart
+      Moving Client for ModLoader.zip.'
+  D1:
+    title: readme.txt, from MC 1.2.5 - Smart Moving 9.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bfbc60cb235343e6af72fee4e72a26bc5fc9567b81d80e3fda0f059565bb5467
+    path: research/private/bundled/324a30f8210ce933/readme.txt
+  D2:
+    title: changelog.txt, from MC 1.2.5 - Smart Moving 9.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e8c28d12c10f0cf701a1667f578de98c3c667a069d375365d6278d16a67abaed
+    path: research/private/bundled/324a30f8210ce933/changelog.txt
+  B3:
+    title: Static inspection of Smart Moving Server 9.5 for Minecraft Forge.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3bb45d563f4f39796d5e525a2dfd4b2c785a9e4d6758e536e51a434a4dc16d61
+    notes: Uses ModLoader.
+  D3:
+    title: readme_server.txt, from Smart Moving Server 9.5 for Minecraft Forge.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0a40b8aec053b31152d6bc09300c4c84f350d8687f5e0d7840c56da0b9e107eb
+    path: research/private/bundled/3bb45d563f4f3979/readme_server.txt
+  D4:
+    title: changelog.txt, from Smart Moving Server 9.5 for Minecraft Forge.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e8c28d12c10f0cf701a1667f578de98c3c667a069d375365d6278d16a67abaed
+    path: research/private/bundled/3bb45d563f4f3979/changelog.txt
+  B4:
+    title: Static inspection of Smart Moving Server 9.5 for ModLoaderMp.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3b9892f31ad695b25551e34eed403594f637cc0d5e89e2ceafe4ff706ebc3cc4
+    notes: Uses ModLoader.
+  D5:
+    title: readme_server.txt, from Smart Moving Server 9.5 for ModLoaderMp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0a40b8aec053b31152d6bc09300c4c84f350d8687f5e0d7840c56da0b9e107eb
+    path: research/private/bundled/3b9892f31ad695b2/readme_server.txt
+  D6:
+    title: changelog.txt, from Smart Moving Server 9.5 for ModLoaderMp.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e8c28d12c10f0cf701a1667f578de98c3c667a069d375365d6278d16a67abaed
+    path: research/private/bundled/3b9892f31ad695b2/changelog.txt
+  B5:
+    title: Static inspection of Smart-Moving-9.5-Bukkit.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7bdc959c7ce08f21d2e8fbf281b809bbbf70dd76a319a64904e0dd598a7efbb8
+    notes: 'Packed inside: SmartMoving.jar.'
+  D7:
+    title: readme_server.txt, from Smart-Moving-9.5-Bukkit.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0a40b8aec053b31152d6bc09300c4c84f350d8687f5e0d7840c56da0b9e107eb
+    path: research/private/bundled/7bdc959c7ce08f21/readme_server.txt
+  D8:
+    title: changelog.txt, from Smart-Moving-9.5-Bukkit.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e8c28d12c10f0cf701a1667f578de98c3c667a069d375365d6278d16a67abaed
+    path: research/private/bundled/7bdc959c7ce08f21/changelog.txt
+  B6:
+    title: Static inspection of Smart Moving Universal for ModLoader or Minecraft Forge or MCPC+.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 75a149dc63603ad596da9051e4f760c70485b15d924a07ca5f7aff051b474619
+    notes: 'Mod ID: SmartMoving. Uses ModLoader.'
+  D9:
+    title: mcmod.info, from Smart Moving Universal for ModLoader or Minecraft Forge or MCPC+.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 305b4a699dc1534ec4fd5b07b057a6e866a9794e7112e4c3ae0940edb4f1cb8f
+    path: research/private/bundled/75a149dc63603ad5/mcmod.info
+  B7:
+    title: Static inspection of MC 1.7.10 - Smart Moving 15.6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 36011f95a991630580bc0c9524926d3b441e1ca1cacf4a8757796ad3dbe2eaf5
+    notes: 'Version in the code: 15.6. Mod ID: SmartMoving. Declares: required-after:PlayerAPI@[1.3,). Uses Forge.
+      Packed inside: SmartMoving-1.7.10-15.6.jar, SmartRender-1.7.10-2.1.jar, development/SmartMoving-dev-1.7.10-15.6.jar,
+      development/SmartMoving-src-1.7.10-15.6.zip, development/SmartRender-dev-1.7.10-2.1.jar and more. Needs PlayerAPI,
+      which is not in the collection.'
+  D10:
+    title: changelog.txt, from MC 1.7.10 - Smart Moving 15.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e8f8e83e126fd72aceb6affdb75b776f3ce10d5d993b51a26c5f958dce7537d
+    path: research/private/bundled/36011f95a9916305/changelog.txt
+  D11:
+    title: license-gpl.txt, from MC 1.7.10 - Smart Moving 15.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b3d1eae7f524fc9ddd48562a4652efd2bcd848e38b03f05e388bcce943e73df2
+    path: research/private/bundled/36011f95a9916305/license-gpl.txt
+  D12:
+    title: license.txt, from MC 1.7.10 - Smart Moving 15.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: beea0b9d99bb5b80b0588b7a977726330ceb27119370bb65b573f7140a918305
+    path: research/private/bundled/36011f95a9916305/license.txt
+  D13:
+    title: readme.txt, from MC 1.7.10 - Smart Moving 15.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c8639d0cd93cbe87515d1b59df7cd4c6dbb11de18414d43ea4e2769a61f64e39
+    path: research/private/bundled/36011f95a9916305/readme.txt
+  D14:
+    title: readme_server.txt, from MC 1.7.10 - Smart Moving 15.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4a4a4ef147a1befd41616d914555b6ebe82891e825f9de647b7cff92a89fd4f6
+    path: research/private/bundled/36011f95a9916305/readme_server.txt
 searches:
 - where: MCArchive
   query: smart-moving, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions:

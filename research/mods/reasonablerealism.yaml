@@ -1,0 +1,101 @@
+schema: 2
+id: reasonablerealism
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of 1.7.10-ReasonableRealism-12.20.0acaab.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d9c49ed8a0f95571ad916684c5822b982df6ab25ba2177a3cad61047bcdd0e99
+    notes: 'Version in the code: 12.20.0a. Mod ID: ReasonableRealism. Declares: required-after:CustomOreGen. Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from 1.7.10-ReasonableRealism-12.20.0acaab.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 584f9945edd63f48f9d3712422bb086db27e66ce7467b967960ebffcf97a266b
+    path: research/private/bundled/d9c49ed8a0f95571/mcmod.info
+  B2:
+    title: Static inspection of 1.7.10-ReasonableRealism-15.26.1ababa.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b4f0cfd390391c56cec6befc17aeb48da042c715a54b50121b77d6c84915d245
+    notes: 'Version in the code: 15.26.1a. Mod ID: ReasonableRealism. Declares: required-after:CustomOreGen. Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from 1.7.10-ReasonableRealism-15.26.1ababa.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16750814a55b847544c2cfb744deceb536fd8935dc975dacb5e6c47ed6b76dba
+    path: research/private/bundled/b4f0cfd390391c56/mcmod.info
+  B3:
+    title: Static inspection of 1.7.10-ReasonableRealism-15.26.1acaba.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1648d91998f23f35ad83f1dde5b275192319eaa8f54da705ba64d35f28f6e4c5
+    notes: 'Version in the code: 15.26.1a. Mod ID: ReasonableRealism. Declares: required-after:CustomOreGen. Uses
+      Forge.'
+  D3:
+    title: mcmod.info, from 1.7.10-ReasonableRealism-15.26.1acaba.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16750814a55b847544c2cfb744deceb536fd8935dc975dacb5e6c47ed6b76dba
+    path: research/private/bundled/1648d91998f23f35/mcmod.info
+  B4:
+    title: Static inspection of 1.7.10-ReasonableRealism-15.26.1acada.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: af11f8eb3fffd13a2fb75ac90c12cd895897289b2605374516c1277980e28da9
+    notes: 'Version in the code: 15.26.1a. Mod ID: ReasonableRealism. Declares: required-after:CustomOreGen. Uses
+      Forge.'
+  D4:
+    title: mcmod.info, from 1.7.10-ReasonableRealism-15.26.1acada.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16750814a55b847544c2cfb744deceb536fd8935dc975dacb5e6c47ed6b76dba
+    path: research/private/bundled/af11f8eb3fffd13a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

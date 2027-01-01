@@ -1,0 +1,61 @@
+schema: 2
+id: fairy-factions
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of fairy-factions-1.7-0.5.2a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 333fe80dc72d57efbc6afb156d75656dccaed6ed2e9b0aac4b99f3218ace2020
+    notes: 'Version in the code: 0.5.2a. Mod ID: FairyFactions. Uses Forge.'
+  D1:
+    title: mcmod.info, from fairy-factions-1.7-0.5.2a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ea59bf5a00c5aed619ce85addbb5b6b5753d1c4c4a31155a8a10cdb2861de4fe
+    path: research/private/bundled/333fe80dc72d57ef/mcmod.info
+  B2:
+    title: Static inspection of FairyFactions-0.5.2c.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 898bf9824565d1e68607979a3d0d433d2dea0919b0d172f7fb15f33156922df0
+    notes: 'Version in the code: 0.5.2c. Mod ID: FairyFactions. Uses Forge.'
+  D2:
+    title: mcmod.info, from FairyFactions-0.5.2c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0173a70ee4f75b5355a6c8565da38305cd5e9587760adc5e9fa9bd4fa65af272
+    path: research/private/bundled/898bf9824565d1e6/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: moo-fluids
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MooFluids-1.7.10-1.5.01.19a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 981953c3b316fe83dfd926e429f5f5c1a9e91788128b40e1221a7d111cd61ccd
+    notes: 'Version in the code: 1.7.10-1.5.01.19a. Mod ID: MooFluids. Declares: after:*. Uses Forge.'
+  D1:
+    title: mcmod.info, from MooFluids-1.7.10-1.5.01.19a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5c9cf81ece49e555cbcc40936788c03b8f6088ec951a40b2ef27154a61b288db
+    path: research/private/bundled/981953c3b316fe83/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

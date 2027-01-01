@@ -1,0 +1,70 @@
+schema: 2
+id: obsidiplates
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ObsidiPlates-1.7.10-universal-3.0.0.18.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c248122e9af4ec1e5ef30b0dead05288dced3d3d0f9e3d7ae199bd2058f73def
+    notes: 'Version in the code: 3.0.0.18. Mod ID: ObsidiPlates. Uses Forge.'
+  D1:
+    title: CHANGELOG.txt, from ObsidiPlates-1.7.10-universal-3.0.0.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 222f93090866e61583720a81ec289e6904560b3f4e684cd5f14b79195becde7a
+    path: research/private/bundled/c248122e9af4ec1e/CHANGELOG.txt
+  D2:
+    title: LICENSE.txt, from ObsidiPlates-1.7.10-universal-3.0.0.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 695efc52ef7440954c9949c44602fe127c43117f6cb5ca647c49abdd6f3033fb
+    path: research/private/bundled/c248122e9af4ec1e/LICENSE.txt
+  D3:
+    title: mcmod.info, from ObsidiPlates-1.7.10-universal-3.0.0.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 35eb747f0d08deeaaee29d9d5e8c9964c4a960574a9420c322bf4cb0efd4371a
+    path: research/private/bundled/c248122e9af4ec1e/mcmod.info
+  D4:
+    title: README.txt, from ObsidiPlates-1.7.10-universal-3.0.0.18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 71e333bdc9c9b03d0fa71c985c0304cd8af2469faceb844d12e4d4c5a404cbaf
+    path: research/private/bundled/c248122e9af4ec1e/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

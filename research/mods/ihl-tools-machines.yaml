@@ -1,0 +1,44 @@
+schema: 2
+id: ihl-tools-machines
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ihl-tools_n_machines-0.589-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ca7afde65383d94af41fdcc48be4368a2d6eddcc49464d68267a14fb8776bc34
+    notes: 'Version in the code: 0.589. Mod ID: IHL. Declares: required-after:IC2@[2.2.767-experimental,). Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from ihl-tools_n_machines-0.589-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ca48ad4027f3f6c2695946d170055a6cbe9f0229967a5787944fb0bf1677d4be
+    path: research/private/bundled/ca7afde65383d94a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

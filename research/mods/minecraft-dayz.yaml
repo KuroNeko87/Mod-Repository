@@ -1,0 +1,53 @@
+schema: 2
+id: minecraft-dayz
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of DayZ-Minecraft-MOD-1.4-Server.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d15b66eb111a60a7447bb64a215efd7f446b2ac2eb24a9db82bff133820e72b2
+    notes: Uses ModLoader.
+  B2:
+    title: Static inspection of Minecraft-DayZ-MOD-1.3_3-Server.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8eb164adb7af13a3aec130d457cd1cb6b683cdee53f3687ef0b5ed2172a5001b
+    notes: Uses ModLoader.
+  B3:
+    title: Static inspection of Minecraft-DayZ-MOD-BETA-1.3_3.exe
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e000944fbffc6004f6ae836a0c2f299a0e8f0fe6eac3e419684c4836ba0252fc
+    notes: No descriptive text found.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: flatbedrock-xplosions-edition
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of FlatBedrock-1.0.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 284b33ac51191592a1bed9decf3bb39ca4be39626b139533c0611006f2e19549
+    notes: 'Version in the code: 1.0.2. Mod ID: FlatBedrockx. Declares: after:UniversalCore.'
+  D1:
+    title: mcmod.info, from FlatBedrock-1.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 64f2b976f210284ff0d9071cc0878b98b7e7c92deb60fdf76617babe5aaceeba
+    path: research/private/bundled/284b33ac51191592/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

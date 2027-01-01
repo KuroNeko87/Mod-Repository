@@ -1,0 +1,53 @@
+schema: 2
+id: thaumicbees
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of thaumicbees.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f1c00fa25e9d78c7c54e6cb841a17d8b8d540a9ccd96e6966695ac242c9cc7af
+    notes: 'Version in the code: 1.4.4 - 152. Mod ID: ThaumicBees. Declares: required-after:Forestry;after:Thaumcraft@[3.0.3,);after:ExtraBees.
+      Uses Forge.'
+  D1:
+    title: changelog.txt, from thaumicbees.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e59ce802905e9cfc190ebd10e87c2d15af154033501c7bf97545b24296e6c82a
+    path: research/private/bundled/f1c00fa25e9d78c7/changelog.txt
+  D2:
+    title: mcmod.info, from thaumicbees.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6794905c239e1f6274062edf8d76d8283697d4967b4942dcd51b5155b55946f3
+    path: research/private/bundled/f1c00fa25e9d78c7/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

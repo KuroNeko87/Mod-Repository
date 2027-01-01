@@ -1,0 +1,70 @@
+schema: 2
+id: decocraft
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Decocraft-2.3.5_1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 52e355ea7ee98fc1ab72e264c115c425ecad824b04fda69c3b35d1f5075b9357
+    notes: 'Version in the code: 2.3.4. Mod ID: props. Declares: after:PTRModelLib@[1.0.0,). Uses Forge.'
+  D1:
+    title: mcmod.info, from Decocraft-2.3.5_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 473728b04c5a28dd3443847e55efe27cd7852286bf516fdcd7ec6c817418bc0d
+    path: research/private/bundled/52e355ea7ee98fc1/mcmod.info
+  B2:
+    title: Static inspection of Decocraft-2.4.2_1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 047fe4871ee6101f33ea2b1a89e9685746bb380e5f44152aac40b1da92315f2e
+    notes: 'Version in the code: 2.4.2. Mod ID: props. Declares: after:PTRModelLib@[1.0.0,). Uses Forge.'
+  D2:
+    title: mcmod.info, from Decocraft-2.4.2_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e97a781e77eecaff35b959ba419523c15854080bf03ed80e95bda6ab54e06539
+    path: research/private/bundled/047fe4871ee6101f/mcmod.info
+  mr:
+    title: 'Modrinth: Decocraft'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/decocraft
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

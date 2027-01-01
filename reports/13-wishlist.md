@@ -14,8 +14,6 @@ Missing from this collection, not necessarily lost. Entries marked "on MCArchive
 - `portalgun`
 - `Railcraft_Client_5.3.2.zip`
 - `Steves Carts pre1.5.zip`
-- `WR-CBE Addons-Client 1.2.1.zip`
-- `WR-CBE Core-Client 1.2.1.zip`
 - `WR-CBE RedPower-Client 1.2.1.zip`
 
 ## By mod
@@ -310,7 +308,7 @@ Missing from this collection, not necessarily lost. Entries marked "on MCArchive
 
 - pre1.5 (named in Mods.txt)
 
-**Thaumcraft 2**
+**Thaumcraft**
 
 - 2.1.0 to 2.1.6c (on MCArchive)
 

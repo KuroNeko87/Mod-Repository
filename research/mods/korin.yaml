@@ -1,0 +1,90 @@
+schema: 2
+id: korin
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of KoRIN 0089pre26.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e08c9be8158d38a2fd0095bdec4b1a0b186f2ff09e53f975e474af4b81a52f1e
+    notes: 'Not fully readable: BadZipFile(''File is not a zip file''). The archive is damaged or cut short and
+      cannot be opened.'
+  B2:
+    title: Static inspection of KoRIN 0180 Beta.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 526431c6014ce82cbf5716b7f21f4aad103b19a07e226cfc272c7f91074c6f92
+    notes: 'Version in the code: Ex 0.1. Mod ID: KoRIN. Uses Forge.'
+  D1:
+    title: mcmod.info, from KoRIN 0180 Beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5af71cf84d3db44435d7ce737ec242a77a12c8655595b554bb11c6b89ac8ab2e
+    path: research/private/bundled/526431c6014ce82c/mcmod.info
+  B3:
+    title: Static inspection of KoRIN 0195 Beta.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a8d39d2f82031f6e38d3f0e624a940dbd888690e6eec6d1c6d465b2a878c50ce
+    notes: 'Version in the code: Ex 0.1. Mod ID: KoRIN. Uses Forge.'
+  D2:
+    title: mcmod.info, from KoRIN 0195 Beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5af71cf84d3db44435d7ce737ec242a77a12c8655595b554bb11c6b89ac8ab2e
+    path: research/private/bundled/a8d39d2f82031f6e/mcmod.info
+  B4:
+    title: Static inspection of KoRIN 1112.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d1407ede3af8f7936e925b32052c9f7c576478dd63ab640309224e297af18ac7
+    notes: 'Version in the code: Ex 0.1. Mod ID: KoRIN. Uses Forge.'
+  D3:
+    title: mcmod.info, from KoRIN 1112.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cc29de7cf2816b92b01c756e0da2bc309e947655a3032667fdea61d16a832ef2
+    path: research/private/bundled/d1407ede3af8f793/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,36 @@
+schema: 2
+id: goldgamermodpack
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of GoldGamerModPack1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3d20853ea53ecf0157541b19e1a2ccb26a6ca0cf8b08aedcc32fcf05ee91ac22
+    notes: 'Version text: Goldgamer''s ModPack v1.2. Uses ModLoader. Contains Minecraft classes aad, amj, pb, rd,
+      yo, yy. Packed inside: GoldGamerModPack.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

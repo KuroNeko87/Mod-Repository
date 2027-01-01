@@ -55,10 +55,175 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of CodeChickenCore-Client 0.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cdd1555976e508fea9b6fd8c97707a3dc05aba30a126e39931c02ddf9f1d8d13
+    notes: 'Version text: 0.5.2. Uses ModLoader and Forge.'
+  B4:
+    title: Static inspection of codechickencore-server-0.5.3-bukkit-mcpc-1.2.5-r3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 83805191cce409cf49003c2c6b1e290d44f18d719202244891a32df828aaac8f
+    notes: 'Version text: 0.5.3. Uses Forge. Contains Minecraft classes net/minecraft/server/Packager, net/minecraft/server/SrcPackager,
+      net/minecraft/server/mod_CodeChickenCore.'
+  B5:
+    title: Static inspection of CodeChickenCore 0.8.1.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 164008958bfb6ca8eedf9686589bd511f515524ef9cdaffdccd25bbff89d984e
+    notes: 'Mod ID: CodeChickenCore. Uses Forge.'
+  D1:
+    title: mcmod.info, from CodeChickenCore 0.8.1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 662d563a5cadd38d0f6c35c0faed976d20010d8a01384d2cade639c121efdb11
+    path: research/private/bundled/164008958bfb6ca8/mcmod.info
+  B6:
+    title: Static inspection of CodeChickenCore 0.8.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 19625cafdd09f9357b845b3b77a3c60c26d45ff4221b5b4403f9add5e2352797
+    notes: 'Mod ID: CodeChickenCore. Uses Forge.'
+  D2:
+    title: mcmod.info, from CodeChickenCore 0.8.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 329df0d2a9feaf4bfef8b917788ea3e63c8adbb1f512a1acff5db59ed9b7aacb
+    path: research/private/bundled/19625cafdd09f935/mcmod.info
+  B7:
+    title: Static inspection of CodeChickenCore-1.6.4-0.9.0.9-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b898eeffdab15764ae33687b48160db3259389972be6ce9adb3ff3db3df3c262
+    notes: 'Mod ID: CodeChickenCore. Uses Forge.'
+  D3:
+    title: mcmod.info, from CodeChickenCore-1.6.4-0.9.0.9-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77a0ad75c912b274e22194feb2eca330d558683a0a49faac103b62ac7dfa0617
+    path: research/private/bundled/b898eeffdab15764/mcmod.info
+  B8:
+    title: Static inspection of CodeChickenCore-1.4.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3e5200db5c81df3cca7a15ee0729136654d791e8e598cd977a8b53dd59212b11
+    notes: 'Mod ID: CodeChickenCore. Uses Forge.'
+  D4:
+    title: mcmod.info, from CodeChickenCore-1.4.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 03ecc6bd1c3c2382b3db4d83a778cce15b03074e380d24a7cc9d6279b0b0ad29
+    path: research/private/bundled/3e5200db5c81df3c/mcmod.info
+  B9:
+    title: Static inspection of CodeChickenCore-1.7.10-1.0.6.43-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 47e6dcd327be2ea2fde3f484128f57fbe4bde92bc675550152d233c309985333
+    notes: 'Mod ID: CodeChickenCore. Uses Forge.'
+  B10:
+    title: Static inspection of CodeChickenCore-1.7.10-1.0.7.46-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dea5913e44c0d6165ad745ba2f803cd38b2258c919e0902230d15e949df9c2b6
+    notes: 'Mod ID: CodeChickenCore. Uses Forge.'
+  B11:
+    title: Static inspection of CodeChickenCore-1.7.10-1.0.7.47-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3d1527c54e84dc8ae2f7d1109e646420e82bd3b09a811641f1f9a810c46c5f93
+    notes: 'Mod ID: CodeChickenCore. Uses Forge.'
+  mr:
+    title: 'Modrinth: CodeChicken Core'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/codechicken-core
+    group: modrinth
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

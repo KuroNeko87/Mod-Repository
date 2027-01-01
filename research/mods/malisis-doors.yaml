@@ -1,0 +1,82 @@
+schema: 2
+id: malisis-doors
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of malisisdoors-1.7.10-1.10.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 47b0869875871ce458924d95f1458867c0f48524b10e802f87eb08f4b15c9d95
+    notes: 'Version in the code: 1.7.10-1.10.1. Mod ID: malisisdoors. Declares: required-after:malisiscore. Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from malisisdoors-1.7.10-1.10.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8319e1fd3898c78458885cf6a6c6d07f8f2480ddd6b81c27776820f09d45b698
+    path: research/private/bundled/47b0869875871ce4/mcmod.info
+  B2:
+    title: Static inspection of malisisdoors-1.7.10-1.13.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b313707484ae425a78d6cb07162922a787078526b93d62c5e4fc7aa438bf3bdd
+    notes: 'Version in the code: 1.7.10-1.13.0. Mod ID: malisisdoors. Declares: required-after:malisiscore. Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from malisisdoors-1.7.10-1.13.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2d5906b103faff61699ecfd94e9295f722a94c20d80eade89a4914d413cdd73f
+    path: research/private/bundled/b313707484ae425a/mcmod.info
+  B3:
+    title: Static inspection of malisisdoors-1.7.10-1.13.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ac1c37833aa8ec38a38f42111a9b2e196336b14c0891a3e76e284a61d1fb3dac
+    notes: 'Version in the code: 1.7.10-1.13.2. Mod ID: malisisdoors. Declares: required-after:malisiscore. Uses
+      Forge.'
+  D3:
+    title: mcmod.info, from malisisdoors-1.7.10-1.13.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a00a31a21e8b2181462197c5715acf42b39b5b59da2ec46396661c88d9fedbba
+    path: research/private/bundled/ac1c37833aa8ec38/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

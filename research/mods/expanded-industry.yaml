@@ -1,0 +1,61 @@
+schema: 2
+id: expanded-industry
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of 1.7.10-ExpandedIndustry-10.17.0a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 35922ac2e9da06f6ef000c4c78daefde2f7f5be6063b26c32f7ec0da635667c9
+    notes: 'Version in the code: 10.17.0a. Mod ID: ExpandedIndustry. Uses Forge.'
+  D1:
+    title: mcmod.info, from 1.7.10-ExpandedIndustry-10.17.0a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 554c372cfa2b0f3f1af3b70f83145779c4db314b0064242376957aa7d0b95048
+    path: research/private/bundled/35922ac2e9da06f6/mcmod.info
+  B2:
+    title: Static inspection of 1.7.10-ExpandedIndustry-15.26.1a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d740841cdb7ddef39bea8439eb5abc951fc3338358da4e92a396b32183c36d8c
+    notes: 'Version in the code: 15.26.1a. Mod ID: ExpandedIndustry. Uses Forge.'
+  D2:
+    title: mcmod.info, from 1.7.10-ExpandedIndustry-15.26.1a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e96b7af2a535187c64c2c982a8b5cbdf52d45560e498af94d1fba56e72ad96e7
+    path: research/private/bundled/d740841cdb7ddef3/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

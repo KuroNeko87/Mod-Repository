@@ -1,0 +1,67 @@
+schema: 2
+id: equivalent-exchange-3
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2.'
+  B1:
+    title: Static inspection of ee3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a047d8033e76badac909fb9a80171742dd065e1056342e3dfb5fce6488cba2c9
+    notes: 'Version in the code: pre1f. Mod ID: EE3. Uses Forge.'
+  D1:
+    title: mcmod.info, from ee3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ed35dca2e1af93f4b8ee5337eeab2a493f3af31720f76e13bfba58ddc56a98fc
+    path: research/private/bundled/a047d8033e76bada/mcmod.info
+  B2:
+    title: Static inspection of ee3-universal-pre1h-16.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8fe726396b42c16709d0ca4efae0d62fb5ae0253ce3bcfdb7045bde6f2a769ee
+    notes: 'Version in the code: pre1h (build 16). Mod ID: EE3. Declares: required-after:Forge@[7.7.1.650,). Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from ee3-universal-pre1h-16.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2b4cb63ebf5090e7ad8d2c35db4d1777d6b10626467edc1910b97e5756d9acfd
+    path: research/private/bundled/8fe726396b42c167/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

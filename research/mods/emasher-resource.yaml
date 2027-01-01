@@ -1,0 +1,44 @@
+schema: 2
+id: emasher-resource
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of EmasherResource-1.2.3.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ce1dbae39c818e17f575eff731fc242abf86a39a56c19b3ddeae81bc0aa9911d
+    notes: 'Version in the code: 1.2.3.4. Mod ID: emashercore. Uses Forge.'
+  B2:
+    title: Static inspection of EmasherResource-1.2.3.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c1ec0aa6989bf016a5e53fddfe3003c4e35721f32ab6736dcd1df74e57e0c651
+    notes: 'Version in the code: 1.2.3.4. Mod ID: emashercore. Uses Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

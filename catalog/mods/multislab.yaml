@@ -1,0 +1,107 @@
+schema: 2
+id: multislab
+record_level: full
+name:
+  value: Multislab
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: "In the author's words: \"\x95Ç\x82â\x93V\x88ä\x82É\x90Ý\x92u\x82Å\x82«\x82é\x83n\x81[\x83t\x83u\x83\x8D\x83b\x83N\x82ð\x92Ç\x89Á\x82µ\x82Ü\x82·\x81B\""
+people:
+- person: kerberos
+  role: author
+  claim:
+    value: Kerberos
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: '124'
+  version:
+    value: '124'
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.4.7
+    confidence: confirmed
+    direct:
+    - D1
+  released:
+    value: about 2013-01-15
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 347302b8acde7462456ef2cbd47da34e43720a91a79c03b6783818ef927f33ac
+    original_names:
+    - '[147]-mod_Multislab_v124_forge.zip'
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.4.7 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+links:
+- type: link-in-the-file
+  url: http://blog.wolfs.jp/
+  state: not-opened

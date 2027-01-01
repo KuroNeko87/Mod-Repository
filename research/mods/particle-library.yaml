@@ -1,0 +1,43 @@
+schema: 2
+id: particle-library
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ParticleLib - 1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8b21abaac3be2e1236e837895051be59795a6835544f9ed76a6d2b55b7cc43f2
+    notes: 'Version in the code: 1. Mod ID: particlelib.'
+  D1:
+    title: mcmod.info, from ParticleLib - 1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7a6332ac3a57b225876169e6a10f6d13bf535c47f589ca3c556253720ac9954d
+    path: research/private/bundled/8b21abaac3be2e12/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

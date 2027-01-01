@@ -1,0 +1,44 @@
+schema: 2
+id: lore-expansion
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of LoreExpansion-1.7.10-1.0.5.B11.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 184433cd2ede4af84b313dd5ad740dd9da821e30ce2bae932df65ab9bd7ab025
+    notes: 'Version in the code: 1.0.5. Mod ID: LoreExp. Declares: required-after:Forge@[10.13.2.1291,). Uses Forge.'
+  B2:
+    title: Static inspection of LoreExpansion-1.7.10-1.0.5.B29a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c6f0e95ec624717d4b57d504d2e6d281347f72f719d791f8fa66dc1c2dfd2f38
+    notes: 'Version in the code: 1.0.5. Mod ID: LoreExp. Declares: required-after:Forge@[10.13.2.1230,). Uses Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

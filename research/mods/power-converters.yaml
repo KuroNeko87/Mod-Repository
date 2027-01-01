@@ -28,10 +28,110 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4.'
+  B2:
+    title: Static inspection of PowerConverters_Client_1.3.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b28d9f9761507f19b7effdc8e3c102b3cb95eaaf332030a94af1f0aa07fb1955
+    notes: Uses ModLoader and Forge.
+  B3:
+    title: Static inspection of PowerConverters.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dc257b7108c4bc58fc469b40f20ca3e80e45f1efd2e149435743c1a78d577e2b
+    notes: 'Version in the code: 1.4.6R2.2.2. Mod ID: PowerConverters. Declares: required-after:PowerCrystalsCore;after:BasicComponents;after:BuildCraft|Energy;after:factorization;after:IC2;after:Railcraft;after:ThermalExpansion|Energy.
+      Uses Forge.'
+  B4:
+    title: Static inspection of PowerConverters-2.3.1-58.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c867cef947fe259b32cba0795f509ba5017fe623292c88484fa39b4c143a80c5
+    notes: 'Version in the code: 1.5.1R2.3.1. Mod ID: PowerConverters. Declares: required-after:PowerCrystalsCore;after:BasicComponents;after:BuildCraft|Energy;after:factorization;after:IC2;after:Railcraft;after:ThermalExpansion.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from PowerConverters-2.3.1-58.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc17c2dc458ec5f8681363359225d05d4d507e993fdaecdaa3535b86fe4bcbc2
+    path: research/private/bundled/c867cef947fe259b/mcmod.info
+  B5:
+    title: Static inspection of PC_PowerConverters_ZS ed_2.4.0pre3_forge 965_mc 1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e10442cfcf0f25ba923d9a87ed5e12f02369df290883f44258819bdcaf75c8e2
+    notes: 'Version in the code: 1.6.4R2.4.0pre3. Mod ID: PowerConverters. Declares: after:BuildCraft|Energy;after:factorization;after:IC2;after:Railcraft;after:ThermalExpansion.
+      Uses Forge.'
+  B6:
+    title: Static inspection of PowerConverters-1.6.4-2.4.0.17.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9b5ef6315e66f62c2ac243344a7c5d48ba39062206db3f153ace842c5fe77fdf
+    notes: 'Mod ID: PowerConverters. Declares: after:BuildCraft|Energy;after:factorization;after:IC2;after:Railcraft;after:ThermalExpansion.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from PowerConverters-1.6.4-2.4.0.17.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 474b9518e21d426a42108f74306ba90cd84be0fda0fb94df7a0fae310ce232e5
+    path: research/private/bundled/9b5ef6315e66f62c/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

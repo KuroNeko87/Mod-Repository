@@ -1,0 +1,52 @@
+schema: 2
+id: autoutils
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of autoutils-1.6.4-1.0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 059e23df8d0c50c6a59802120f6f18272b8e1116e5deab6c02bae7e23bb75fec
+    notes: 'Version in the code: 1.0.1. Mod ID: Autoutils. Uses Forge.'
+  D1:
+    title: License.txt, from autoutils-1.6.4-1.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cf38de794ca2592ca71682fcff4bc5374fa1bc8d8e3210c82e2a9a08bbbb377f
+    path: research/private/bundled/059e23df8d0c50c6/License.txt
+  D2:
+    title: mcmod.info, from autoutils-1.6.4-1.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 37b5a432dacc217b7f0661e6837ec1f37cd258f7f0eea1a2130df88f693b4a53
+    path: research/private/bundled/059e23df8d0c50c6/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,187 @@
+schema: 2
+id: climate-control
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ClimateControl-0.4.beta28.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2155f30574e56a80cafd293f3df56e04ea4bf6a135d0463ec33f753aa6dc1813
+    notes: 'Version in the code: 0.4. Mod ID: climatecontrol. Uses Forge.'
+  D1:
+    title: mcmod.info, from ClimateControl-0.4.beta28.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7ee35a58b9fef5c2a4b98e85e6d0940a7c3ad1a02b33ffdd2ce9807dd0fb42cd
+    path: research/private/bundled/2155f30574e56a80/mcmod.info
+  B2:
+    title: Static inspection of ClimateControl-0.4.beta35.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e608c797be45fd160215742c6c361097f1c082f5c9ef9e08937acfb96cb03a4e
+    notes: 'Version in the code: 0.4. Mod ID: climatecontrol. Uses Forge.'
+  D2:
+    title: mcmod.info, from ClimateControl-0.4.beta35.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: efcb55bc7ffe7e3ae023da1b4f86626f193c4ee299dccc3cd7263836d88f0f02
+    path: research/private/bundled/e608c797be45fd16/mcmod.info
+  B3:
+    title: Static inspection of ClimateControl-0.4.beta36.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c86cc50f997b66d6ed7e027a96a84df7ad2395b3674bc3c02a6e1ac0faaede28
+    notes: 'Version in the code: 0.4. Mod ID: climatecontrol. Uses Forge.'
+  D3:
+    title: mcmod.info, from ClimateControl-0.4.beta36.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: efcb55bc7ffe7e3ae023da1b4f86626f193c4ee299dccc3cd7263836d88f0f02
+    path: research/private/bundled/c86cc50f997b66d6/mcmod.info
+  B4:
+    title: Static inspection of ClimateControl-0.4.beta38.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4393918efb3d667ff72fe8581a2037c40372f8f52bf1809e3ce638d881a7c6c2
+    notes: 'Version in the code: 0.4. Mod ID: climatecontrol. Uses Forge.'
+  D4:
+    title: mcmod.info, from ClimateControl-0.4.beta38.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: efcb55bc7ffe7e3ae023da1b4f86626f193c4ee299dccc3cd7263836d88f0f02
+    path: research/private/bundled/4393918efb3d667f/mcmod.info
+  B5:
+    title: Static inspection of ClimateControl-0.4.beta39.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2a80a319b1c8c4db0a55b1e5cae3c08927c442eb5b106c4fa4bb3449f47c5007
+    notes: 'Version in the code: 0.4. Mod ID: climatecontrol. Uses Forge.'
+  D5:
+    title: mcmod.info, from ClimateControl-0.4.beta39.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: efcb55bc7ffe7e3ae023da1b4f86626f193c4ee299dccc3cd7263836d88f0f02
+    path: research/private/bundled/2a80a319b1c8c4db/mcmod.info
+  B6:
+    title: Static inspection of ClimateControl-0.5.beta45.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d2f9fd5b7eeccd3392301a9cfef23afe8eb8290d7ab63d0a64b31a2c93dcb2fd
+    notes: 'Version in the code: 0.4. Mod ID: climatecontrol. Uses Forge.'
+  D6:
+    title: mcmod.info, from ClimateControl-0.5.beta45.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: efcb55bc7ffe7e3ae023da1b4f86626f193c4ee299dccc3cd7263836d88f0f02
+    path: research/private/bundled/d2f9fd5b7eeccd33/mcmod.info
+  B7:
+    title: Static inspection of ClimateControl-0.6.61.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ee81337387e559afaeaab0fd223a5fab5be836b7c4488e8cd23e597910e3329c
+    notes: 'Version in the code: 0.6.beta60. Mod ID: climatecontrol. Uses Forge.'
+  D7:
+    title: mcmod.info, from ClimateControl-0.6.61.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3c952482778f33400dd5bd36d8b2874320aa4e734d867a4d386efd594c637660
+    path: research/private/bundled/ee81337387e559af/mcmod.info
+  B8:
+    title: Static inspection of ClimateControl-0.6.beta59.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b63bf99686a90638e47e5159354dfdeead08db0b43b5cf7220b33b9774899b00
+    notes: 'Version in the code: 0.6.beta57. Mod ID: climatecontrol. Uses Forge.'
+  D8:
+    title: mcmod.info, from ClimateControl-0.6.beta59.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e35123644837ddf981d90d5776f3380c757d9242d05dd6f6f81e92e182421c94
+    path: research/private/bundled/b63bf99686a90638/mcmod.info
+  B9:
+    title: Static inspection of ClimateControl-0.8.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fabf27155900716ec8bea8d836f6bab7a49eb40b29de8673095425e223650b3b
+    notes: 'Version in the code: 0.8.1. Mod ID: climatecontrol. Uses Forge.'
+  D9:
+    title: mcmod.info, from ClimateControl-0.8.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3c952482778f33400dd5bd36d8b2874320aa4e734d867a4d386efd594c637660
+    path: research/private/bundled/fabf27155900716e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

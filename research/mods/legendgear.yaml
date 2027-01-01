@@ -1,0 +1,66 @@
+schema: 2
+id: legendgear
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2.'
+  B1:
+    title: Static inspection of NMcCoy-LegendGear-1.4.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3d51da54e06967a6fb939125377dc6b258cd60bc4c2a3942367e7e0076f8ec81
+    notes: 'Version in the code: 1.4.1. Mod ID: LegendGear. Uses Forge.'
+  D1:
+    title: mcmod.info, from NMcCoy-LegendGear-1.4.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 30a6f6d90679d8660bc63a579946793ff9556a06fe22777bf54c91c0e16e2cc4
+    path: research/private/bundled/3d51da54e06967a6/mcmod.info
+  B2:
+    title: Static inspection of NMcCoy-LegendGear-1.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 911c3c8557529a8cde1b949766dfd530af4cf026c9a571530cea90cbb4ec6793
+    notes: 'Version in the code: 1.5.2. Mod ID: LegendGear. Uses Forge.'
+  D2:
+    title: mcmod.info, from NMcCoy-LegendGear-1.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4bb06163adc73cf924946b0f8ddc1aa0771c62c86bf89e2cde87601b42195eec
+    path: research/private/bundled/911c3c8557529a8c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

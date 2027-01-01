@@ -1,0 +1,35 @@
+schema: 2
+id: infinite-map-visualizer
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Infinite Map Visualizer.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 04101b6ad719ff58fb049b3f51051f3edec73308da5912d5ad667a7d7391a7ab
+    notes: 'Contains Minecraft classes aix, net/minecraft/client/Minecraft, ty. Packed inside: build/minecraft.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

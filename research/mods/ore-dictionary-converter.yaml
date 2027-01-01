@@ -1,0 +1,66 @@
+schema: 2
+id: ore-dictionary-converter
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of OreDictionaryConverter-1.4.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d581a43ccd3ba1bd8e11717ff208a311cc277979acf617e98156dffd4474d699
+    notes: 'Version in the code: 1.4.3. Mod ID: fodc. Declares: required-after:Forge@[9.11.1.964,). Uses Forge.'
+  D1:
+    title: mcmod.info, from OreDictionaryConverter-1.4.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cc6b1deda524dfe3d20afc95f5575fb46302d5cf7e3a1a22ebd8d319b53b2050
+    path: research/private/bundled/d581a43ccd3ba1bd/mcmod.info
+  B2:
+    title: Static inspection of OreDictionaryConverter-1.6.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d54aeac28b0796f640115226379982467055fb04b9fe401c45599d6cc6f5f639
+    notes: 'Version in the code: 1.6.1. Mod ID: fodc. Declares: required-after:Forge@[10.13.0.1200,). Uses Forge.'
+  D2:
+    title: mcmod.info, from OreDictionaryConverter-1.6.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ebb2b6d06ece5ba1f251c3573c6e73307abf669e5f195c084f42e40a3e6fbe3
+    path: research/private/bundled/d54aeac28b0796f6/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

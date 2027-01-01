@@ -1,0 +1,111 @@
+schema: 2
+id: dragonmount
+record_level: full
+name:
+  value: Dragonmount
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: No description was found in the file.
+people: []
+licensing:
+  class: restrictive
+  claim:
+    value: All rights reserved
+    confidence: probable
+    direct:
+    - mr
+    note: As shown on Modrinth today.
+relations: []
+external_ids:
+  modrinth:
+    slug: dragon-mounts
+    url: https://modrinth.com/mod/dragon-mounts
+releases:
+- id: 0.8pre3
+  version:
+    value: 0.8pre3
+    confidence: confirmed
+    direct:
+    - B1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name.
+  released:
+    value: about 2012-04-04
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: ModLoader
+    confidence: confirmed
+    direct:
+    - B1
+    note: Forge includes a replacement for ModLoader.
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: modloader
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+      note: Or Forge, which replaces it.
+  licensing:
+    class: restrictive
+    claim:
+      value: All rights reserved
+      confidence: probable
+      direct:
+      - mr
+      note: As shown on Modrinth today.
+  files:
+  - sha256: c8e6a1f7622d3a8455f3df5389ad7bd1529e62def9e47c0ac9016aef9bc2bd1e
+    original_names:
+    - dragonmount_v0.8pre3_mc1.2.5.zip
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/dragon-mounts/version/O2CE5L6Q
+      hash: sha1:7457de952e6c619bfc1c45d08f36a1d635814eab
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.2.5 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+categories:
+- Magic
+- Mobs
+- Transport
+links:
+- type: source-code
+  url: https://github.com/DragonMounts-Team/DragonMounts
+  state: not-opened

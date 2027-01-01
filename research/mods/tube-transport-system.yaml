@@ -1,0 +1,43 @@
+schema: 2
+id: tube-transport-system
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of TubeTransportSystem_1.7.10-0.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a38f28efdb770d01f6e510289e97ced26bdf8312cff44fe824932210c1e50c64
+    notes: 'Version in the code: 0.6. Mod ID: tts. Uses Forge.'
+  D1:
+    title: mcmod.info, from TubeTransportSystem_1.7.10-0.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c8dfca05d433a6273ee12a6d6524a53d1360c22119eb3f430c2c3671b90d1282
+    path: research/private/bundled/a38f28efdb770d01/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

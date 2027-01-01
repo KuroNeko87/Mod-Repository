@@ -1,0 +1,43 @@
+schema: 2
+id: dark-menagerie
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of dark_menagerie-1.7.10-beta-3.1a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cf0205e0c544ea71c45f964651437e81628bc1756279ec1e1ecaf81b328e5ab8
+    notes: 'Version in the code: 1.0. Mod ID: darkmenagerie. Uses Forge.'
+  D1:
+    title: mcmod.info, from dark_menagerie-1.7.10-beta-3.1a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: df005fd3b093063987a024601a7b88c0b3066af105dc723fa1d001f21490c2ba
+    path: research/private/bundled/cf0205e0c544ea71/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

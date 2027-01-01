@@ -1,6 +1,6 @@
 schema: 2
 id: farmcraftory
-status: complete
+status: active
 sources:
   F1:
     title: File name, folder and stored dates
@@ -58,6 +58,23 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B2:
+    title: Static inspection of FarmCraftory_MC1.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0a2db2a3f94c422e139056f1ab9e01c6dcc24db1898144f8abffb7ad3a7d9b9d
+    notes: 'Version in the code: 1.5.2. Mod ID: FarmCraftory. Uses Forge.'
 searches:
 - where: Web search
   query: FarmCraftory GUICraftory SeasonCraftory FishCraftory Minecraft mod 1.2.5 author
@@ -68,6 +85,16 @@ searches:
   query: Full mod list
   date: '2026-12-27'
   result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
   language: en
 questions:
 - Is GUICraftory truly required?

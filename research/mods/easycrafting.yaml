@@ -1,0 +1,66 @@
+schema: 2
+id: easycrafting
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.7.10.'
+  B1:
+    title: Static inspection of EasyCrafting-1.1.3b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bfc27c933f7c079e7e31bd7c2002852f5099764da41ff6b5020ca023300d327c
+    notes: 'Version in the code: 1.1.2. Mod ID: Lepko-EasyCrafting. Uses Forge.'
+  D1:
+    title: mcmod.info, from EasyCrafting-1.1.3b.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de52840519bc7cde5f8b9fd9f8d9f2788c0090e3d88625efbac7e2081f6e7ead
+    path: research/private/bundled/bfc27c933f7c079e/mcmod.info
+  B2:
+    title: Static inspection of EasyCrafting-1.7.10-2.0.1.16.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ebe751518569cf05924cecfcb2d900593a7f3df2703651638f35375448745d09
+    notes: 'Mod ID: EasyCrafting. Uses Forge.'
+  D2:
+    title: mcmod.info, from EasyCrafting-1.7.10-2.0.1.16.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9f32fcaee5f8cb302b3bfc9945f49bbfaaa2e82bb999ee3362c8b47dff2fcea3
+    path: research/private/bundled/ebe751518569cf05/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

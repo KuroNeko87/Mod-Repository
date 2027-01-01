@@ -1,0 +1,61 @@
+schema: 2
+id: extra-golems
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Extra-Golems[1.7.10]-1.17.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c0eb950332e3a30105408659a3abd85a592762b765e28468c3607a11c2d3f7e2
+    notes: 'Version in the code: 1.16f. Mod ID: golems. Uses Forge.'
+  D1:
+    title: mcmod.info, from Extra-Golems[1.7.10]-1.17.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0ab61539ac7bb70e3e921f4d9f4662cd320860f6c534e6473ddb91a0bf76fd33
+    path: research/private/bundled/c0eb950332e3a301/mcmod.info
+  B2:
+    title: Static inspection of Extra-Golems[1.7.10]-1.20.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 41cd2b6e4f5f8b86c6b31354b2a08ebca17054f9760c56dae6c3fae77a75d769
+    notes: 'Version in the code: 1.20. Mod ID: golems. Uses Forge.'
+  D2:
+    title: mcmod.info, from Extra-Golems[1.7.10]-1.20.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8b362f341833297346a88e25c7924ba3d26339b92625a868f9aa780cef525c90
+    path: research/private/bundled/41cd2b6e4f5f8b86/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

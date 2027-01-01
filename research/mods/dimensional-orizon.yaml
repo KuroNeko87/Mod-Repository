@@ -1,0 +1,71 @@
+schema: 2
+id: dimensional-orizon
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Dimensional-Orizon-0.20.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 170f161e7d3013264c9e55eff6f819bf607ef14ed954b1d67369d3d86b2fff08
+    notes: 'Version text: v1.1.20. Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of Orizon-1.0.14.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2d3afc02127aa598ed44d67e6898c667b66d8075ceb0a69d31cdc97546beba7e
+    notes: 'Version text: v1.0.14. Uses ModLoader and Forge.'
+  B3:
+    title: Static inspection of Orizon-1.0.14-Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e74acaaedb8e29635350ee0445d183bb3b2f65efb13adee8e047d160f8523a8b
+    notes: 'Version text: v1.0.14. Uses ModLoader and Forge.'
+  B4:
+    title: Static inspection of Orizon-1.0.8.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f66186903deb2bff55a2c1feff0fb675ede105ce9f47cbcb3af8039c8cf54ec4
+    notes: 'Version text: v1.0.8. Uses ModLoader and Forge.'
+  B5:
+    title: Static inspection of Orizon-1.0.8-Server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cf8c7f58a6a2df5dcca978d98994f1edab36938175d23adae8de45b74ec20754
+    notes: 'Version text: v1.0.8. Uses ModLoader and Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

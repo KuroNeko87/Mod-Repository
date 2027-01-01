@@ -1,0 +1,35 @@
+schema: 2
+id: skyrim-swords
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Skyrim-Swords1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6b6a6c19f9756e097ae846184398f5f820de6089b69438b3177879ca97f4d54b
+    notes: 'Version text: 0.0.1. Uses ModLoader. Contains Minecraft classes adg, uk. Packed inside: Skyrim-Swords.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

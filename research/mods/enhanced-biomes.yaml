@@ -1,0 +1,43 @@
+schema: 2
+id: enhanced-biomes
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Enhanced Biomes 2.5 for MC 1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 10522eb507c86794b54c8f167a2684148068c96d8bb83cc1bac27719b29a0ebf
+    notes: 'Version in the code: 2.4.1 for MC 1.7.10. Mod ID: enhancedbiomes. Uses Forge.'
+  D1:
+    title: mcmod.info, from Enhanced Biomes 2.5 for MC 1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 540c31a61f0eb3a37470fa8526f505f1c0a053553386d3d059e25b1d495ee512
+    path: research/private/bundled/10522eb507c86794/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

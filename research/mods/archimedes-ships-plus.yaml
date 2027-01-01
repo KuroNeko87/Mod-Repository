@@ -1,0 +1,90 @@
+schema: 2
+id: archimedes-ships-plus
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of archimedesshipsplus-1.7.10-1.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4a17719a1c57c6ccd009ca8472f9d1f31d7c732bc6b10bdd572f80f6b624f0ea
+    notes: 'Version in the code: 1.7.10-1.8. Mod ID: ArchimedesShipsPlus. Declares: required-after:MovingWorld@.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from archimedesshipsplus-1.7.10-1.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d3e1657c097bd2b1fd88e6cf28f7c7a99bcc2b95ab1ad49f4580b45dc4594409
+    path: research/private/bundled/4a17719a1c57c6cc/mcmod.info
+  D2:
+    title: README.txt, from archimedesshipsplus-1.7.10-1.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c9a79cdac11b65efcbf733306f162de3b2410e7990e0dd1d3248b4f949797706
+    path: research/private/bundled/4a17719a1c57c6cc/README.txt
+  D3:
+    title: credits.txt, from archimedesshipsplus-1.7.10-1.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 47b97e0db77b682c9e5320cccd74bf917ffc2218b0f65d8195c27dda0017cfee
+    path: research/private/bundled/4a17719a1c57c6cc/referenceassets/minecraft/texts/credits.txt
+  B2:
+    title: Static inspection of archimedesshipsplus-1.7.10-1.8.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 20aeea82ca2f0452257b30c5b863eb06a0e18672bc2261a52e5f4bd81256d56b
+    notes: 'Version in the code: 1.7.10-1.8.1. Mod ID: ArchimedesShipsPlus. Declares: required-after:MovingWorld@.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from archimedesshipsplus-1.7.10-1.8.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3a6dd232855c3ae1d221295aa31845df4fe39e9d6ff539d314b1e9187bca3654
+    path: research/private/bundled/20aeea82ca2f0452/mcmod.info
+  D5:
+    title: README.txt, from archimedesshipsplus-1.7.10-1.8.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c9a79cdac11b65efcbf733306f162de3b2410e7990e0dd1d3248b4f949797706
+    path: research/private/bundled/20aeea82ca2f0452/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

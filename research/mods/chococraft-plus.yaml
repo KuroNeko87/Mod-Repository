@@ -1,0 +1,52 @@
+schema: 2
+id: chococraft-plus
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ChocoCraftPlus-1.7.10-4.5.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6fd30fe4cece70ec90f530a70983c94f5ee350ff9686e4347939281d3f4d49cf
+    notes: 'Version in the code: 4.5.9. Mod ID: chococraft. Uses Forge.'
+  D1:
+    title: mcmod.info, from ChocoCraftPlus-1.7.10-4.5.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f613c36d983ef6f0c22d6c7bb21532f62f89452c076618423d0b0b88a2c24d0d
+    path: research/private/bundled/6fd30fe4cece70ec/mcmod.info
+  mr:
+    title: 'Modrinth: ChocoCraft Plus'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/chococraft-plus
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

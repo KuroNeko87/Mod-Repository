@@ -1,0 +1,251 @@
+schema: 2
+id: ender-io
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of EnderIO-1.6.4-1.0.5.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5dd01ca7c7c93b41dd738dc2beebaef8391672a3f6bc956072c98cd5bc3f3911
+    notes: 'Version in the code: 1.0.5. Mod ID: EnderIO. Declares: required-after:Forge@[9.11.0.883,). Uses Forge.'
+  D1:
+    title: mcmod.info, from EnderIO-1.6.4-1.0.5.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7bf7505db2d1731aa34e80a11d26d7f4b29d5eb14afb0e0387b1a8ecb64aa51a
+    path: research/private/bundled/5dd01ca7c7c93b41/mcmod.info
+  B2:
+    title: Static inspection of EnderIO-1.6.4-1.0.6.376.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9342d2a22f73a12453d8410312073010e5042a5c58d28fa6a1f70c0f06621a9c
+    notes: 'Version in the code: 1.0.6. Mod ID: EnderIO. Declares: required-after:Forge@[9.11.0.883,). Uses Forge.'
+  D2:
+    title: mcmod.info, from EnderIO-1.6.4-1.0.6.376.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7ca37ef92cb0bcbc06e7247f99d4e61839f2c3a46e2161967efc78aa27d6526c
+    path: research/private/bundled/9342d2a22f73a124/mcmod.info
+  B3:
+    title: Static inspection of EnderIO-1.7.10-2.2.8.381.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ea78fbc26bc2ae6114b8045c3bc34a389e51a7add3433b47abbc25301a5adffd
+    notes: 'Version in the code: 1.7.10-2.2.8.381. Mod ID: EnderIO. Declares: required-after:Forge@10.13.0.1150,);after:MineFactoryReloaded;after:appliedenergistics2@[rv2-beta-8,);.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from EnderIO-1.7.10-2.2.8.381.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 683a4e2cca781067a002499cc2c992166c1bf5b111209005b4058ac66b1ec416
+    path: research/private/bundled/ea78fbc26bc2ae61/mcmod.info
+  D4:
+    title: LICENSE, from EnderIO-1.7.10-2.2.8.381.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6
+    path: research/private/bundled/ea78fbc26bc2ae61/LICENSE
+  D5:
+    title: asm-license.txt, from EnderIO-1.7.10-2.2.8.381.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77c6be0f08b24e94c8310fe23bdf023c06c33c57c33d9f782514582077109e1b
+    path: research/private/bundled/ea78fbc26bc2ae61/asm-license.txt
+  B4:
+    title: Static inspection of EnderIO-1.7.10-2.3.0.422_beta.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d2151b205e29c978d6fb06f9e234768ad387624f5b625187dd82fc24dffad25b
+    notes: 'Version in the code: 1.7.10-2.3.0.422_beta. Mod ID: EnderIO. Declares: required-after:Forge@[10.13.4.1448,);required-after:endercore@[1.7.10-0.2.0.31_beta,);after:MineFactoryReloaded;after:Waila@[1.5.10,);after:Thaumcraft;after:appliedenergistics2@[rv2-beta-8,).
+      Uses Forge.'
+  D6:
+    title: mcmod.info, from EnderIO-1.7.10-2.3.0.422_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bcbcd2ba19adca411a35c4d711173bd55f2d978c7b072eeafa189fc894f681f0
+    path: research/private/bundled/d2151b205e29c978/mcmod.info
+  D7:
+    title: LICENSE, from EnderIO-1.7.10-2.3.0.422_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6
+    path: research/private/bundled/d2151b205e29c978/LICENSE
+  D8:
+    title: asm-license.txt, from EnderIO-1.7.10-2.3.0.422_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77c6be0f08b24e94c8310fe23bdf023c06c33c57c33d9f782514582077109e1b
+    path: research/private/bundled/d2151b205e29c978/asm-license.txt
+  B5:
+    title: Static inspection of EnderIO-1.7.10-2.3.0.428_beta.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8ce8d46f31efb2a964de2c73cce00efde8292695d017c890fd72e4b23cc58a46
+    notes: 'Version in the code: 1.7.10-2.3.0.428_beta. Mod ID: EnderIO. Declares: required-after:Forge@[10.13.4.1448,);required-after:endercore@[1.7.10-0.2.0.35_beta,);after:MineFactoryReloaded;after:Waila@[1.5.10,);after:Thaumcraft;after:appliedenergistics2@[rv2-beta-8,).
+      Uses Forge.'
+  D9:
+    title: mcmod.info, from EnderIO-1.7.10-2.3.0.428_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5130e348c47c1eecceb020eb0f56b355f30e6a402fbe0f43738a4f989660b9dc
+    path: research/private/bundled/8ce8d46f31efb2a9/mcmod.info
+  D10:
+    title: LICENSE, from EnderIO-1.7.10-2.3.0.428_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6
+    path: research/private/bundled/8ce8d46f31efb2a9/LICENSE
+  D11:
+    title: asm-license.txt, from EnderIO-1.7.10-2.3.0.428_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77c6be0f08b24e94c8310fe23bdf023c06c33c57c33d9f782514582077109e1b
+    path: research/private/bundled/8ce8d46f31efb2a9/asm-license.txt
+  B6:
+    title: Static inspection of EnderIO-1.7.10-2.3.0.429_beta.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8e968943cce623f6af5402595bb8731ecf6c32c394f44d602f13396ad10e49c0
+    notes: 'Version in the code: 1.7.10-2.3.0.429_beta. Mod ID: EnderIO. Declares: required-after:Forge@[10.13.4.1448,);required-after:endercore@[1.7.10-0.2.0.35_beta,);after:MineFactoryReloaded;after:Waila@[1.5.10,);after:Thaumcraft;after:appliedenergistics2@[rv2-beta-8,).
+      Uses Forge.'
+  D12:
+    title: mcmod.info, from EnderIO-1.7.10-2.3.0.429_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5e43db5d09eeb219bf811b7b7b884cc92fd55fdcdcc09267d8cecc1d4aec8e67
+    path: research/private/bundled/8e968943cce623f6/mcmod.info
+  D13:
+    title: LICENSE, from EnderIO-1.7.10-2.3.0.429_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6
+    path: research/private/bundled/8e968943cce623f6/LICENSE
+  D14:
+    title: asm-license.txt, from EnderIO-1.7.10-2.3.0.429_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77c6be0f08b24e94c8310fe23bdf023c06c33c57c33d9f782514582077109e1b
+    path: research/private/bundled/8e968943cce623f6/asm-license.txt
+  B7:
+    title: Static inspection of EnderIO-1.7.10-2.3.0.430_beta.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9f154816c9e8ca7ac1dfc0650b602dafff54d03f42e733944188cae7ff89bc9e
+    notes: 'Version in the code: 1.7.10-2.3.0.430_beta. Mod ID: EnderIO. Declares: required-after:Forge@[10.13.4.1448,);required-after:endercore@[1.7.10-0.2.0.40_beta,);after:MineFactoryReloaded;after:Waila@[1.5.10,);after:Thaumcraft;after:appliedenergistics2@[rv2-beta-8,).
+      Uses Forge.'
+  D15:
+    title: asm-license.txt, from EnderIO-1.7.10-2.3.0.430_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77c6be0f08b24e94c8310fe23bdf023c06c33c57c33d9f782514582077109e1b
+    path: research/private/bundled/9f154816c9e8ca7a/asm-license.txt
+  D16:
+    title: LICENSE, from EnderIO-1.7.10-2.3.0.430_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6
+    path: research/private/bundled/9f154816c9e8ca7a/LICENSE
+  D17:
+    title: mcmod.info, from EnderIO-1.7.10-2.3.0.430_beta.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: abea0217b0481f981c88ce24375ba1fe66f879cb7032dba2c22edd34eb411ad1
+    path: research/private/bundled/9f154816c9e8ca7a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

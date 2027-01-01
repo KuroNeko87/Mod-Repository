@@ -1,0 +1,36 @@
+schema: 2
+id: particleman
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of particleman_for_MC_v1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 89c5055f0c60dd2fd3bd6cbf29e77e1daca9cac6683ed3f2e757c82a5374bab1
+    notes: 'Version text: ModLoader 1.2.5; Version 1.4 for MC . Uses ModLoader. Packed inside: put contents in .minecraft
+      folder/mods/particleman v1.4 for MC v1.2.5.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

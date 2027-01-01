@@ -1,0 +1,88 @@
+schema: 2
+id: brandons-core
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BrandonsCore-1.0.0.10-bugfix.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7e445a3a973ebec6a54c2a9019bd2b5037cb86fdc8600aa42a08043139e24e1f
+    notes: 'Version in the code: 1.0.0.10. Mod ID: BrandonsCore. Uses Forge.'
+  D1:
+    title: mcmod.info, from BrandonsCore-1.0.0.10-bugfix.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c5edfe3d8f8a18ecc704c0cdb83065224c4d3cc38f90a4c2448d61320cb7b680
+    path: research/private/bundled/7e445a3a973ebec6/mcmod.info
+  B2:
+    title: Static inspection of BrandonsCore-1.0.0.12.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 504117d13d75c6dd0950350585e641993bfb67d9abbdd03e115c78416b387580
+    notes: 'Version in the code: 1.0.0.12. Mod ID: BrandonsCore. Uses Forge.'
+  D2:
+    title: mcmod.info, from BrandonsCore-1.0.0.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3f034606785edb958d7c0847355519a80bbed739fdaeb3a64940903328edaf19
+    path: research/private/bundled/504117d13d75c6dd/mcmod.info
+  B3:
+    title: Static inspection of BrandonsCore-1.0.0.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a32e850e6891a114bb4ff99b5767dde21665816a7c5a5c5018fbb154efdc6989
+    notes: 'Version in the code: 1.0.0.8. Mod ID: BrandonsCore. Uses Forge.'
+  D3:
+    title: mcmod.info, from BrandonsCore-1.0.0.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 312c2259dbe4f46138cf3a117254951a71800943d1181b48dc8f9d69dbb8dd83
+    path: research/private/bundled/a32e850e6891a114/mcmod.info
+  mr:
+    title: 'Modrinth: Brandons Core'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/brandons-core
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

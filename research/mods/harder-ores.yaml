@@ -1,0 +1,79 @@
+schema: 2
+id: harder-ores
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of 1.7.10-HarderOres-10.17.0c.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1096dc5181b868a91b718c77d7abc92e947d13e0a5719f724ccaf271277d9d73
+    notes: 'Version in the code: 10.17.0c. Mod ID: HarderOres. Declares: required-after:HardLib@[10.17,]. Uses Forge.'
+  D1:
+    title: mcmod.info, from 1.7.10-HarderOres-10.17.0c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 45179d0099069cdc04f5c74896113d2213a95d530d6947de383e6b0a0545ad00
+    path: research/private/bundled/1096dc5181b868a9/mcmod.info
+  B2:
+    title: Static inspection of 1.7.10-HarderOres-15.26.1b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 64a78baa3e477494ba4a17f10baa754c6d42c799beea2c727ba6f7856b24e170
+    notes: 'Version in the code: 15.26.1b. Mod ID: HarderOres. Declares: required-after:HardLib@[15.26,]. Uses Forge.'
+  D2:
+    title: mcmod.info, from 1.7.10-HarderOres-15.26.1b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9d729494697fcd9840e9df4bd70d8c76b1250ee15ee31f9c9b9131062ef1c169
+    path: research/private/bundled/64a78baa3e477494/mcmod.info
+  B3:
+    title: Static inspection of 1.7.10-HarderOres-15.26.1c.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1b27d82dd6f370ae5d4d2fe65a8db11fce08d2c115aaf27c1dede0383d28fdb8
+    notes: 'Version in the code: 15.26.1c. Mod ID: HarderOres. Declares: required-after:HardLib@[15.26,]. Uses Forge.'
+  D3:
+    title: mcmod.info, from 1.7.10-HarderOres-15.26.1c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc0f0e3a535b49187bad0a0450fa2f37413fa6f50a20cea0c728161ff63a67a4
+    path: research/private/bundled/1b27d82dd6f370ae/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

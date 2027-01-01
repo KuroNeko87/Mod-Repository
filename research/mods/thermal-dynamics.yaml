@@ -1,0 +1,101 @@
+schema: 2
+id: thermal-dynamics
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ThermalDynamics-[1.7.10]1.0.0RC5-94.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 23182ff170b2d41c76f9af19acc5a8a30566d549b8f6fc635002b05e70d2202e
+    notes: 'Version in the code: 1.7.10R1.0.0RC5. Mod ID: ThermalDynamics. Declares: required-after:ThermalFoundation@[1.7.10R1.0.0RC4,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ThermalDynamics-[1.7.10]1.0.0RC5-94.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 15753e001ecbb0de8997dcdf1acd3dbfda5cd2ee4c70f1b019ffd3b8d3948aef
+    path: research/private/bundled/23182ff170b2d41c/mcmod.info
+  B2:
+    title: Static inspection of ThermalDynamics-[1.7.10]1.1.0-161.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b0bd32bc1c5e0d6231384991b67948b535895bbb6bfd2c2b81cd98a4712db180
+    notes: 'Version in the code: 1.7.10R1.1.0. Mod ID: ThermalDynamics. Declares: required-after:ThermalFoundation@[1.7.10R1.2.0,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from ThermalDynamics-[1.7.10]1.1.0-161.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 727ddbc012f719139f1c06ecdf845e29fc453377f524ced1d27f446ea1dfad2d
+    path: research/private/bundled/b0bd32bc1c5e0d62/mcmod.info
+  B3:
+    title: Static inspection of ThermalDynamics-[1.7.10]1.2.0-171.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a0003c67195e7524866a041b03a8c68d2e0d4ddece810d32eebd764d6f005b0f
+    notes: 'Version in the code: 1.7.10R1.2.0. Mod ID: ThermalDynamics. Declares: required-after:CoFHCore@[1.7.10R3.1.2,1.7.10R3.2.0);required-after:ThermalFoundation@[1.7.10R1.2.4,1.7.10R1.3.0);.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from ThermalDynamics-[1.7.10]1.2.0-171.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 912a05d48e84ba32b5f854da963e4e20ea428aa81f36b6fb8772a5f30811aa2f
+    path: research/private/bundled/a0003c67195e7524/mcmod.info
+  B4:
+    title: Static inspection of ThermalDynamics-[1.7.10]1.2.1-172.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f35ff1bb6d436fb37fcbcd9632107424989e1116a096f23f07c58d7ef8755a66
+    notes: 'Version in the code: 1.7.10R1.2.1. Mod ID: ThermalDynamics. Declares: required-after:CoFHCore@[1.7.10R3.1.4,1.7.10R3.2.0);required-after:ThermalFoundation@[1.7.10R1.2.6,1.7.10R1.3.0);.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from ThermalDynamics-[1.7.10]1.2.1-172.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4e2323c9f4485ae1f6da8a67c420a4cdcff8f6fc54a12c50d02b1d7bb55ec301
+    path: research/private/bundled/f35ff1bb6d436fb3/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

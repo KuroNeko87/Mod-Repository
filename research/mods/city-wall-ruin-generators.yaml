@@ -1,0 +1,35 @@
+schema: 2
+id: city-wall-ruin-generators
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of 1.2.5-City-Wall-Ruin-Generators-v2.4.0.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4d482330db66710b103913da72fe13d0d6c672f8193fc19060fe3756e9e20fe5
+    notes: 'Uses ModLoader. Packed inside: CARuins_2.4.0.zip, GreatWall_2.4.0.zip, WalledCity_2.4.0.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

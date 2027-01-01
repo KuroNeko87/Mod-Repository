@@ -1,0 +1,49 @@
+schema: 2
+id: lmm-elsa
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2.'
+  B1:
+    title: Static inspection of littleMaidMob-Elsa4-147v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f36835351a2dcdd5cf2f683373b6417444d97ca678728a843a47e41084fd2107
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of littleMaidMob-Elsa4-152v0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 299faa7734ca8751c5773f044bd2f4c2b3dd22386ef81a2c9bca8ccce962f5f3
+    notes: No descriptive text found.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

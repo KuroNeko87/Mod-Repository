@@ -1,0 +1,106 @@
+schema: 2
+id: openperipheralcore
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of OpenPeripheralCore-0.4.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3bcab7018fb38a173dc94000b5fcad4221cec7b2919c47753d6c42d9e7d9b1c4
+    notes: 'Version in the code: 0.4. Mod ID: OpenPeripheralCore. Declares: required-after:OpenMods@[0.5,];required-after:ComputerCraft@[1.60,];after:AppliedEnergistics;after:IC2;after:EnderStorage;after:BuildCraft|Core;after:Forestry;after:Mystcraft;after:ProjRed|Transmissio.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from OpenPeripheralCore-0.4.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eda5487129d2650620716969275373e7b316a57b6a8119e954734d54958e8158
+    path: research/private/bundled/3bcab7018fb38a17/mcmod.info
+  B2:
+    title: Static inspection of OpenPeripheralCore-1.7.10-1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7b2b36e07357f8a4ac4ae2d0a931a9c32ad652a46952631ea7b8e1b06e20b411
+    notes: 'Version in the code: 1.2. Mod ID: OpenPeripheralCore. Declares: required-after:OpenMods@[0.8,0.9);after:ComputerCraft@[1.70,];after:OpenComputers@[1.5.0,];.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from OpenPeripheralCore-1.7.10-1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 47b5f546500685e045a92ace728506b0ee2c995f8d63741a5e1ea2d4fcad7b4b
+    path: research/private/bundled/7b2b36e07357f8a4/mcmod.info
+  B3:
+    title: Static inspection of OpenPeripheralCore-1.7.10-1.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b299f852ddb2fe473cb33b69881b04cde2b21cb631d218842f6d3c76ea3907ab
+    notes: 'Version in the code: 1.3. Mod ID: OpenPeripheralCore. Declares: required-after:OpenMods@[0.9.1,0.10);after:ComputerCraft@[1.70,];after:OpenComputers@[1.5.0,];.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from OpenPeripheralCore-1.7.10-1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6bd9469fbdb9f5e905538cd8ff6f732122607cc814e807b9930c93d7503ea7fd
+    path: research/private/bundled/b299f852ddb2fe47/mcmod.info
+  B4:
+    title: Static inspection of OpenPeripheralCore-1.7.10-1.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8a25147d503419a170ee52b8d667321d7255bf9bbbd1e8513f140268ffe9d2b0
+    notes: 'Version in the code: 1.4. Mod ID: OpenPeripheralCore. Declares: required-after:OpenMods@[0.10,0.11);after:ComputerCraft@[1.70,];after:OpenComputers@[1.5.0,];.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from OpenPeripheralCore-1.7.10-1.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b44691feeb54d3e6e6d44727d48d8a11a7f2e092e77f8ebee189bb5541f25ba0
+    path: research/private/bundled/8a25147d503419a1/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,44 @@
+schema: 2
+id: big-doors
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BigDoors-1.7.10-1.1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8a1f65fc07f7ab24ccbca1961cad6ae1087a5f3a6cb0ce8790078557648f67bf
+    notes: 'Version in the code: 1.7.10-1.1.0. Mod ID: BigDoors. Declares: required-after:malisiscore; required-after:malisisdoors.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from BigDoors-1.7.10-1.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 56eafef67809f7293fb34b2ebf6cd468e2bad9ac5f764a668a0d1da26a13ec99
+    path: research/private/bundled/8a1f65fc07f7ab24/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

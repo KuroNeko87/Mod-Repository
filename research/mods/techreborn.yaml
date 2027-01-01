@@ -1,0 +1,91 @@
+schema: 2
+id: techreborn
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of TechReborn-1.7.10-0.7.15.1096-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b65b49a63e0265f7fa89fab79aeed5584a497f9f1345cd788fcf1cf7644129fe
+    notes: 'Version in the code: 0.7.15.1096. Mod ID: techreborn. Declares: required-after:Forge@[10.13.3.1374,);required-after:reborncore.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from TechReborn-1.7.10-0.7.15.1096-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8c4b52ac70bb741d53f0b15fc79468035efaabb1bb911189733f11cfd722644e
+    path: research/private/bundled/b65b49a63e0265f7/mcmod.info
+  B2:
+    title: Static inspection of TechReborn-1.7.10-0.7.18.1110-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4f3811bdc45e283a005ec0ca413a0f280aca3bac8f3258ad5fd49638c29d5950
+    notes: 'Version in the code: 0.7.18.1110. Mod ID: techreborn. Declares: required-after:Forge@[10.13.3.1374,);required-after:reborncore.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from TechReborn-1.7.10-0.7.18.1110-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d71f911d215fa84802b46de65e9753701b2aa0876a2c21b1ee2a73dd7e907052
+    path: research/private/bundled/4f3811bdc45e283a/mcmod.info
+  B3:
+    title: Static inspection of TechReborn-1.7.10-0.7.21.1131-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fdd4a4addf983ed8f634b8371f357fc7eddd26f855e0f536edbf672f31c277c6
+    notes: 'Version in the code: 0.7.21.1131. Mod ID: techreborn. Declares: required-after:Forge@[10.13.3.1374,);required-after:reborncore.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from TechReborn-1.7.10-0.7.21.1131-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ffd05a1a27191454d33ff933e5153324d4688c3508342378cae74857bfa7a04a
+    path: research/private/bundled/fdd4a4addf983ed8/mcmod.info
+  mr:
+    title: 'Modrinth: Tech Reborn'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/techreborn
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

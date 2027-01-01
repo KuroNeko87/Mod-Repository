@@ -1,0 +1,43 @@
+schema: 2
+id: another-one-bites-the-dust-ore-chunks
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of AOBDOC-1.0.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0ea22c3bf2096beb2b3f4213f560ff1983730df11c94f5a1f6d37eca177aa09a
+    notes: 'Version in the code: 1.0.5. Mod ID: aobdorechunks. Declares: required-before:aobd. Uses Forge.'
+  D1:
+    title: mcmod.info, from AOBDOC-1.0.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8963cac08fcc4db387e150c94bd56c3c72d3fac933c142aa0c44d90cbd37b780
+    path: research/private/bundled/0ea22c3bf2096beb/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

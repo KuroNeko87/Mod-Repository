@@ -1,0 +1,52 @@
+schema: 2
+id: ydms-weaponmaster
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of weaponmaster_ydm-forge-1.7.10-4.2.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c3b69102d04c78ac2e79d9593b72238fa3faa69b1d0d0a9c05961f63b10845df
+    notes: 'Mod ID: weaponmaster_ydm. Uses Forge.'
+  D1:
+    title: mcmod.info, from weaponmaster_ydm-forge-1.7.10-4.2.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33060e12606e308e4a0baf6a3cb831f3bf54efa5fe70e5a282cfc28553433608
+    path: research/private/bundled/c3b69102d04c78ac/mcmod.info
+  mr:
+    title: 'Modrinth: YDM''s Weapon Master'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/weaponmaster
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

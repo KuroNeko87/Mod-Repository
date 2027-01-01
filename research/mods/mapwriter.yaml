@@ -1,0 +1,43 @@
+schema: 2
+id: mapwriter
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MapWriter-1.7.10-2.1.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bb58238331d96cc1efa4965a795171a77cd9e192f0c05e75e0213c6fc445b4a5
+    notes: 'Version in the code: 2.1.8. Mod ID: MapWriter. Uses Forge.'
+  D1:
+    title: mcmod.info, from MapWriter-1.7.10-2.1.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 665c0991f5ad1a0329c8b67adb1ccf1ef03a1acceca0ae7e348e9bedadb7c4e3
+    path: research/private/bundled/bb58238331d96cc1/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: sextiary-sector-2
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SextiarySector2-2.4.8.b-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0169cd607613d3192fd2d15beb07c5c464091c2255ee4bd74ed1d08efe72a31c
+    notes: 'Version in the code: 2.4.8. Mod ID: SextiarySector. Uses Forge.'
+  D1:
+    title: mcmod.info, from SextiarySector2-2.4.8.b-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f00eef2f3922ee88925c7b225c1e8808fa58ceaafd5a659dd55705c54013d1e5
+    path: research/private/bundled/0169cd607613d319/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

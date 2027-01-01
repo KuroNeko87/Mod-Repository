@@ -1,0 +1,44 @@
+schema: 2
+id: endernet
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of EnderNet-latest.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9d0bc8d5b7b8e9072e61e933f87c19cbba2dc6c8e91e920555b7ae065a997a7a
+    notes: 'Version in the code: 0.2.0. Mod ID: endernet. Uses Forge.'
+  mr:
+    title: 'Modrinth: EnderNet'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/endernet
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Open the address stored in the file, or search for the original forum thread.

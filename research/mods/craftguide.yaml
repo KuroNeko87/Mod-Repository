@@ -1,0 +1,52 @@
+schema: 2
+id: craftguide
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of CraftGuide-1.4.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9895e17d5fc104c292f1630e205af252be1b05cf7d1a4495354dff179e21748b
+    notes: 'Version text: 1.4.3 for Minecraft 1.2.3. Uses ModLoader.'
+  B2:
+    title: Static inspection of CraftGuide-1.5.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0987553e913ebda1b4753d13b2172b52bda4274e74b5c114dc7f1f925cde8e3d
+    notes: 'Version text: 1.5.0. Mod ID: mod_CraftGuide. Uses ModLoader and Forge. Packed inside: uristqwerty/CraftGuide/resources.zip.'
+  D1:
+    title: mcmod.info, from CraftGuide-1.5.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e34c013360de45d1cdf8437f7d747c254e67110194948e439afff0783a4dc153
+    path: research/private/bundled/0987553e913ebda1/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

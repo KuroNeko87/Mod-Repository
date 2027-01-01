@@ -1,0 +1,79 @@
+schema: 2
+id: agricraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of AgriCraft-1.7.10-1.4.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 87b795a497cb95da43acc855a517c09bac55fbd68312dedc17f81d0cd9436914
+    notes: 'Version in the code: 1.7.10-1.4.3. Mod ID: AgriCraft. Uses Forge.'
+  D1:
+    title: changelog.txt, from AgriCraft-1.7.10-1.4.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b321d8054d46c01c26ae9e99f631f1b9aaccb8693386134f844ec7227e9d764d
+    path: research/private/bundled/87b795a497cb95da/changelog.txt
+  D2:
+    title: mcmod.info, from AgriCraft-1.7.10-1.4.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fda5e4610009a5c2882d84cc30afe3c3e3288e20c38eb5805af3a68e71a43f3d
+    path: research/private/bundled/87b795a497cb95da/mcmod.info
+  B2:
+    title: Static inspection of AgriCraft-1.7.10-1.5.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b1d847e0b3ef0286dcf40b5793e7a7057af79740d83797f70d45b9906f1af102
+    notes: 'Version in the code: 1.7.10-1.5.0. Mod ID: AgriCraft. Uses Forge.'
+  D3:
+    title: changelog.txt, from AgriCraft-1.7.10-1.5.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16727523624f2c3feaf9989d8391c43863a9b3eaea23a4d4515c6bb73f8a9376
+    path: research/private/bundled/b1d847e0b3ef0286/changelog.txt
+  D4:
+    title: mcmod.info, from AgriCraft-1.7.10-1.5.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 85c7461eb9dfad59efdb70f0d650ac0e04f524f9ab0cd928fe5d1c98481b92b5
+    path: research/private/bundled/b1d847e0b3ef0286/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

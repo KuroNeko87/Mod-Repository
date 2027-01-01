@@ -1,0 +1,161 @@
+schema: 2
+id: nei-addons
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of neiaddons-1.5.2-1.7.1.r20.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: de1144f13acc5aaa301c05585a1d7c104781a94d8e084fb70dab323d8686757f
+    notes: 'Version in the code: 1.7.1.r20. Mod ID: NEIAddons. Declares: after:NotEnoughItems. Uses Forge.'
+  D1:
+    title: mcmod.info, from neiaddons-1.5.2-1.7.1.r20.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9e153eb28e959bfc0450e1b5df4ec09343eb44de0538b6e873ce0f68ed4994a2
+    path: research/private/bundled/de1144f13acc5aaa/mcmod.info
+  B2:
+    title: Static inspection of neiaddons-mc164-1.10.4.64.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2938da165f004699471f53b4bc2b77edba092a919ea3702da93a69cdf267f76b
+    notes: 'Version in the code: 1.10.4.64. Mod ID: NEIAddons. Declares: after:NotEnoughItems. Uses Forge.'
+  D2:
+    title: mcmod.info, from neiaddons-mc164-1.10.4.64.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5328fcd7876e3c5cbb9c7b03b6ab3089e04f666a2cd22f8390e56144b9721faa
+    path: research/private/bundled/2938da165f004699/mcmod.info
+  B3:
+    title: Static inspection of neiaddons-mc164-1.10.5.70.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c2b17f0761706fba6822df4c1c8516e1ef3739f604e85e847d6e7db14099cb07
+    notes: 'Version in the code: 1.10.5.70. Mod ID: NEIAddons. Declares: after:NotEnoughItems. Uses Forge.'
+  D3:
+    title: mcmod.info, from neiaddons-mc164-1.10.5.70.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b6f04a2c3d8d3ebf4d2316042b8d85a062faaf0cd711dae6a9e3840432972919
+    path: research/private/bundled/c2b17f0761706fba/mcmod.info
+  B4:
+    title: Static inspection of neiaddons-1.12.10.33-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 169f435b084becb21073dbe414c5bf4a254f00b5e1a4e74f0ca2da6311501e6e
+    notes: 'Version in the code: 1.12.10.33. Mod ID: NEIAddons. Declares: after:NotEnoughItems. Uses Forge.'
+  D4:
+    title: mcmod.info, from neiaddons-1.12.10.33-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d12be21d79d6f9c14a3316e7bdfa969e98ebd43e3a40b56d49cc0949e25941a
+    path: research/private/bundled/169f435b084becb2/mcmod.info
+  B5:
+    title: Static inspection of neiaddons-1.12.12.37-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 65280607d75fb5338f678de52183630a748e682db9ce0fbd699f4dd345de4856
+    notes: 'Version in the code: 1.12.12.37. Mod ID: NEIAddons. Declares: after:NotEnoughItems. Uses Forge.'
+  D5:
+    title: mcmod.info, from neiaddons-1.12.12.37-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1bf4e4163d48f11383755c11123b385c703406d453c6c4c17ccef29f5cefa95b
+    path: research/private/bundled/65280607d75fb533/mcmod.info
+  B6:
+    title: Static inspection of neiaddons-1.12.14.40-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3b8af893c22fc9d0a2c8e66923bceecc7835ca851f1859fedc304568931c3ae5
+    notes: 'Version in the code: 1.12.14.40. Mod ID: NEIAddons. Declares: after:NotEnoughItems. Uses Forge.'
+  D6:
+    title: mcmod.info, from neiaddons-1.12.14.40-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 82a21703339ca06214425d3ea3a76a36bd8b7f4bf10733d28126f0affe0668f2
+    path: research/private/bundled/3b8af893c22fc9d0/mcmod.info
+  B7:
+    title: Static inspection of neiaddons-1.12.15.41-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c40ee13bb8507cd15fe643f88a8cee6510fdc4f12e5bbe040d9ca48ea4a9967f
+    notes: 'Version in the code: 1.12.15.41. Mod ID: NEIAddons. Declares: after:NotEnoughItems. Uses Forge.'
+  D7:
+    title: mcmod.info, from neiaddons-1.12.15.41-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 68a2400820f50fc2a3a1fc36e3a7893488098a04143033099474233341056463
+    path: research/private/bundled/c40ee13bb8507cd1/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

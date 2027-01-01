@@ -1,0 +1,146 @@
+schema: 2
+id: obsidian-pressure-plates
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of obsidiplates-universal-1.2.0.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: df359d224dfe0a5de37bdaccf0cc7f1c04fd4ecbda5a8ebab9f8e9163d92995a
+    notes: 'Version in the code: 1.2.0. Mod ID: ObsidiPlates. Declares: required-after:Forge@[6.5.0,);required-after:FML@[4.6,).
+      Uses Forge.'
+  D1:
+    title: LICENSE.txt, from obsidiplates-universal-1.2.0.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 695efc52ef7440954c9949c44602fe127c43117f6cb5ca647c49abdd6f3033fb
+    path: research/private/bundled/df359d224dfe0a5d/LICENSE.txt
+  D2:
+    title: mcmod.info, from obsidiplates-universal-1.2.0.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 36f535db5bce4f6afa5e4b76e26c2e33c5d8632c05e211cddbc5ad10ce98cdf0
+    path: research/private/bundled/df359d224dfe0a5d/mcmod.info
+  D3:
+    title: README.ObsidiPlates.txt, from obsidiplates-universal-1.2.0.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f3333d82bc44e98a3b82b95604b61023b6fbcfae275d6c9934bc430919ad139a
+    path: research/private/bundled/df359d224dfe0a5d/README.ObsidiPlates.txt
+  B2:
+    title: Static inspection of obsidiplates-1.5.2-universal-1.5.0.13.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 30aeba4181aadeaade636c060acc250e6a8d4fffeafdebe74d8e22124a7328a9
+    notes: 'Version in the code: 1.5.0. Mod ID: ObsidiPlates. Declares: required-after:Forge@[7.8.0,);required-after:FML@[5.2,).
+      Uses Forge.'
+  D4:
+    title: LICENSE.txt, from obsidiplates-1.5.2-universal-1.5.0.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 695efc52ef7440954c9949c44602fe127c43117f6cb5ca647c49abdd6f3033fb
+    path: research/private/bundled/30aeba4181aadeaa/LICENSE.txt
+  D5:
+    title: mcmod.info, from obsidiplates-1.5.2-universal-1.5.0.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0dc61e3a31ca32af4ab23cd8d4775886e62f7992ad22601b61030c67436a1c21
+    path: research/private/bundled/30aeba4181aadeaa/mcmod.info
+  D6:
+    title: README.ObsidiPlates.txt, from obsidiplates-1.5.2-universal-1.5.0.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 84aca023ce62332a6fc49fc799d0d3f71869afa7a531e88bb85656945fb8e271
+    path: research/private/bundled/30aeba4181aadeaa/README.ObsidiPlates.txt
+  B3:
+    title: Static inspection of obsidiplates-1.6.2-universal-2.0.0.15.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: af93dbc687926a9e627ab29aa40da6eebcb22e4f785c71859141c7f962070506
+    notes: 'Version in the code: 2.0.0. Mod ID: ObsidiPlates. Declares: required-after:Forge@[9.10.0,);required-after:FML@[6.2,).
+      Uses Forge.'
+  D7:
+    title: mcmod.info, from obsidiplates-1.6.2-universal-2.0.0.15.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 86a3e525426f2ad5f120aa60fca234ce8f799c845d2e96306238093dc825bdf2
+    path: research/private/bundled/af93dbc687926a9e/mcmod.info
+  D8:
+    title: LICENSE.txt, from obsidiplates-1.6.2-universal-2.0.0.15.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 695efc52ef7440954c9949c44602fe127c43117f6cb5ca647c49abdd6f3033fb
+    path: research/private/bundled/af93dbc687926a9e/LICENSE.txt
+  D9:
+    title: README.txt, from obsidiplates-1.6.2-universal-2.0.0.15.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b780fec6687f19b43f94b67ab181b5d7828267a693eea6e14e5d05f744f5bc51
+    path: research/private/bundled/af93dbc687926a9e/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

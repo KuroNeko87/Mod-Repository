@@ -1,0 +1,52 @@
+schema: 2
+id: forgerelocation
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ForgeRelocation-0.0.1.4-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a12287b6835c818bb8460c2419d045bf761b424da4fb89b36806a2f51edc225b
+    notes: 'Mod ID: ForgeRelocation. Uses Forge.'
+  D1:
+    title: Changelog, from ForgeRelocation-0.0.1.4-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 588aa0aed5d95983ab731ded9ea4f60a4386f2a210bb2e5c53a5c0af75fb648c
+    path: research/private/bundled/a12287b6835c818b/Changelog
+  D2:
+    title: mcmod.info, from ForgeRelocation-0.0.1.4-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 01f794fafa18328d36ac79cd5f046d6623b58777fcc07ec25af7d44c58e5eb8c
+    path: research/private/bundled/a12287b6835c818b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

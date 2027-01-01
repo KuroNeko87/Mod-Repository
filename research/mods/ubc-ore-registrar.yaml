@@ -1,0 +1,63 @@
+schema: 2
+id: ubc-ore-registrar
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of UBCOres-1.7.10-0.2.8.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 471aad97779b264c319caf50739f8aac327c9a2aec55904503482a51dff6945c
+    notes: 'Version in the code: 1.7.10-0.2.8.1. Mod ID: UBCOres. Declares: required-after:UndergroundBiomes;after:factorization;after:Thaumcraft;after:steamcraft2;after:BiomesOPlenty;after:ThermalFoundation;after:harvestcraft;after:Steamcraft;after:Railcraft;after:Mekanism;a.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from UBCOres-1.7.10-0.2.8.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a77afb3dba44b8550582b92cc8db03a0ea7e79982f1d5ca9abd9500db29a8bf3
+    path: research/private/bundled/471aad97779b264c/mcmod.info
+  B2:
+    title: Static inspection of UBCOres-1.7.10-0.2.9.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 13e5137ce4535e3c348640b2981073907878257ed70b57abe56d2067032230f7
+    notes: 'Version in the code: 1.7.10-0.2.9.4. Mod ID: UBCOres. Declares: required-after:UndergroundBiomes;after:factorization;after:Thaumcraft;after:steamcraft2;after:BiomesOPlenty;after:ThermalFoundation;after:harvestcraft;after:Steamcraft;after:Railcraft;after:Mekanism;a.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from UBCOres-1.7.10-0.2.9.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 670bc8dcd57a0dfd5a2f5d1ce390b0cf1fb665c67cff44e36852cc6afb5a622c
+    path: research/private/bundled/13e5137ce4535e3c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

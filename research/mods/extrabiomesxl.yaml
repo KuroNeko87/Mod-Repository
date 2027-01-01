@@ -1,6 +1,6 @@
 schema: 2
 id: extrabiomesxl
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -127,10 +127,225 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of extrabiomes-xl-2.2.7-bukkit.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 54de671c06a8b280a5c5d40d943e4eca8408437dea24a2129a693ea0e5031283
+    notes: 'Mod ID: mod_ExtrabiomesXL. Uses Forge. Contains Minecraft classes net/minecraft/server/mod_ExtrabiomesXL.'
+  D11:
+    title: mcmod.info, from extrabiomes-xl-2.2.7-bukkit.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d8054e909278bc8bd7ffe5f2b0a94d757abbb19aae9eceab749566edeae0635d
+    path: research/private/bundled/54de671c06a8b280/mcmod.info
+  B4:
+    title: Static inspection of ExtraBiomesXL.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9380d4c6eeb06e3864754a0464e07f8903ea4f984b44313a21707a0cf97142c3
+    notes: 'Mod ID: mod_ExtrabiomesXL. Uses ModLoader and Forge. Contains Minecraft classes net/minecraft/server/mod_ExtrabiomesXL.
+      Packed inside: extrabiomes-xl-2.2.6-ssp.zip, extrabiomes-xl-2.2.5b-smp.zip, extrabiomes-xl-2.2.5-ssp.zip,
+      extrabiomes-xl-2.2.7-smp.zip, extrabiomes-xl-2.2.7-ssp.zip and more.'
+  B5:
+    title: Static inspection of ExtrabiomesXL-2.2.7.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f1b94e8d9fc8f4b3aa62f0093055834a60c718ca8fffcdc3933e22e728b76423
+    notes: 'Mod ID: mod_ExtrabiomesXL. Uses ModLoader and Forge.'
+  D12:
+    title: mcmod.info, from ExtrabiomesXL-2.2.7.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 78456f79c0d2ff789f412c35646b1ca1914b5edc7e55929f309cb1257f45a1ba
+    path: research/private/bundled/f1b94e8d9fc8f4b3/mcmod.info
+  B6:
+    title: Static inspection of ExtraBiomesXL-V1.18.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bac185bf948f190371045a484602efe7170a2c7496321ee84dbcec8a141e080b
+    notes: 'Version text: V1.18 for Minecraft 1.2.5. Uses ModLoader and Forge.'
+  D13:
+    title: Credits.txt, from ExtraBiomesXL-V1.18.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ced78544327d17f081f3d24cb863ee16bf8991dcdd6f71b377935dc4b85f9a98
+    path: research/private/bundled/bac185bf948f1903/Credits.txt
+  D14:
+    title: README-Installation.txt, from ExtraBiomesXL-V1.18.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 063d158ecfa4f4dc8cfe254db523d66699a64b6242f6e259d8010dcb5738dd61
+    path: research/private/bundled/bac185bf948f1903/README-Installation.txt
+  B7:
+    title: Static inspection of ExtrabiomesXL-universal-1.4.7-3.11.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 46124272ed0aef136708cc19d52604380a02925680571f89f76e23fae4a2746d
+    notes: 'Version in the code: 3.11.0. Mod ID: ExtrabiomesXL. Uses Forge.'
+  D15:
+    title: Credits.txt, from ExtrabiomesXL-universal-1.4.7-3.11.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9fbba6ff56d27db0551997ee997412b33a0484617b7df6200f4335decb93a3df
+    path: research/private/bundled/46124272ed0aef13/Credits.txt
+  D16:
+    title: mcmod.info, from ExtrabiomesXL-universal-1.4.7-3.11.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 00ae59914c6386630e7e4a5575325ccf75d11d54dabf6c6037a3b8442f8c6b1e
+    path: research/private/bundled/46124272ed0aef13/mcmod.info
+  B8:
+    title: Static inspection of ExtrabiomesXL-1.6.4-3.15.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 593463b65f603a138e908c3a9dbfc37296af63f6ce1a01b02c86551f2f878856
+    notes: 'Version in the code: 3.15.8. Mod ID: ExtrabiomesXL. Uses Forge.'
+  D17:
+    title: Credits.txt, from ExtrabiomesXL-1.6.4-3.15.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 476eca7181e0498fe69c186bdc38396f3c04a8f08b3e3d00cc7a3b200d7d35b3
+    path: research/private/bundled/593463b65f603a13/Credits.txt
+  D18:
+    title: mcmod.info, from ExtrabiomesXL-1.6.4-3.15.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b3e15dbedaef8ce4e56041ef7bbd0b89d4882cdb13e5e8ac7b0156a86c232e46
+    path: research/private/bundled/593463b65f603a13/mcmod.info
+  B9:
+    title: Static inspection of ExtrabiomesXL-universal-1.6.4-3.15.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a5b00887462933d342070d51da52cb283460213078267232480ca21f8193098a
+    notes: 'Version in the code: 3.15.8. Mod ID: ExtrabiomesXL. Uses Forge.'
+  D19:
+    title: Credits.txt, from ExtrabiomesXL-universal-1.6.4-3.15.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 476eca7181e0498fe69c186bdc38396f3c04a8f08b3e3d00cc7a3b200d7d35b3
+    path: research/private/bundled/a5b00887462933d3/Credits.txt
+  D20:
+    title: mcmod.info, from ExtrabiomesXL-universal-1.6.4-3.15.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e4153aa30c2f2974c2fa41ac5cedb59622fa6a23ee0ce25f2c5b2c01948f52a7
+    path: research/private/bundled/a5b00887462933d3/mcmod.info
+  B10:
+    title: Static inspection of extrabiomesxl_1.7.10-3.16.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0e9ba9404b86ab038d6523dc0c92d7c901494eed7124289ff9cfd6715e08c245
+    notes: 'Version in the code: 3.16.4. Mod ID: ExtrabiomesXL. Uses Forge.'
+  D21:
+    title: Credits.txt, from extrabiomesxl_1.7.10-3.16.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 98ed13240c58708217aa41056a8e3b4abf09d00826545c5e4ffb9c5a7bae57b0
+    path: research/private/bundled/0e9ba9404b86ab03/Credits.txt
+  D22:
+    title: mcmod.info, from extrabiomesxl_1.7.10-3.16.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f69ea9d45dce233e54a93f0531b5c79dde220ac7d3f780e18e30a47ae87355b9
+    path: research/private/bundled/0e9ba9404b86ab03/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

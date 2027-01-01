@@ -171,8 +171,8 @@ class Hosting(unittest.TestCase):
     def test_backup(s):
         d = os.path.join(s.t.name, "bak"); s.assertEqual(hosting.backup(s.c, d, s.inv), (2, 2, [])); s.assertEqual(hosting.backup(s.c, d, s.inv), (0, 2, [])); s.assertRaises(SystemExit, hosting.backup, s.c, os.path.join(s.c, "x"), s.inv)
     def test_plan_for_the_real_catalog(s):
-        m, _, _ = validate.load(ROOT); inv = json.load(open(os.path.join(ROOT, "inventory", "collection.json"), encoding="utf-8")); rows = hosting.plan(ROOT, m, inv)
-        s.assertEqual({r["sha256"] for r in rows}, {r["sha256"] for r in inv if r["name"] != "Mods.txt"}); s.assertEqual(len({r["upload_name"] for r in rows}), len(rows)); s.assertTrue(all(len(r["upload_name"]) < 120 for r in rows)); s.assertEqual(hosting.links(ROOT, rows), {})
+        m, _, _ = validate.load(ROOT); inv = json.load(open(os.path.join(ROOT, "inventory", "collection.json"), encoding="utf-8")); left = set(json.load(open(os.path.join(ROOT, "inventory", "not-cataloged.json"), encoding="utf-8"))); rows = hosting.plan(ROOT, m, inv)
+        s.assertEqual({r["sha256"] for r in rows}, {r["sha256"] for r in inv if r["name"] != "Mods.txt" and r["path"] not in left}); s.assertEqual(len({r["upload_name"] for r in rows}), len(rows)); s.assertTrue(all(len(r["upload_name"]) < 120 for r in rows)); s.assertEqual(hosting.links(ROOT, rows), {})
 
 class Command(unittest.TestCase):
     def test_scan_refuses_to_write_into_the_collection(s):

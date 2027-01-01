@@ -1,0 +1,44 @@
+schema: 2
+id: minecraftminions
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of minecraftminions-1.2.5Client.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6bb8c0c5bd1bd1e83ad89cce007c7a3883504f70674744f5550bb0539a5de7a9
+    notes: 'Version text: 1.2.4. Uses ModLoader. Packed inside: CLIENT/put content into .minecraft folder/mods/Minions_client_1.2.4.zip.'
+  B2:
+    title: Static inspection of minecraftminions-1.2.5Server.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4ceda3876d3ea5bb3da2a8b7e3007ddb547d447ad4be3e87d6426722c6c7b660
+    notes: 'Packed inside: mods/Minions_server_1.2.4.zip. No code; images, sounds or data only.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

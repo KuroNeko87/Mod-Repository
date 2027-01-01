@@ -1,0 +1,61 @@
+schema: 2
+id: tinkers-modifiers
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of TiM-1.2.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6de57531f660d9fe9883e4b8ded3821eee05444e7c59c7e6031ff8b2cbe48557
+    notes: 'Version in the code: 1.2.1. Mod ID: um_tmodifiers. Declares: required-after:TConstruct. Uses Forge.'
+  D1:
+    title: mcmod.info, from TiM-1.2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2d4d3c564053b49ea2502a602a4c23be1be224bd91d281f7e6a743e7e97566a9
+    path: research/private/bundled/6de57531f660d9fe/mcmod.info
+  B2:
+    title: Static inspection of Tinkers' Modifiers v1.2.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 917b3c8d090074e7a3a78739e237af9f923996b7c4a9e04ff328bd7de921b3be
+    notes: 'Version in the code: 1.2.1. Mod ID: um_tmodifiers. Declares: required-after:TConstruct. Uses Forge.'
+  D2:
+    title: mcmod.info, from Tinkers' Modifiers v1.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 70c7f637239b7eb1f2042943dc04968719d47a8fdd6c01465e8c495bf5f051b5
+    path: research/private/bundled/917b3c8d090074e7/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

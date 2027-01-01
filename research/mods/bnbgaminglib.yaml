@@ -1,0 +1,61 @@
+schema: 2
+id: bnbgaminglib
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BNBGamingLib-2.2.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5769fcc7037e97038a1028ba4189e7d63f29c14fb857ed2bc999b737b8534fa2
+    notes: 'Version in the code: 2.2.0. Mod ID: BNBGamingLib. Uses Forge.'
+  D1:
+    title: mcmod.info, from BNBGamingLib-2.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 917dab20c160678b70b583fe59224bc6ed7bcd0e73139baa0d9b8f2506ee0b80
+    path: research/private/bundled/5769fcc7037e9703/mcmod.info
+  B2:
+    title: Static inspection of BNBGamingLib-2.3.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7566131a9f58df041e7ab695e679fb2be4a4b11dedbfe3da8cf0f3ce8e3f4677
+    notes: 'Version in the code: 2.3.2. Mod ID: BNBGamingLib. Uses Forge.'
+  D2:
+    title: mcmod.info, from BNBGamingLib-2.3.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 72534c029265fb83b519fef39fcb4161acb8497f8ee088f118b40f87541ff88f
+    path: research/private/bundled/7566131a9f58df04/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

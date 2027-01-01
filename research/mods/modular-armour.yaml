@@ -1,0 +1,44 @@
+schema: 2
+id: modular-armour
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ModularArmour-1.7.10-1.0.18-41.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fb03b81a3e57ca12cb27aa75ca005d832716ba9160d51379a89ab37797494998
+    notes: 'Version in the code: 1.0.0. Mod ID: ModularArmour. Declares: after:Thaumcraft;after:ThermalExpansion;after:Baubles;after:Botania;after:AWWayOfTime;after:MineTweaker3.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ModularArmour-1.7.10-1.0.18-41.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ddd8a0b933637fcfeadda0823a0853993483ab1e84dbc357a5d965e14801e7f0
+    path: research/private/bundled/fb03b81a3e57ca12/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: ex-nihilo-nei-add-on
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of ex-nihilo-nei-1.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a6b6f597b98ba707a826811c9aaf5f67d882761b4a12ae2696081016dc2e6f48
+    notes: 'Version in the code: 1.0.0. Mod ID: ex-nihilo-nei. Declares: required-after:crowley.skyblock@[1.26,).'
+  D1:
+    title: mcmod.info, from ex-nihilo-nei-1.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 48679bef40cfd1126d9c1e7c02be26f84394835cf482bf492d9abbfa068268f4
+    path: research/private/bundled/a6b6f597b98ba707/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

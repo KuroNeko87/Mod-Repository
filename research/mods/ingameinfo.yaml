@@ -1,6 +1,6 @@
 schema: 2
 id: ingameinfo
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -55,10 +55,46 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B2:
+    title: Static inspection of Ingame Info 1.2.5.d.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5dfc79fa40c0f5e651ab23e0ef874a92846adad1c7e45f2fab27f0943e45dd35
+    notes: 'Version text: 1.2.5.d modified by bspkrs. Uses ModLoader.'
+  B3:
+    title: Static inspection of Ingame Info 1.2.5.g.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3c07c9c827cccbdf90f9892f1f934fb8848211e5532648b468c4b055af78e1c7
+    notes: 'Version text: 1.2.5.g modified by bspkrs. Uses ModLoader.'
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

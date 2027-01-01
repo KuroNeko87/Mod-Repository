@@ -1,0 +1,43 @@
+schema: 2
+id: primitive-mobs-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of PrimitiveMobsv1.2.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c8352169d8a7291fa8bd584f9610077b489876659ca9be6e9a61daf48328038a
+    notes: 'Version in the code: 1.2. Mod ID: Primitive Mobs. Uses Forge.'
+  D1:
+    title: mcmod.info, from PrimitiveMobsv1.2.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b67324555804c61e3ef6b1a8543e9eb714ab60012ccd079e9376c0c36e8ee922
+    path: research/private/bundled/c8352169d8a7291f/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

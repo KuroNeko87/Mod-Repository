@@ -1,0 +1,44 @@
+schema: 2
+id: morepaintingsxtremeedition
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of MorePaintingsXtremeEdition-1.2.4-MLMP.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4749fe3898fa14e68f9b59c1fb27b4b085396be7a343d0fff8e6ebfa252d354b
+    notes: 'Version text: 1.2.4 Xtreme MLMP. Uses ModLoader.'
+  B2:
+    title: Static inspection of MorePaintingsXtremeEdition-1.2.5-FML.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4e1b30dbf9f85c8af50756ba314ab87062b9bd67e3d6f2d9962f4962d4236190
+    notes: 'Version text: 1.2.5 Xtreme FML. Uses ModLoader and Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

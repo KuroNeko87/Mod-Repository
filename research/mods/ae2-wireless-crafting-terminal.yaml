@@ -1,0 +1,63 @@
+schema: 2
+id: ae2-wireless-crafting-terminal
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of WirelessCraftingTerminal-1.7.10-rv3-1.8.7.1b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fb8efa070b4a6ba5700486893f5a0a28a68ae402b640796534717c4638b30b63
+    notes: 'Version in the code: 1.7.10-rv3-1.8.7.1b. Mod ID: ae2wct. Declares: required-after:Forge@[10.13.4.1614,);required-after:appliedenergistics2@[rv3-beta-1,);after:NotEnoughItems;.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from WirelessCraftingTerminal-1.7.10-rv3-1.8.7.1b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3ce3b34113e47fb309bd3ca39312ddf401689de335dacb9215ab810c06e050ac
+    path: research/private/bundled/fb8efa070b4a6ba5/mcmod.info
+  B2:
+    title: Static inspection of WirelessCraftingTerminal-1.7.10-rv3-1.8.7.9b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 78d6e562802a93d5531121e924bbb13836c8367a9607021c806d507144a972a4
+    notes: 'Version in the code: 1.7.10-rv3-1.8.7.9b. Mod ID: ae2wct. Declares: required-after:Forge@[10.13.4.1614,);required-after:appliedenergistics2@[rv3-beta-6,);required-after:p455w0rdslib;after:NotEnoughItems;.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from WirelessCraftingTerminal-1.7.10-rv3-1.8.7.9b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 486d1a20e07c2f1e803b0b79c6ce2fd28e0d11e24cbd73fc60ca3162d90efa21
+    path: research/private/bundled/78d6e562802a93d5/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

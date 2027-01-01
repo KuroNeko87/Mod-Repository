@@ -1,0 +1,91 @@
+schema: 2
+id: nei-plugins
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of neiplugins.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7602090e2e8a055eba3a72d6a05d91afbf53af3ac78c1a218bf8f9b4e9cc2e21
+    notes: 'Version in the code: 1.0.4.7. Mod ID: NEIPlugins. Declares: required-after:NotEnoughItems. Uses Forge.'
+  B2:
+    title: Static inspection of neipluginsredpower.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0fd1fa21e1e8951f751172898313340f01e7025c96a950eac56c4fa04ff55b72
+    notes: Uses Forge.
+  B3:
+    title: Static inspection of NEIPlugins-1.0.9.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7a48f2aa031b7628bfbde05dece309270ac39acb0dcd04998d9a41a77e7d44b0
+    notes: 'Version in the code: 1.0.9.2. Mod ID: NEIPlugins. Declares: required-after:NotEnoughItems@[1.5.2.16,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from NEIPlugins-1.0.9.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 064f1f6469ffc408f66e2153c9f7f74e1d3357ee53453f8d65ebf0bf202201d6
+    path: research/private/bundled/7a48f2aa031b7628/mcmod.info
+  B4:
+    title: Static inspection of NEIPlugins-1.1.0.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8c1bf2eed7aeafc78be9709b79179a41a5b1d6e453ca1e74ea406ff9407f80b7
+    notes: 'Version in the code: 1.1.0.6. Mod ID: NEIPlugins. Declares: required-after:NotEnoughItems@[1.6.1.4,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from NEIPlugins-1.1.0.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d0ba86c3f7f5d2922371e690baa17ac1c2f5900385494070c8f717e81f122da6
+    path: research/private/bundled/8c1bf2eed7aeafc7/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

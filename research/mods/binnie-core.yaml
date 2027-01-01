@@ -1,0 +1,100 @@
+schema: 2
+id: binnie-core
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of binnie-mods-1.7.0b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 410d14d888fe0bd05cb83474cc90d8751fb29b94e5a92c6333f1b0e698735437
+    notes: 'Version in the code: 1.7.0b. Mod ID: BinnieCore. Declares: after:Forestry. Uses Forge. Packed inside:
+      gfx/extratrees/converted-extratrees.zip, gfx/extratrees/extratrees.zip, gfx/extratrees/unstitcher.jar.'
+  B2:
+    title: Static inspection of binnie-mods-1.8.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2a0ad1b8a28d7a7a3d770144d621defe4616a3095d0e4f5f36b805ca8b5001b6
+    notes: 'Version in the code: 1.8.0. Mod ID: BinnieCore. Declares: after:Forestry. Uses Forge. Packed inside:
+      gfx/extratrees/converted-extratrees.zip, gfx/extratrees/extratrees.zip, gfx/extratrees/unstitcher.jar.'
+  B3:
+    title: Static inspection of binnie-mods-1.7.10-2.0.22.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1ee45247df83ee9118a2cb874ea82ff8fa4250210d9793bf9180e7bb9cfdd247
+    notes: 'Mod ID: BinnieCore. Declares: after:Forestry@[4.2,). Uses Forge. Packed inside: assets/botany/textures/blocks/loam.zip.'
+  D1:
+    title: mcmod.info, from binnie-mods-1.7.10-2.0.22.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 197d196ab4a033293cd666d13d3ca853c991084e6242fe47d02ef26887592ab7
+    path: research/private/bundled/1ee45247df83ee91/mcmod.info
+  B4:
+    title: Static inspection of binnie-mods-2.0-pre14.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 794e33c0af98ecd78bf4c2567c8eb4cbe5c6d1db13ce8b1702df83288cabe606
+    notes: 'Mod ID: BinnieCore. Uses Forge. Packed inside: assets/botany/textures/blocks/loam.zip.'
+  D2:
+    title: mcmod.info, from binnie-mods-2.0-pre14.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 26615af11834978754b0baaabff49bf329608d2ed801402bc7b32c003bc28bfb
+    path: research/private/bundled/794e33c0af98ecd7/mcmod.info
+  mr:
+    title: 'Modrinth: Binnie''s Mods'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/binnies-mods
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

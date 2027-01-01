@@ -1,0 +1,53 @@
+schema: 2
+id: ccsensors
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of ccSensors-client-MC125-B017pr1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 74433470fd4591cb2cebf5b8895e619d01ad94ac657cf6026ed924081c8a7d6d
+    notes: 'Version text: MC1.2.5 Build017pr1. Uses ModLoader and Forge.'
+  D1:
+    title: changelog.txt, from ccSensors-client-MC125-B017pr1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 387de64e923d7d7d629061e1e175526af4c7f5b0bd8530834de44da60d538097
+    path: research/private/bundled/74433470fd4591cb/changelog.txt
+  D2:
+    title: readme.txt, from ccSensors-client-MC125-B017pr1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 310c1613f897a9c56464c0322c319b7b202a5d82c39cb15c9b098e27aea81cb6
+    path: research/private/bundled/74433470fd4591cb/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

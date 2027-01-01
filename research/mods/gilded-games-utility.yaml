@@ -1,0 +1,61 @@
+schema: 2
+id: gilded-games-utility
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of gilded-games-util-1.7.10-1.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 77e3a2d7c87a43178a720ed889ca319b1a50c254bb92c17f1a7d96c5cf4a069f
+    notes: 'Version in the code: 1.7.10-1.1. Mod ID: gilded-games-util. Declares: before:*. Uses Forge.'
+  D1:
+    title: mcmod.info, from gilded-games-util-1.7.10-1.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ad916bd00c78332607e1bcf992a52e27cac92289382799d4936ede4e91508dd2
+    path: research/private/bundled/77e3a2d7c87a4317/mcmod.info
+  B2:
+    title: Static inspection of gilded-games-util-1.7.10-1.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b2c44f48e8e90d2f4aeacabb38c04ac6e985f683cb9e4b1b50f6b55aab5e795d
+    notes: 'Version in the code: 1.7.10-1.2. Mod ID: gilded-games-util. Declares: before:*. Uses Forge.'
+  D2:
+    title: mcmod.info, from gilded-games-util-1.7.10-1.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ad916bd00c78332607e1bcf992a52e27cac92289382799d4936ede4e91508dd2
+    path: research/private/bundled/b2c44f48e8e90d2f/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

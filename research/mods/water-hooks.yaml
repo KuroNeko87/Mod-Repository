@@ -1,0 +1,43 @@
+schema: 2
+id: water-hooks
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of waterhooks-1.2.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1bbb01959062df824580db405c05ed5ff77d2155b392309028e6ecb692e5a91a
+    notes: 'Version in the code: 1.2.1. Mod ID: waterhooks. Uses Forge.'
+  D1:
+    title: mcmod.info, from waterhooks-1.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 87fb8e1e8f6fc6258475f993c25a1fc9d3d7170fe6ca148873255d1e4821cd6f
+    path: research/private/bundled/1bbb01959062df82/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

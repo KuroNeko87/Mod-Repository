@@ -208,10 +208,985 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/forestry?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B4:
+    title: Static inspection of forestry-bukkit-A-1.4.8.4-r3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1ae2f4674b2545d59aefa2953e450d4de33e454c2d4c4f4106c13675ecce54d6
+    notes: Uses Forge.
+  B5:
+    title: Static inspection of forestry-client-A-1.4.6.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2bb7a27a6497c8d6df0bdc6238a8cf94d1fa8811cdf3dee464dc96ad56bc324a
+    notes: 'Version text: (Forestry Package). Uses ModLoader and Forge.'
+  D19:
+    title: CHANGELOG.txt, from forestry-client-A-1.4.6.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c88de1d1d3eed3932d4a1664e76c226a2dea08bb5a48f982fd2cd1395122f57f
+    path: research/private/bundled/2bb7a27a6497c8d6/CHANGELOG.txt
+  D20:
+    title: CREDITS.txt, from forestry-client-A-1.4.6.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 82e1d28f083e022cfd13812559bcc04f9d16764519da32ae77a4519af4d283b4
+    path: research/private/bundled/2bb7a27a6497c8d6/CREDITS.txt
+  D21:
+    title: _README.txt, from forestry-client-A-1.4.6.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a73b59fd53f8132669e4e5f2ddcd9b4e7d6f7f16c475fac8f122555ac6fe6332
+    path: research/private/bundled/2bb7a27a6497c8d6/lang/forestry/_README.txt
+  D22:
+    title: README.txt, from forestry-client-A-1.4.6.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 939a9de561e8b1a6aca2b5ddb60cedfeae6cc7b7cdb71e6bb4a3015bed200a80
+    path: research/private/bundled/2bb7a27a6497c8d6/README.txt
+  B6:
+    title: Static inspection of forestry-client-A-1.4.8.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4c03065ff636c384e2cb9efb02e7df99a70213bdb371239b902eea3f5a059ced
+    notes: 'Mod ID: mod_Forestry. Uses ModLoader and Forge.'
+  D23:
+    title: CHANGELOG.txt, from forestry-client-A-1.4.8.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 78ea8edeb9164ded3a8d1fb00778986cfde145462729df8f66fbc31e93778874
+    path: research/private/bundled/4c03065ff636c384/CHANGELOG.txt
+  D24:
+    title: CREDITS.txt, from forestry-client-A-1.4.8.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e37b95ab8b0be444ef4a6395daa195de338427276b6c599bd2246d5978066767
+    path: research/private/bundled/4c03065ff636c384/CREDITS.txt
+  D25:
+    title: README.txt, from forestry-client-A-1.4.8.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b956cc4c34a00c95ccfadf097174695977720366f88aad62bced4c48750f989
+    path: research/private/bundled/4c03065ff636c384/README.txt
+  D26:
+    title: _README.txt, from forestry-client-A-1.4.8.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a73b59fd53f8132669e4e5f2ddcd9b4e7d6f7f16c475fac8f122555ac6fe6332
+    path: research/private/bundled/4c03065ff636c384/lang/forestry/_README.txt
+  D27:
+    title: mcmod.info, from forestry-client-A-1.4.8.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 15e8dcc622066c9c9e55aaeac6f6eb9afea04fadd160aface039b8c321bd47fc
+    path: research/private/bundled/4c03065ff636c384/mcmod.info
+  B7:
+    title: Static inspection of forestry-client-A-1.4.8.6_bc2.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 524b8d91cc148bdf9bf8b9edc49bd654a805313e2898dd382c7c3d41226718e0
+    notes: 'Mod ID: mod_Forestry. Uses ModLoader and Forge.'
+  D28:
+    title: CHANGELOG.txt, from forestry-client-A-1.4.8.6_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1201ae64b7255b95d384b01e72a4cd1d4e12676e8ce47bed39d1e8c3aaa6b41f
+    path: research/private/bundled/524b8d91cc148bdf/CHANGELOG.txt
+  D29:
+    title: CREDITS.txt, from forestry-client-A-1.4.8.6_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e37b95ab8b0be444ef4a6395daa195de338427276b6c599bd2246d5978066767
+    path: research/private/bundled/524b8d91cc148bdf/CREDITS.txt
+  D30:
+    title: README.txt, from forestry-client-A-1.4.8.6_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b956cc4c34a00c95ccfadf097174695977720366f88aad62bced4c48750f989
+    path: research/private/bundled/524b8d91cc148bdf/README.txt
+  D31:
+    title: _README.txt, from forestry-client-A-1.4.8.6_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a73b59fd53f8132669e4e5f2ddcd9b4e7d6f7f16c475fac8f122555ac6fe6332
+    path: research/private/bundled/524b8d91cc148bdf/lang/forestry/_README.txt
+  D32:
+    title: mcmod.info, from forestry-client-A-1.4.8.6_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 15e8dcc622066c9c9e55aaeac6f6eb9afea04fadd160aface039b8c321bd47fc
+    path: research/private/bundled/524b8d91cc148bdf/mcmod.info
+  B8:
+    title: Static inspection of forestry-client-A-1.4.8.7_bc2.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4a99553fcf676c20a69be16f94e8f56ac4067ac1ba2de42d97c3e6e93d9e7585
+    notes: 'Mod ID: mod_Forestry. Uses ModLoader and Forge.'
+  D33:
+    title: CHANGELOG.txt, from forestry-client-A-1.4.8.7_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1201ae64b7255b95d384b01e72a4cd1d4e12676e8ce47bed39d1e8c3aaa6b41f
+    path: research/private/bundled/4a99553fcf676c20/CHANGELOG.txt
+  D34:
+    title: CREDITS.txt, from forestry-client-A-1.4.8.7_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e37b95ab8b0be444ef4a6395daa195de338427276b6c599bd2246d5978066767
+    path: research/private/bundled/4a99553fcf676c20/CREDITS.txt
+  D35:
+    title: README.txt, from forestry-client-A-1.4.8.7_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b956cc4c34a00c95ccfadf097174695977720366f88aad62bced4c48750f989
+    path: research/private/bundled/4a99553fcf676c20/README.txt
+  D36:
+    title: _README.txt, from forestry-client-A-1.4.8.7_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a73b59fd53f8132669e4e5f2ddcd9b4e7d6f7f16c475fac8f122555ac6fe6332
+    path: research/private/bundled/4a99553fcf676c20/lang/forestry/_README.txt
+  D37:
+    title: mcmod.info, from forestry-client-A-1.4.8.7_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 15e8dcc622066c9c9e55aaeac6f6eb9afea04fadd160aface039b8c321bd47fc
+    path: research/private/bundled/4a99553fcf676c20/mcmod.info
+  B9:
+    title: Static inspection of forestry-MCPC-B-IC2Crops-1.1b-r1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e50de0a56b33ebf1ee9a63404505e9f96aa343c44b9ff41074c0f0c6dee1cfe9
+    notes: No descriptive text found.
+  B10:
+    title: Static inspection of forestry-server-A-1.4.8.6_bc2.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c1cd16d4f9f042ec67daad80795408b0ab54ef7642a694f2c5a3d3572f7cb581
+    notes: 'Mod ID: mod_Forestry. Uses ModLoader and Forge.'
+  D38:
+    title: CHANGELOG.txt, from forestry-server-A-1.4.8.6_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1201ae64b7255b95d384b01e72a4cd1d4e12676e8ce47bed39d1e8c3aaa6b41f
+    path: research/private/bundled/c1cd16d4f9f042ec/CHANGELOG.txt
+  D39:
+    title: CREDITS.txt, from forestry-server-A-1.4.8.6_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e37b95ab8b0be444ef4a6395daa195de338427276b6c599bd2246d5978066767
+    path: research/private/bundled/c1cd16d4f9f042ec/CREDITS.txt
+  D40:
+    title: README.txt, from forestry-server-A-1.4.8.6_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b956cc4c34a00c95ccfadf097174695977720366f88aad62bced4c48750f989
+    path: research/private/bundled/c1cd16d4f9f042ec/README.txt
+  D41:
+    title: _README.txt, from forestry-server-A-1.4.8.6_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a73b59fd53f8132669e4e5f2ddcd9b4e7d6f7f16c475fac8f122555ac6fe6332
+    path: research/private/bundled/c1cd16d4f9f042ec/lang/forestry/_README.txt
+  D42:
+    title: mcmod.info, from forestry-server-A-1.4.8.6_bc2.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 15e8dcc622066c9c9e55aaeac6f6eb9afea04fadd160aface039b8c321bd47fc
+    path: research/private/bundled/c1cd16d4f9f042ec/mcmod.info
+  B11:
+    title: Static inspection of Forestry-v1.4.8.6-Bukkit-1.2.5.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 08af76baf92f24ff2ce431a80d80188258e4c8e287fdf623b501af8df56f86d6
+    notes: 'Mod ID: mod_Forestry. Uses Forge.'
+  D43:
+    title: CHANGELOG.txt, from Forestry-v1.4.8.6-Bukkit-1.2.5.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8911decab38f74470d1fd6c5a5b629b9dae34bacb442fe6fdff4d32f5b2aee24
+    path: research/private/bundled/08af76baf92f24ff/Forestry v1.4.8.6/CHANGELOG.txt
+  D44:
+    title: CREDITS.txt, from Forestry-v1.4.8.6-Bukkit-1.2.5.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e37b95ab8b0be444ef4a6395daa195de338427276b6c599bd2246d5978066767
+    path: research/private/bundled/08af76baf92f24ff/Forestry v1.4.8.6/CREDITS.txt
+  D45:
+    title: _README.txt, from Forestry-v1.4.8.6-Bukkit-1.2.5.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a73b59fd53f8132669e4e5f2ddcd9b4e7d6f7f16c475fac8f122555ac6fe6332
+    path: research/private/bundled/08af76baf92f24ff/Forestry v1.4.8.6/lang/forestry/_README.txt
+  D46:
+    title: Mae-Changelog.txt, from Forestry-v1.4.8.6-Bukkit-1.2.5.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1a6adf1552b7e8b35fff46983d2cf7f558ca36fb2eabc9658ebc46ea293463dd
+    path: research/private/bundled/08af76baf92f24ff/Forestry v1.4.8.6/Mae-Changelog.txt
+  D47:
+    title: mcmod.info, from Forestry-v1.4.8.6-Bukkit-1.2.5.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 15e8dcc622066c9c9e55aaeac6f6eb9afea04fadd160aface039b8c321bd47fc
+    path: research/private/bundled/08af76baf92f24ff/Forestry v1.4.8.6/mcmod.info
+  D48:
+    title: README.txt, from Forestry-v1.4.8.6-Bukkit-1.2.5.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b956cc4c34a00c95ccfadf097174695977720366f88aad62bced4c48750f989
+    path: research/private/bundled/08af76baf92f24ff/Forestry v1.4.8.6/README.txt
+  B12:
+    title: Static inspection of forestry.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2ec08d94442183135b4d6398d4c2f02698f3f64cf4030edca4112eb62ae8d642
+    notes: 'Version in the code: 2.0.0.11. Mod ID: Forestry. Declares: after:ExtrabiomesXL;after:BiomesOPlenty.
+      Uses Forge.'
+  D49:
+    title: CREDITS.txt, from forestry.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2c6ec68ed1d92776fdf3cd6b52e114130f90a63a61f3073d6c87df77e558aee2
+    path: research/private/bundled/2ec08d9444218313/CREDITS.txt
+  D50:
+    title: README.txt, from forestry.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b956cc4c34a00c95ccfadf097174695977720366f88aad62bced4c48750f989
+    path: research/private/bundled/2ec08d9444218313/README.txt
+  D51:
+    title: _README.txt, from forestry.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a73b59fd53f8132669e4e5f2ddcd9b4e7d6f7f16c475fac8f122555ac6fe6332
+    path: research/private/bundled/2ec08d9444218313/lang/forestry/_README.txt
+  D52:
+    title: mcmod.info, from forestry.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5d9175e904ae0c06e4d2ca712ba1722b562c23663db7d45a940d664eecd9b2df
+    path: research/private/bundled/2ec08d9444218313/mcmod.info
+  B13:
+    title: Static inspection of forestry-A-2.2.8.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bae3390da624575d727a849422370a3fa57f5bbf17492c7ae48f7f1661c50573
+    notes: 'Version in the code: 2.2.8.4. Mod ID: Forestry. Declares: after:ExtrabiomesXL;after:BiomesOPlenty;after:IC2.
+      Uses Forge.'
+  D53:
+    title: CREDITS.txt, from forestry-A-2.2.8.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2c6ec68ed1d92776fdf3cd6b52e114130f90a63a61f3073d6c87df77e558aee2
+    path: research/private/bundled/bae3390da624575d/CREDITS.txt
+  D54:
+    title: README.txt, from forestry-A-2.2.8.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b956cc4c34a00c95ccfadf097174695977720366f88aad62bced4c48750f989
+    path: research/private/bundled/bae3390da624575d/README.txt
+  D55:
+    title: _README.txt, from forestry-A-2.2.8.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a73b59fd53f8132669e4e5f2ddcd9b4e7d6f7f16c475fac8f122555ac6fe6332
+    path: research/private/bundled/bae3390da624575d/lang/forestry/_README.txt
+  D56:
+    title: mcmod.info, from forestry-A-2.2.8.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bf3bb84a1514644c91da1c93309c2d2d7c9a41b04615f9339ac9596fb9dfd979
+    path: research/private/bundled/bae3390da624575d/mcmod.info
+  B14:
+    title: Static inspection of forestry-A-2.3.1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dd7ee6959085d4709d6fa61af61c06599428131c65d73d1c6c3652d0fe368644
+    notes: 'Version in the code: 2.3.1.1. Mod ID: Forestry. Declares: after:Buildcraft|Core;after:ExtrabiomesXL;after:BiomesOPlenty;after:IC2.
+      Uses Forge.'
+  D57:
+    title: CREDITS.txt, from forestry-A-2.3.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2c6ec68ed1d92776fdf3cd6b52e114130f90a63a61f3073d6c87df77e558aee2
+    path: research/private/bundled/dd7ee6959085d470/CREDITS.txt
+  D58:
+    title: README.txt, from forestry-A-2.3.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b956cc4c34a00c95ccfadf097174695977720366f88aad62bced4c48750f989
+    path: research/private/bundled/dd7ee6959085d470/README.txt
+  D59:
+    title: _README.txt, from forestry-A-2.3.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a73b59fd53f8132669e4e5f2ddcd9b4e7d6f7f16c475fac8f122555ac6fe6332
+    path: research/private/bundled/dd7ee6959085d470/lang/forestry/_README.txt
+  D60:
+    title: mcmod.info, from forestry-A-2.3.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b812f58b600a4d080a5837ff6db977084caa7b598072bbaa37c8cff378eb9d92
+    path: research/private/bundled/dd7ee6959085d470/mcmod.info
+  B15:
+    title: Static inspection of forestry_1.7.10-3.6.10.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 810b00aa0aba45f8be5f47001053fdfe1551c648bb10052d40d8250d7ce3b7c3
+    notes: 'Version in the code: 3.6.10.1. Mod ID: Forestry. Declares: required-after:Forge@[10.13.0.1207,);after:Buildcraft|Core@[6.1.7,);after:ExtrabiomesXL;after:BiomesOPlenty;after:IC2@[2.0.140,);after:Natura@[2.2.0,);after:HardcoreEnderExpansion;.
+      Uses Forge.'
+  D61:
+    title: CREDITS.txt, from forestry_1.7.10-3.6.10.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 03b910a77c12f8d4e09cfee6fc6d178bd7f3e6744aaff72d052a71121c12ee97
+    path: research/private/bundled/810b00aa0aba45f8/CREDITS.txt
+  D62:
+    title: README.md, from forestry_1.7.10-3.6.10.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee3696fa267afb6277c2d22977bc417d719e61f02812df829a1b6da015ab5c4c
+    path: research/private/bundled/810b00aa0aba45f8/README.md
+  D63:
+    title: mcmod.info, from forestry_1.7.10-3.6.10.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f7a7100f91fdae1b24b8d2096e6a02cc14ea5a90161fd75add0417529e14e3c
+    path: research/private/bundled/810b00aa0aba45f8/mcmod.info
+  D64:
+    title: LICENSE-API, from forestry_1.7.10-3.6.10.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 041e04de41b3c2779cc71d7527ef13e347c582c313ca1d55720fa97d84d41487
+    path: research/private/bundled/810b00aa0aba45f8/buildcraft/api/LICENSE-API
+  D65:
+    title: LICENSE - LGPLv3.txt, from forestry_1.7.10-3.6.10.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/810b00aa0aba45f8/cofh/api/LICENSE - LGPLv3.txt
+  D66:
+    title: LICENSE.txt, from forestry_1.7.10-3.6.10.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b79ea59ef1956fdfc189fdf2fcb0f522879128c10400268808f174dd6a47fde1
+    path: research/private/bundled/810b00aa0aba45f8/forestry/api/LICENSE.txt
+  B16:
+    title: Static inspection of forestry_1.7.10-3.6.12.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e9671ac024f37ce44bbf3f088652f6448f68fe2aed5b4ad69cd58dba35aa663f
+    notes: 'Version in the code: 3.6.12.3. Mod ID: Forestry. Declares: required-after:Forge@[10.13.0.1207,);after:Buildcraft|Core@[6.1.7,);after:ExtrabiomesXL;after:BiomesOPlenty;after:IC2@[2.0.140,);after:Natura@[2.2.0,);after:HardcoreEnderExpansion;.
+      Uses Forge.'
+  D67:
+    title: CREDITS.txt, from forestry_1.7.10-3.6.12.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 03b910a77c12f8d4e09cfee6fc6d178bd7f3e6744aaff72d052a71121c12ee97
+    path: research/private/bundled/e9671ac024f37ce4/CREDITS.txt
+  D68:
+    title: README.md, from forestry_1.7.10-3.6.12.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee3696fa267afb6277c2d22977bc417d719e61f02812df829a1b6da015ab5c4c
+    path: research/private/bundled/e9671ac024f37ce4/README.md
+  D69:
+    title: mcmod.info, from forestry_1.7.10-3.6.12.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: df159db7dbd34d5278226236540deb9d585d1ca57fc03291878408f5352ec703
+    path: research/private/bundled/e9671ac024f37ce4/mcmod.info
+  D70:
+    title: LICENSE-API, from forestry_1.7.10-3.6.12.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 041e04de41b3c2779cc71d7527ef13e347c582c313ca1d55720fa97d84d41487
+    path: research/private/bundled/e9671ac024f37ce4/buildcraft/api/LICENSE-API
+  D71:
+    title: LICENSE - LGPLv3.txt, from forestry_1.7.10-3.6.12.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/e9671ac024f37ce4/cofh/api/LICENSE - LGPLv3.txt
+  D72:
+    title: LICENSE.txt, from forestry_1.7.10-3.6.12.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b79ea59ef1956fdfc189fdf2fcb0f522879128c10400268808f174dd6a47fde1
+    path: research/private/bundled/e9671ac024f37ce4/forestry/api/LICENSE.txt
+  B17:
+    title: Static inspection of forestry_1.7.10-4.2.11.59.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4710f63ab13f57768757eacb8bd980bfd63ddc48a0c0c77d3f6481def8e9a79d
+    notes: 'Version in the code: 4.2.11.59. Mod ID: Forestry. Declares: required-after:Forge@[10.13.4.1566,);after:Buildcraft|Core@[6.1.7,);after:ExtrabiomesXL;after:BiomesOPlenty;after:IC2@[2.0.140,);after:Natura@[2.2.0,);after:HardcoreEnderExpansion;.
+      Uses Forge.'
+  D73:
+    title: CREDITS.txt, from forestry_1.7.10-4.2.11.59.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 03b910a77c12f8d4e09cfee6fc6d178bd7f3e6744aaff72d052a71121c12ee97
+    path: research/private/bundled/4710f63ab13f5776/CREDITS.txt
+  D74:
+    title: README.md, from forestry_1.7.10-4.2.11.59.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee3696fa267afb6277c2d22977bc417d719e61f02812df829a1b6da015ab5c4c
+    path: research/private/bundled/4710f63ab13f5776/README.md
+  D75:
+    title: LICENSE - LGPLv3.txt, from forestry_1.7.10-4.2.11.59.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/4710f63ab13f5776/cofh/api/LICENSE - LGPLv3.txt
+  D76:
+    title: LICENSE.txt, from forestry_1.7.10-4.2.11.59.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b79ea59ef1956fdfc189fdf2fcb0f522879128c10400268808f174dd6a47fde1
+    path: research/private/bundled/4710f63ab13f5776/forestry/api/LICENSE.txt
+  D77:
+    title: LICENSE.txt, from forestry_1.7.10-4.2.11.59.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a951a1d9201d3f595e4f77b9d2fdef078a216fa6a80b10515f27cc763674cd18
+    path: research/private/bundled/4710f63ab13f5776/invtweaks/api/LICENSE.txt
+  D78:
+    title: mcmod.info, from forestry_1.7.10-4.2.11.59.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8b2c73c36ccd648bf6ff292659cd45f1cf43f941ca7b58da6942c30a3598a3a1
+    path: research/private/bundled/4710f63ab13f5776/mcmod.info
+  B18:
+    title: Static inspection of forestry_1.7.10-4.2.15.63.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 036751e0dca4fdbf67b2ce1e5fa3e6b2acf13b797b4ae48e37c0d10dd91f3ee9
+    notes: 'Version in the code: 4.2.15.63. Mod ID: Forestry. Declares: required-after:Forge@[10.13.4.1566,);after:Buildcraft|Core@[6.1.7,);after:ExtrabiomesXL;after:BiomesOPlenty;after:IC2@[2.0.140,);after:Natura@[2.2.0,);after:HardcoreEnderExpansion;.
+      Uses Forge.'
+  D79:
+    title: CREDITS.txt, from forestry_1.7.10-4.2.15.63.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 03b910a77c12f8d4e09cfee6fc6d178bd7f3e6744aaff72d052a71121c12ee97
+    path: research/private/bundled/036751e0dca4fdbf/CREDITS.txt
+  D80:
+    title: README.md, from forestry_1.7.10-4.2.15.63.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee3696fa267afb6277c2d22977bc417d719e61f02812df829a1b6da015ab5c4c
+    path: research/private/bundled/036751e0dca4fdbf/README.md
+  D81:
+    title: LICENSE - LGPLv3.txt, from forestry_1.7.10-4.2.15.63.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/036751e0dca4fdbf/cofh/api/LICENSE - LGPLv3.txt
+  D82:
+    title: LICENSE.txt, from forestry_1.7.10-4.2.15.63.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b79ea59ef1956fdfc189fdf2fcb0f522879128c10400268808f174dd6a47fde1
+    path: research/private/bundled/036751e0dca4fdbf/forestry/api/LICENSE.txt
+  D83:
+    title: LICENSE.txt, from forestry_1.7.10-4.2.15.63.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a951a1d9201d3f595e4f77b9d2fdef078a216fa6a80b10515f27cc763674cd18
+    path: research/private/bundled/036751e0dca4fdbf/invtweaks/api/LICENSE.txt
+  D84:
+    title: mcmod.info, from forestry_1.7.10-4.2.15.63.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1ad4b93b9caea65cf91d8aec7c41f2dc8f66aca55ccc0b577c2dd23103edaab8
+    path: research/private/bundled/036751e0dca4fdbf/mcmod.info
+  B19:
+    title: Static inspection of forestry_1.7.10-4.2.16.64.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bdebf1569584106c11e8ab137ddaf2ab10c2b3c1c8f1be0020b5c7dbb2ca2135
+    notes: 'Version in the code: 4.2.16.64. Mod ID: Forestry. Declares: required-after:Forge@[10.13.4.1566,);after:Buildcraft|Core@[6.1.7,);after:ExtrabiomesXL;after:BiomesOPlenty;after:IC2@[2.0.140,);after:Natura@[2.2.0,);after:HardcoreEnderExpansion;.
+      Uses Forge.'
+  D85:
+    title: CREDITS.txt, from forestry_1.7.10-4.2.16.64.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 03b910a77c12f8d4e09cfee6fc6d178bd7f3e6744aaff72d052a71121c12ee97
+    path: research/private/bundled/bdebf1569584106c/CREDITS.txt
+  D86:
+    title: README.md, from forestry_1.7.10-4.2.16.64.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee3696fa267afb6277c2d22977bc417d719e61f02812df829a1b6da015ab5c4c
+    path: research/private/bundled/bdebf1569584106c/README.md
+  D87:
+    title: LICENSE - LGPLv3.txt, from forestry_1.7.10-4.2.16.64.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/bdebf1569584106c/cofh/api/LICENSE - LGPLv3.txt
+  D88:
+    title: LICENSE.txt, from forestry_1.7.10-4.2.16.64.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b79ea59ef1956fdfc189fdf2fcb0f522879128c10400268808f174dd6a47fde1
+    path: research/private/bundled/bdebf1569584106c/forestry/api/LICENSE.txt
+  D89:
+    title: LICENSE.txt, from forestry_1.7.10-4.2.16.64.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a951a1d9201d3f595e4f77b9d2fdef078a216fa6a80b10515f27cc763674cd18
+    path: research/private/bundled/bdebf1569584106c/invtweaks/api/LICENSE.txt
+  D90:
+    title: mcmod.info, from forestry_1.7.10-4.2.16.64.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee1ec445f8165895b7faf5d4f828074e6353afb526c90b71645759b29ae9be79
+    path: research/private/bundled/bdebf1569584106c/mcmod.info
+  B20:
+    title: Static inspection of forestry_1.7.10-4.2.5.53.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bc4cdb132fabd37339f043bd408126563dbe3ca6851b86d072b4fb1f56a98b17
+    notes: 'Version in the code: 4.2.5.53. Mod ID: Forestry. Declares: required-after:Forge@[10.13.4.1566,);after:Buildcraft|Core@[6.1.7,);after:ExtrabiomesXL;after:BiomesOPlenty;after:IC2@[2.0.140,);after:Natura@[2.2.0,);after:HardcoreEnderExpansion;.
+      Uses Forge.'
+  D91:
+    title: CREDITS.txt, from forestry_1.7.10-4.2.5.53.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 03b910a77c12f8d4e09cfee6fc6d178bd7f3e6744aaff72d052a71121c12ee97
+    path: research/private/bundled/bc4cdb132fabd373/CREDITS.txt
+  D92:
+    title: README.md, from forestry_1.7.10-4.2.5.53.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee3696fa267afb6277c2d22977bc417d719e61f02812df829a1b6da015ab5c4c
+    path: research/private/bundled/bc4cdb132fabd373/README.md
+  D93:
+    title: LICENSE - LGPLv3.txt, from forestry_1.7.10-4.2.5.53.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/bc4cdb132fabd373/cofh/api/LICENSE - LGPLv3.txt
+  D94:
+    title: LICENSE.txt, from forestry_1.7.10-4.2.5.53.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b79ea59ef1956fdfc189fdf2fcb0f522879128c10400268808f174dd6a47fde1
+    path: research/private/bundled/bc4cdb132fabd373/forestry/api/LICENSE.txt
+  D95:
+    title: LICENSE.txt, from forestry_1.7.10-4.2.5.53.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a951a1d9201d3f595e4f77b9d2fdef078a216fa6a80b10515f27cc763674cd18
+    path: research/private/bundled/bc4cdb132fabd373/invtweaks/api/LICENSE.txt
+  D96:
+    title: mcmod.info, from forestry_1.7.10-4.2.5.53.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5ade623b05437587b078b7639b82d297a97fe930773b8818d103b86c19c810ac
+    path: research/private/bundled/bc4cdb132fabd373/mcmod.info
+  B21:
+    title: Static inspection of forestry_1.7.10-4.2.7.55.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 785297c17ad40f2918a85e0f527d0384b8f0c39d2a76517f8c52a5161c73a3e3
+    notes: 'Version in the code: 4.2.7.55. Mod ID: Forestry. Declares: required-after:Forge@[10.13.4.1566,);after:Buildcraft|Core@[6.1.7,);after:ExtrabiomesXL;after:BiomesOPlenty;after:IC2@[2.0.140,);after:Natura@[2.2.0,);after:HardcoreEnderExpansion;.
+      Uses Forge.'
+  D97:
+    title: CREDITS.txt, from forestry_1.7.10-4.2.7.55.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 03b910a77c12f8d4e09cfee6fc6d178bd7f3e6744aaff72d052a71121c12ee97
+    path: research/private/bundled/785297c17ad40f29/CREDITS.txt
+  D98:
+    title: README.md, from forestry_1.7.10-4.2.7.55.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee3696fa267afb6277c2d22977bc417d719e61f02812df829a1b6da015ab5c4c
+    path: research/private/bundled/785297c17ad40f29/README.md
+  D99:
+    title: LICENSE - LGPLv3.txt, from forestry_1.7.10-4.2.7.55.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768
+    path: research/private/bundled/785297c17ad40f29/cofh/api/LICENSE - LGPLv3.txt
+  D100:
+    title: LICENSE.txt, from forestry_1.7.10-4.2.7.55.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b79ea59ef1956fdfc189fdf2fcb0f522879128c10400268808f174dd6a47fde1
+    path: research/private/bundled/785297c17ad40f29/forestry/api/LICENSE.txt
+  D101:
+    title: LICENSE.txt, from forestry_1.7.10-4.2.7.55.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a951a1d9201d3f595e4f77b9d2fdef078a216fa6a80b10515f27cc763674cd18
+    path: research/private/bundled/785297c17ad40f29/invtweaks/api/LICENSE.txt
+  D102:
+    title: mcmod.info, from forestry_1.7.10-4.2.7.55.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0f68d78158bf592fa81ad289e2a2ed9ea57e89d5bc2d862e3d225eaba34b9ad5
+    path: research/private/bundled/785297c17ad40f29/mcmod.info
+  mr:
+    title: 'Modrinth: Forestry'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/forestry
+    group: modrinth
 searches:
 - where: MCArchive
   query: forestry, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

@@ -1,0 +1,36 @@
+schema: 2
+id: bc-ic2-crossover-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of BCIC2crossover 2.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d5c6007d64c7f65bb93363517562edbdc0f268767aa820c57c575d2451cab850
+    notes: 'Version in the code: 2.0 for MC 1.4.6, BC 3.3.0, IC2 1.112. Mod ID: BCIC2Crossover. Declares: required-after:BuildCraft|Energy;required-after:BuildCraft|Factory;required-after:IC2.
+      Uses ModLoader and Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

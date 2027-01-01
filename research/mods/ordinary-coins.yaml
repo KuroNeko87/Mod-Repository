@@ -1,0 +1,43 @@
+schema: 2
+id: ordinary-coins
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ordinarycoins-1.7.10-1.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 69ce1c5e811e866f59bff58a8272cdc2654f96137e0469ed6f2a83d700d456c1
+    notes: 'Version in the code: 1.5. Mod ID: ordinarycoins. Uses Forge.'
+  D1:
+    title: mcmod.info, from ordinarycoins-1.7.10-1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2edd842acb226d3a5e10bf1e58daf0947ffa742823387ea31b53bb9da156085a
+    path: research/private/bundled/69ce1c5e811e866f/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

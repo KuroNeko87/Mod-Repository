@@ -1,0 +1,52 @@
+schema: 2
+id: stabilizermod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Stabilizer-3.4-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: de97494f9711bfd78915a7647296347e9cd6a5433feb39c4c02242f975033f8d
+    notes: 'Version in the code: 3.4. Mod ID: stabilizermod. Uses Forge.'
+  D1:
+    title: LICENSE.TXT, from Stabilizer-3.4-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 01f86505f01f28c4041b0478cd0e2e74abecd77bee7c5e199df8746707d00e4d
+    path: research/private/bundled/de97494f9711bfd7/LICENSE.TXT
+  D2:
+    title: mcmod.info, from Stabilizer-3.4-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 59f32823e81c62e0396f3e2c457e7c1c8fe9e2258e05321ff89242e1dbf42629
+    path: research/private/bundled/de97494f9711bfd7/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,79 @@
+schema: 2
+id: block-properties
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BlockProperties-1.7.10-0.1.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7e4ba68052362961c74b1a33d82d3e88190636e4a11be7b5f784d64c8dbb5a20
+    notes: 'Version in the code: 0.1.3. Mod ID: BlockProperties. Uses Forge.'
+  D1:
+    title: changelog.txt, from BlockProperties-1.7.10-0.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7636cc4834994717f2ae6e957589c1b3f5e3b918bb29b9e6effec29a3f60171e
+    path: research/private/bundled/7e4ba68052362961/changelog.txt
+  D2:
+    title: mcmod.info, from BlockProperties-1.7.10-0.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a72b894de6f758b6e2372141f87146b47289441a0a11cbf16ecd4805452ee99f
+    path: research/private/bundled/7e4ba68052362961/mcmod.info
+  B2:
+    title: Static inspection of BlockProperties-1.7.10-0.1.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3487ab666a9bfe708672fb6b7d36547923a63df3f9d6d19821c19137c5c10246
+    notes: 'Version in the code: 0.1.5. Mod ID: BlockProperties. Uses Forge.'
+  D3:
+    title: changelog.txt, from BlockProperties-1.7.10-0.1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9b675a171741310dc127e14cffe02907492ee0a7abfc8c8ebd24c103d7b5e368
+    path: research/private/bundled/3487ab666a9bfe70/changelog.txt
+  D4:
+    title: mcmod.info, from BlockProperties-1.7.10-0.1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 01333d5ad25cb8983ea98e2f5b601bcdbf10743dce0141c424ffbb6441f6290b
+    path: research/private/bundled/3487ab666a9bfe70/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

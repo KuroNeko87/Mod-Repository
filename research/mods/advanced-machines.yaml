@@ -46,10 +46,202 @@ sources:
     rights: private-research
     url: https://www.curseforge.com/minecraft/modpacks/full-retro
     notes: Compiled years later by the pack maker, Rsge.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of AdvancedMachines_4.0_client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 097cbe55413f7b11ec06ec0e3d0a445e2c1db5eb7b6bb5f6befdf2c2d5b74761
+    notes: 'Version text: v4.0. Uses ModLoader and Forge.'
+  B4:
+    title: Static inspection of advancedMachines_4.1_bukkit.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9217111527347ec4f4091b5f9f0a5d6acb80ada6c23a2a2a03691653031660a1
+    notes: 'Version text: v4.1. Uses Forge. Contains Minecraft classes net/minecraft/server/mod_IC2AdvancedMachines.'
+  B5:
+    title: Static inspection of advancedmachines.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0ccd2e0177f77053f4c2b03b384c6fa7e6846dc151ede71629bea4a779b4d229
+    notes: 'Version in the code: 4.7b. Mod ID: AdvancedMachines. Declares: required-after:IC2. Uses Forge.'
+  D1:
+    title: changelog.txt, from advancedmachines.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a8bfe61f0aa533ad3cfbbbc96c7a406c6d14daa1c73c943831b1cf04adc376cf
+    path: research/private/bundled/0ccd2e0177f77053/changelog.txt
+  D2:
+    title: mcmod.info, from advancedmachines.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 84e161f4ff28e4928538c7960554e0789781c3fa746e93b1c100e738be6716d9
+    path: research/private/bundled/0ccd2e0177f77053/mcmod.info
+  B6:
+    title: Static inspection of AdvancedMachines Original v1.8a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c08266e187541048c898aa732011aaf66460b4eaa7fabbb8b326199d69780f21
+    notes: 'Version in the code: v1.8a. Mod ID: snyke7_AdvancedMachines. Uses Forge.'
+  D3:
+    title: mcmod.info, from AdvancedMachines Original v1.8a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 271057ee02c7a418883a2d68e92736891cd86a77ecf8cade1e8dd62eeafae70d
+    path: research/private/bundled/c08266e187541048/mcmod.info
+  B7:
+    title: Static inspection of AdvancedMachines_1.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f750988b9b1e51e6141c73c3cfc7a5f6c06d8bf531886362a54522f4a8d6c6e5
+    notes: 'Version in the code: 4.9. Mod ID: AdvancedMachines. Declares: required-after:IC2. Uses Forge.'
+  D4:
+    title: changelog.txt, from AdvancedMachines_1.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7ab81b7c16e4869b462102516021bc11ec56a4393cc7368c93346a423236d740
+    path: research/private/bundled/f750988b9b1e51e6/changelog.txt
+  D5:
+    title: mcmod.info, from AdvancedMachines_1.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 47c010621ae1565b7c4cfba96b4a35c50598abc493241e7c774a7d672d0ba50d
+    path: research/private/bundled/f750988b9b1e51e6/mcmod.info
+  B8:
+    title: Static inspection of AdvancedMachines_1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2dfc1f5dce8fc1ba0c6007e41a63f1915fc4cb7b12227b4e89d9da604e2e6216
+    notes: 'Version in the code: 5.2.3. Mod ID: AdvancedMachines. Declares: required-after:IC2@2.0.225. Uses Forge.'
+  D6:
+    title: changelog.txt, from AdvancedMachines_1.6.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 38120fe8ef12d2e0420308f711b31eab0bf5dfbf5221590ecac4dab1b0909dfd
+    path: research/private/bundled/2dfc1f5dce8fc1ba/changelog.txt
+  D7:
+    title: mcmod.info, from AdvancedMachines_1.6.4.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33d2695900aab238ac59b9f4e443e6d1a14b060ea7322082310e9424e2d18734
+    path: research/private/bundled/2dfc1f5dce8fc1ba/mcmod.info
+  B9:
+    title: Static inspection of advanced-machines-59.0.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a4707e62421a761e9c0d023a3a5146bcd72a94d8d5cdb14a283d5332bdd8bdc9
+    notes: 'Version in the code: 59.0.2. Mod ID: AdvancedMachines. Declares: required-after:IC2;required-after:ImmibisCore.
+      Uses Forge.'
+  D8:
+    title: changelog.txt, from advanced-machines-59.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 81bb286cabe476024ed5c2c12a7c29b4d1979a8c4b57ac72eaf0d0d06898b755
+    path: research/private/bundled/a4707e62421a761e/mods/immibis/am2/changelog.txt
+  D9:
+    title: mcmod.info, from advanced-machines-59.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 38d3962971d2aa3e5e027bfeaa3bf430d76151029c01ca8074a6daee85cfcf68
+    path: research/private/bundled/a4707e62421a761e/mcmod.info
+  D10:
+    title: LICENSE.TXT, from advanced-machines-59.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ffd255dd0136a5d0c5df3ea40658bd15678a175a50aaa8208a63cc3d0f66f70b
+    path: research/private/bundled/a4707e62421a761e/LICENSE.TXT
 searches:
 - where: MCArchive
   query: advanced-machines, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions:

@@ -1,0 +1,79 @@
+schema: 2
+id: euphoria-patcher
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of EuphoriaPatcher-1.7.2-r5.6.1-forge1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 21ce7a1f54976de3be6584c2cb97b684b191f10d2644f84ba0fdb2457364d31c
+    notes: 'Version in the code: _1.7.2. Mod ID: EuphoriaPatcher.'
+  D1:
+    title: mcmod.info, from EuphoriaPatcher-1.7.2-r5.6.1-forge1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: db3b33b0c32dea54fcab275789caa20f7df2056337e952a8404a7fdc1ae3b21f
+    path: research/private/bundled/21ce7a1f54976de3/mcmod.info
+  D2:
+    title: commons-compress-LICENSE.txt, from EuphoriaPatcher-1.7.2-r5.6.1-forge1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    path: research/private/bundled/21ce7a1f54976de3/commons-compress-LICENSE.txt
+  D3:
+    title: jbsdiff-LICENSE.txt, from EuphoriaPatcher-1.7.2-r5.6.1-forge1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8adfc3299d2beaa25b5c1f8c081f1b1cb51304260abfa34156b9958e02f3f726
+    path: research/private/bundled/21ce7a1f54976de3/jbsdiff-LICENSE.txt
+  D4:
+    title: LICENSE.txt, from EuphoriaPatcher-1.7.2-r5.6.1-forge1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+    path: research/private/bundled/21ce7a1f54976de3/META-INF/LICENSE.txt
+  mr:
+    title: 'Modrinth: Euphoria Patches'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/euphoria-patches
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,43 @@
+schema: 2
+id: qcraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of qCraft1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4ed1a53f3c35ff31c4f454e4e1d03c27d008dce658c67ce05bfeb49182c7ae0d
+    notes: 'Version in the code: 1.1. Mod ID: QuantumCraft. Uses Forge.'
+  D1:
+    title: mcmod.info, from qCraft1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c1956a54e2ca9f180082e2cf50dfe62f902e291785d3f513847b3d73d7cf7842
+    path: research/private/bundled/4ed1a53f3c35ff31/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

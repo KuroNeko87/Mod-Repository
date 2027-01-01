@@ -1,0 +1,82 @@
+schema: 2
+id: not-enough-resources
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of NotEnoughResources-1.7.10-0.1.0-128.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f740aa8bbc9ee42a897121881d0bb6282dd85cb9413e0594ad3749a468c16e32
+    notes: 'Version in the code: 0.1.0.ManuallyBuilt. Mod ID: neresources. Declares: after:NotEnoughItems;after:CoFHCore.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from NotEnoughResources-1.7.10-0.1.0-128.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 93a4c940618d4b10b27e620f434dbc8935641348bb76c06b25014aecf2f5ab3f
+    path: research/private/bundled/f740aa8bbc9ee42a/mcmod.info
+  B2:
+    title: Static inspection of NotEnoughResources-1.7.10-0.1.0.101.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e24872da93960180a9ab42ddd45c2c3e11f39029c321b59ca1a41985cefe6dde
+    notes: 'Version in the code: 0.1.0.101. Mod ID: neresources. Declares: after:NotEnoughItems;after:CoFHCore.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from NotEnoughResources-1.7.10-0.1.0.101.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 96ac99ab22dc632c03fc46a606c6bba81752ccf1b424c66ab9aa08e7c79fa30e
+    path: research/private/bundled/e24872da93960180/mcmod.info
+  B3:
+    title: Static inspection of NotEnoughResources-1.7.10-0.1.0.108.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5c3819d439a6053374d99eca20de28ff99c6a394d22706321e5be36a2867b7b2
+    notes: 'Version in the code: 0.1.0.108. Mod ID: neresources. Declares: after:NotEnoughItems;after:CoFHCore.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from NotEnoughResources-1.7.10-0.1.0.108.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 96ac99ab22dc632c03fc46a606c6bba81752ccf1b424c66ab9aa08e7c79fa30e
+    path: research/private/bundled/5c3819d439a60533/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

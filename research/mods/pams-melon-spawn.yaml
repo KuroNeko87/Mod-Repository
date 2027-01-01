@@ -37,10 +37,51 @@ sources:
     rights: private-research
     url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1274678-pams-mods
     notes: Later state of the thread.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.6.4.'
+  B2:
+    title: Static inspection of Pam's Melon Spawn 1.3 (MC 1.4.6).zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 55b5fe1ab57dcb790108e7a7a9d975421519ca2522bd059aaffec97c3c7b4100
+    notes: 'Version in the code: 1.1. Mod ID: MelonSpawn.'
+  B3:
+    title: Static inspection of Pam's Melon Spawn 1.6.4.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b148ab4bbd3265d2c66191f4e8b7ae7f5cfacf210901b16252118e4a5c54edf3
+    notes: 'Version in the code: 1.5. Mod ID: MelonSpawn. Uses Forge.'
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

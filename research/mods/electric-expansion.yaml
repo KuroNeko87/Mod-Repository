@@ -1,0 +1,44 @@
+schema: 2
+id: electric-expansion
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of ElectricExpansion_v1.5.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f846a14bdb4dc63b6f0c862cad9f28ae7255f5ede1882cb9941cfc933c484b02
+    notes: 'Version in the code: 1.5.0. Mod ID: ElectricExpansion. Declares: after:BasicComponents;after:AtomicScience.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ElectricExpansion_v1.5.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f2e9aeef1fd1058e570fec64d5ff082c0b76f313f069b9d138a4e90e762738b
+    path: research/private/bundled/f846a14bdb4dc63b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

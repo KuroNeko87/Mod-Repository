@@ -1,0 +1,61 @@
+schema: 2
+id: hardlib
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of 1.7.10-HardLib-10.17.0a(1).jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e474b5f2ce71976d482d0bd16d1c449f6721c63ba90c50e8b483d2fdf6c50646
+    notes: 'Version in the code: 10.17.0a. Mod ID: HardLib. Declares: required-after:CustomOreGen. Uses Forge.'
+  D1:
+    title: mcmod.info, from 1.7.10-HardLib-10.17.0a(1).jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 82b5dd82e91b2af5729e8942a09bb1994006e9eb9debc8fba0d2cb3844b5a956
+    path: research/private/bundled/e474b5f2ce71976d/mcmod.info
+  B2:
+    title: Static inspection of 1.7.10-HardLib-15.26.1a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3da7bf20a62deeba64fa2627d7da5040104daeb5243d4b894950b03f0a5ca9b1
+    notes: 'Version in the code: 15.26.1a. Mod ID: HardLib. Declares: required-after:CustomOreGen. Uses Forge.'
+  D2:
+    title: mcmod.info, from 1.7.10-HardLib-15.26.1a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c2421481156cb8fb179fc7698d9eb0af23454f3a6b2ccefb52b89aeec34a4055
+    path: research/private/bundled/3da7bf20a62deeba/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

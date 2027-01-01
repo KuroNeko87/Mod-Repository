@@ -1,0 +1,43 @@
+schema: 2
+id: block-extenders
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of BlockExtenders-0.3.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3dc6d295ddba2a5a2ca7fcff1fa25ae7bee5769a9dd551059dd71b4e26967148
+    notes: 'Version in the code: 0.1. Mod ID: blex. Uses Forge.'
+  D1:
+    title: mcmod.info, from BlockExtenders-0.3.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 724aeb99325b307e2872098b3217f418007abe2882f92ae36f7e6770057f97de
+    path: research/private/bundled/3dc6d295ddba2a5a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

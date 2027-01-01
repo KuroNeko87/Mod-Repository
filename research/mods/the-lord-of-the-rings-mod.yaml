@@ -1,0 +1,323 @@
+schema: 2
+id: the-lord-of-the-rings-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of [1.5.2] The Lord of the Rings Mod Public Beta 6.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 363f32d376023847deda1b3da66e9cc6a87e0900e127036f6f1981caa4636ca9
+    notes: 'Version in the code: Beta v6.2 for Minecraft 1.5.2. Mod ID: LOTR. Uses Forge.'
+  D1:
+    title: mcmod.info, from [1.5.2] The Lord of the Rings Mod Public Beta 6.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 484bce6d6ca1357d28582df8f741bc1f4ebc51c824091565c312a83060c03a7e
+    path: research/private/bundled/363f32d376023847/mcmod.info
+  B2:
+    title: Static inspection of [1.6.4] The Lord of the Rings Mod Public Beta 15.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5a761ccc8cc8f4e78512bfaca4c7f6987ce5d6de0d8fdad165bdc5513fb09a33
+    notes: 'Version in the code: Beta v15.0 for Minecraft 1.6.4. Mod ID: LOTR. Uses Forge.'
+  D2:
+    title: credits.txt, from [1.6.4] The Lord of the Rings Mod Public Beta 15.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 110e6180c3145fbe59e8510122cd02e50d76deea66e0bc332a26596db3752c4e
+    path: research/private/bundled/5a761ccc8cc8f4e7/credits.txt
+  D3:
+    title: mcmod.info, from [1.6.4] The Lord of the Rings Mod Public Beta 15.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 30724a56a32a35f5676e58c3e6713059fad8258f755682fa1b19658cf50d64bc
+    path: research/private/bundled/5a761ccc8cc8f4e7/mcmod.info
+  B3:
+    title: Static inspection of [1.7.10] The Lord of the Rings Mod B25.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 35a1eb963ddd8b9790a24640103bac5843a369cc13700effe008f5d8ac38411f
+    notes: 'Version in the code: Beta v25.3 for Minecraft 1.7.10. Mod ID: lotr. Uses Forge.'
+  D4:
+    title: credits.txt, from [1.7.10] The Lord of the Rings Mod B25.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee6d83368da77861cc23a42566f4ffb9e33c953b1f2329a2ea30db29f818f38a
+    path: research/private/bundled/35a1eb963ddd8b97/credits.txt
+  D5:
+    title: mcmod.info, from [1.7.10] The Lord of the Rings Mod B25.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1e0bb402ee3ebc1b2f47f201e5e3cd15fc722f28bcb981add61d2022ab996250
+    path: research/private/bundled/35a1eb963ddd8b97/mcmod.info
+  B4:
+    title: Static inspection of [1.7.10] The Lord of the Rings Mod B26.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7c9e39dc664c4b1e41b5f710765dbd48a08930697c2365cacf950d1fdc57fd32
+    notes: 'Version in the code: Beta v26.4 for Minecraft 1.7.10. Mod ID: lotr. Uses Forge.'
+  D6:
+    title: credits.txt, from [1.7.10] The Lord of the Rings Mod B26.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 416d91eda0dbe9549811bf19f6ac6a39e992a75d96ee0636ff730ee8f3e184fd
+    path: research/private/bundled/7c9e39dc664c4b1e/credits.txt
+  D7:
+    title: mcmod.info, from [1.7.10] The Lord of the Rings Mod B26.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d9d9b43afc9629f97fc672106fcdefce3a304b19ac8a7db61fd673aa7b3788a7
+    path: research/private/bundled/7c9e39dc664c4b1e/mcmod.info
+  B5:
+    title: Static inspection of [1.7.10] The Lord of the Rings Mod B26.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2e904ef1cb3fc3ec020b59c73b90b642c294e99c04259b29b983bd1a0b942771
+    notes: 'Version in the code: Beta v26.5 for Minecraft 1.7.10. Mod ID: lotr. Uses Forge.'
+  D8:
+    title: credits.txt, from [1.7.10] The Lord of the Rings Mod B26.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 416d91eda0dbe9549811bf19f6ac6a39e992a75d96ee0636ff730ee8f3e184fd
+    path: research/private/bundled/2e904ef1cb3fc3ec/credits.txt
+  D9:
+    title: mcmod.info, from [1.7.10] The Lord of the Rings Mod B26.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7058c76bea9f18895d4e697d7cd6d7df380cadefb979b8facac974264277c0ed
+    path: research/private/bundled/2e904ef1cb3fc3ec/mcmod.info
+  B6:
+    title: Static inspection of [1.7.10] The Lord of the Rings Mod B27.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 448ad8d8ca9efa67b3845c56e9989d651a84b86728191d3c396c0ab3966ff94f
+    notes: 'Version in the code: Beta v27.0 for Minecraft 1.7.10. Mod ID: lotr. Uses Forge.'
+  D10:
+    title: credits.txt, from [1.7.10] The Lord of the Rings Mod B27.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 416d91eda0dbe9549811bf19f6ac6a39e992a75d96ee0636ff730ee8f3e184fd
+    path: research/private/bundled/448ad8d8ca9efa67/credits.txt
+  D11:
+    title: mcmod.info, from [1.7.10] The Lord of the Rings Mod B27.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: df9d13ad3c5fe91ff20710e54065e15e07f0efa0bc3a6085a3484bea0cec0e3f
+    path: research/private/bundled/448ad8d8ca9efa67/mcmod.info
+  B7:
+    title: Static inspection of [1.7.10] The Lord of the Rings Mod B27.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c876bacafea4fad72bd16ca54418b4f0d79dfda5041d831d5791ef4dc7ade4fe
+    notes: 'Version in the code: Beta v27.2 for Minecraft 1.7.10. Mod ID: lotr. Uses Forge.'
+  D12:
+    title: credits.txt, from [1.7.10] The Lord of the Rings Mod B27.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ab1c85894ce4cca523911d9532af5583f734f58d7f9ee155e81df06849112565
+    path: research/private/bundled/c876bacafea4fad7/credits.txt
+  D13:
+    title: mcmod.info, from [1.7.10] The Lord of the Rings Mod B27.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c14dd19dca236cf8964963d9fc929a5f6d738c3bacb061b94cd8d22219ea70f8
+    path: research/private/bundled/c876bacafea4fad7/mcmod.info
+  B8:
+    title: Static inspection of [1.7.10] The Lord of the Rings Mod B28.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9398571500d092b62a0c8c2e41c25cc4b5e054bb8297a3e7b764b7f916c507e6
+    notes: 'Version in the code: Beta v28.2 for Minecraft 1.7.10. Mod ID: lotr. Uses Forge.'
+  D14:
+    title: credits.txt, from [1.7.10] The Lord of the Rings Mod B28.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9ee453e478ee228f875ee3b161f4c02043630bf9c14ef6ca4f272e803a7fbaf
+    path: research/private/bundled/9398571500d092b6/credits.txt
+  D15:
+    title: mcmod.info, from [1.7.10] The Lord of the Rings Mod B28.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3cfc1dc792af0b6f155de423daa74bcf1a30b17165546d89bbc5f898c51a5fff
+    path: research/private/bundled/9398571500d092b6/mcmod.info
+  B9:
+    title: Static inspection of [1.7.10] The Lord of the Rings Mod B29.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 588eab1431e7fa0efabf074f614d13671451f66734c490123404bf6880300c7e
+    notes: 'Version in the code: Beta v29.6 for Minecraft 1.7.10. Mod ID: lotr. Uses Forge.'
+  D16:
+    title: changelog.txt, from [1.7.10] The Lord of the Rings Mod B29.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 54427ba5b0de278d06aa8502b8e57846924392b7c5ee669a38b97024be5cacf1
+    path: research/private/bundled/588eab1431e7fa0e/changelog.txt
+  D17:
+    title: credits.txt, from [1.7.10] The Lord of the Rings Mod B29.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 64e5c0d6cd5b9553c00d08c28016af5eee9d6fdd9a4acdb12dcfc7b8d6c23c9e
+    path: research/private/bundled/588eab1431e7fa0e/credits.txt
+  D18:
+    title: mcmod.info, from [1.7.10] The Lord of the Rings Mod B29.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b673ff3e6b69a763096b46fc2c973fd444b202e1b79db18a61327ba25d8d1118
+    path: research/private/bundled/588eab1431e7fa0e/mcmod.info
+  B10:
+    title: Static inspection of [1.7.10] The Lord of the Rings Mod B30.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fca03e0f0288c9c91c4dd12b48929a1794f2395e6286028cca74462482c088f3
+    notes: 'Version in the code: Beta v30.3 for Minecraft 1.7.10. Mod ID: lotr. Uses Forge.'
+  D19:
+    title: changelog.txt, from [1.7.10] The Lord of the Rings Mod B30.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 71464075f3b83887ae4394b10c8ad8dff316173a5e62b43ac7826e5848510ae0
+    path: research/private/bundled/fca03e0f0288c9c9/changelog.txt
+  D20:
+    title: credits.txt, from [1.7.10] The Lord of the Rings Mod B30.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: af54eb1c7f13f9e0dc299a0b5f1328c3af86a58836e39dcb3850f3ef4832d5b5
+    path: research/private/bundled/fca03e0f0288c9c9/credits.txt
+  D21:
+    title: mcmod.info, from [1.7.10] The Lord of the Rings Mod B30.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 36d56dd043f66073cdc14ee062836c9762a0d6c3199500385b5c5e0bb921a20b
+    path: research/private/bundled/fca03e0f0288c9c9/mcmod.info
+  D22:
+    title: readme.txt, from [1.7.10] The Lord of the Rings Mod B30.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7884ae5c5b19d4e6af067b3f89ed1932f013cf953d4c5238b8ce328a3fc9e24f
+    path: research/private/bundled/fca03e0f0288c9c9/assets/lotr/music/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

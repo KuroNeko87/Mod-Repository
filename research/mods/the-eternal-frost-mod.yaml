@@ -1,0 +1,44 @@
+schema: 2
+id: the-eternal-frost-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of The Eternal Frost Mod v1.2 .rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ccf662d29a1994ee450e49c2e8f854e4d7aeb5aa7613534974d044b933ead50f
+    notes: 'Version text: 1.2.5; 1.4 for MC 1.2.5. Uses ModLoader and Forge.'
+  D1:
+    title: minecraftforge_credits.txt, from The Eternal Frost Mod v1.2 .rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6a8b7a30c942a940ddd1715108d45489604ecbd4688347a41587c4b3ae3ed669
+    path: research/private/bundled/ccf662d29a1994ee/The Eternal Frost Mod/Put on minecraft.jar/minecraftforge_credits.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

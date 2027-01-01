@@ -1,0 +1,79 @@
+schema: 2
+id: mob-properties
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MobProperties-1.7.10-0.4.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 40e8f7fe9ff89a4084cc9160206a6f3fb4bd0304437e11190b473e6621b51bee
+    notes: 'Version in the code: 0.4.1. Mod ID: MobProperties. Uses Forge.'
+  D1:
+    title: changelog.txt, from MobProperties-1.7.10-0.4.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e06713b6ed4d294a4acbbc69f153437713dcdb4e1f2ece64dc0b5b064de16bd
+    path: research/private/bundled/40e8f7fe9ff89a40/changelog.txt
+  D2:
+    title: mcmod.info, from MobProperties-1.7.10-0.4.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9e6c2fd32e0598d82f4984d940821095dbc667ce3d62344baedf3d4323750e90
+    path: research/private/bundled/40e8f7fe9ff89a40/mcmod.info
+  B2:
+    title: Static inspection of MobProperties-1.7.10-1.0.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 123cf0872b16c3fb0044c3f34132e788ae57eee6f8591fc108a4a7bf29c1681b
+    notes: 'Version in the code: 1.0.2. Mod ID: MobProperties. Uses Forge.'
+  D3:
+    title: changelog.txt, from MobProperties-1.7.10-1.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 64383f0984a1fe5b4ebff895727285b3f56323231c54e44af4197163c413cca6
+    path: research/private/bundled/123cf0872b16c3fb/changelog.txt
+  D4:
+    title: mcmod.info, from MobProperties-1.7.10-1.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bbc0b22ea1e421aed8cda26d2275f0d5de76b91211288e7ea6b07f872715bedf
+    path: research/private/bundled/123cf0872b16c3fb/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

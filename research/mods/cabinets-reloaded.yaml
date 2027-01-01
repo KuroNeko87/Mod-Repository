@@ -1,0 +1,44 @@
+schema: 2
+id: cabinets-reloaded
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Cabinets Reloaded-3.0.45.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 219007454214e357aa8c00ed136a6acc5382f40410a830ecfe703f5fa9e67bc7
+    notes: 'Version in the code: version. Mod ID: cabinets3. Declares: required-after:fusionutil. Uses Forge. Needs
+      fusionutil, which is not in the collection.'
+  D1:
+    title: mcmod.info, from Cabinets Reloaded-3.0.45.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f6e9d6f11c321d8f0943dd03126c92ef38e63873923be5463b4ff304b05ee5a1
+    path: research/private/bundled/219007454214e357/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

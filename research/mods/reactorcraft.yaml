@@ -1,0 +1,196 @@
+schema: 2
+id: reactorcraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of ReactorCraft 1.6 v23c.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0407d06020f2ff63649ba5341903a206e5280e204ce00a566d9abb3fb35b00c9
+    notes: 'Version in the code: beta. Mod ID: ReactorCraft. Declares: required-after:DragonAPI;required-after:RotaryCraft.
+      Uses Forge.'
+  B2:
+    title: Static inspection of ReactorCraft 1.6 v25z.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6ae3b54ccce589308542931c377d9f084160a689820073fc069e860edda5fcdb
+    notes: 'Version in the code: beta. Mod ID: ReactorCraft. Declares: required-after:DragonAPI;required-after:RotaryCraft.
+      Uses Forge. Packed inside: Reika/ReactorCraft/Textures/GUI/Handbook/Unused.rar.'
+  B3:
+    title: Static inspection of ReactorCraft 1.7.10 V12d.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e3e5ca2f7c1c165c73aab59999b510b28226059d7c03066d6b1e45413440f4ee
+    notes: 'Mod ID: ReactorCraft. Declares: required-after:DragonAPI;required-after:RotaryCraft. Uses Forge.'
+  D1:
+    title: license.txt, from ReactorCraft 1.7.10 V12d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/e3e5ca2f7c1c165c/license.txt
+  D2:
+    title: mcmod.info, from ReactorCraft 1.7.10 V12d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 464b76b7a6ab191dde44443246202a8890954104c02fb2a80fdd7f4c9789b73f
+    path: research/private/bundled/e3e5ca2f7c1c165c/mcmod.info
+  D3:
+    title: License.txt, from ReactorCraft 1.7.10 V12d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/e3e5ca2f7c1c165c/Reika/ReactorCraft/License.txt
+  B4:
+    title: Static inspection of ReactorCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6ab116056ab98548ca45104f7e142a96bb8401fd1e830233847f8704d35ecf1f
+    notes: 'Mod ID: ReactorCraft. Declares: required-after:DragonAPI;required-after:RotaryCraft. Uses Forge.'
+  D4:
+    title: license.txt, from ReactorCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/6ab116056ab98548/license.txt
+  D5:
+    title: mcmod.info, from ReactorCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d268045f36e73555c7dc46d30324bc915a9aaf90638c2252b4a6b082ea4238e
+    path: research/private/bundled/6ab116056ab98548/mcmod.info
+  D6:
+    title: License.txt, from ReactorCraft 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/6ab116056ab98548/Reika/ReactorCraft/License.txt
+  B5:
+    title: Static inspection of ReactorCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9f17acf8540b8bbd1f6db7bb48f96f2844c538c9fe19a59e2d227a28cb3b62b6
+    notes: 'Mod ID: ReactorCraft. Declares: required-after:DragonAPI;required-after:RotaryCraft. Uses Forge.'
+  D7:
+    title: license.txt, from ReactorCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/9f17acf8540b8bbd/license.txt
+  D8:
+    title: mcmod.info, from ReactorCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f70e798ca727fc14e71ca45b91108ae91972a8c049b08a9eecc2c8da62ca185
+    path: research/private/bundled/9f17acf8540b8bbd/mcmod.info
+  D9:
+    title: License.txt, from ReactorCraft 1.7.10 V16d.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/9f17acf8540b8bbd/Reika/ReactorCraft/License.txt
+  B6:
+    title: Static inspection of ReactorCraft 1.7.10 V33a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8d60bdf3e9aefe6672c2505856988805407918096ce368963c6783c7d98a921c
+    notes: 'Version in the code: v33a. Mod ID: ReactorCraft. Declares: required-after:DragonAPI;required-after:RotaryCraft.
+      Uses Forge.'
+  D10:
+    title: license.txt, from ReactorCraft 1.7.10 V33a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/8d60bdf3e9aefe66/license.txt
+  D11:
+    title: mcmod.info, from ReactorCraft 1.7.10 V33a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b91e212b7763a6cdb27031ee7a02542005c0a98f69d76fbadc2bf0f013cdb6cb
+    path: research/private/bundled/8d60bdf3e9aefe66/mcmod.info
+  D12:
+    title: License.txt, from ReactorCraft 1.7.10 V33a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6bd1601928d62715374b0282c4d2bae6c96c0f70a568c8c8399bbe7e3816d1d5
+    path: research/private/bundled/8d60bdf3e9aefe66/Reika/ReactorCraft/License.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

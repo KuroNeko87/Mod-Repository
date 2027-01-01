@@ -1,0 +1,87 @@
+schema: 2
+id: tic-tooltips
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of TiCTooltips-mc1.6.4-1.1.11.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e16a8afc3ee70658cbbeb14014d703ec44191dab63e9d5c597882dad99dcfe22
+    notes: 'Version in the code: 1.1.11. Mod ID: TiCTooltips. Declares: required-after:TConstruct;after:ExtraTiC;after:TSteelworks;after:Mariculture.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from TiCTooltips-mc1.6.4-1.1.11.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a24345d4ff830174b79c875d50ccfcd6dc810464925e3d448a64c86c97c471ad
+    path: research/private/bundled/e16a8afc3ee70658/mcmod.info
+  B2:
+    title: Static inspection of TiCTooltips-mc1.6.4-1.1.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cbd4a35995138ee7b921e53086ea6b3b777bfb5c869cf41b025f60636e68ed1f
+    notes: 'Version in the code: 1.1.5. Mod ID: TiCTooltips. Declares: required-after:TConstruct;after:ExtraTiC;after:TSteelworks;after:Mariculture.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from TiCTooltips-mc1.6.4-1.1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9d5b1dfe68ebf3b1d30836aff3b50b095fb039674f67e07e259d7ef45b48e41d
+    path: research/private/bundled/cbd4a35995138ee7/mcmod.info
+  B3:
+    title: Static inspection of TiCTooltips-mc1.7.10-1.2.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 29aa164560f646d5171c4fa50b7ffd36d94393bf527eb5479ad47bc972eb7a61
+    notes: 'Version in the code: 1.2.5. Mod ID: TiCTooltips. Declares: required-after:TConstruct@[1.7.10-1.8,);after:ExtraTiC;after:TSteelworks;after:Mariculture.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from TiCTooltips-mc1.7.10-1.2.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a4cbed2fd903e56780dead92f9e7ab654ce801faf8e3fc26d00c742f82165f17
+    path: research/private/bundled/29aa164560f646d5/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

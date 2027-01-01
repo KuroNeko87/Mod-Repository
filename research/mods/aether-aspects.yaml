@@ -1,0 +1,43 @@
+schema: 2
+id: aether-aspects
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of AetherAspects-1.7.10-1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6bc40f77293efc2390c7c0ba5c335712c1bfbf262c42c8fa07f7139ab22ca7e5
+    notes: 'Version in the code: Alpha 1.7.10-1.2. Mod ID: AetherAspects. Declares: required-after:aether;required-after:Thaumcraft.'
+  D1:
+    title: mcmod.info, from AetherAspects-1.7.10-1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 85a0bf916bfa3b1189127d07ae107ac686a9b88db21fc8f7f8f244a4d4a3db60
+    path: research/private/bundled/6bc40f77293efc23/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

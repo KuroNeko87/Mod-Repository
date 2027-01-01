@@ -1,0 +1,43 @@
+schema: 2
+id: more-fences
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of [147]-mod_MoreFences_v104_forge.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: acf71aa86deaa782d2ba3541a958ae4dba4b23a016025e2ce3b1b64d5f8b6711
+    notes: 'Version in the code: 1.0.4. Mod ID: MoreFences. Uses Forge.'
+  D1:
+    title: mcmod.info, from [147]-mod_MoreFences_v104_forge.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c244bc03e8f4275e554c9d8619acda90e7c321ae31f932a776ec45c3f5103d16
+    path: research/private/bundled/acf71aa86deaa782/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

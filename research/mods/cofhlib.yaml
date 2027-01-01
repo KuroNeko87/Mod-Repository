@@ -1,0 +1,62 @@
+schema: 2
+id: cofhlib
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CoFHLib-[1.7.10]1.0.0RC5-123.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6083774ec9b50ebe6fda4e99adb84542ee4255ea595c19c7f7609e0ad655a1cf
+    notes: Uses Forge.
+  B2:
+    title: Static inspection of CoFHLib-[1.7.10]1.0.3-175.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 836881f08ab290431f5da7521e2ded9f239eb826f06439760de5e5082cc75625
+    notes: Uses Forge.
+  B3:
+    title: Static inspection of CoFHLib-[1.7.10]1.1.2-182.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d624b439ded0f7181f204ddf0b515f0758d14b66f526ae4270a982561a65da10
+    notes: Uses Forge.
+  B4:
+    title: Static inspection of CoFHLib-[1.7.10]1.2.1-185.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9628f59a659e061f2256cd8e85d45c1f3a81be6d092a1d2c5dd361317add7596
+    notes: Uses Forge.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

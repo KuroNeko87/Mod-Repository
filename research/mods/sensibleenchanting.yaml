@@ -1,0 +1,44 @@
+schema: 2
+id: sensibleenchanting
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of SensibleEnchanting-v4.9.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5628efb3e34319d0d453a8c590b405fc3a6935b17cf6ed3f6b87b39fed374902
+    notes: Contains Minecraft classes yl.
+  D1:
+    title: README-SensibleEnchanting-v4.9.txt, from SensibleEnchanting-v4.9.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e7d209f11d06f9cfa52aeae3e040ccd2d407ce3f321b8ae607b5292f35bc29d6
+    path: research/private/bundled/5628efb3e34319d0/README-SensibleEnchanting-v4.9.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

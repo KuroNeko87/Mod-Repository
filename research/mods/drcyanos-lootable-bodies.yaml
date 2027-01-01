@@ -1,0 +1,43 @@
+schema: 2
+id: drcyanos-lootable-bodies
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CyanosLootableBodies-1.3.5-backport.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: db9830d12dec7fa4635b82ec51aae8a5fad0b0ba7c0275f5657e4e8993683ccf
+    notes: 'Version in the code: 1.3.5. Mod ID: lootable. Uses Forge.'
+  D1:
+    title: mcmod.info, from CyanosLootableBodies-1.3.5-backport.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ec00ed5b27fd41c7bc98617d49fe2bce0af5549aefe7c41d340e4234c1b121ad
+    path: research/private/bundled/db9830d12dec7fa4/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

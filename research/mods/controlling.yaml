@@ -1,0 +1,43 @@
+schema: 2
+id: controlling
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Controlling-1.7.10-1.0.0.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 233f5dac426020b9ddd8585b2a0005e632128e4fba1be75d99a356e099d7f58f
+    notes: 'Version in the code: 1.7.10-1.0.0.8. Mod ID: controlling. Uses Forge.'
+  D1:
+    title: mcmod.info, from Controlling-1.7.10-1.0.0.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f654c5401b33351dfcb82a9dd6862878251cae9f03008e58f5ee10b0c99aa059
+    path: research/private/bundled/233f5dac426020b9/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

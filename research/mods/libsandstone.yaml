@@ -1,0 +1,43 @@
+schema: 2
+id: libsandstone
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of LibSandstone-1.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ec43582b61083b81e047a4e1c2f709a2a75f0fd4b9d75305eb26991531dd046d
+    notes: 'Version in the code: 1.0.0. Mod ID: libsandstone. Uses Forge.'
+  D1:
+    title: mcmod.info, from LibSandstone-1.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c2c6d360eb9bbbc47b5ad380be99833d472c56f4587a6aae4e4cfb33abb07d8c
+    path: research/private/bundled/ec43582b61083b81/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

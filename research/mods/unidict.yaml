@@ -1,0 +1,52 @@
+schema: 2
+id: unidict
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of UniDict-1.7.10-2.9.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c0bd43272f975df886653da10bccf973d5870b5168f1a0a0929a4f3584dab028
+    notes: 'Version in the code: 1.7.10-2.9.2. Mod ID: UniDict. Declares: after:*. Uses Forge.'
+  D1:
+    title: mcmod.info, from UniDict-1.7.10-2.9.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6f775dbd1c84e57aabc8f23104994b1d4d0aa62754177c7b510aafd7530fc726
+    path: research/private/bundled/c0bd43272f975df8/mcmod.info
+  mr:
+    title: 'Modrinth: UniDict'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/unidict
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

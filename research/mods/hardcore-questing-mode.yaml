@@ -1,0 +1,79 @@
+schema: 2
+id: hardcore-questing-mode
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of HQM-The Journey (4.2.4).jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cdda82a9047b1e20181626a7c49cca1408f837749123fb2c9552c0046a144e78
+    notes: 'Version in the code: The Journey (4.2.4). Mod ID: HardcoreQuesting. Uses Forge.'
+  D1:
+    title: mcmod.info, from HQM-The Journey (4.2.4).jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 63c7520c1da224f700bb6688072b2b59df431614560b3a0fac1fbea054633b1b
+    path: research/private/bundled/cdda82a9047b1e20/mcmod.info
+  B2:
+    title: Static inspection of HQM-The Journey-4.3.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1e196400e867e47f1d10ffbadd68ae946666e7af30310bfd296f2c413ca5c432
+    notes: 'Version in the code: 4.3.2. Mod ID: HardcoreQuesting. Uses Forge.'
+  D2:
+    title: mcmod.info, from HQM-The Journey-4.3.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 836404761cac1d48fc9cf027e275e7a9b60e72d96daecb4e5a04eb81ae1d6b4a
+    path: research/private/bundled/1e196400e867e47f/mcmod.info
+  B3:
+    title: Static inspection of HQM-The Journey-4.4.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9be90e398ed5259bcc090c6fda8d243f9f20eef53fe807be6c1993974ed39b81
+    notes: 'Version in the code: 4.4.4. Mod ID: HardcoreQuesting. Uses Forge.'
+  D3:
+    title: mcmod.info, from HQM-The Journey-4.4.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 59ab19158abaa2b9a8ef7e175c37f03a3add13b5a542acb78e1fbc1dbc0c3f4b
+    path: research/private/bundled/9be90e398ed5259b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

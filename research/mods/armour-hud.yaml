@@ -1,0 +1,44 @@
+schema: 2
+id: armour-hud
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Armour_HUD_v1.1a.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a2b9529bd932213f15e0a1f6d018305e468ebe33de7166e8433c237462c59f19
+    notes: 'Version text: 1.1a [MC r1.2.5]. Uses ModLoader and Forge.'
+  D1:
+    title: Armour HUD v1.1a Readme.txt, from Armour_HUD_v1.1a.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 90f48c6b37e255b4de013a25ec27bad8b8a0d23cfa563b9400decd6245498bc5
+    path: research/private/bundled/a2b9529bd932213f/Armour HUD v1.1a Readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

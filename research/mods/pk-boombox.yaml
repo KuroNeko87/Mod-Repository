@@ -1,0 +1,83 @@
+schema: 2
+id: pk-boombox
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of 1.2.5 PK Boombox_v1.2(2speaker + remote).rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 94f3a1e896cee23ed2c8501717f0928b499dc80f13983abd7d1948d56706888e
+    notes: 'Version text: 1.2.5; 2.6 for MC 1.2.5. Uses ModLoader. Packed inside: Drag all contents to .minecraft
+      folder and overwrite/mods/1.2.5 PK Boombox_v1.2(2speaker + remote).zip.'
+  D1:
+    title: ReadMe.txt, from 1.2.5 PK Boombox_v1.2(2speaker + remote).rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6c0a9df0434bd8b9922e44aec1cef8964d17c2be1e637a0878e9ad0730dfe194
+    path: research/private/bundled/94f3a1e896cee23e/ReadMe.txt
+  B2:
+    title: Static inspection of 1.2.5 PK Boombox_v1.2(Original Speakers + remote).rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f0363b7e5c93a063163d763e1034ad2f5877f7812282179baa59c74da390492e
+    notes: 'Version text: 1.2.5; 2.6 for MC 1.2.5. Uses ModLoader. Packed inside: Drag all contents to .minecraft
+      folder and overwrite/mods/1.2.5 PK Boombox_v1.2(Original Speakers + remote).zip.'
+  D2:
+    title: ReadMe.txt, from 1.2.5 PK Boombox_v1.2(Original Speakers + remote).rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6c0a9df0434bd8b9922e44aec1cef8964d17c2be1e637a0878e9ad0730dfe194
+    path: research/private/bundled/f0363b7e5c93a063/ReadMe.txt
+  B3:
+    title: Static inspection of PK_Boombox_1.2.5_v1.4(PiKPod).rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 61d894bdf83f8d5e3d14855ef8f4a0a8eb7d8eb86e6bf07f70022757cbe947c3
+    notes: 'Version text: 1.2.5_v1.3. Uses ModLoader. Packed inside: Drag all contents to .minecraft folder and
+      overwrite/mods/PK_Boombox_1.2.5_v1.4(PiKPod).zip.'
+  D3:
+    title: ReadMe.txt, from PK_Boombox_1.2.5_v1.4(PiKPod).rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ab7d84060fa02e8cd172ef9fb73d967325faada54e9dc1a4618d5ad9236bbe88
+    path: research/private/bundled/61d894bdf83f8d5e/ReadMe.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

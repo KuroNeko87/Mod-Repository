@@ -1,0 +1,44 @@
+schema: 2
+id: decorative-chimney
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of decorativechimney-1.1710.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 238c8545f9f8ae406689e112cd75a071ca6bda419bd04bc3f980deecf14d1a91
+    notes: 'Version in the code: Beta 1.1710.3. Mod ID: decorativechimney. Declares: required-after:decorativemarble.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from decorativechimney-1.1710.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 27e8b9e447c7fd8a5e631b550a732c9081bcdae62c576852feca642282c99f72
+    path: research/private/bundled/238c8545f9f8ae40/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

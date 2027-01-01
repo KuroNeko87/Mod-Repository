@@ -1,6 +1,6 @@
 schema: 2
 id: railcraft
-status: complete
+status: active
 sources:
   F1:
     title: File name, folder and stored dates
@@ -77,6 +77,625 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/railcraft?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of Railcraft-5.3.3-MCPC-1.2.5-r8.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0c50eb61c6c8f0008051b93be2c638814db5060e79b8233488106e3fe533190d
+    notes: 'Version text: 5.3.3. Uses Forge. Contains Minecraft classes net/minecraft/server/mod_Railcraft.'
+  B4:
+    title: Static inspection of Railcraft-5.4.7-MCPC-1.2.5-r7.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9e3de649fd206c2a00d28d0ba3c8337240ffa048d1407f631592d7fe6bb1f91d
+    notes: 'Version text: 5.4.7. Uses Forge. Contains Minecraft classes net/minecraft/server/mod_Railcraft.'
+  B5:
+    title: Static inspection of Railcraft_API_5.3.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 98b9ea6d8db25a8e53efb966578432006d61e07099e767aa73eac95c39af9ff0
+    notes: No code; images, sounds or data only.
+  B6:
+    title: Static inspection of Railcraft_Client_5.3.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 18fd1d5af9d086bd8ad5a4af8de0e7009990177309e654a529aef6d26d7e708e
+    notes: 'Version text: 5.3.3. Uses ModLoader and Forge.'
+  B7:
+    title: Static inspection of Railcraft_Client_5.4.7.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8ec2c9c7c69d47159da1f9b212a5ee60d6729c66e9fdc454a5595578d9ae7069
+    notes: 'Version text: 5.4.7. Uses ModLoader and Forge.'
+  B8:
+    title: Static inspection of Railcraft_Server_5.3.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d10f0bcd96501d51e6ba9515fe9c64070e351cd7824aafca36d80df91400c7ce
+    notes: 'Version text: 5.3.3. Uses ModLoader and Forge.'
+  B9:
+    title: Static inspection of railcraft.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d1cfae23b2a56599bff5212695cc31253f529ded3e6d79e10acff7895e469c18
+    notes: 'Version in the code: 6.17.0.0. Mod ID: Railcraft. Declares: required-after:Forge@[6.6.0.516,);after:BuildCraft|Core;after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Factory;after:Forestry;after:BasicComponents@[1.2.6,);after:IC2.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from railcraft.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1d11b740c3b1abc4b47d918bcaca06fe9a5dfb66f8e92924d023aedd7bef21c4
+    path: research/private/bundled/d1cfae23b2a56599/mcmod.info
+  D2:
+    title: Railcraft_License.txt, from railcraft.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 40fffd8dc4302a51fe0e43c6df701f52fcd34efaeb4213b10c8876e970e15167
+    path: research/private/bundled/d1cfae23b2a56599/Railcraft_License.txt
+  B10:
+    title: Static inspection of Railcraft_1.5.2-7.2.1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4ec3991a9c653fc92c5412261e9c3997f09655e99b06fc6b473aaddcd249af30
+    notes: 'Version in the code: 7.2.1.0. Mod ID: Railcraft. Declares: required-after:Forge@[7.7.1.624,);after:BuildCraft|Core;after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Factory;after:Forestry;after:IC2@[1.115.304,).
+      Uses Forge.'
+  D3:
+    title: API_README.txt, from Railcraft_1.5.2-7.2.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6491e1ca548c7fe8cc7291112707beb3817116a8ccbf9fe2d141d75ac6051ca2
+    path: research/private/bundled/4ec3991a9c653fc9/API_README.txt
+  D4:
+    title: change_log.txt, from Railcraft_1.5.2-7.2.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2a4db40798901e9e1aa2ba9aecd6ec566a38bb9ebd43ea5b3326af1a8fee94e5
+    path: research/private/bundled/4ec3991a9c653fc9/change_log.txt
+  D5:
+    title: mcmod.info, from Railcraft_1.5.2-7.2.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a30e3559a5fd3bd53a1d50a3cd6b7bf5a661a80c445056f8130bdcba10699762
+    path: research/private/bundled/4ec3991a9c653fc9/mcmod.info
+  D6:
+    title: Railcraft_License.txt, from Railcraft_1.5.2-7.2.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 40fffd8dc4302a51fe0e43c6df701f52fcd34efaeb4213b10c8876e970e15167
+    path: research/private/bundled/4ec3991a9c653fc9/Railcraft_License.txt
+  B11:
+    title: Static inspection of Railcraft_1.6.4-8.4.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2dc157c75a756a2f7cc46420a11a395bc96122ef852fd982c9b5feccf78355ef
+    notes: 'Version in the code: 8.4.0.0. Mod ID: Railcraft. Declares: required-after:Forge@[9.11.1.953,);after:BuildCraft|Core[4.0.1,);after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Factory;after:Forestry;after:Thaumcraft;after:IC2@[2.0.140,).
+      Uses Forge.'
+  D7:
+    title: API_README.txt, from Railcraft_1.6.4-8.4.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6491e1ca548c7fe8cc7291112707beb3817116a8ccbf9fe2d141d75ac6051ca2
+    path: research/private/bundled/2dc157c75a756a2f/API_README.txt
+  D8:
+    title: Railcraft_License.txt, from Railcraft_1.6.4-8.4.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c4a3134922d04eae0a8f026ebf0c1d445317d438d6f9dbb56fdcf741f78176c7
+    path: research/private/bundled/2dc157c75a756a2f/Railcraft_License.txt
+  D9:
+    title: change_log.txt, from Railcraft_1.6.4-8.4.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f2b6bc70393e19d540cd246a76d211f2bffac684e90aea01fae951ae086d6bb0
+    path: research/private/bundled/2dc157c75a756a2f/change_log.txt
+  D10:
+    title: credits.txt, from Railcraft_1.6.4-8.4.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 339b9bc7dba0f7cae593ddf47668dd3cf9a8bfe11f468c5d6407fdcb9fe8e032
+    path: research/private/bundled/2dc157c75a756a2f/credits.txt
+  D11:
+    title: mcmod.info, from Railcraft_1.6.4-8.4.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eccdf4aee0f5b28358cc3fc7a1a6d2f51820509c671c6355c6455133836ed6ac
+    path: research/private/bundled/2dc157c75a756a2f/mcmod.info
+  B12:
+    title: Static inspection of Railcraft_1.7.10-9.10.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1569b2fed791a7cfd6c2548987cdc3dd49a39f5ebddcfd892ead7602b96d511a
+    notes: 'Version in the code: 9.10.0.0. Mod ID: Railcraft. Declares: required-after:Forge@[10.13.0.1199,);after:BuildCraft|Core[6.1.7,);after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Factory;after:BuildCraftAPI|statements[1.0,);after:BuildCraftAPI|t.
+      Uses Forge.'
+  D12:
+    title: README.md, from Railcraft_1.7.10-9.10.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e2c3b98c1dfb6154af1992ec6e223a8db2a48c6458f9dec861da06b6f598ba8
+    path: research/private/bundled/1569b2fed791a7cf/README.md
+  D13:
+    title: Railcraft_License.txt, from Railcraft_1.7.10-9.10.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 54487b98830dad38124d198b5db8a98d51b6db18028c1ddfa4db6f052f02d466
+    path: research/private/bundled/1569b2fed791a7cf/Railcraft_License.txt
+  D14:
+    title: change_log.txt, from Railcraft_1.7.10-9.10.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8c7dcbd18bf40f3241e542f534bd7e55968c16977719d02dea0a166b061e6388
+    path: research/private/bundled/1569b2fed791a7cf/change_log.txt
+  D15:
+    title: credits.txt, from Railcraft_1.7.10-9.10.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bad02a3640b2e137fb0b2aa38311e713a41c257de9688e63af705c24b5227dc8
+    path: research/private/bundled/1569b2fed791a7cf/credits.txt
+  D16:
+    title: mcmod.info, from Railcraft_1.7.10-9.10.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d5c043676da9fa9a91ea6ff4d8745eae05b87af528596522c58e842fd0aa4f50
+    path: research/private/bundled/1569b2fed791a7cf/mcmod.info
+  D17:
+    title: LICENSE - LGPLv3.txt, from Railcraft_1.7.10-9.10.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ea7d049c7705dc13afc202dd18e1827f3484f8212fd3fa7b82fc4a0c363432c9
+    path: research/private/bundled/1569b2fed791a7cf/cofh/api/LICENSE - LGPLv3.txt
+  D18:
+    title: LICENSE.md, from Railcraft_1.7.10-9.10.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 636e7efecc9ee5bbd9f6c1b56bdaf4989055e5282e576c04330bc5553c9d5734
+    path: research/private/bundled/1569b2fed791a7cf/mods/railcraft/api/LICENSE.md
+  B13:
+    title: Static inspection of Railcraft_1.7.10-9.12.2.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 20d3c6ab0961545853207d263132788dde7198e9b9856a3abcd289c05691d1d5
+    notes: 'Version in the code: 9.12.2.0. Mod ID: Railcraft. Declares: required-after:Forge@[10.13.4.1448,);after:BuildCraft|Core[6.1.7,);after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Factory;after:BuildCraftAPI|statements[1.0,);after:BuildCraftAPI|t.
+      Uses Forge.'
+  D19:
+    title: README.md, from Railcraft_1.7.10-9.12.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e2c3b98c1dfb6154af1992ec6e223a8db2a48c6458f9dec861da06b6f598ba8
+    path: research/private/bundled/20d3c6ab09615458/README.md
+  D20:
+    title: Railcraft_License.txt, from Railcraft_1.7.10-9.12.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 54487b98830dad38124d198b5db8a98d51b6db18028c1ddfa4db6f052f02d466
+    path: research/private/bundled/20d3c6ab09615458/Railcraft_License.txt
+  D21:
+    title: change_log.txt, from Railcraft_1.7.10-9.12.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ac41d1f2b12d9266a2d05e64ea21fadc40694b8bafe8ea4cfb1ee2b2ba5611d9
+    path: research/private/bundled/20d3c6ab09615458/change_log.txt
+  D22:
+    title: credits.txt, from Railcraft_1.7.10-9.12.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bad02a3640b2e137fb0b2aa38311e713a41c257de9688e63af705c24b5227dc8
+    path: research/private/bundled/20d3c6ab09615458/credits.txt
+  D23:
+    title: mcmod.info, from Railcraft_1.7.10-9.12.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 99036e00b4d5c611c6db0158c8a3870e32b73d692bb28226610ff5c3ff9a02ee
+    path: research/private/bundled/20d3c6ab09615458/mcmod.info
+  D24:
+    title: LICENSE - LGPLv3.txt, from Railcraft_1.7.10-9.12.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ea7d049c7705dc13afc202dd18e1827f3484f8212fd3fa7b82fc4a0c363432c9
+    path: research/private/bundled/20d3c6ab09615458/cofh/api/LICENSE - LGPLv3.txt
+  D25:
+    title: LICENSE.md, from Railcraft_1.7.10-9.12.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 636e7efecc9ee5bbd9f6c1b56bdaf4989055e5282e576c04330bc5553c9d5734
+    path: research/private/bundled/20d3c6ab09615458/mods/railcraft/api/LICENSE.md
+  B14:
+    title: Static inspection of Railcraft_1.7.10-9.12.2.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6482009038d0a6143fcba2c9e53da9a223321a373a8e8502e7438dab7a7297e3
+    notes: 'Version in the code: 9.12.2.1. Mod ID: Railcraft. Declares: required-after:Forge@[10.13.4.1448,);after:BuildCraft|Core[6.1.7,);after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Factory;after:BuildCraftAPI|statements[1.0,);after:BuildCraftAPI|t.
+      Uses Forge.'
+  D26:
+    title: README.md, from Railcraft_1.7.10-9.12.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e2c3b98c1dfb6154af1992ec6e223a8db2a48c6458f9dec861da06b6f598ba8
+    path: research/private/bundled/6482009038d0a614/README.md
+  D27:
+    title: Railcraft_License.txt, from Railcraft_1.7.10-9.12.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 54487b98830dad38124d198b5db8a98d51b6db18028c1ddfa4db6f052f02d466
+    path: research/private/bundled/6482009038d0a614/Railcraft_License.txt
+  D28:
+    title: change_log.txt, from Railcraft_1.7.10-9.12.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc8116d8d1b6915bd1d77333958ec2ced2ee7c69d42449b4e02d490f505ede61
+    path: research/private/bundled/6482009038d0a614/change_log.txt
+  D29:
+    title: credits.txt, from Railcraft_1.7.10-9.12.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bad02a3640b2e137fb0b2aa38311e713a41c257de9688e63af705c24b5227dc8
+    path: research/private/bundled/6482009038d0a614/credits.txt
+  D30:
+    title: mcmod.info, from Railcraft_1.7.10-9.12.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7d12bc9afb1a02ac59d2db381a25188dece4782ccc481cdced8fdd0688728552
+    path: research/private/bundled/6482009038d0a614/mcmod.info
+  D31:
+    title: LICENSE - LGPLv3.txt, from Railcraft_1.7.10-9.12.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ea7d049c7705dc13afc202dd18e1827f3484f8212fd3fa7b82fc4a0c363432c9
+    path: research/private/bundled/6482009038d0a614/cofh/api/LICENSE - LGPLv3.txt
+  D32:
+    title: LICENSE.md, from Railcraft_1.7.10-9.12.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 636e7efecc9ee5bbd9f6c1b56bdaf4989055e5282e576c04330bc5553c9d5734
+    path: research/private/bundled/6482009038d0a614/mods/railcraft/api/LICENSE.md
+  B15:
+    title: Static inspection of Railcraft_1.7.10-9.7.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 22e0e7ca457d79dbcebbaadd92801a67169afbbf615c646ff2b548649f2a5a8d
+    notes: 'Version in the code: 9.7.0.0. Mod ID: Railcraft. Declares: required-after:Forge@[10.13.0.1199,);after:BuildCraft|Core[6.1.7,);after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Factory;after:BuildCraftAPI|statements[1.0,);after:BuildCraftAPI|t.
+      Uses Forge.'
+  D33:
+    title: README.md, from Railcraft_1.7.10-9.7.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e2c3b98c1dfb6154af1992ec6e223a8db2a48c6458f9dec861da06b6f598ba8
+    path: research/private/bundled/22e0e7ca457d79db/README.md
+  D34:
+    title: Railcraft_License.txt, from Railcraft_1.7.10-9.7.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 54487b98830dad38124d198b5db8a98d51b6db18028c1ddfa4db6f052f02d466
+    path: research/private/bundled/22e0e7ca457d79db/Railcraft_License.txt
+  D35:
+    title: change_log.txt, from Railcraft_1.7.10-9.7.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 16a087bdba339c2d9f0f366a34b857efbb27d5189786e35e7432d6cc79eb3375
+    path: research/private/bundled/22e0e7ca457d79db/change_log.txt
+  D36:
+    title: credits.txt, from Railcraft_1.7.10-9.7.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bad02a3640b2e137fb0b2aa38311e713a41c257de9688e63af705c24b5227dc8
+    path: research/private/bundled/22e0e7ca457d79db/credits.txt
+  D37:
+    title: mcmod.info, from Railcraft_1.7.10-9.7.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fa75ebc2e8754e57b4c8d3caf7644b4cfab3e1645df93f4201e19956724a48ee
+    path: research/private/bundled/22e0e7ca457d79db/mcmod.info
+  D38:
+    title: LICENSE - LGPLv3.txt, from Railcraft_1.7.10-9.7.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ea7d049c7705dc13afc202dd18e1827f3484f8212fd3fa7b82fc4a0c363432c9
+    path: research/private/bundled/22e0e7ca457d79db/cofh/api/LICENSE - LGPLv3.txt
+  D39:
+    title: LICENSE.md, from Railcraft_1.7.10-9.7.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 636e7efecc9ee5bbd9f6c1b56bdaf4989055e5282e576c04330bc5553c9d5734
+    path: research/private/bundled/22e0e7ca457d79db/mods/railcraft/api/LICENSE.md
+  B16:
+    title: Static inspection of Railcraft_1.7.10-9.8.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 80ad40ab3f5285c0b822e1aa642e87cc5f90201ea7fec88e98b7afe6672920a5
+    notes: 'Version in the code: 9.8.0.0. Mod ID: Railcraft. Declares: required-after:Forge@[10.13.0.1199,);after:BuildCraft|Core[6.1.7,);after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Factory;after:BuildCraftAPI|statements[1.0,);after:BuildCraftAPI|t.
+      Uses Forge.'
+  D40:
+    title: README.md, from Railcraft_1.7.10-9.8.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e2c3b98c1dfb6154af1992ec6e223a8db2a48c6458f9dec861da06b6f598ba8
+    path: research/private/bundled/80ad40ab3f5285c0/README.md
+  D41:
+    title: Railcraft_License.txt, from Railcraft_1.7.10-9.8.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 54487b98830dad38124d198b5db8a98d51b6db18028c1ddfa4db6f052f02d466
+    path: research/private/bundled/80ad40ab3f5285c0/Railcraft_License.txt
+  D42:
+    title: change_log.txt, from Railcraft_1.7.10-9.8.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9364cf86de1d9e3b3d6f0985503ce922a2b794a8f08126b1f4aa8ee205ebf56a
+    path: research/private/bundled/80ad40ab3f5285c0/change_log.txt
+  D43:
+    title: credits.txt, from Railcraft_1.7.10-9.8.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bad02a3640b2e137fb0b2aa38311e713a41c257de9688e63af705c24b5227dc8
+    path: research/private/bundled/80ad40ab3f5285c0/credits.txt
+  D44:
+    title: mcmod.info, from Railcraft_1.7.10-9.8.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 75d9cb93928e08d2dbe51945d750a3ea69a6235f037935ad602d9cfab9619799
+    path: research/private/bundled/80ad40ab3f5285c0/mcmod.info
+  D45:
+    title: LICENSE - LGPLv3.txt, from Railcraft_1.7.10-9.8.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ea7d049c7705dc13afc202dd18e1827f3484f8212fd3fa7b82fc4a0c363432c9
+    path: research/private/bundled/80ad40ab3f5285c0/cofh/api/LICENSE - LGPLv3.txt
+  D46:
+    title: LICENSE.md, from Railcraft_1.7.10-9.8.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 636e7efecc9ee5bbd9f6c1b56bdaf4989055e5282e576c04330bc5553c9d5734
+    path: research/private/bundled/80ad40ab3f5285c0/mods/railcraft/api/LICENSE.md
+  B17:
+    title: Static inspection of Railcraft_Cosmetics-1.7.10-v2.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b273e3836701c980ecba8422447095d92a68950abc082a85e842ca7713401634
+    notes: 'Version in the code: 2.0. Mod ID: railcraft_cos. Declares: after:Railcraft. Uses Forge.'
+  D47:
+    title: mcmod.info, from Railcraft_Cosmetics-1.7.10-v2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3e7a7893b4bf7b6df52a9eba92609c342efe216304cc73e20a94c6c5932116a2
+    path: research/private/bundled/b273e3836701c980/mcmod.info
+  B18:
+    title: Static inspection of Railcraft_Cosmetics-1.7.10-v2.1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ff1ca9cc2597186c37bc2b96f8dec587fe5245fe58f8e2d4554fc5f5b34b16e2
+    notes: 'Version in the code: 2.1.1. Mod ID: railcraft_cos. Declares: after:Railcraft. Uses Forge.'
+  D48:
+    title: mcmod.info, from Railcraft_Cosmetics-1.7.10-v2.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a10cf2575eaf37bbd0adee1a48327cb67630dcbcf7eb85228f90bbe0fc7d0f51
+    path: research/private/bundled/ff1ca9cc2597186c/mcmod.info
+  B19:
+    title: Static inspection of Railcraft_Cosmetics-1.7.10-v2.1.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7d7ac808d4c94cd48d5f4084f3fe446eea743b05a7d545cc14b18858b06ef563
+    notes: 'Version in the code: 2.1.3. Mod ID: railcraft_cos. Declares: after:Railcraft. Uses Forge.'
+  D49:
+    title: mcmod.info, from Railcraft_Cosmetics-1.7.10-v2.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 00c5da739aafe08b0a3137267c84cab5a29c97c7dd30fb5c078c221581fec794
+    path: research/private/bundled/7d7ac808d4c94cd4/mcmod.info
+  mc:
+    title: 'MCArchive: railcraft'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/railcraft
+    group: mcarchive
 searches:
 - where: Web search
   query: Railcraft 5.4.7b OR 6.0.0 1.2.5 CovertJaguar changelog license
@@ -95,6 +714,36 @@ searches:
   result: unavailable
   note: Search extract read; page fetch failed.
   language: ja
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: found
+  language: en
 questions:
 - Was 6.0.0pre25 ever posted publicly?
 next: Open the original thread (topic 701990) in the Wayback Machine for July and August 2012.

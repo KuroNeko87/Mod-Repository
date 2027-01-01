@@ -1,0 +1,39 @@
+schema: 2
+id: mo-zombies
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Mo_Zombies.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: daada40fcece89f6880f6e6fef8b517148281498652c21f888af82212b47c5ec
+    notes: 'Version in the code: 2.0.2. Mod ID: mozombies. Uses Forge. Contains Minecraft classes aao, abn, afw,
+      auq, av, azv, bag, bdu, bfj, bfk, ho, il and 39 more. Packed inside: Mo'' Zombies/Minecraft 1.7.2/Mo'' Zombies
+      2.0.2.jar, Mo'' Zombies/Minecraft 1.7.2/Mo'' Zombies 2.0.0 Beta.jar, Mo'' Zombies/Minecraft 1.7.2/Mo'' Zombies
+      2.0.0 Alpha.jar, Mo'' Zombies/Minecraft 1.7.2/Mo'' Zombies 2.0.0.jar, Mo'' Zombies/Minecraft 1.7.2/Mo'' Zombies
+      2.0.1.jar and more.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

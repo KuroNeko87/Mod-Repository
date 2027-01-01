@@ -1,0 +1,61 @@
+schema: 2
+id: agriculture
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of Agriculture-1.6.4-1.2.13.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f791948fde07dc829bff1d96d6a2bea46e324f6a4ca171a903206ab15d26af75
+    notes: 'Version in the code: 1.0.0. Mod ID: Agriculture. Uses Forge.'
+  D1:
+    title: mcmod.info, from Agriculture-1.6.4-1.2.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cd5b5d63a9fe360e1879d534ba754d1fc84c124e44c18286e1a3c60eabc63b72
+    path: research/private/bundled/f791948fde07dc82/mcmod.info
+  B2:
+    title: Static inspection of Agriculture-1.6.4-1.2.15.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 644471e07374b87085b6b9cc094f37e5588af3218d48cfeafe1970587c5cbbed
+    notes: 'Version in the code: 1.0.0. Mod ID: Agriculture. Uses Forge.'
+  D2:
+    title: mcmod.info, from Agriculture-1.6.4-1.2.15.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 443437566a1d98c3df3aa2246b165fe32125dc5d19385455e0442845d6b138c4
+    path: research/private/bundled/644471e07374b870/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

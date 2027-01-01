@@ -1,0 +1,43 @@
+schema: 2
+id: project-blue
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ProjectBlue-1.1.4-mc1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 11f4971a98bca31a0221b3d43063d95bb047d557b52909b8e3e7d6b1bbc4b485
+    notes: 'Version in the code: 1.1.4. Mod ID: ProjectBlue. Uses Forge.'
+  D1:
+    title: mcmod.info, from ProjectBlue-1.1.4-mc1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2ff2f98c701a555908b3aaa7492c67d24c598841f46ef16e9bfa1660172f957b
+    path: research/private/bundled/11f4971a98bca31a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

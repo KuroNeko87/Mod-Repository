@@ -17,6 +17,83 @@ people:
     confidence: probable
     direct:
     - A1
+- person: brandon-pearce
+  role: author
+  claim:
+    value: Brandon Pearce
+    confidence: confirmed
+    direct:
+    - D4
+- person: emile-van-krieken
+  role: author
+  claim:
+    value: Emile van Krieken
+    confidence: confirmed
+    direct:
+    - D4
+- person: oscar-payn
+  role: author
+  claim:
+    value: Oscar Payn
+    confidence: confirmed
+    direct:
+    - D4
+- person: hugo-payn
+  role: author
+  claim:
+    value: Hugo Payn
+    confidence: confirmed
+    direct:
+    - D4
+- person: brandon-potts
+  role: author
+  claim:
+    value: Brandon Potts
+    confidence: confirmed
+    direct:
+    - D4
+- person: brendan-freeman
+  role: author
+  claim:
+    value: Brendan Freeman
+    confidence: confirmed
+    direct:
+    - D4
+- person: collin-soares
+  role: author
+  claim:
+    value: Collin Soares
+    confidence: confirmed
+    direct:
+    - D4
+- person: kino
+  role: author
+  claim:
+    value: Kino
+    confidence: confirmed
+    direct:
+    - D4
+- person: jon-lachney
+  role: author
+  claim:
+    value: Jon Lachney
+    confidence: confirmed
+    direct:
+    - D4
+- person: bconlon
+  role: author
+  claim:
+    value: bconlon
+    confidence: confirmed
+    direct:
+    - D6
+- person: jellysquid
+  role: author
+  claim:
+    value: JellySquid
+    confidence: confirmed
+    direct:
+    - D6
 licensing:
   class: unknown
   claim:
@@ -31,10 +108,22 @@ external_ids:
     url: https://mcarchive.net/mods/aether1
   internet-archive:
     item: aether-1.9-pre-release-3
+  modrinth:
+    slug: aether
+    url: https://modrinth.com/mod/aether
 links:
 - type: wiki
   url: https://aether-archive.fandom.com/wiki/Aether_1.9
   state: read
+- type: link-in-the-file
+  url: http://www.AetherII.com
+  state: not-opened
+- type: link-in-the-file
+  url: https://www.curseforge.com/minecraft/mc-mods/the-aether
+  state: not-opened
+- type: source-code
+  url: https://github.com/The-Aether-Team/The-Aether
+  state: not-opened
 categories:
 - Dimensions
 wanted:
@@ -135,3 +224,414 @@ releases:
       direct:
       - T3
     with: 'Mine & Blade: Battlegear'
+- id: 1.0.0
+  version:
+    value: 1.0.0
+    confidence: probable
+    direct:
+    - B2
+    note: Text found in the code.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name.
+  released:
+    value: about 2012-07-24
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a04b258a080aa9d5a05717da905e5595664621652191bde9f1c8b8a1a3e172de
+    original_names:
+    - Aether-Mod-1.2.5.rar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/aether1?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 1.9-pre
+  version:
+    value: 1.9_Pre
+    confidence: confirmed
+    direct:
+    - B4
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F2
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-08-12
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B4
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F2
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B4
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: e03d3eade3dba600daf86a14f8653c7df35ffccc7e6b13bdc45ece3f014ef41c
+    original_names:
+    - Aether_1.9_Pre-Release.rar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/aether1?gvsn=1.2.5
+      hash: sha256:e03d3eade3dba600daf86a14f8653c7df35ffccc7e6b13bdc45ece3f014ef41c
+      checked: '2027-01-01'
+      note: Listed there as "Aether_1.9_Pre-Release.rar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: b4e1c11f9723b3fad25ff8a7c390b2a6f3195777bbbca93eab5ceb2db8475f11
+    original_names:
+    - Aether_1.9_Pre-Release 2.rar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/aether1?gvsn=1.2.5
+      hash: sha256:b4e1c11f9723b3fad25ff8a7c390b2a6f3195777bbbca93eab5ceb2db8475f11
+      checked: '2027-01-01'
+      note: Listed there as "Aether_1.9_Pre-Release 2.rar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  - sha256: acdfee2bc00c161c50bd0e03a5cc3ac70487f3633dca02dff412c3d29c8632ca
+    original_names:
+    - Aether_v1.9_Pre-release_3_Minecraft_1.2.5.rar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/aether1?gvsn=1.2.5
+      hash: sha256:acdfee2bc00c161c50bd0e03a5cc3ac70487f3633dca02dff412c3d29c8632ca
+      checked: '2027-01-01'
+      note: Listed there as "Aether_v1.9_Pre-release_3_Minecraft_1.2.5.rar". Compared by the first 10 characters
+        of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+- id: 1.7.10-1-mc1.7.10
+  version:
+    value: 1.7.10-1
+    confidence: probable
+    indirect:
+    - F2
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B6
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B6
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B6
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 3b9eb1eccbcb4bac0afea92d9e2f12fe0816ba48d0564d8730079ba4fa4b2dbc
+    original_names:
+    - aether-1.7.10-1.5.2.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/aether1?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Original terms
+    - Version stated by the author
+- id: 1.6-mc1.7.10
+  version:
+    value: '1.6'
+    confidence: confirmed
+    direct:
+    - D5
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D5
+    indirect:
+    - F2
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B7
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B7
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B7
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 8e6221100a87fe1d0170d94360a0b33bc18fe1bac207fa03ab6df5197b34bd14
+    original_names:
+    - aether-1.7.10-1.6.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: exact-match
+      record: https://mcarchive.net/mods/aether2?gvsn=1.7.10
+      hash: sha256:8e6221100a87fe1d0170d94360a0b33bc18fe1bac207fa03ab6df5197b34bd14
+      checked: '2027-01-01'
+      note: Listed there as "aether-1.7.10-1.6.jar". Compared by the first 10 characters of the hash.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+- id: v1.1.2.5-mc1.7.10
+  version:
+    value: v1.1.2.5
+    confidence: confirmed
+    direct:
+    - D6
+    indirect:
+    - F2
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D6
+    indirect:
+    - F2
+  released:
+    value: about 2024-11-04
+    confidence: probable
+    indirect:
+    - F2
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B8
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B8
+    indirect:
+    - F2
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F2
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B8
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: a5a1036ef9f163509cdd17b1e1ccb5c47f5822be514b356aaa0b580e7fb5566e
+    original_names:
+    - aether-1.7.10-v1.1.2.5.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/aether/version/sDnmimXy
+      hash: sha1:1a8423455e0dc93b548b051e18df9011c23c2fe5
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/aether1?gvsn=1.7.10
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms

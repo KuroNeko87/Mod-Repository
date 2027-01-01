@@ -1,0 +1,61 @@
+schema: 2
+id: herdcraft
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of HerdCraft-1.7.10-1.1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f1c0ffa0558ff57c0406977ca467c3529942a312aa6a0ceb1d9033ed0732bdcd
+    notes: 'Version in the code: 1.1. Mod ID: herdCraft. Uses Forge.'
+  D1:
+    title: CHANGELOG.md, from HerdCraft-1.7.10-1.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 08501baef9b64c6f8e420c8e9bcd4b3a242ddc3828fafc87860965d6b2c8d177
+    path: research/private/bundled/f1c0ffa0558ff57c/CHANGELOG.md
+  D2:
+    title: mcmod.info, from HerdCraft-1.7.10-1.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3f50fdb2e716af97c5959dc4368b5e76632fbf71b32cb5e589848753ccb5067a
+    path: research/private/bundled/f1c0ffa0558ff57c/mcmod.info
+  D3:
+    title: UNLICENSE, from HerdCraft-1.7.10-1.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a9af3f7b85834f6274bcaba07255e0e832a3aa281cae17f1372fcdf56aff209a
+    path: research/private/bundled/f1c0ffa0558ff57c/UNLICENSE
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

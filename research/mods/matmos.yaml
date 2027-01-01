@@ -36,10 +36,60 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.7.10.'
+  B2:
+    title: Static inspection of matmos_packaged.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 42fcf7aa230dbf1e083bf92ea3af0d73ed6188da6cefc089816c654e4f30646f
+    notes: 'Version text: r21 for 1.4.6. Uses ModLoader.'
+  B3:
+    title: Static inspection of mod_MAtmos_29ub4_mc1.7.10.litemod
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 89f824b5cfad7b845120034e6de9a06ea46c770de7f32a21fbb576399892706c
+    notes: No descriptive text found.
+  D1:
+    title: litemod.json, from mod_MAtmos_29ub4_mc1.7.10.litemod
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8b047b0eeabee0204145e7ccacc379f9237996f2ec65cd99c84bc988e2acc362
+    path: research/private/bundled/89f824b5cfad7b84/litemod.json
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

@@ -1,6 +1,6 @@
 schema: 2
 id: littlemaidmob
-status: complete
+status: active
 sources:
   F1:
     title: File name, folder and stored dates
@@ -105,6 +105,203 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4.'
+  B2:
+    title: Static inspection of littleMaidMob-1_4_7-3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 81135481d0d90271782c96778711d5bc7b5587cda5597b52a0b4024cdcaddd04
+    notes: 'Version text: 1.4.7-3. Uses ModLoader.'
+  D1:
+    title: readme-faq.txt, from littleMaidMob-1_4_7-3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 702439111954cb225452727dc7b39e45c99c41cca55322dea8a7459031f0f201
+    path: research/private/bundled/81135481d0d90271/readme-faq.txt
+  D2:
+    title: readme-sound.txt, from littleMaidMob-1_4_7-3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c0a1ee7f1a42845014d9b136164a4c76d4e6d6a2e7a704b2e20ff1d60938a76e
+    path: research/private/bundled/81135481d0d90271/readme-sound.txt
+  D3:
+    title: readme-src.txt, from littleMaidMob-1_4_7-3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 43b4e03a4ee54784c477de3fd40e7fe68069e3c9f64b2872b7333fef60269c96
+    path: research/private/bundled/81135481d0d90271/readme-src.txt
+  D4:
+    title: readme-texture.txt, from littleMaidMob-1_4_7-3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: babb2e04eb6c9a5ebe29aa931a9b9872b6759350e206ba0afd53eff2cfde4ce7
+    path: research/private/bundled/81135481d0d90271/readme-texture.txt
+  D5:
+    title: readme.txt, from littleMaidMob-1_4_7-3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 17d44ea9e951e3321cb47d7287fc153779c274a0ed474f785d690d2e106c204f
+    path: research/private/bundled/81135481d0d90271/readme.txt
+  D6:
+    title: readme_en.txt, from littleMaidMob-1_4_7-3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 54a91793c4cca02ba8ab7b4430ecde19dc3eabfe40c7d138433933d5e534ee7c
+    path: research/private/bundled/81135481d0d90271/readme_en.txt
+  B3:
+    title: Static inspection of littleMaidMob-1_4_7-5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1977e8a4e5ae5ae750830a674e696a4281c921976ab3c040d7b0c3edfe2385a6
+    notes: 'Version text: 1.4.7-5. Uses ModLoader.'
+  D7:
+    title: readme-faq.txt, from littleMaidMob-1_4_7-5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 702439111954cb225452727dc7b39e45c99c41cca55322dea8a7459031f0f201
+    path: research/private/bundled/1977e8a4e5ae5ae7/readme-faq.txt
+  D8:
+    title: readme-sound.txt, from littleMaidMob-1_4_7-5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c0a1ee7f1a42845014d9b136164a4c76d4e6d6a2e7a704b2e20ff1d60938a76e
+    path: research/private/bundled/1977e8a4e5ae5ae7/readme-sound.txt
+  D9:
+    title: readme-src.txt, from littleMaidMob-1_4_7-5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 43b4e03a4ee54784c477de3fd40e7fe68069e3c9f64b2872b7333fef60269c96
+    path: research/private/bundled/1977e8a4e5ae5ae7/readme-src.txt
+  D10:
+    title: readme-texture.txt, from littleMaidMob-1_4_7-5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: babb2e04eb6c9a5ebe29aa931a9b9872b6759350e206ba0afd53eff2cfde4ce7
+    path: research/private/bundled/1977e8a4e5ae5ae7/readme-texture.txt
+  D11:
+    title: readme.txt, from littleMaidMob-1_4_7-5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c549aa37e276af36c7e57ac8e05467a92082050cf199df7b7cf4ab4e1eb65808
+    path: research/private/bundled/1977e8a4e5ae5ae7/readme.txt
+  D12:
+    title: readme_en.txt, from littleMaidMob-1_4_7-5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 54a91793c4cca02ba8ab7b4430ecde19dc3eabfe40c7d138433933d5e534ee7c
+    path: research/private/bundled/1977e8a4e5ae5ae7/readme_en.txt
+  B4:
+    title: Static inspection of littleMaidMob-1_5_2-6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5c2ad10e45e0059dbab3ed27876b371a211560b8966f5f0d5e36fd3c7113928e
+    notes: 'Version text: 1.5.2-6. Uses ModLoader.'
+  D13:
+    title: readme-faq.txt, from littleMaidMob-1_5_2-6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e37adf02f09d769bcb1eaafd36838ab6d3845ec3d2b80bbf604959df7d1b0e3d
+    path: research/private/bundled/5c2ad10e45e0059d/readme-faq.txt
+  D14:
+    title: readme-sound.txt, from littleMaidMob-1_5_2-6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c0a1ee7f1a42845014d9b136164a4c76d4e6d6a2e7a704b2e20ff1d60938a76e
+    path: research/private/bundled/5c2ad10e45e0059d/readme-sound.txt
+  D15:
+    title: readme-src.txt, from littleMaidMob-1_5_2-6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 43b4e03a4ee54784c477de3fd40e7fe68069e3c9f64b2872b7333fef60269c96
+    path: research/private/bundled/5c2ad10e45e0059d/readme-src.txt
+  D16:
+    title: readme.txt, from littleMaidMob-1_5_2-6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cf1e83e0490f45150448dbb37f9d116450c446facdabd45ba1e163d5a1631396
+    path: research/private/bundled/5c2ad10e45e0059d/readme.txt
+  D17:
+    title: readme_en.txt, from littleMaidMob-1_5_2-6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 54a91793c4cca02ba8ab7b4430ecde19dc3eabfe40c7d138433933d5e534ee7c
+    path: research/private/bundled/5c2ad10e45e0059d/readme_en.txt
+  B5:
+    title: Static inspection of littleMaidMob-1_6_4-kai-2-2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c5b8da70e8c0b39c46a5d48414027521fb47782b2ace9b2f1b0e963f11364877
+    notes: 'Version text: 1.6.4-kai-2-2. Uses ModLoader.'
 searches:
 - where: Web search
   query: littleMaidMob 1.2.5 MMM リトルメイドMob 利用条件 再配布
@@ -121,6 +318,26 @@ searches:
   query: Full mod list
   date: '2026-12-27'
   result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
   language: en
 questions:
 - Which suffix did the author use publicly?

@@ -1,0 +1,44 @@
+schema: 2
+id: dragonmount
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of dragonmount_v0.8pre3_mc1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c8e6a1f7622d3a8455f3df5389ad7bd1529e62def9e47c0ac9016aef9bc2bd1e
+    notes: 'Version text: 0.8pre3. Uses ModLoader.'
+  mr:
+    title: 'Modrinth: Dragon Mounts'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/dragon-mounts
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Open the address stored in the file, or search for the original forum thread.

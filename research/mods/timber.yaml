@@ -1,0 +1,44 @@
+schema: 2
+id: timber
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Timber! (1.2.4).zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e648ab54d935bded359bd4da230332d279194a2694bb7a93f9fde0340fe94073
+    notes: 'Version text: 1.2.4. Uses ModLoader.'
+  D1:
+    title: readme.txt, from Timber! (1.2.4).zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cf5d57e5a21df95e8d1dac701b052cb95e09e5fcccae4036ece0b8acf14d269d
+    path: research/private/bundled/e648ab54d935bded/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

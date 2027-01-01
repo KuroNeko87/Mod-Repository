@@ -1,0 +1,126 @@
+schema: 2
+id: the-legend-of-notch
+record_level: full
+name:
+  value: The Legend of Notch
+  confidence: probable
+  direct:
+  - B1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Minecraft Forge is a common open source API allowing a broad range of mods…"'
+people:
+- person: lexmanos
+  role: author
+  claim:
+    value: LexManos
+    confidence: probable
+    direct:
+    - B1
+- person: eloraam
+  role: author
+  claim:
+    value: Eloraam
+    confidence: probable
+    direct:
+    - B1
+- person: spacetoad
+  role: author
+  claim:
+    value: Spacetoad
+    confidence: probable
+    direct:
+    - B1
+licensing:
+  class: open-source
+  claim:
+    value: GNU LGPL
+    confidence: confirmed
+    direct:
+    - D2
+relations: []
+external_ids:
+  mcarchive:
+    slug: minecraftforge
+    url: https://mcarchive.net/mods/minecraftforge
+releases:
+- id: beta1031
+  version:
+    value: beta1031
+    confidence: probable
+    indirect:
+    - F1
+    note: From the file name; no matching version text was found inside.
+  minecraft:
+    value:
+    - 1.2.5
+    confidence: probable
+    indirect:
+    - F1
+    note: From the folder it was kept in.
+  released:
+    value: about 2012-06-22
+    confidence: probable
+    indirect:
+    - F1
+    note: Newest date inside the archive.
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client
+    confidence: probable
+    indirect:
+    - F1
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: GNU LGPL
+      confidence: confirmed
+      direct:
+      - D2
+  files:
+  - sha256: d55d2befbe9a4827fea0cf37c4a2f87e0ea65b7f92c6f81020546a2acb42d68b
+    original_names:
+    - the-legend-of-notch-beta1031.rar
+    role: client
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: other-release-only
+      record: https://mcarchive.net/mods/minecraftforge?gvsn=1.2.5
+      checked: '2027-01-01'
+      note: None of the files that could be read there has this fingerprint.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: active
+    gaps:
+    - Exact release date
+    - Version stated by the author
+aliases:
+- Minecraft Forge
+links:
+- type: link-in-the-file
+  url: http://MinecraftForge.net
+  state: not-opened

@@ -1,0 +1,232 @@
+schema: 2
+id: storage-drawers
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of StorageDrawers-1.7.10-1.10.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f18e1175f8230eb284bc699459f9fcbb7eb7112ca807b2511b197349daa95f4c
+    notes: 'Version in the code: 1.7.10-1.10.1. Mod ID: StorageDrawers. Declares: after:waila;. Uses Forge.'
+  D1:
+    title: mcmod.info, from StorageDrawers-1.7.10-1.10.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 139baa11e13a9df15e80298da1f4f825324af8c145bcbf25a54f4ecf66b453b5
+    path: research/private/bundled/f18e1175f8230eb2/mcmod.info
+  B2:
+    title: Static inspection of StorageDrawers-1.7.10-1.10.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d51fc5cdb5f2ac4c8cb0fd86204a285212ad21d7cad524d5904b8585dae6a53f
+    notes: 'Version in the code: 1.7.10-1.10.2. Mod ID: StorageDrawers. Declares: after:waila;. Uses Forge.'
+  D2:
+    title: mcmod.info, from StorageDrawers-1.7.10-1.10.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e811ea66ecfccf7cb2a7938bd84f84c5698412eb6837872a72efac16b9a30859
+    path: research/private/bundled/d51fc5cdb5f2ac4c/mcmod.info
+  B3:
+    title: Static inspection of StorageDrawers-1.7.10-1.10.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 86c7aac13be8cc351a80cc7867c3effdfa22e7de3fc4d112ab9e54ecc8a017b7
+    notes: 'Version in the code: 1.7.10-1.10.4. Mod ID: StorageDrawers. Declares: after:waila;. Uses Forge.'
+  D3:
+    title: mcmod.info, from StorageDrawers-1.7.10-1.10.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1c5a8ef3bdc31115065855d76233ff3dfd6ac1a3ed6e5f91a6b14404c3278e0e
+    path: research/private/bundled/86c7aac13be8cc35/mcmod.info
+  B4:
+    title: Static inspection of StorageDrawers-1.7.10-1.10.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 68be653ccb048358836691a81a2158b3049b576f5d95b65bc6359a20ca392165
+    notes: 'Version in the code: 1.7.10-1.10.7. Mod ID: StorageDrawers. Declares: after:waila;. Uses Forge.'
+  D4:
+    title: mcmod.info, from StorageDrawers-1.7.10-1.10.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 205a6f44435e757e7f5995c8f6b1d5660522963e4c5175d02f998b45044fb19b
+    path: research/private/bundled/68be653ccb048358/mcmod.info
+  B5:
+    title: Static inspection of StorageDrawers-1.7.10-1.10.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cf64063e6c54f120c7a4573113d12442834286bf397bd9e277d1ddf5a1498156
+    notes: 'Version in the code: 1.7.10-1.10.9. Mod ID: StorageDrawers. Declares: after:waila;. Uses Forge.'
+  D5:
+    title: mcmod.info, from StorageDrawers-1.7.10-1.10.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 96c82d2c9541b9f4668bd29a50ac802aa1d65c160665a36b6407fd8dff99272c
+    path: research/private/bundled/cf64063e6c54f120/mcmod.info
+  B6:
+    title: Static inspection of StorageDrawers-1.7.10-1.5.12.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0fe215ea2ee49627205d7fe363d7063caf7a9e71050da646470004ba019573d2
+    notes: 'Version in the code: 1.7.10-1.5.12. Mod ID: StorageDrawers. Declares: after:waila;. Uses Forge.'
+  D6:
+    title: mcmod.info, from StorageDrawers-1.7.10-1.5.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eeeb64c530c67a9cbfcca983f38fbf361575e0b49aa0026d90961f0a79b57cb7
+    path: research/private/bundled/0fe215ea2ee49627/mcmod.info
+  B7:
+    title: Static inspection of StorageDrawers-1.7.10-1.6.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 28394d1e4aa0a8ffce5904d32521f57af1ccbad0809ce136468489d03a287f85
+    notes: 'Version in the code: 1.7.10-1.6.2. Mod ID: StorageDrawers. Declares: after:waila;. Uses Forge.'
+  D7:
+    title: mcmod.info, from StorageDrawers-1.7.10-1.6.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 95850e05513e0461375f29648a15bff48ed4af2eeba6e00f4865fa17978b9d4f
+    path: research/private/bundled/28394d1e4aa0a8ff/mcmod.info
+  B8:
+    title: Static inspection of StorageDrawers-1.7.10-1.7.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6960d9dcfa979e40c14329ad6b813debdf05a88b844f283ae06a66aa4db4a02d
+    notes: 'Version in the code: 1.7.10-1.7.5. Mod ID: StorageDrawers. Declares: after:waila;. Uses Forge.'
+  D8:
+    title: mcmod.info, from StorageDrawers-1.7.10-1.7.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dca63719e681468e75df5b24af843dd201c1db330ffc0ea99f73003e5b95c195
+    path: research/private/bundled/6960d9dcfa979e40/mcmod.info
+  B9:
+    title: Static inspection of StorageDrawers-1.7.10-1.7.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 01ad8f0bf6581523a498c649e66540fdd37f62b7135923190228c3cb2d9e917d
+    notes: 'Version in the code: 1.7.10-1.7.7. Mod ID: StorageDrawers. Declares: after:waila;. Uses Forge.'
+  D9:
+    title: mcmod.info, from StorageDrawers-1.7.10-1.7.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5a52fb7b3b07325e7c1cd7e493bcffea9bf903360affae8e461e20df70345b70
+    path: research/private/bundled/01ad8f0bf6581523/mcmod.info
+  B10:
+    title: Static inspection of StorageDrawers-1.7.10-1.7.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ddaab2ebdecfc67aa2606c43e179c9eaec53e2be1695ccd09ae7aa0ba79f8b4e
+    notes: 'Version in the code: 1.7.10-1.7.8. Mod ID: StorageDrawers. Declares: after:waila;. Uses Forge.'
+  D10:
+    title: mcmod.info, from StorageDrawers-1.7.10-1.7.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 28467f5a930d12a7454ce11f0ad401bb27727fff93a7615e2de5f8ad5744e59e
+    path: research/private/bundled/ddaab2ebdecfc67a/mcmod.info
+  B11:
+    title: Static inspection of StorageDrawers-2.2.0-GTNH.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5bcf7ae195381d04612c2e16dd2119170f30bc6037229ffad226860fe8fdec0f
+    notes: 'Version in the code: 2.2.0-GTNH. Mod ID: StorageDrawers. Declares: after:waila;. Uses Forge.'
+  D11:
+    title: mcmod.info, from StorageDrawers-2.2.0-GTNH.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6ebcdbc76646df53b6ff13b7afd9a70fb7a46781996cd5640e8aad0c404bdbfd
+    path: research/private/bundled/5bcf7ae195381d04/mcmod.info
+  mr:
+    title: 'Modrinth: Storage Drawers'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/storagedrawers
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

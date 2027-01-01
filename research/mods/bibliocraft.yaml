@@ -1,0 +1,148 @@
+schema: 2
+id: bibliocraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of BiblioCraft[v1.1.2].zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f0037d5befd46658423a26a53b33d64d3e8be879495f91e3af9d37a2f70045bb
+    notes: 'Version in the code: 1.1.2. Mod ID: BiblioCraft. Uses Forge.'
+  D1:
+    title: mcmod.info, from BiblioCraft[v1.1.2].zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fd64c859cd98d0fd5c9f5a7d70b4d576676d956b8e06e62bdedbef7fbd53c54d
+    path: research/private/bundled/f0037d5befd46658/mcmod.info
+  B2:
+    title: Static inspection of BiblioCraft[v1.3.1].zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 59bea41b9421c4900e675ad625e256fdf37e9ad47d098aba3fb58098d1f703e5
+    notes: 'Version in the code: 1.3.1. Mod ID: BiblioCraft. Uses Forge.'
+  D2:
+    title: mcmod.info, from BiblioCraft[v1.3.1].zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a4631e9ea965afd0eab189cb2bb98221458eb5ccd1a82d65bad8b9fc0a0f71a1
+    path: research/private/bundled/59bea41b9421c490/mcmod.info
+  B3:
+    title: Static inspection of BiblioCraft[v1.5.5].zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1357a02ed71fd6787542b1c8880cecfb1f6af0d49a8641204853cc0ac117976b
+    notes: 'Version in the code: 1.5.5. Mod ID: BiblioCraft. Uses Forge.'
+  D3:
+    title: mcmod.info, from BiblioCraft[v1.5.5].zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 04d97d50093ba83552da4b0cbc6da3148aa7c93ae83e3937d5aa4f47e6a99a0c
+    path: research/private/bundled/1357a02ed71fd678/mcmod.info
+  B4:
+    title: Static inspection of BiblioCraft[v1.11.4][MC1.7.10].jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5e4e10114f2e234dfde8548e84066a7a1d3ec1583c1137b80cc718584a8250b8
+    notes: 'Version in the code: 1.11.4. Mod ID: BiblioCraft. Uses Forge. Packed inside: bibliocraft_paintings_example_resource_pack.zip.'
+  D4:
+    title: mcmod.info, from BiblioCraft[v1.11.4][MC1.7.10].jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4a777d9fd59d8f321c03f1ea1d0263ceb79138c66f2a162cb2a8531d4359a21b
+    path: research/private/bundled/5e4e10114f2e234d/mcmod.info
+  B5:
+    title: Static inspection of BiblioCraft[v1.11.5][MC1.7.10].jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9446e5a89235ff77801f57c3259c8486017567f57d7f53177816f68d6100dcb7
+    notes: 'Version in the code: 1.11.5. Mod ID: BiblioCraft. Uses Forge. Packed inside: bibliocraft_paintings_example_resource_pack.zip.'
+  D5:
+    title: mcmod.info, from BiblioCraft[v1.11.5][MC1.7.10].jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4e52ecb8e968bd811c805f2f370f67eb9327849a16a1f2a368724ac26fe0cdc3
+    path: research/private/bundled/9446e5a89235ff77/mcmod.info
+  B6:
+    title: Static inspection of BiblioCraft[v1.11.7][MC1.7.10].jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6c6cdba3b5fc7ceedb4441063d41482b0ee0736dd7354931dc599ec1de1f33ef
+    notes: 'Version in the code: 1.11.7. Mod ID: BiblioCraft. Uses Forge. Packed inside: bibliocraft_paintings_example_resource_pack.zip.'
+  D6:
+    title: mcmod.info, from BiblioCraft[v1.11.7][MC1.7.10].jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2d7402661e3367fd6951a6d29fe3b8bb8a64083cb38cb492c64634bd0ff331b0
+    path: research/private/bundled/6c6cdba3b5fc7cee/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

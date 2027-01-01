@@ -1,0 +1,81 @@
+schema: 2
+id: gravigun
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of GravityGun1.4.7v2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8ed2f27942cc67a04a58febda377a22c66e3f6b9d6279050f46c7b28d9a4645c
+    notes: 'Version in the code: 1.4.7.2. Mod ID: GraviGun. Declares: required-after:Forge@[6.0.1.339,). Uses Forge.'
+  D1:
+    title: mcmod.info, from GravityGun1.4.7v2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8da618baf9a24812527ef6ed8a5898498c6ab8d13a376151892d9da557f84112
+    path: research/private/bundled/8ed2f27942cc67a0/mcmod.info
+  B2:
+    title: Static inspection of GravityGun2.0.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c903849d3837b77c9520ded4bc846354d03694651d180c169f7bf7f9270280c8
+    notes: 'Version in the code: 2.0.0. Mod ID: GraviGun. Declares: required-after:iChunUtil@[2.0.0,). Uses Forge.'
+  D2:
+    title: mcmod.info, from GravityGun2.0.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f79dc65090648e7e93253efa4e62cf32be90a08c08a27936bda668f205d5583f
+    path: research/private/bundled/c903849d3837b77c/mcmod.info
+  B3:
+    title: Static inspection of GravityGun-4.0.0-beta.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 407fecb521aaf2c50dd93b46311c8449f08a90db5f3d204e622a92abb4854201
+    notes: 'Version in the code: 4.0.0-beta. Mod ID: GraviGun. Declares: required-after:iChunUtil@[4.2.2,). Uses
+      Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

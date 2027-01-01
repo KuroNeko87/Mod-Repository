@@ -1,0 +1,79 @@
+schema: 2
+id: better-foliage
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BetterFoliage-mc1.7-1.0.15.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9798a7b02f3b1c550ad31353883a708b9073b9bc1970d72693deb45d59e469f5
+    notes: 'Mod ID: BetterFoliage. Uses Forge.'
+  D1:
+    title: mcmod.info, from BetterFoliage-mc1.7-1.0.15.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f89aa0f3a37fa5fad1fa61f2f8cccc815ee68e68a34a385a126a383d7c6df9f3
+    path: research/private/bundled/9798a7b02f3b1c55/mcmod.info
+  B2:
+    title: Static inspection of BetterFoliage-MC1.7.10-2.0.14.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9548e1a27af57c8aff192b2d9c0ea781151c1425daaa2396b8a89cf37c64bfa2
+    notes: 'Mod ID: BetterFoliage. Uses Forge.'
+  D2:
+    title: mcmod.info, from BetterFoliage-MC1.7.10-2.0.14.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7e0c836591d53176b90c1f0b452be9487c09a1b088e1b0829ff539d8ebd86e37
+    path: research/private/bundled/9548e1a27af57c8a/mcmod.info
+  B3:
+    title: Static inspection of BetterFoliage-MC1.7.10-2.0.17.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: aafcfdf841a128857de35231d6eaa25eb373f2e1def7c5dbc80edaea0bf25d81
+    notes: 'Mod ID: BetterFoliage. Uses Forge.'
+  D3:
+    title: mcmod.info, from BetterFoliage-MC1.7.10-2.0.17.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1483a6d9e2765aa09834d783db2c20631ec37b7d97f24d5636c37d7abc3f4fa5
+    path: research/private/bundled/aafcfdf841a12885/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,44 @@
+schema: 2
+id: exploding-snowball
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of ExplodingSnowballClient.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3d7f58fc29e3f93b9d5311e6f468feedb83bffcedf5d19b97ebec547a809edf9
+    notes: Contains Minecraft classes uq.
+  B2:
+    title: Static inspection of ExplodingSnowballServer.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f19c3b0709f9211baf8bc5ab33fdb01628d0c21220f0438b7f8e72adc29f7cf6
+    notes: Contains Minecraft classes cq.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

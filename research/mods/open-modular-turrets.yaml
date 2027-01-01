@@ -1,0 +1,101 @@
+schema: 2
+id: open-modular-turrets
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of OpenModularTurrets-1.7.10-2.1.5-184.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f1631ac155293036dc56d23af826f5eb55cc573c20410473c666fb14b0b11b2e
+    notes: 'Version in the code: 2.1.5-184. Mod ID: openmodularturrets. Declares: after:ThermalFoundation;after:ThermalExpansion;after:OpenComputers;after:ComputerCraft;after:Mekanism;after:EnderIO;after:Thaumcraft.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from OpenModularTurrets-1.7.10-2.1.5-184.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89ea47c6d40c806e75e141920212f8ec7ea7863200b3bb7c987c0ff037d3acba
+    path: research/private/bundled/f1631ac155293036/mcmod.info
+  B2:
+    title: Static inspection of OpenModularTurrets-1.7.10-2.1.6-187.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 51585aa42d3e8a3a9d7346877903a5acf8b13f652dd5a8138335054469670cc6
+    notes: 'Version in the code: 2.1.6-187. Mod ID: openmodularturrets. Declares: after:ThermalFoundation;after:ThermalExpansion;after:OpenComputers;after:ComputerCraft;after:Mekanism;after:EnderIO;after:Thaumcraft.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from OpenModularTurrets-1.7.10-2.1.6-187.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7b0671065b6601aa0c75c4fbdd5b6c4789d8d4d4ccd153a48bcd3022255401b2
+    path: research/private/bundled/51585aa42d3e8a3a/mcmod.info
+  B3:
+    title: Static inspection of OpenModularTurrets-1.7.10-2.2.7-228.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d73d09d8898e841124a4e7a4509e6f8b4f0e66d2ef1e37acfdb0f6d61c30550f
+    notes: 'Version in the code: 2.2.7-228. Mod ID: openmodularturrets. Declares: after:ThermalFoundation;after:ThermalExpansion;after:OpenComputers;after:ComputerCraft;after:Mekanism;after:EnderIO;after:Thaumcraft.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from OpenModularTurrets-1.7.10-2.2.7-228.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d20fd1279bf5a7036deedcf28c5f74923ffc0d8a56355ee705c8feea48a23bcb
+    path: research/private/bundled/d73d09d8898e8411/mcmod.info
+  B4:
+    title: Static inspection of OpenModularTurrets-1.7.10-2.3.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ac216e6dd3eed011ad55812a3891643d7a383f68c07bd591eeba9fa0a074e570
+    notes: 'Version in the code: 1.7.10-2.3.7. Mod ID: openmodularturrets. Declares: after:ThermalFoundation;after:ThermalExpansion;after:OpenComputers;after:ComputerCraft;after:Mekanism;after:EnderIO;after:Thaumcraft.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from OpenModularTurrets-1.7.10-2.3.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e1f3cfe28641a1c6eb0c240574936e7936abf2b5870d20170d2823dacba17b5e
+    path: research/private/bundled/ac216e6dd3eed011/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

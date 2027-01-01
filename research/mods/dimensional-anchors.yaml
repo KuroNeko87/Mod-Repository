@@ -73,10 +73,160 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4.'
+  B2:
+    title: Static inspection of zdimensional-anchor_rev3.2_for_1.2.5-bukkit.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 398d5d4c84c8713824d77d46d63c33d4dee3674bfed1b12b4100043289712903
+    notes: Uses Forge. Contains Minecraft classes net/minecraft/server/mod_ImmiChunkLoaders.
+  D6:
+    title: LICENSE.TXT, from zdimensional-anchor_rev3.2_for_1.2.5-bukkit.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/398d5d4c84c87138/immibis/LICENSE.TXT
+  B3:
+    title: Static inspection of zdimensional-anchor_rev4_for_1.2.5-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bbb4f058803f477c2b69a89ed4ea817232026eda0ab48a496a6a3cb0bd599f9b
+    notes: 'Mod ID: mod_ImmiChunkLoaders. Uses ModLoader and Forge.'
+  D7:
+    title: mcmod.info, from zdimensional-anchor_rev4_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f92e706d29f578cd998d4d9367b47a12552b59ccba496a5d80d4a3d295980e07
+    path: research/private/bundled/bbb4f058803f477c/mcmod.info
+  D8:
+    title: changelog.txt, from zdimensional-anchor_rev4_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d8115d5c410a4dba50d137b88edd9007a7debcb00d76f5a2670d243abee842c2
+    path: research/private/bundled/bbb4f058803f477c/immibis/chunkloader/changelog.txt
+  D9:
+    title: LICENSE.TXT, from zdimensional-anchor_rev4_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/bbb4f058803f477c/immibis/LICENSE.TXT
+  D10:
+    title: LICENSE.TXT, from zdimensional-anchor_rev4_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/bbb4f058803f477c/mod_shared/immibis/LICENSE.TXT
+  D11:
+    title: changelog.txt, from zdimensional-anchor_rev4_for_1.2.5-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d8115d5c410a4dba50d137b88edd9007a7debcb00d76f5a2670d243abee842c2
+    path: research/private/bundled/bbb4f058803f477c/mod_shared/immibis/chunkloader/changelog.txt
+  B4:
+    title: Static inspection of dimensional-anchor-57.1.96.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 11a8062f5a8d62d41e7bf5dfd95dadc6ce54d58b0f44f0d09f848173c61c4792
+    notes: 'Version in the code: 57.1.96. Mod ID: DimensionalAnchors. Declares: required-after:ImmibisCore. Uses
+      Forge.'
+  D12:
+    title: changelog.txt, from dimensional-anchor-57.1.96.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e7d54b3a6704b14a4dbfcf3c70d1ebd655cd2e97b029ae5c1c7575a108e4f233
+    path: research/private/bundled/11a8062f5a8d62d4/mods/immibis/chunkloader/changelog.txt
+  D13:
+    title: LICENSE.TXT, from dimensional-anchor-57.1.96.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/11a8062f5a8d62d4/mods/immibis/LICENSE.TXT
+  D14:
+    title: LICENSE.TXT, from dimensional-anchor-57.1.96.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9e51b0093716d3b1a25224b052d634909e931afe18484b309eb8a17724c7dfd
+    path: research/private/bundled/11a8062f5a8d62d4/src/mods/immibis/LICENSE.TXT
+  D15:
+    title: mcmod.info, from dimensional-anchor-57.1.96.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f3297767320bb7bff8d80faffc2643271086431d8ef05bee26f20c98d9874e53
+    path: research/private/bundled/11a8062f5a8d62d4/mcmod.info
+  mr:
+    title: 'Modrinth: Dimensional Anchors'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/dimensional-anchors
+    group: modrinth
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

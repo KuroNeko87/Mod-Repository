@@ -1,0 +1,43 @@
+schema: 2
+id: foxlib
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of FoxLib-1.7.10-0.7.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 26a3cedb0567fc14835bc1fc4a151b0f11c76c1783a39b96168d5a6ea180fea5
+    notes: 'Version in the code: 1.7.10-0.7.0. Mod ID: FoxLib. Uses Forge.'
+  D1:
+    title: mcmod.info, from FoxLib-1.7.10-0.7.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a74b31a47021fb6c07095e8bcc9ab47f7fa81e10baab0b649d8deec0e2fcb341
+    path: research/private/bundled/26a3cedb0567fc14/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

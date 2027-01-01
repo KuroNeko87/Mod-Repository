@@ -1,0 +1,144 @@
+schema: 2
+id: openmods
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of OpenModsLib-0.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 58383683fb9b0f08f72e8bf5aa083c91194dea513b34c10da709285c2f661f63
+    notes: 'Version in the code: 0.5. Mod ID: OpenMods. Declares: required-after:OpenModsCore. Uses Forge. Needs
+      OpenModsCore, which is not in the collection.'
+  D1:
+    title: mcmod.info, from OpenModsLib-0.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b20feb66b69100228c71b29f41fcce00a80a66d6f599719474b2746190666d48
+    path: research/private/bundled/58383683fb9b0f08/mcmod.info
+  B2:
+    title: Static inspection of OpenModsLib-0.5.1(1).jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ce0c3125f8b3d3c7cd039c365d33aee346d557c511885c6d5a2e05b49343b713
+    notes: 'Version in the code: 0.5.1. Mod ID: OpenMods. Declares: required-after:OpenModsCore. Uses Forge. Needs
+      OpenModsCore, which is not in the collection.'
+  D2:
+    title: mcmod.info, from OpenModsLib-0.5.1(1).jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1aa1638c87c43ab4b62abb73100357a9fdae7ce1ccef0dc50262735cf966e821
+    path: research/private/bundled/ce0c3125f8b3d3c7/mcmod.info
+  B3:
+    title: Static inspection of OpenModsLib-1.7.10-0.10.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8fba16715cbfd665d4760863d25dc4e094ba7ef713daafc312eac410ee265945
+    notes: 'Version in the code: 0.10.1. Mod ID: OpenMods. Declares: required-after:OpenModsCore. Uses Forge. Needs
+      OpenModsCore, which is not in the collection.'
+  D3:
+    title: mcmod.info, from OpenModsLib-1.7.10-0.10.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 43adf84e7f57a0f16529dfa15dad5195a36f6ea7024feae012ee1cc5e811434b
+    path: research/private/bundled/8fba16715cbfd665/mcmod.info
+  B4:
+    title: Static inspection of OpenModsLib-1.7.10-0.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4d43b19a43f7bea835bec0846ebf461c980072445abef713a942ca1e26465416
+    notes: 'Version in the code: 0.8. Mod ID: OpenMods. Declares: required-after:OpenModsCore. Uses Forge. Needs
+      OpenModsCore, which is not in the collection.'
+  D4:
+    title: mcmod.info, from OpenModsLib-1.7.10-0.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0db81a7ee84ed1fe1d09186efa29f982de4d9e74ec2d6b71fa823830aca79f58
+    path: research/private/bundled/4d43b19a43f7bea8/mcmod.info
+  B5:
+    title: Static inspection of OpenModsLib-1.7.10-0.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4c6ca0505f6187a2872b7625da48856a8dca817fdb9f0b0120587246c873e1cc
+    notes: 'Version in the code: 0.9. Mod ID: OpenMods. Declares: required-after:OpenModsCore. Uses Forge. Needs
+      OpenModsCore, which is not in the collection.'
+  D5:
+    title: mcmod.info, from OpenModsLib-1.7.10-0.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1e7d3476da27c784aa7a15dbc584febed24c25de01102b989f0398903609776f
+    path: research/private/bundled/4c6ca0505f6187a2/mcmod.info
+  B6:
+    title: Static inspection of OpenModsLib-1.7.10-0.9.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 85e0d8571ffcd155ca5e9d0f4ad8d6a80403a2328f3cd719b92d79cd672c5fd0
+    notes: 'Version in the code: 0.9.1. Mod ID: OpenMods. Declares: required-after:OpenModsCore. Uses Forge. Needs
+      OpenModsCore, which is not in the collection.'
+  D6:
+    title: mcmod.info, from OpenModsLib-1.7.10-0.9.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 24edab6b93b3a4fedec4e7ac3cd32c471c8efa0a9c5754dadc96ad1208c062ed
+    path: research/private/bundled/85e0d8571ffcd155/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,44 @@
+schema: 2
+id: trading-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of trading-mod-1.2.5.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8f2767919f99888ecc3673fdba4d6fabae8a28b13ee92aa9cdb21e351e1220a8
+    notes: 'Version text: 1.1. Uses ModLoader.'
+  D1:
+    title: README.txt, from trading-mod-1.2.5.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 69a01bef6496cdf0118d4b60aafc834525064cf768bf23a5e74d6e2059328a9d
+    path: research/private/bundled/8f2767919f99888e/Trading Mod/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

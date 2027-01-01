@@ -1,0 +1,100 @@
+schema: 2
+id: applied-energistics-2
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of appliedenergistics2-rv2-stable-10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0d5c679e23e9304355cbe7e3ababe0f8140c7f7d8fd2a29e45b985b9aac590e4
+    notes: 'Version in the code: rv2-stable-10. Mod ID: appliedenergistics2. Declares: after:appliedenergistics2-core;required-after:Forge@[10.13.2.1291,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from appliedenergistics2-rv2-stable-10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 083b5caf23e9752ff07fa7d2f6f76b4f650941596ab92a96e4aa198c39a2d562
+    path: research/private/bundled/0d5c679e23e93043/mcmod.info
+  B2:
+    title: Static inspection of appliedenergistics2-rv3-beta-5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fe26acfe1969b5c6444288f9b55437c26b70462eb7ee1578f0a7426f73befa22
+    notes: 'Version in the code: rv3-beta-5. Mod ID: appliedenergistics2. Declares: after:appliedenergistics2-core;required-after:Forge@[10.13.4.1448,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from appliedenergistics2-rv3-beta-5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e49e212bef9bd9f3386e3928e96ebcf7a96c7f16aede87cb93cf7a72e9eabfd2
+    path: research/private/bundled/fe26acfe1969b5c6/mcmod.info
+  D3:
+    title: README.html, from appliedenergistics2-rv3-beta-5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a48ab2d550bd771c56536ca2cbc148d81e1b8beff257d6a15fac03226b63f4be
+    path: research/private/bundled/fe26acfe1969b5c6/assets/appliedenergistics2/recipes/README.html
+  B3:
+    title: Static inspection of appliedenergistics2-rv3-beta-6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0ec8cd1ede7f7bbbf73030eba8b06ebcc0583045ff4cc9aec080b1736581da71
+    notes: 'Version in the code: rv3-beta-6. Mod ID: appliedenergistics2. Declares: after:appliedenergistics2-core;required-after:Forge@[10.13.4.1448,).
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from appliedenergistics2-rv3-beta-6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6e3a91e20ba1333363a9432437cebc68cc7fe85a7d5dd5ab5cb2b64c7c1140a9
+    path: research/private/bundled/0ec8cd1ede7f7bbb/mcmod.info
+  D5:
+    title: README.html, from appliedenergistics2-rv3-beta-6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a48ab2d550bd771c56536ca2cbc148d81e1b8beff257d6a15fac03226b63f4be
+    path: research/private/bundled/0ec8cd1ede7f7bbb/assets/appliedenergistics2/recipes/README.html
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

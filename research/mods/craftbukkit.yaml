@@ -1,0 +1,104 @@
+schema: 2
+id: craftbukkit
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of craftbukkit-1.2.5-R5.0-MCPC-SNAPSHOT-183.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 20e498b8b52ac3ab2ab4ddc99da0c13772b577866e73a79f9b959cba6f422afc
+    notes: Uses Forge. Contains Minecraft classes net/minecraft/server/Achievement, net/minecraft/server/AchievementList,
+      net/minecraft/server/AchievementMap, net/minecraft/server/AxisAlignedBB, net/minecraft/server/BaseMod, net/minecraft/server/BiomeBase,
+      net/minecraft/server/BiomeBeach, net/minecraft/server/BiomeBigHills, net/minecraft/server/BiomeCache, net/minecraft/server/BiomeCacheBlock,
+      net/minecraft/server/BiomeDecorator, net/minecraft/server/BiomeDesert and 755 more.
+  D1:
+    title: LICENSE.txt, from craftbukkit-1.2.5-R5.0-MCPC-SNAPSHOT-183.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 864789ac55d07162901571384d9a1687bd538de1b3022d85b4596210f2b2f8cd
+    path: research/private/bundled/20e498b8b52ac3ab/META-INF/LICENSE.txt
+  D2:
+    title: LICENSE, from craftbukkit-1.2.5-R5.0-MCPC-SNAPSHOT-183.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5
+    path: research/private/bundled/20e498b8b52ac3ab/META-INF/maven/org.xerial/sqlite-jdbc/LICENSE
+  D3:
+    title: LICENSE.zentus, from craftbukkit-1.2.5-R5.0-MCPC-SNAPSHOT-183.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89167dab92289c7e5e2b65b044f0856b703d05e5d5e35c3548e73d9c7d2f5048
+    path: research/private/bundled/20e498b8b52ac3ab/META-INF/maven/org.xerial/sqlite-jdbc/LICENSE.zentus
+  B2:
+    title: Static inspection of craftbukkit-1.2.5-R5.1-SNAPSHOT.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 564ec7165be062a9df0120754aecf1bea2ead5eff99ec8fa249f3db22b0386ca
+    notes: Contains Minecraft classes net/minecraft/server/Achievement, net/minecraft/server/AchievementList, net/minecraft/server/AchievementMap,
+      net/minecraft/server/AxisAlignedBB, net/minecraft/server/BiomeBase, net/minecraft/server/BiomeBeach, net/minecraft/server/BiomeBigHills,
+      net/minecraft/server/BiomeCache, net/minecraft/server/BiomeCacheBlock, net/minecraft/server/BiomeDecorator,
+      net/minecraft/server/BiomeDesert, net/minecraft/server/BiomeForest and 739 more.
+  D4:
+    title: LICENSE.txt, from craftbukkit-1.2.5-R5.1-SNAPSHOT.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 864789ac55d07162901571384d9a1687bd538de1b3022d85b4596210f2b2f8cd
+    path: research/private/bundled/564ec7165be062a9/META-INF/LICENSE.txt
+  D5:
+    title: LICENSE, from craftbukkit-1.2.5-R5.1-SNAPSHOT.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5
+    path: research/private/bundled/564ec7165be062a9/META-INF/maven/org.xerial/sqlite-jdbc/LICENSE
+  D6:
+    title: LICENSE.zentus, from craftbukkit-1.2.5-R5.1-SNAPSHOT.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89167dab92289c7e5e2b65b044f0856b703d05e5d5e35c3548e73d9c7d2f5048
+    path: research/private/bundled/564ec7165be062a9/META-INF/maven/org.xerial/sqlite-jdbc/LICENSE.zentus
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

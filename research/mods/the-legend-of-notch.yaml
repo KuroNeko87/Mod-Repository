@@ -1,0 +1,98 @@
+schema: 2
+id: the-legend-of-notch
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of the-legend-of-notch-beta1031.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d55d2befbe9a4827fea0cf37c4a2f87e0ea65b7f92c6f81020546a2acb42d68b
+    notes: 'Version text: 3.14159265; The Legend of Notch BETA 1.0.3. Mod ID: mod_MinecraftForge. Uses ModLoader
+      and Forge.'
+  D1:
+    title: CREDITS-fml.txt, from the-legend-of-notch-beta1031.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 31ec52f68b40224499d34922d9f684444fbf85b28454236cecb4350041533a99
+    path: research/private/bundled/d55d2befbe9a4827/forge (install first)/CREDITS-fml.txt
+  D2:
+    title: LICENSE-fml.txt, from the-legend-of-notch-beta1031.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0aa26af4f30d160818c2483eb172363833c2f2fa7eccd37208150694d4405131
+    path: research/private/bundled/d55d2befbe9a4827/forge (install first)/LICENSE-fml.txt
+  D3:
+    title: MinecraftForge-Credits.txt, from the-legend-of-notch-beta1031.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6a8b7a30c942a940ddd1715108d45489604ecbd4688347a41587c4b3ae3ed669
+    path: research/private/bundled/d55d2befbe9a4827/forge (install first)/MinecraftForge-Credits.txt
+  D4:
+    title: MinecraftForge-License.txt, from the-legend-of-notch-beta1031.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 43b7f97838919135ac63f8e4e62f3df1e023348820435387b04bbd8307da2ec0
+    path: research/private/bundled/d55d2befbe9a4827/forge (install first)/MinecraftForge-License.txt
+  D5:
+    title: Paulscode IBXM Library License.txt, from the-legend-of-notch-beta1031.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1f141708736e14709d0a116c12226d2674e5fe2c79a590d088a73dac8058939f
+    path: research/private/bundled/d55d2befbe9a4827/forge (install first)/Paulscode IBXM Library License.txt
+  D6:
+    title: Paulscode SoundSystem CodecIBXM License.txt, from the-legend-of-notch-beta1031.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 457f80e3e304b069e3d81244bc1c57ca50cc2da6dfa93a82f25f46783beb069a
+    path: research/private/bundled/d55d2befbe9a4827/forge (install first)/Paulscode SoundSystem CodecIBXM License.txt
+  D7:
+    title: README-fml.txt, from the-legend-of-notch-beta1031.rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e5408cd4a57ef9534cd6a9d8ad93761657abcf8007e16a1c7ae9ca81a402af9b
+    path: research/private/bundled/d55d2befbe9a4827/forge (install first)/README-fml.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

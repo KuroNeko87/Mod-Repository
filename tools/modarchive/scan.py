@@ -2,7 +2,7 @@
 import hashlib, io, os, re, zipfile, datetime
 from .classfile import ClassFile, ClassError
 
-MAX_ENTRY, MAX_TOTAL, MAX_ENTRIES, MAX_DEPTH = 64 << 20, 512 << 20, 50000, 3
+MAX_ENTRY, MAX_TOTAL, MAX_ENTRIES, MAX_DEPTH = 64 << 20, 512 << 20, 100000, 3
 DOC = re.compile(r"\.(txt|info|md|html?|rtf|docx?|pdf|url|cfg|lang|properties)$", re.I)
 NESTED = re.compile(r"\.(zip|jar|rar|7z|litemod)$", re.I)
 PROGRAM = re.compile(r"\.(exe|dll|bat|cmd|ps1|vbs|scr|com|so|dylib|sh)$", re.I)
@@ -96,7 +96,9 @@ def find_ids(classes, mc="1.2.5"):
                 elif o[0] == "new": pend.append([o[1], None, i, None])
                 elif o[0] == "call":
                     owner, nm, ds = o[1:]
-                    if owner.endswith("Configuration") and nm.startswith("getOrCreateBlockId") and ints:
+                    if owner.endswith("Configuration") and nm in ("getBlock", "getTerrainBlock", "getItem") and ints:   # Forge for 1.3.2 to 1.6.4
+                        add("item" if nm == "getItem" else "block", ints[-1], "config-default", c.name, strs[-1] if strs else None)
+                    elif owner.endswith("Configuration") and nm.startswith("getOrCreateBlockId") and ints:
                         add("block", ints[-1], "config-default", c.name, strs[-1] if strs else None)
                     elif owner.endswith("Configuration") and nm.startswith("getOrCreateInt") and ints and strs and "item" in strs[-1].lower() + strs[0].lower():
                         add("item", ints[-1], "config-default", c.name, strs[0])
@@ -154,7 +156,8 @@ def scan_bytes(data, name, depth=0):
             docs.append(dict(path=n, size=len(b), sha256=digest(b)))
             if n.endswith(".cfg"): cfg += config_ids(b.decode("utf-8", "replace"), n)
         if NESTED.search(n):
-            nested.append(scan_bytes(b, n, depth + 1) if depth < MAX_DEPTH else dict(name=n, note="depth limit"))
+            try: nested.append(scan_bytes(b, n, depth + 1) if depth < MAX_DEPTH else dict(name=n, note="depth limit"))
+            except Exception as e: nested.append(dict(name=n, note="could not be read: %s" % str(e)[:80]))   # one odd inner file must not hide the rest
         if PROGRAM.search(n) or sniff(b) == "windows-program": flags.append("contains a program or script: " + n)
         if ".." in n.replace("\\", "/").split("/") or n.startswith(("/", "\\")): flags.append("unsafe path: " + n)
     cl = [c for _, c in classes]
@@ -216,10 +219,11 @@ def apply_times(records, times):
         else: r["modified"], r["modified_source"] = None, "unknown: scanned from a copy"
     return records
 
-def hash_tree(root):
-    """path -> SHA-256 for every file. Quick, and needs no archive library."""
+def hash_tree(root, tops=()):
+    """path -> SHA-256 for every file. Quick, and needs no archive library. tops: only these folders directly inside root."""
     out = {}
-    for d, _, fs in os.walk(root):
+    for d, ds, fs in os.walk(root):
+        if tops and os.path.abspath(d) == os.path.abspath(root): ds[:] = [x for x in ds if x in tops]; fs = []
         for f in fs:
             p = os.path.join(d, f); h = hashlib.sha256()
             with open(p, "rb") as x:

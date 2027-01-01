@@ -64,10 +64,340 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/logipipes?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of LogisticsPipes-bukkit-0.4.5.67.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5e9f90919687dc156d8f05917186ce77ed9b716db5d694b0e69011167ee7c7b8
+    notes: 'Version text: 0.4.5. Uses Forge. Contains Minecraft classes net/minecraft/server/core_LogisticsPipes,
+      net/minecraft/server/mod_LogisticsPipes.'
+  B4:
+    title: Static inspection of LogisticsPipes-client-0.4.5.67.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4a59b839b9567d0211ee6afe7f756af9a68ca407c145dcf894d7fe5fd1bdc87b
+    notes: 'Version text: 0.4.5. Mod ID: mod_LogisticsPipes. Uses ModLoader and Forge.'
+  D3:
+    title: mcmod.info, from LogisticsPipes-client-0.4.5.67.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d25f58c22f39340bd59ab72fb8cabd47ce3a55a97d615a96efa6ba14982fa79
+    path: research/private/bundled/4a59b839b9567d02/mcmod.info
+  B5:
+    title: Static inspection of LogisticsPipes-client-0.5.0.101.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a39889221eb3f3648c69774809bad61051f98ddc84746f9cc256a77df7d35bda
+    notes: 'Mod ID: mod_LogisticsPipes. Uses ModLoader and Forge.'
+  D4:
+    title: mcmod.info, from LogisticsPipes-client-0.5.0.101.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a65141303514c1cd97121e96af47e25c97b6c01a1bab1ac9758b4184dbc531f
+    path: research/private/bundled/a39889221eb3f364/mcmod.info
+  B6:
+    title: Static inspection of LogisticsPipes-server-0.5.0.101.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3146f6a9d7e285f7fd597e1adbe4f3dc2c699765d3e20cf4ef5c3aca521794b8
+    notes: 'Mod ID: mod_LogisticsPipes. Uses ModLoader and Forge.'
+  D5:
+    title: mcmod.info, from LogisticsPipes-server-0.5.0.101.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a65141303514c1cd97121e96af47e25c97b6c01a1bab1ac9758b4184dbc531f
+    path: research/private/bundled/3146f6a9d7e285f7/mcmod.info
+  B7:
+    title: Static inspection of LogisticsPipes-MC1.4.7-0.7.0.98.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5c1735aad294edfe546d4b776fddf50b9789cc765aca8331355ca2b58f866ea2
+    notes: 'Mod ID: LogisticsPipes|Main. Declares: required-after:Forge@[6.5.0.0,);required-after:BuildCraft|Core;required-after:BuildCraft|Transport;required-after:BuildCraft|Builders;required-after:BuildCraft|Silicon;after:IC2;after:Forestry;after:T.
+      Uses ModLoader and Forge.'
+  D6:
+    title: mcmod.info, from LogisticsPipes-MC1.4.7-0.7.0.98.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f0df5ff02ee2684b175d07271cc399f8b03ee98ea1e41c3da167a549dc3b8740
+    path: research/private/bundled/5c1735aad294edfe/mcmod.info
+  B8:
+    title: Static inspection of LogisticsPipes-MC1.5.2-0.7.3.dev.508.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fe0f040597538994d81e23f74821b06a5db4183c405d512f0dee39fa01459c59
+    notes: 'Version in the code: 0.7.3.dev.508. Mod ID: LogisticsPipes|Main. Declares: required-after:Forge@[6.5.0.0,);required-after:BuildCraft|Core;required-after:BuildCraft|Transport;required-after:BuildCraft|Builders;required-after:BuildCraft|Silicon;after:IC2;after:Forestry;after:T.
+      Uses Forge.'
+  D7:
+    title: mcmod.info, from LogisticsPipes-MC1.5.2-0.7.3.dev.508.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 181d07e17214fa69f0e7ff26977b19137806b65137aea9a78a9522de7fc8fab7
+    path: research/private/bundled/fe0f040597538994/mcmod.info
+  B9:
+    title: Static inspection of LogisticsPipes-MC1.6.4-0.7.4.dev.217.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8c8ebf1989332238a79fc08a0659acc0ac9421cf43be4dd4b333df864fd16568
+    notes: 'Version in the code: 0.7.4.dev.217. Mod ID: LogisticsPipes|Main. Declares: required-after:Forge@[9.10.1.850,);required-after:BuildCraft|Core;required-after:BuildCraft|Transport;required-after:BuildCraft|Silicon;after:IC2;after:Forestry;after:Thaumcraft;after:CCTurtle;after:C.
+      Uses Forge.'
+  D8:
+    title: mcmod.info, from LogisticsPipes-MC1.6.4-0.7.4.dev.217.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e2949ffdbf4cc3d9a8ad901f57c30185103bbc8a1367ba2bb5c4252e23d23003
+    path: research/private/bundled/8c8ebf1989332238/mcmod.info
+  B10:
+    title: Static inspection of LogisticsPipes-MC1.6.4-0.7.4.dev.292.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 71422dc7569214cfe6afdaf4157df40760207d12e429cba1093463f0a2e7d19b
+    notes: 'Version in the code: 0.7.4.dev.292. Mod ID: LogisticsPipes|Main. Declares: required-after:Forge@[9.10.1.850,);required-after:BuildCraft|Core;required-after:BuildCraft|Transport;required-after:BuildCraft|Silicon;after:IC2;after:Forestry;after:Thaumcraft;after:CCTurtle;after:C.
+      Uses Forge.'
+  D9:
+    title: mcmod.info, from LogisticsPipes-MC1.6.4-0.7.4.dev.292.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 10a1461ad480fc91f59cf0a14634311397feabd67982ef8f8bc7b2a6bf16cb59
+    path: research/private/bundled/71422dc7569214cf/mcmod.info
+  B11:
+    title: Static inspection of Logistics-Pipes-Mod-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fe0750fbc59cba524437133013727bb58edba88cc6154fe9b97dfe1a5d8916f7
+    notes: 'Version in the code: 0.9.3.132. Mod ID: LogisticsPipes|Main. Declares: required-after:Forge@[10.12.1.1079,);required-after:BuildCraft|Core;required-after:BuildCraft|Transport;required-after:BuildCraft|Silicon;required-after:BuildCraft|Robotics;after:IC2;after:Forestry;af.
+      Uses Forge.'
+  D10:
+    title: mcmod.info, from Logistics-Pipes-Mod-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 949e5b23a786f879107db117a268ddb6346240d74c8eb8e256fac785efcf938b
+    path: research/private/bundled/fe0750fbc59cba52/mcmod.info
+  B12:
+    title: Static inspection of logisticspipes-0.8.3.123.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a1de6a4349fcc2131360072a40c246fd5a2797ec23ec5db5122bec894e13c780
+    notes: 'Version in the code: 0.8.3.123. Mod ID: LogisticsPipes|Main. Declares: required-after:Forge@[10.12.1.1079,);required-after:BuildCraft|Core;required-after:BuildCraft|Transport;required-after:BuildCraft|Silicon;after:IC2;after:Forestry;after:Thaumcraft;after:CCTurtle;after.
+      Uses Forge.'
+  D11:
+    title: mcmod.info, from logisticspipes-0.8.3.123.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 46bd00bacfadc1dc2c12de818c350adf0ec4201ed4f9e3dfd897b0ecef66a90c
+    path: research/private/bundled/a1de6a4349fcc213/mcmod.info
+  B13:
+    title: Static inspection of logisticspipes-0.9.3.114.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 517934bbd585c759c233d711ac56ffac8dedb36651330fc0c557d48747ad3b15
+    notes: 'Version in the code: 0.9.3.114. Mod ID: LogisticsPipes|Main. Declares: required-after:Forge@[10.12.1.1079,);required-after:BuildCraft|Core;required-after:BuildCraft|Transport;required-after:BuildCraft|Silicon;required-after:BuildCraft|Robotics;after:IC2;after:Forestry;af.
+      Uses Forge.'
+  D12:
+    title: mcmod.info, from logisticspipes-0.9.3.114.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e2a9508d14d2b5d80c58f1dae7b036518c35fe5524097c964f31b6916b22156c
+    path: research/private/bundled/517934bbd585c759/mcmod.info
+  B14:
+    title: Static inspection of logisticspipes-0.9.3.126.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cdd520485d7b09e6a2521b3feab406a4477a6aa5232723e4b2e05cd843697d6b
+    notes: 'Version in the code: 0.9.3.126. Mod ID: LogisticsPipes|Main. Declares: required-after:Forge@[10.12.1.1079,);required-after:BuildCraft|Core;required-after:BuildCraft|Transport;required-after:BuildCraft|Silicon;required-after:BuildCraft|Robotics;after:IC2;after:Forestry;af.
+      Uses Forge.'
+  D13:
+    title: mcmod.info, from logisticspipes-0.9.3.126.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 985994c10495deaf1bd4b6c842c74dd2622a5210a7f577f473a6fb13fb2355aa
+    path: research/private/bundled/cdd520485d7b09e6/mcmod.info
+  B15:
+    title: Static inspection of logisticspipes-0.9.3.127.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cea868aeaea166320680ebfc13a9eff493bb1815df9245a858b4eb187fa8f801
+    notes: 'Version in the code: 0.9.3.127. Mod ID: LogisticsPipes|Main. Declares: required-after:Forge@[10.12.1.1079,);required-after:BuildCraft|Core;required-after:BuildCraft|Transport;required-after:BuildCraft|Silicon;required-after:BuildCraft|Robotics;after:IC2;after:Forestry;af.
+      Uses Forge.'
+  D14:
+    title: mcmod.info, from logisticspipes-0.9.3.127.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 390dc57199e198f928d1f6610a8de12441e0b2201e10d09cd33a51f106475beb
+    path: research/private/bundled/cea868aeaea16632/mcmod.info
+  B16:
+    title: Static inspection of logisticspipes-0.9.3.128.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0f5ceec918105a09e55f14e414c3a67217ae27e3925ef94b6318dcd7dc1edd07
+    notes: 'Version in the code: 0.9.3.128. Mod ID: LogisticsPipes|Main. Declares: required-after:Forge@[10.12.1.1079,);required-after:BuildCraft|Core;required-after:BuildCraft|Transport;required-after:BuildCraft|Silicon;required-after:BuildCraft|Robotics;after:IC2;after:Forestry;af.
+      Uses Forge.'
+  D15:
+    title: mcmod.info, from logisticspipes-0.9.3.128.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 604de55f7d1bd78f6058a7f220a933315cd813b9858964ba283ef2bf5351cc0f
+    path: research/private/bundled/0f5ceec918105a09/mcmod.info
+  B17:
+    title: Static inspection of logisticspipes-0.9.3.61.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d1d8a1ce1f0ab78bf3bc6fe4babdaa21079214df9038b64d8b1c84b9e42a35ae
+    notes: 'Version in the code: 0.9.3.61. Mod ID: LogisticsPipes|Main. Declares: required-after:Forge@[10.12.1.1079,);required-after:BuildCraft|Core;required-after:BuildCraft|Transport;required-after:BuildCraft|Silicon;after:IC2;after:Forestry;after:Thaumcraft;after:CCTurtle;after.
+      Uses Forge.'
+  D16:
+    title: mcmod.info, from logisticspipes-0.9.3.61.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 75cc8c97a9f3f75806c757e9449a8595f24ab876a2908b2ee3c8b3444319d390
+    path: research/private/bundled/d1d8a1ce1f0ab78b/mcmod.info
+  B18:
+    title: Static inspection of logisticspipes-0.9.3.70.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 580a1b0006d9782c88590cca31d8b1fc0e09cf131007d2a46ca1f7e02d111a0f
+    notes: 'Version in the code: 0.9.3.70. Mod ID: LogisticsPipes|Main. Declares: required-after:Forge@[10.12.1.1079,);required-after:BuildCraft|Core;required-after:BuildCraft|Transport;required-after:BuildCraft|Silicon;after:IC2;after:Forestry;after:Thaumcraft;after:CCTurtle;after.
+      Uses Forge.'
+  D17:
+    title: mcmod.info, from logisticspipes-0.9.3.70.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 73394548b7bdc2cab9c229e6b0ea3c1eb6a1d8068d0cc99bbb2dba55291fd333
+    path: research/private/bundled/580a1b0006d9782c/mcmod.info
 searches:
 - where: MCArchive
   query: logipipes, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

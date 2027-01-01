@@ -1,0 +1,44 @@
+schema: 2
+id: large-structures
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of large_structures_1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 162a3b2f11d86e5907ca4577dbdafb2e74cd0ccf8d505cd28c6ce11207296b16
+    notes: Contains Minecraft classes abb, abv, ahn, ajo, akg, alo, an, ay, dq, iu, rz, xq.
+  D1:
+    title: readme.txt, from large_structures_1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4b0de51ebe5cabc60b94cabbd0a7c833fc3698b6925f1b6fe1c7e9bf29e4be32
+    path: research/private/bundled/162a3b2f11d86e59/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,75 @@
+schema: 2
+id: its-the-little-things
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.7.10.'
+  B1:
+    title: Static inspection of itlt-1.2.5-1.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9a51d9120c6bf0e12e10e321f570b631ec2d81bef425354f398a2dc38558fef7
+    notes: 'Version text: 1.0.0. Mod ID: mod_itlt. Uses Forge.'
+  D1:
+    title: mcmod.info, from itlt-1.2.5-1.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b4492ca1fa84a386cf9a8710094837a82903a9af9155671fb21baa67a5c0f7c9
+    path: research/private/bundled/9a51d9120c6bf0e1/mcmod.info
+  D2:
+    title: mcmod.info, from itlt-1.2.5-1.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b4492ca1fa84a386cf9a8710094837a82903a9af9155671fb21baa67a5c0f7c9
+    path: research/private/bundled/9a51d9120c6bf0e1/dk/zlepper/itlt/mcmod.info
+  B2:
+    title: Static inspection of itlt-1.7.x-1.0.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 22d67d13ba4ac7a93a42776437b9a1232d0094e6774b7cd65bba196e1b0ef309
+    notes: 'Version in the code: 1.0.3. Mod ID: itlt. Uses Forge.'
+  D3:
+    title: mcmod.info, from itlt-1.7.x-1.0.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2c1c61c85f51c673cf272817519b6006901c0deff95339022dbf2e3663d23003
+    path: research/private/bundled/22d67d13ba4ac7a9/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

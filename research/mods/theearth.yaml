@@ -1,0 +1,45 @@
+schema: 2
+id: theearth
+status: needs-review
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of TheEarth-1.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fa3d945095fa7030bc28df0265c86b82d71d86f9c0244e80297e23dc338421b2
+    notes: 'Not fully readable: ValueError(''archive exceeds safety limits''). The archive is damaged or cut short
+      and cannot be opened.'
+  D1:
+    title: mcmod.info, from TheEarth-1.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f819adf2adfa767384475701d9ed341c72ab91b927d8be3cd30f8f9e1253727b
+    path: research/private/bundled/fa3d945095fa7030/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

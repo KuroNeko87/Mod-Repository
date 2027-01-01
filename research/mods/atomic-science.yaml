@@ -1,0 +1,43 @@
+schema: 2
+id: atomic-science
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of AtomicScience_v0.4.1.162.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c9edab50e7e6fae8aa145032b04fcc7ddf2b80987c05a7ca85abc239676066dc
+    notes: 'Version in the code: 0.4.1. Mod ID: AtomicScience. Declares: after:BasicComponents;after:IC2. Uses Forge.'
+  D1:
+    title: mcmod.info, from AtomicScience_v0.4.1.162.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f490392c1eb4f5f19fb03f0c57a1a7b35a08d2ad45d3fab87264fa677e595363
+    path: research/private/bundled/c9edab50e7e6fae8/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

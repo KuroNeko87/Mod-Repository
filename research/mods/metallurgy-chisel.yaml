@@ -1,0 +1,43 @@
+schema: 2
+id: metallurgy-chisel
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MetallurgyChisel-1.7.10-1.0.0.11.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d0cb48115dd4b278787a574aa03a50b0e2d05321c2530cf6fc98ce3069f3b2d0
+    notes: 'Version in the code: 1.0.0.11. Mod ID: metallurgychisel. Declares: required-after:Metallurgy;required-after:chisel.'
+  D1:
+    title: mcmod.info, from MetallurgyChisel-1.7.10-1.0.0.11.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89caac8d11b196161f3e59b9670e5428319bf2c497c0f658c645cfc5a2c66280
+    path: research/private/bundled/d0cb48115dd4b278/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

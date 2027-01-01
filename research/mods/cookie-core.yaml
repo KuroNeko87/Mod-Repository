@@ -1,0 +1,43 @@
+schema: 2
+id: cookie-core
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CookieCore-1.7.10-1.4.0-11.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d7dbb3a50d079eac7a3d3fe1de332673564f24e9ec256cead5783a97a1cff8d6
+    notes: 'Version in the code: 1.4.0. Mod ID: cookiecore. Declares: after:Forge@[10.13.4.1448,). Uses Forge.'
+  D1:
+    title: mcmod.info, from CookieCore-1.7.10-1.4.0-11.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ae5042e30ba3947b1389e9c19a7996598a5ae2bfc1c4a893489e6b120771098a
+    path: research/private/bundled/d7dbb3a50d079eac/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

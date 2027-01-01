@@ -1,6 +1,6 @@
 schema: 2
 id: iron-chests
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -73,10 +73,401 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of IronChests_Textures.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9ae6f9d47b7a5260dafbc3c9daf9f4f4b2949a6381c2862d2f7ba411d4e577e8
+    notes: 'Packed inside: faithful_ironchests.zip, 128x IronChests TE Sphax Addon.zip. No code; images, sounds
+      or data only.'
+  B4:
+    title: Static inspection of mod_ironchests-client-3.3.1.21.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 856b296a22b0b8262579858a27e872d9fbef97632c4d8d0ea9b9bd9318fa7128
+    notes: Uses ModLoader and Forge.
+  B5:
+    title: Static inspection of mod_ironchests-client-3.6.1.34.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fb780b735aa2292e08fefec14de5f4e0cf08a1b04a1d485c18db8c850df37630
+    notes: 'Mod ID: mod_IronChest. Uses ModLoader and Forge.'
+  D5:
+    title: mcmod.info, from mod_ironchests-client-3.6.1.34.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: aafa39434e63d7eaa4700733fbeabb2e81a22fd2c41dc3ce75a58ff58c71f609
+    path: research/private/bundled/fb780b735aa2292e/mcmod.info
+  B6:
+    title: Static inspection of mod_ironchests-client-3.7.2.39.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: eabf09ab6d8f806bb8c2e506c8af7d111e24349b9237417dc21ae1572f009503
+    notes: 'Mod ID: mod_IronChest. Uses ModLoader and Forge.'
+  D6:
+    title: mcmod.info, from mod_ironchests-client-3.7.2.39.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e39ed48b53dc12c47e5963c39a72df86ad6a83535e7ef3e4eeb22daf6fcb6a61
+    path: research/private/bundled/eabf09ab6d8f806b/mcmod.info
+  B7:
+    title: Static inspection of mod_ironchests-server-3.3.1.21.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: acafae94174836082cd637858508001b0471ff3dac9f5c9218a872fde9d010d1
+    notes: Uses ModLoader and Forge.
+  B8:
+    title: Static inspection of mod_ironchests-server-3.3.1.22-bukkit-mcpc-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b05e0d6b73a94536d2e11c4e469705dc22b20dc8ada893e8f6dd74d8a23eeaf1
+    notes: Uses Forge. Contains Minecraft classes net/minecraft/server/mod_IronChest, net/minecraft/server/mod_IronChest$1.
+  B9:
+    title: Static inspection of mod_ironchests-server-3.4.2.28.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ad741ceedc1d8cc3b6ee81e53208cac3538343f7a6a7f9e1187d05056bea50c5
+    notes: 'Mod ID: mod_IronChest. Uses ModLoader and Forge.'
+  D7:
+    title: mcmod.info, from mod_ironchests-server-3.4.2.28.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e56fda377adcf044fca8200de9e2365e813fde8309679db5ee8761f3c7c59219
+    path: research/private/bundled/ad741ceedc1d8cc3/mcmod.info
+  B10:
+    title: Static inspection of mod_ironchests-server-3.4.2.28-bukkit-mcpc-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 77ac449114d1600ced8890c29dfb7b0a37f9c3eb36206f8112acfeedf437a6a2
+    notes: 'Mod ID: mod_IronChest. Uses Forge. Contains Minecraft classes net/minecraft/server/mod_IronChest, net/minecraft/server/mod_IronChest$1.'
+  D8:
+    title: mcmod.info, from mod_ironchests-server-3.4.2.28-bukkit-mcpc-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e56fda377adcf044fca8200de9e2365e813fde8309679db5ee8761f3c7c59219
+    path: research/private/bundled/77ac449114d1600c/mcmod.info
+  B11:
+    title: Static inspection of mod_ironchests-server-3.6.1.34.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: af7f28ed9ca0f3c0e9c7cfc5bc10fa1fce7d1acd9466527ac69618717ffba12b
+    notes: 'Mod ID: mod_IronChest. Uses ModLoader and Forge.'
+  D9:
+    title: mcmod.info, from mod_ironchests-server-3.6.1.34.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: aafa39434e63d7eaa4700733fbeabb2e81a22fd2c41dc3ce75a58ff58c71f609
+    path: research/private/bundled/af7f28ed9ca0f3c0/mcmod.info
+  B12:
+    title: Static inspection of mod_ironchests-server-3.6.1.34-bukkit-mcpc-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5509f63ff9b41bdcc7e503d35d38caba7c9759fd6238830345fb90813b70b17a
+    notes: 'Mod ID: mod_IronChest. Uses Forge.'
+  D10:
+    title: mcmod.info, from mod_ironchests-server-3.6.1.34-bukkit-mcpc-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: aafa39434e63d7eaa4700733fbeabb2e81a22fd2c41dc3ce75a58ff58c71f609
+    path: research/private/bundled/5509f63ff9b41bdc/mcmod.info
+  B13:
+    title: Static inspection of mod_ironchests-server-3.7.2.39.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2f2e241834f262ad8e51b0dbdb2313b29f8b1a972cc0439b0dc232bfcf51dcda
+    notes: 'Mod ID: mod_IronChest. Uses ModLoader and Forge.'
+  D11:
+    title: mcmod.info, from mod_ironchests-server-3.7.2.39.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e39ed48b53dc12c47e5963c39a72df86ad6a83535e7ef3e4eeb22daf6fcb6a61
+    path: research/private/bundled/2f2e241834f262ad/mcmod.info
+  B14:
+    title: Static inspection of mod_ironchests-server-3.7.2.39-bukkit-mcpc-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 186305bba785ab7d434a6126417a0d800fce67d284181ffe37ef2a2faea486fc
+    notes: 'Mod ID: mod_IronChest. Uses Forge.'
+  D12:
+    title: mcmod.info, from mod_ironchests-server-3.7.2.39-bukkit-mcpc-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e39ed48b53dc12c47e5963c39a72df86ad6a83535e7ef3e4eeb22daf6fcb6a61
+    path: research/private/bundled/186305bba785ab7d/mcmod.info
+  B15:
+    title: Static inspection of mod_ironchests-server-3.8.0.40.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2ca84eaf4a5628e5a97da81150ce18e496dee7cf5aa0e4197a4a30a3808a438c
+    notes: 'Mod ID: mod_IronChest. Uses ModLoader and Forge.'
+  D13:
+    title: mcmod.info, from mod_ironchests-server-3.8.0.40.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 39c43543f9cd5b07723108e2ef6c884eaaff20375b8b681f1048564871574de0
+    path: research/private/bundled/2ca84eaf4a5628e5/mcmod.info
+  B16:
+    title: Static inspection of mod_ironchests-server-3.8.0.40-bukkit-mcpc-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f95aa930e9352db43e3cea9b21a77ad756befe1af0c73cc10bae7ca9e98a85e3
+    notes: 'Mod ID: mod_IronChest. Uses Forge.'
+  D14:
+    title: mcmod.info, from mod_ironchests-server-3.8.0.40-bukkit-mcpc-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 39c43543f9cd5b07723108e2ef6c884eaaff20375b8b681f1048564871574de0
+    path: research/private/bundled/f95aa930e9352db4/mcmod.info
+  B17:
+    title: Static inspection of IronChest.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4214d83460fdf40ff192677fd2ecc353e6ff4d71b34d49e5a95b03292d458b21
+    notes: 'Mod ID: IronChest. Declares: required-after:Forge@[6.5,);required-after:FML@[4.7.22,). Uses Forge.'
+  D15:
+    title: mcmod.info, from IronChest.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33a7b99cb7e05e8758f2a2bd90933dacb355cb25b99ed3ed35662b7680781db2
+    path: research/private/bundled/4214d83460fdf40f/mcmod.info
+  B18:
+    title: Static inspection of ironchest-universal-1.5.2-5.2.6.430.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 22002ca6acf2ff558019cfe5a563a7e594360de45617d9d797cd8af0144f8dec
+    notes: 'Mod ID: IronChest. Declares: required-after:Forge@[7.0,);required-after:FML@[5.0.5,). Uses Forge.'
+  D16:
+    title: mcmod.info, from ironchest-universal-1.5.2-5.2.6.430.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a88e141d5fa232cba9d30f57030f495cea886469c76be436f605a4260f81f374
+    path: research/private/bundled/22002ca6acf2ff55/mcmod.info
+  B19:
+    title: Static inspection of ironchest-universal-1.6.4-5.4.1.642.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2c5b1dc00940b4225ccb729f1272b1dccef70b2a9e966e67c3fab934eb078e0a
+    notes: 'Mod ID: IronChest. Declares: required-after:Forge@[7.0,);required-after:FML@[5.0.5,). Uses Forge.'
+  D17:
+    title: mcmod.info, from ironchest-universal-1.6.4-5.4.1.642.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6fb4fa0f1984cc323a702f1fd197531904365e6b546ee113c5435fe3859c29cc
+    path: research/private/bundled/2c5b1dc00940b422/mcmod.info
+  B20:
+    title: Static inspection of ironchest-universal-1.6.4-5.4.1.697.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 58d7759ac51f8d59731b490d5fa62a51806771543cf7c71c8ca7f3e9b1d8c34b
+    notes: 'Mod ID: IronChest. Declares: required-after:Forge@[7.0,);required-after:FML@[5.0.5,). Uses Forge.'
+  D18:
+    title: mcmod.info, from ironchest-universal-1.6.4-5.4.1.697.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0480278c87687f6d66291413c6bb54ee20bb76121b295aec7d5b4644b1882720
+    path: research/private/bundled/58d7759ac51f8d59/mcmod.info
+  B21:
+    title: Static inspection of ironchest-1.7.10-6.0.60.741-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b94b799e7471858b7651728ea56f6cc51087142f0291843d6460fac4225ec28c
+    notes: 'Mod ID: IronChest. Declares: required-after:Forge@[10.10,);required-after:FML@[7.2,). Uses Forge.'
+  D19:
+    title: mcmod.info, from ironchest-1.7.10-6.0.60.741-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ebe897ef6e64255ab32988b26546394849f795eaab7d974adbf468f7f19ce356
+    path: research/private/bundled/b94b799e7471858b/mcmod.info
+  B22:
+    title: Static inspection of ironchest-1.7.10-6.0.62.742-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a300fcf2c43ab26eb1eb380a13efdcc6c1c46f0a502da219a4b58337df52ef7b
+    notes: 'Mod ID: IronChest. Declares: required-after:Forge@[10.10,);required-after:FML@[7.2,). Uses Forge.'
+  D20:
+    title: mcmod.info, from ironchest-1.7.10-6.0.62.742-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8332e033becd41b9b12c5e399548c6c21a0638cd268bfd28a4e60ad519e358ac
+    path: research/private/bundled/a300fcf2c43ab26e/mcmod.info
+  B23:
+    title: Static inspection of IronChest-6.1.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f02636fc5811d33d746341bdb9890278fc60205b10dd9cb0d7cd378f3f8e1859
+    notes: 'Version in the code: 6.1.6. Mod ID: IronChest. Declares: required-after:Forge@[10.10,);required-after:FML@[7.2,).
+      Uses Forge.'
+  D21:
+    title: mcmod.info, from IronChest-6.1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bbc5bfacd832e4546c688a3cde494a3f94478fd8a6d320128eae82847940ba4c
+    path: research/private/bundled/f02636fc5811d33d/mcmod.info
+  mr:
+    title: 'Modrinth: Iron Chest Unofficial'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/iron-chest-unofficial
+    group: modrinth
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

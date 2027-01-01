@@ -1,0 +1,66 @@
+schema: 2
+id: sound-filters
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of SoundFilters-0.7_for_1.6.X.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: db9ce43f0424769f0a3ee32d2688f55a2f1ea598879f66647ff49ef593962f6d
+    notes: 'Version in the code: 0.7_for_1.6.X. Mod ID: soundfilters. Uses Forge.'
+  D1:
+    title: mcmod.info, from SoundFilters-0.7_for_1.6.X.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8bdbc58d9caac9651f3e4bafc1fed109b02154f90096a714e63dcfdece61f67a
+    path: research/private/bundled/db9ce43f0424769f/mcmod.info
+  B2:
+    title: Static inspection of SoundFilters-0.8_for_1.7.X.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 40757863dd2814fc65c60a80690011c4c153519e7210f1f785dd594919b6197e
+    notes: 'Version in the code: 0.8_for_1.7.X. Mod ID: soundfilters. Uses Forge.'
+  D2:
+    title: mcmod.info, from SoundFilters-0.8_for_1.7.X.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 459da4e80b814098dd25dc97148a364b235857a4d49c8d774d27e89266e95a1c
+    path: research/private/bundled/40757863dd2814fc/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

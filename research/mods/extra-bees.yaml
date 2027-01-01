@@ -1,6 +1,6 @@
 schema: 2
 id: extra-bees
-status: complete
+status: active
 sources:
   F1:
     title: File names, folder and stored dates
@@ -37,10 +37,69 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7.'
+  B2:
+    title: Static inspection of extrabees-1.2.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 86c8f1aa79247402ea726c5988d1938fb295ea2b2b7681718d89fed990af37b5
+    notes: 'Version text: 1.2.1. Mod ID: mod_ExtraBees. Uses ModLoader and Forge.'
+  D2:
+    title: mcmod.info, from extrabees-1.2.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c947801a2d4fd640fed401422f1f5ef38c2b146bfb4b6144f6d5bb6e4756814e
+    path: research/private/bundled/86c8f1aa79247402/mcmod.info
+  B3:
+    title: Static inspection of extrabees-1.5.0.6b.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4a139a197766b0c49c4eb9eadbd47c70b811f2f28b0d78b1e273c0e322d04ec8
+    notes: 'Version in the code: 1.5.0.6. Mod ID: ExtraBees. Declares: after:BinnieCore. Uses Forge.'
+  mr:
+    title: 'Modrinth: Binnie''s Mods'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/binnies-mods
+    group: modrinth
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

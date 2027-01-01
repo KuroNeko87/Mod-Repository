@@ -1,0 +1,133 @@
+schema: 2
+id: server-sync
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of serversync-2.6.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ad68b55748ca97a9acc3ef0c2358f69b2857a794eec2cc8e52a2b4731a24b28c
+    notes: 'Mod ID: serversync.'
+  D1:
+    title: mcmod.info, from serversync-2.6.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 72536d1a3d23a3c94ad117b59b7f389c39b1a65819fcca16de46cbcf6cbcb654
+    path: research/private/bundled/ad68b55748ca97a9/mcmod.info
+  D2:
+    title: readme.md, from serversync-2.6.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c9b072963e7df621f36e3abde4559667187dd8fec7057699b50aa741a82689d3
+    path: research/private/bundled/ad68b55748ca97a9/assets/serversync/lang/readme.md
+  B2:
+    title: Static inspection of serversync-2.6.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b6378499481b2bdff2f4ad466c9557033c25f16b6df82a6d735f58ba8712c876
+    notes: 'Mod ID: serversync.'
+  D3:
+    title: mcmod.info, from serversync-2.6.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 72536d1a3d23a3c94ad117b59b7f389c39b1a65819fcca16de46cbcf6cbcb654
+    path: research/private/bundled/b6378499481b2bdf/mcmod.info
+  D4:
+    title: readme.md, from serversync-2.6.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c9b072963e7df621f36e3abde4559667187dd8fec7057699b50aa741a82689d3
+    path: research/private/bundled/b6378499481b2bdf/assets/serversync/lang/readme.md
+  B3:
+    title: Static inspection of serversync-2.6.7-2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2ff201aaca09664dd19d2092ec724c97ffe72e77f8cbb442d1ad45a85fbee2b8
+    notes: 'Mod ID: serversync.'
+  D5:
+    title: mcmod.info, from serversync-2.6.7-2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 72536d1a3d23a3c94ad117b59b7f389c39b1a65819fcca16de46cbcf6cbcb654
+    path: research/private/bundled/2ff201aaca09664d/mcmod.info
+  D6:
+    title: readme.md, from serversync-2.6.7-2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c9b072963e7df621f36e3abde4559667187dd8fec7057699b50aa741a82689d3
+    path: research/private/bundled/2ff201aaca09664d/assets/serversync/lang/readme.md
+  B4:
+    title: Static inspection of serversync-2.6.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 258e3f916868079e1ef10b6c113f43309efe246e9fd4cebf2831c8a843aaf380
+    notes: 'Version in the code: 2.6.7. Mod ID: serversync. Uses Forge.'
+  D7:
+    title: mcmod.info, from serversync-2.6.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 72536d1a3d23a3c94ad117b59b7f389c39b1a65819fcca16de46cbcf6cbcb654
+    path: research/private/bundled/258e3f916868079e/mcmod.info
+  D8:
+    title: readme.md, from serversync-2.6.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c9b072963e7df621f36e3abde4559667187dd8fec7057699b50aa741a82689d3
+    path: research/private/bundled/258e3f916868079e/assets/serversync/lang/readme.md
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

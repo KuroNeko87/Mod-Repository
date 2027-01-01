@@ -36,11 +36,218 @@ sources:
     capture: none
     rights: private-research
     notes: Older list of a similar folder. It names several releases that are no longer present.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of PortalGun.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0203405a4b49e47bac7475785dff1edefe6628f8331db4af8281bf5a82734206
+    notes: 'Version text: 1.2.5v1. Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of portalgun1.2.5v3_bukkit.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7938e501afd1455ec8318a08e76683ccf9d860ff9e1dd9bd79f3fb08e6ea3d93
+    notes: 'Version text: 1.2.5v3. Uses Forge. Contains Minecraft classes net/minecraft/server/Portal_BlockAFP,
+      net/minecraft/server/Portal_BlockFizzler, net/minecraft/server/Portal_BlockPortal, net/minecraft/server/Portal_EntityAPG,
+      net/minecraft/server/Portal_EntityBlock, net/minecraft/server/Portal_EntityBullet, net/minecraft/server/Portal_EntityCube,
+      net/minecraft/server/Portal_EntityHEP, net/minecraft/server/Portal_EntityPortalBall, net/minecraft/server/Portal_EntityRadio,
+      net/minecraft/server/Portal_EntityTurret, net/minecraft/server/Portal_ItemAFP and 17 more.'
+  B3:
+    title: Static inspection of portalgun1.2.5v3_client.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8f5845ce72125491a4cfcc3b9501b80374eb21045297889e24c81987b6d05795
+    notes: 'Version text: 1.2.5v3. Mod ID: mod_PortalGun. Uses ModLoader and Forge.'
+  D1:
+    title: readme.txt, from portalgun1.2.5v3_client.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5f2392a28e5319a07ed52b603a5ca518c84e7ce28804e35c4fcd0ab328521c69
+    path: research/private/bundled/8f5845ce72125491/readme.txt
+  B4:
+    title: Static inspection of portalgun1.2.5v3_server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 19a4e533b383aca5dc3c12ec9db3653e70342509da38ca477aede47e79ef7de3
+    notes: 'Version text: 1.2.5v3. Uses ModLoader and Forge.'
+  B5:
+    title: Static inspection of PortalGun1.4.7v5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 52528539170507bd248a63ff25e3433675d54e87458843a5877f7496e18a03c6
+    notes: 'Version in the code: 1.4.7.4. Mod ID: PortalGun. Declares: required-after:Forge@[6.5.0.483,). Uses ModLoader
+      and Forge.'
+  D2:
+    title: mcmod.info, from PortalGun1.4.7v5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2ca435557603e58e6b5319cd5f304644e52c2383ac442fbb0286a323af0724fb
+    path: research/private/bundled/52528539170507bd/mcmod.info
+  B6:
+    title: Static inspection of PortalGun1.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3ec2679655b666aedf6204295dfd449817b17e0a1bcacaead934bc6d3b7e7336
+    notes: 'Version in the code: 1.5.2. Mod ID: PortalGun. Declares: required-after:iChunUtil@[1.0.0,). Uses Forge.'
+  D3:
+    title: mcmod.info, from PortalGun1.5.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b32e30da28b2f5650ed72ec9fb6bdc797d03d16aebefe02b0671e5258bbff7d1
+    path: research/private/bundled/3ec2679655b666ae/mcmod.info
+  B7:
+    title: Static inspection of PortalGun2.0.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 862e8827cb075a54cb021ddb930eeaa5d3f2fc32ff5a2f05244d675d07f551fe
+    notes: 'Version in the code: 2.0.1. Mod ID: PortalGun. Declares: required-after:iChunUtil@[2.1.0,). Uses Forge.'
+  D4:
+    title: mcmod.info, from PortalGun2.0.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9818bad497a14aa0a5c8c6c13a5e7032104cd9b031919cf8c0d22e8810a071c1
+    path: research/private/bundled/862e8827cb075a54/mcmod.info
+  B8:
+    title: Static inspection of PortalGun2.0.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5c625d84ce540114715bc23f4a6229981c5c398dfa0bca46b6674d69a11916ad
+    notes: 'Version in the code: 2.0.2. Mod ID: PortalGun. Declares: required-after:iChunUtil@[2.1.0,). Uses Forge.'
+  D5:
+    title: mcmod.info, from PortalGun2.0.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9818bad497a14aa0a5c8c6c13a5e7032104cd9b031919cf8c0d22e8810a071c1
+    path: research/private/bundled/5c625d84ce540114/mcmod.info
+  B9:
+    title: Static inspection of PortalGunSounds.pak
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bbcf0eb8f2f83159c1e577ad86787771c37d151fd071546d0c5283c5a0ac3df5
+    notes: No code; images, sounds or data only.
+  B10:
+    title: Static inspection of PortalGun-4.0.0-beta-6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 456efda1ebea9302022a5fb661767847dac05a8e36d8277decc739530e9b7435
+    notes: 'Version in the code: 4.0.0-beta-6. Mod ID: PortalGun. Declares: required-after:iChunUtil@[4.2.2,). Uses
+      Forge.'
+  B11:
+    title: Static inspection of PortalGun-4.0.0-beta-6-fix-1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1374895f32445f20e8eec428e4a36a581ad2072d98d616a2d4cb13841066a891
+    notes: 'Version in the code: 4.0.0-beta-6. Mod ID: PortalGun. Declares: required-after:iChunUtil@[4.2.2,). Uses
+      Forge.'
+  B12:
+    title: Static inspection of PortalGunSounds.pak
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 97c7e3c8d48004ace74d4aa8e8f2c5c0183788c0a3297828e9d2c8dfe71a847a
+    notes: No code; images, sounds or data only.
+  mc:
+    title: 'MCArchive: portalgun'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/portalgun
+    group: mcarchive
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
   result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: found
   language: en
 questions: []
 next: Search Wayback captures of the Minecraft Forum mods section for the original thread.

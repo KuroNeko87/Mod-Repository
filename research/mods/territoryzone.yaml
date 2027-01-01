@@ -1,0 +1,62 @@
+schema: 2
+id: territoryzone
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of TerritoryZone 1.7.10 V16a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a9241d3b8b1cc4bcbf6929baa21d57494bd50cb544f2f676a113f6782143c55e
+    notes: 'Mod ID: TerritoryZone. Declares: required-after:DragonAPI. Uses Forge.'
+  D1:
+    title: license.txt, from TerritoryZone 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f1ad72c82a4af1fa07d19499775f0251394d735044c532d8432c572ca85f65d
+    path: research/private/bundled/a9241d3b8b1cc4bc/license.txt
+  D2:
+    title: mcmod.info, from TerritoryZone 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d268045f36e73555c7dc46d30324bc915a9aaf90638c2252b4a6b082ea4238e
+    path: research/private/bundled/a9241d3b8b1cc4bc/mcmod.info
+  D3:
+    title: License.txt, from TerritoryZone 1.7.10 V16a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 33602abf44ae78960e3e3dcb96136fc11ce1b205d77c9a1bfef3c4da8dcd4d82
+    path: research/private/bundled/a9241d3b8b1cc4bc/Reika/TerritoryZone/License.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

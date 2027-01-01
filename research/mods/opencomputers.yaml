@@ -1,0 +1,777 @@
+schema: 2
+id: opencomputers
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of OpenComputers-MC1.6.4-1.2.12.376-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 99f6700aef7de02e6349daa01660f6159cb8fd6c85e0d1d95801530f2959dc3f
+    notes: 'Mod ID: OpenComputers. Uses Forge.'
+  D1:
+    title: LICENSE-typesafe, from OpenComputers-MC1.6.4-1.2.12.376-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f376004e8685694347480343a3e13fa47a1d76654cebc740d0d534824b904b5
+    path: research/private/bundled/99f6700aef7de02e/LICENSE-typesafe
+  D2:
+    title: mcmod.info, from OpenComputers-MC1.6.4-1.2.12.376-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c243d3eaa878c129a2cf78fcb87304e43a7ea6052a5b12d5b58008455b69bb0f
+    path: research/private/bundled/99f6700aef7de02e/mcmod.info
+  D3:
+    title: LICENSE, from OpenComputers-MC1.6.4-1.2.12.376-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 82150fcfe75d2dfe8b9d18567837b7371cbc715d03479586353c28a82150eb39
+    path: research/private/bundled/99f6700aef7de02e/LICENSE
+  D4:
+    title: LICENSE-luaj, from OpenComputers-MC1.6.4-1.2.12.376-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4109cc83c33ba54c2d4b01104ea3ae2b465f0efced0cfe8e82c13e8013304a85
+    path: research/private/bundled/99f6700aef7de02e/LICENSE-luaj
+  D5:
+    title: LICENSE-jnlua, from OpenComputers-MC1.6.4-1.2.12.376-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc06c9ea20180d506338b7b8abd02bd2e97e817ed9b4739f6675575155bf6d0e
+    path: research/private/bundled/99f6700aef7de02e/LICENSE-jnlua
+  D6:
+    title: LICENSE-mods, from OpenComputers-MC1.6.4-1.2.12.376-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ad33ffbf17ba2afe0e9e1ca6942dfe2a7a8d12325568e89bb3ada1e36af0688
+    path: research/private/bundled/99f6700aef7de02e/LICENSE-mods
+  D7:
+    title: README.md, from OpenComputers-MC1.6.4-1.2.12.376-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2ee84d0ef07ea5e7fd7428bfc2f5b852f4c4181bdc3feac5d058e4b78613d5cc
+    path: research/private/bundled/99f6700aef7de02e/assets/opencomputers/loot/README.md
+  B2:
+    title: Static inspection of OpenComputers-MC1.6.4-1.3.6.561-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ad58e855c2ae1b39730b4ffdad083c1e0431d84e726fb8f2ed5f028ad66e3098
+    notes: 'Version in the code: 1.3.6.561. Mod ID: OpenComputers. Uses Forge.'
+  D8:
+    title: LICENSE-typesafe, from OpenComputers-MC1.6.4-1.3.6.561-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f376004e8685694347480343a3e13fa47a1d76654cebc740d0d534824b904b5
+    path: research/private/bundled/ad58e855c2ae1b39/LICENSE-typesafe
+  D9:
+    title: mcmod.info, from OpenComputers-MC1.6.4-1.3.6.561-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6022a1ea6afcc54caf9e79c33b8147e1cb29a9add5fa12b695995e14096d0114
+    path: research/private/bundled/ad58e855c2ae1b39/mcmod.info
+  D10:
+    title: LICENSE, from OpenComputers-MC1.6.4-1.3.6.561-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 82150fcfe75d2dfe8b9d18567837b7371cbc715d03479586353c28a82150eb39
+    path: research/private/bundled/ad58e855c2ae1b39/LICENSE
+  D11:
+    title: LICENSE-luaj, from OpenComputers-MC1.6.4-1.3.6.561-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4109cc83c33ba54c2d4b01104ea3ae2b465f0efced0cfe8e82c13e8013304a85
+    path: research/private/bundled/ad58e855c2ae1b39/LICENSE-luaj
+  D12:
+    title: LICENSE-jnlua, from OpenComputers-MC1.6.4-1.3.6.561-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc06c9ea20180d506338b7b8abd02bd2e97e817ed9b4739f6675575155bf6d0e
+    path: research/private/bundled/ad58e855c2ae1b39/LICENSE-jnlua
+  D13:
+    title: LICENSE-mods, from OpenComputers-MC1.6.4-1.3.6.561-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ad33ffbf17ba2afe0e9e1ca6942dfe2a7a8d12325568e89bb3ada1e36af0688
+    path: research/private/bundled/ad58e855c2ae1b39/LICENSE-mods
+  D14:
+    title: LICENSE-unifont, from OpenComputers-MC1.6.4-1.3.6.561-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 95d93c1634f6982250d51940ff5c81b93a657c295b5c24dfa4214a13c6100495
+    path: research/private/bundled/ad58e855c2ae1b39/LICENSE-unifont
+  D15:
+    title: README.md, from OpenComputers-MC1.6.4-1.3.6.561-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2ee84d0ef07ea5e7fd7428bfc2f5b852f4c4181bdc3feac5d058e4b78613d5cc
+    path: research/private/bundled/ad58e855c2ae1b39/assets/opencomputers/loot/README.md
+  B3:
+    title: Static inspection of OpenComputers-MC1.7.10-1.5.19.37-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8d0d5f040a620fd13a0fe7f260ed427bc23f51f148357dd4a0a1d8cfc7ea3e75
+    notes: 'Version in the code: 1.5.19.37. Mod ID: OpenComputers. Uses Forge.'
+  D16:
+    title: LICENSE-luaj, from OpenComputers-MC1.7.10-1.5.19.37-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4109cc83c33ba54c2d4b01104ea3ae2b465f0efced0cfe8e82c13e8013304a85
+    path: research/private/bundled/8d0d5f040a620fd1/LICENSE-luaj
+  D17:
+    title: LICENSE-jnlua, from OpenComputers-MC1.7.10-1.5.19.37-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc06c9ea20180d506338b7b8abd02bd2e97e817ed9b4739f6675575155bf6d0e
+    path: research/private/bundled/8d0d5f040a620fd1/LICENSE-jnlua
+  D18:
+    title: LICENSE-typesafe, from OpenComputers-MC1.7.10-1.5.19.37-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f376004e8685694347480343a3e13fa47a1d76654cebc740d0d534824b904b5
+    path: research/private/bundled/8d0d5f040a620fd1/LICENSE-typesafe
+  D19:
+    title: LICENSE, from OpenComputers-MC1.7.10-1.5.19.37-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 887394ac9f352393e2f8be6f1d7f32f0b8284905cffc515e12b2ff11a470a5d6
+    path: research/private/bundled/8d0d5f040a620fd1/LICENSE
+  D20:
+    title: LICENSE-unifont, from OpenComputers-MC1.7.10-1.5.19.37-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 95d93c1634f6982250d51940ff5c81b93a657c295b5c24dfa4214a13c6100495
+    path: research/private/bundled/8d0d5f040a620fd1/LICENSE-unifont
+  D21:
+    title: mcmod.info, from OpenComputers-MC1.7.10-1.5.19.37-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1707f04d9395d58bed70a9ba47ee002029ba3d5a926aa374465316f303526d66
+    path: research/private/bundled/8d0d5f040a620fd1/mcmod.info
+  D22:
+    title: LICENSE-mods, from OpenComputers-MC1.7.10-1.5.19.37-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ad33ffbf17ba2afe0e9e1ca6942dfe2a7a8d12325568e89bb3ada1e36af0688
+    path: research/private/bundled/8d0d5f040a620fd1/LICENSE-mods
+  D23:
+    title: README.md, from OpenComputers-MC1.7.10-1.5.19.37-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2ee84d0ef07ea5e7fd7428bfc2f5b852f4c4181bdc3feac5d058e4b78613d5cc
+    path: research/private/bundled/8d0d5f040a620fd1/assets/opencomputers/loot/README.md
+  B4:
+    title: Static inspection of OpenComputers-MC1.7.10-1.5.20.38-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7436a98616c04152c5ec81c2b2926bcfc0735664a9cf36a75fb407fb488e0032
+    notes: 'Version in the code: 1.5.20.38. Mod ID: OpenComputers. Uses Forge.'
+  D24:
+    title: LICENSE-luaj, from OpenComputers-MC1.7.10-1.5.20.38-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4109cc83c33ba54c2d4b01104ea3ae2b465f0efced0cfe8e82c13e8013304a85
+    path: research/private/bundled/7436a98616c04152/LICENSE-luaj
+  D25:
+    title: LICENSE-jnlua, from OpenComputers-MC1.7.10-1.5.20.38-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc06c9ea20180d506338b7b8abd02bd2e97e817ed9b4739f6675575155bf6d0e
+    path: research/private/bundled/7436a98616c04152/LICENSE-jnlua
+  D26:
+    title: LICENSE-typesafe, from OpenComputers-MC1.7.10-1.5.20.38-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f376004e8685694347480343a3e13fa47a1d76654cebc740d0d534824b904b5
+    path: research/private/bundled/7436a98616c04152/LICENSE-typesafe
+  D27:
+    title: LICENSE, from OpenComputers-MC1.7.10-1.5.20.38-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 887394ac9f352393e2f8be6f1d7f32f0b8284905cffc515e12b2ff11a470a5d6
+    path: research/private/bundled/7436a98616c04152/LICENSE
+  D28:
+    title: LICENSE-unifont, from OpenComputers-MC1.7.10-1.5.20.38-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 95d93c1634f6982250d51940ff5c81b93a657c295b5c24dfa4214a13c6100495
+    path: research/private/bundled/7436a98616c04152/LICENSE-unifont
+  D29:
+    title: mcmod.info, from OpenComputers-MC1.7.10-1.5.20.38-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f114ae99aa9d7a76d77c44ef303d94693b69cd57af0693ec87bb8fc701927530
+    path: research/private/bundled/7436a98616c04152/mcmod.info
+  D30:
+    title: LICENSE-mods, from OpenComputers-MC1.7.10-1.5.20.38-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ad33ffbf17ba2afe0e9e1ca6942dfe2a7a8d12325568e89bb3ada1e36af0688
+    path: research/private/bundled/7436a98616c04152/LICENSE-mods
+  D31:
+    title: README.md, from OpenComputers-MC1.7.10-1.5.20.38-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2ee84d0ef07ea5e7fd7428bfc2f5b852f4c4181bdc3feac5d058e4b78613d5cc
+    path: research/private/bundled/7436a98616c04152/assets/opencomputers/loot/README.md
+  B5:
+    title: Static inspection of OpenComputers-MC1.7.10-1.5.21.41-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2d3bd7b3d77379eafd8713a2d217948df299fc653e2b1df7742eda16a83ba03b
+    notes: 'Version in the code: 1.5.21.41. Mod ID: OpenComputers. Uses Forge.'
+  D32:
+    title: LICENSE-luaj, from OpenComputers-MC1.7.10-1.5.21.41-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4109cc83c33ba54c2d4b01104ea3ae2b465f0efced0cfe8e82c13e8013304a85
+    path: research/private/bundled/2d3bd7b3d77379ea/LICENSE-luaj
+  D33:
+    title: LICENSE-jnlua, from OpenComputers-MC1.7.10-1.5.21.41-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc06c9ea20180d506338b7b8abd02bd2e97e817ed9b4739f6675575155bf6d0e
+    path: research/private/bundled/2d3bd7b3d77379ea/LICENSE-jnlua
+  D34:
+    title: LICENSE-typesafe, from OpenComputers-MC1.7.10-1.5.21.41-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f376004e8685694347480343a3e13fa47a1d76654cebc740d0d534824b904b5
+    path: research/private/bundled/2d3bd7b3d77379ea/LICENSE-typesafe
+  D35:
+    title: LICENSE, from OpenComputers-MC1.7.10-1.5.21.41-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 887394ac9f352393e2f8be6f1d7f32f0b8284905cffc515e12b2ff11a470a5d6
+    path: research/private/bundled/2d3bd7b3d77379ea/LICENSE
+  D36:
+    title: LICENSE-unifont, from OpenComputers-MC1.7.10-1.5.21.41-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 95d93c1634f6982250d51940ff5c81b93a657c295b5c24dfa4214a13c6100495
+    path: research/private/bundled/2d3bd7b3d77379ea/LICENSE-unifont
+  D37:
+    title: mcmod.info, from OpenComputers-MC1.7.10-1.5.21.41-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 884cb99ee84189d07f4a7f25962822bc153a6a1c8452d331140b53a05ec0b4eb
+    path: research/private/bundled/2d3bd7b3d77379ea/mcmod.info
+  D38:
+    title: LICENSE-mods, from OpenComputers-MC1.7.10-1.5.21.41-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ad33ffbf17ba2afe0e9e1ca6942dfe2a7a8d12325568e89bb3ada1e36af0688
+    path: research/private/bundled/2d3bd7b3d77379ea/LICENSE-mods
+  D39:
+    title: README.md, from OpenComputers-MC1.7.10-1.5.21.41-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2ee84d0ef07ea5e7fd7428bfc2f5b852f4c4181bdc3feac5d058e4b78613d5cc
+    path: research/private/bundled/2d3bd7b3d77379ea/assets/opencomputers/loot/README.md
+  B6:
+    title: Static inspection of OpenComputers-MC1.7.10-1.6.0.7-rc.1-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ad31e1c0e32638cc9f5a85ae650896490d8e66de29d6688911de74346a6a3d0c
+    notes: 'Version in the code: 1.6.0.7-rc.1. Mod ID: OpenComputers. Uses Forge.'
+  D40:
+    title: LICENSE-luaj, from OpenComputers-MC1.7.10-1.6.0.7-rc.1-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4109cc83c33ba54c2d4b01104ea3ae2b465f0efced0cfe8e82c13e8013304a85
+    path: research/private/bundled/ad31e1c0e32638cc/LICENSE-luaj
+  D41:
+    title: LICENSE-jnlua, from OpenComputers-MC1.7.10-1.6.0.7-rc.1-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc06c9ea20180d506338b7b8abd02bd2e97e817ed9b4739f6675575155bf6d0e
+    path: research/private/bundled/ad31e1c0e32638cc/LICENSE-jnlua
+  D42:
+    title: LICENSE-typesafe, from OpenComputers-MC1.7.10-1.6.0.7-rc.1-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f376004e8685694347480343a3e13fa47a1d76654cebc740d0d534824b904b5
+    path: research/private/bundled/ad31e1c0e32638cc/LICENSE-typesafe
+  D43:
+    title: LICENSE, from OpenComputers-MC1.7.10-1.6.0.7-rc.1-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 887394ac9f352393e2f8be6f1d7f32f0b8284905cffc515e12b2ff11a470a5d6
+    path: research/private/bundled/ad31e1c0e32638cc/LICENSE
+  D44:
+    title: LICENSE-unifont, from OpenComputers-MC1.7.10-1.6.0.7-rc.1-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 95d93c1634f6982250d51940ff5c81b93a657c295b5c24dfa4214a13c6100495
+    path: research/private/bundled/ad31e1c0e32638cc/LICENSE-unifont
+  D45:
+    title: mcmod.info, from OpenComputers-MC1.7.10-1.6.0.7-rc.1-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 123ef60aecdb9f2498c9db9270da77a9bbcc6b1cb1e595e0e2bb57b2603d3880
+    path: research/private/bundled/ad31e1c0e32638cc/mcmod.info
+  D46:
+    title: LICENSE-mods, from OpenComputers-MC1.7.10-1.6.0.7-rc.1-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ad33ffbf17ba2afe0e9e1ca6942dfe2a7a8d12325568e89bb3ada1e36af0688
+    path: research/private/bundled/ad31e1c0e32638cc/LICENSE-mods
+  D47:
+    title: README.md, from OpenComputers-MC1.7.10-1.6.0.7-rc.1-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 27d39c771828d4c29555452a8b22b5075bb010a83362efd74e2b2075b893463a
+    path: research/private/bundled/ad31e1c0e32638cc/assets/opencomputers/loot/README.md
+  B7:
+    title: Static inspection of OpenComputers-MC1.7.10-1.6.0.9-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0fddb906822e4bfd5992c7e8165f3ac994bbd76c0f851f42efa7ba4a48f5c5bc
+    notes: 'Version in the code: 1.6.0.9. Mod ID: OpenComputers. Uses Forge.'
+  D48:
+    title: LICENSE-luaj, from OpenComputers-MC1.7.10-1.6.0.9-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4109cc83c33ba54c2d4b01104ea3ae2b465f0efced0cfe8e82c13e8013304a85
+    path: research/private/bundled/0fddb906822e4bfd/LICENSE-luaj
+  D49:
+    title: LICENSE-jnlua, from OpenComputers-MC1.7.10-1.6.0.9-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc06c9ea20180d506338b7b8abd02bd2e97e817ed9b4739f6675575155bf6d0e
+    path: research/private/bundled/0fddb906822e4bfd/LICENSE-jnlua
+  D50:
+    title: LICENSE-typesafe, from OpenComputers-MC1.7.10-1.6.0.9-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f376004e8685694347480343a3e13fa47a1d76654cebc740d0d534824b904b5
+    path: research/private/bundled/0fddb906822e4bfd/LICENSE-typesafe
+  D51:
+    title: LICENSE, from OpenComputers-MC1.7.10-1.6.0.9-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 887394ac9f352393e2f8be6f1d7f32f0b8284905cffc515e12b2ff11a470a5d6
+    path: research/private/bundled/0fddb906822e4bfd/LICENSE
+  D52:
+    title: LICENSE-unifont, from OpenComputers-MC1.7.10-1.6.0.9-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 95d93c1634f6982250d51940ff5c81b93a657c295b5c24dfa4214a13c6100495
+    path: research/private/bundled/0fddb906822e4bfd/LICENSE-unifont
+  D53:
+    title: mcmod.info, from OpenComputers-MC1.7.10-1.6.0.9-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b051134036e41098fd17458e9505cb71dc79ff2f14caedf5e7a368ec715f4bde
+    path: research/private/bundled/0fddb906822e4bfd/mcmod.info
+  D54:
+    title: LICENSE-mods, from OpenComputers-MC1.7.10-1.6.0.9-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ad33ffbf17ba2afe0e9e1ca6942dfe2a7a8d12325568e89bb3ada1e36af0688
+    path: research/private/bundled/0fddb906822e4bfd/LICENSE-mods
+  D55:
+    title: README.md, from OpenComputers-MC1.7.10-1.6.0.9-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 27d39c771828d4c29555452a8b22b5075bb010a83362efd74e2b2075b893463a
+    path: research/private/bundled/0fddb906822e4bfd/assets/opencomputers/loot/README.md
+  B8:
+    title: Static inspection of OpenComputers-MC1.7.10-1.8.7+7fecb07-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 42839dbb07255de2d910530b899061c0ea27bfa24d3bdee19e01c28c803af741
+    notes: 'Version in the code: 1.8.7. Mod ID: OpenComputers. Uses Forge.'
+  D56:
+    title: LICENSE-luaj, from OpenComputers-MC1.7.10-1.8.7+7fecb07-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4109cc83c33ba54c2d4b01104ea3ae2b465f0efced0cfe8e82c13e8013304a85
+    path: research/private/bundled/42839dbb07255de2/LICENSE-luaj
+  D57:
+    title: README.md, from OpenComputers-MC1.7.10-1.8.7+7fecb07-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 27d39c771828d4c29555452a8b22b5075bb010a83362efd74e2b2075b893463a
+    path: research/private/bundled/42839dbb07255de2/assets/opencomputers/loot/README.md
+  D58:
+    title: LICENSE-jnlua, from OpenComputers-MC1.7.10-1.8.7+7fecb07-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc06c9ea20180d506338b7b8abd02bd2e97e817ed9b4739f6675575155bf6d0e
+    path: research/private/bundled/42839dbb07255de2/LICENSE-jnlua
+  D59:
+    title: LICENSE-wcwidth, from OpenComputers-MC1.7.10-1.8.7+7fecb07-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e239ef69c9c4eead9406bdc6a34f2bd1220c3dcd3b17c8377cb2fb73fdaf0d38
+    path: research/private/bundled/42839dbb07255de2/LICENSE-wcwidth
+  D60:
+    title: LICENSE, from OpenComputers-MC1.7.10-1.8.7+7fecb07-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 887394ac9f352393e2f8be6f1d7f32f0b8284905cffc515e12b2ff11a470a5d6
+    path: research/private/bundled/42839dbb07255de2/LICENSE
+  D61:
+    title: LICENSE-mods, from OpenComputers-MC1.7.10-1.8.7+7fecb07-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ad33ffbf17ba2afe0e9e1ca6942dfe2a7a8d12325568e89bb3ada1e36af0688
+    path: research/private/bundled/42839dbb07255de2/LICENSE-mods
+  D62:
+    title: LICENSE-typesafe, from OpenComputers-MC1.7.10-1.8.7+7fecb07-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f376004e8685694347480343a3e13fa47a1d76654cebc740d0d534824b904b5
+    path: research/private/bundled/42839dbb07255de2/LICENSE-typesafe
+  D63:
+    title: LICENSE-unifont, from OpenComputers-MC1.7.10-1.8.7+7fecb07-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b7e8b9d8656d5216a61f48c7e62704b8aec50e8af8ca410b28fb04ea32e0f220
+    path: research/private/bundled/42839dbb07255de2/LICENSE-unifont
+  D64:
+    title: mcmod.info, from OpenComputers-MC1.7.10-1.8.7+7fecb07-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4c483154ecad329cd55e26a2f4a24fbcf55971455a20be06d3007b0ac6d4c01f
+    path: research/private/bundled/42839dbb07255de2/mcmod.info
+  B9:
+    title: Static inspection of OpenComputers-MC1.7.10-1.8.9a+a430047-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6ad1dc0d5d69659f29295c8b442c856c77574736b9d2b5c84f18a93cb31b44c4
+    notes: 'Version in the code: 1.8.9a. Mod ID: OpenComputers. Uses Forge.'
+  D65:
+    title: LICENSE-wcwidth, from OpenComputers-MC1.7.10-1.8.9a+a430047-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e239ef69c9c4eead9406bdc6a34f2bd1220c3dcd3b17c8377cb2fb73fdaf0d38
+    path: research/private/bundled/6ad1dc0d5d69659f/LICENSE-wcwidth
+  D66:
+    title: LICENSE-luaj, from OpenComputers-MC1.7.10-1.8.9a+a430047-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4109cc83c33ba54c2d4b01104ea3ae2b465f0efced0cfe8e82c13e8013304a85
+    path: research/private/bundled/6ad1dc0d5d69659f/LICENSE-luaj
+  D67:
+    title: LICENSE-mods, from OpenComputers-MC1.7.10-1.8.9a+a430047-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8ad33ffbf17ba2afe0e9e1ca6942dfe2a7a8d12325568e89bb3ada1e36af0688
+    path: research/private/bundled/6ad1dc0d5d69659f/LICENSE-mods
+  D68:
+    title: README.md, from OpenComputers-MC1.7.10-1.8.9a+a430047-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 27d39c771828d4c29555452a8b22b5075bb010a83362efd74e2b2075b893463a
+    path: research/private/bundled/6ad1dc0d5d69659f/assets/opencomputers/loot/README.md
+  D69:
+    title: mcmod.info, from OpenComputers-MC1.7.10-1.8.9a+a430047-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 43cf61be97b2482957acf6e739ed8dee65cf1f8b435ecdba6ed8cc6a67d034d8
+    path: research/private/bundled/6ad1dc0d5d69659f/mcmod.info
+  D70:
+    title: LICENSE-unifont, from OpenComputers-MC1.7.10-1.8.9a+a430047-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b7e8b9d8656d5216a61f48c7e62704b8aec50e8af8ca410b28fb04ea32e0f220
+    path: research/private/bundled/6ad1dc0d5d69659f/LICENSE-unifont
+  D71:
+    title: LICENSE-jnlua, from OpenComputers-MC1.7.10-1.8.9a+a430047-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: fc06c9ea20180d506338b7b8abd02bd2e97e817ed9b4739f6675575155bf6d0e
+    path: research/private/bundled/6ad1dc0d5d69659f/LICENSE-jnlua
+  D72:
+    title: LICENSE-typesafe, from OpenComputers-MC1.7.10-1.8.9a+a430047-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2f376004e8685694347480343a3e13fa47a1d76654cebc740d0d534824b904b5
+    path: research/private/bundled/6ad1dc0d5d69659f/LICENSE-typesafe
+  D73:
+    title: LICENSE, from OpenComputers-MC1.7.10-1.8.9a+a430047-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 887394ac9f352393e2f8be6f1d7f32f0b8284905cffc515e12b2ff11a470a5d6
+    path: research/private/bundled/6ad1dc0d5d69659f/LICENSE
+  mr:
+    title: 'Modrinth: OpenComputers'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/opencomputers
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

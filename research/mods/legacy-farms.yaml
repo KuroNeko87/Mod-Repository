@@ -1,0 +1,43 @@
+schema: 2
+id: legacy-farms
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of legacyfarms-1.0-32.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 68b2d3b089379f1ea5f8d90eb74780b3e4d7cc7bf070344e7ffc10774ac560c4
+    notes: 'Version in the code: 1.1. Mod ID: legacyfarms. Declares: after:Forestry;after:AgriCraft. Uses Forge.'
+  D1:
+    title: mcmod.info, from legacyfarms-1.0-32.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e574fbc8de07db8697cbd5fed8abf77babec20a53791c7b23adebeb157ee28ce
+    path: research/private/bundled/68b2d3b089379f1e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

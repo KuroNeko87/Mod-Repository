@@ -1,0 +1,61 @@
+schema: 2
+id: origin
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Origin-1.7.10-3.5.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3e3f988aabc02a796daf941a61eb2163c7852b5adec3d1b90ad33a0ce96e6234
+    notes: 'Version in the code: 3.5.1. Mod ID: origin. Declares: required-after:Forge@[10.13,). Uses Forge.'
+  D1:
+    title: mcmod.info, from Origin-1.7.10-3.5.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4594f14c81c2f3e0b3561f69dd090bf527491f312dbab7a5894bb2a0a64b2554
+    path: research/private/bundled/3e3f988aabc02a79/mcmod.info
+  B2:
+    title: Static inspection of Origin-1.7.10-8.0.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9125228c92f5ea74ef7589adf8e7a84d2acec70156026e5c64d655b96f85cc76
+    notes: 'Version in the code: 8.0.3. Mod ID: origin. Uses Forge.'
+  D2:
+    title: mcmod.info, from Origin-1.7.10-8.0.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8325fc159a61c38973d30d91fb2c9d8e1297842d9cb460b69a960615073c9e09
+    path: research/private/bundled/9125228c92f5ea74/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

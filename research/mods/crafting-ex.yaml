@@ -1,0 +1,84 @@
+schema: 2
+id: crafting-ex
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.7.10.'
+  B1:
+    title: Static inspection of CraftingEX_1.5.2-v1.0.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e4bcb312d6b27c9c8009a3eacb682f20dfd08c7ce5bf16f4732d0132f8dd11d7
+    notes: 'Mod ID: kegare.craftingex. Uses Forge.'
+  D1:
+    title: mcmod.info, from CraftingEX_1.5.2-v1.0.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 58822dd0de3a6763ca9b2cf4a738723d036ef20bd36e5254a517e0b0b00de4b7
+    path: research/private/bundled/e4bcb312d6b27c9c/mcmod.info
+  B2:
+    title: Static inspection of CraftingEX_1.7.10-v1.0.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cbd979818c5d3af3bd4201e04f12ad2b2a2cf2df027c463190ca7ec816f38c1a
+    notes: 'Mod ID: kegare.craftingex. Uses Forge.'
+  D2:
+    title: mcmod.info, from CraftingEX_1.7.10-v1.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de918af65947f9e257f662202972aa14bd008926b05ce8294e0509c03d9af02e
+    path: research/private/bundled/cbd979818c5d3af3/mcmod.info
+  B3:
+    title: Static inspection of CraftingEX_1.7.2-v1.0.5.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 606528e872c5949f9c4add331a59a72c144ad57fb631a2ab85d8f84acfc1a7b6
+    notes: 'Mod ID: kegare.craftingex. Uses Forge.'
+  D3:
+    title: mcmod.info, from CraftingEX_1.7.2-v1.0.5.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8e0ca640aea38f52d6604de60f48b19c27f8518b38761e31504ef781e72a993d
+    path: research/private/bundled/606528e872c5949f/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

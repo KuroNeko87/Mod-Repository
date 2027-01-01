@@ -1,0 +1,63 @@
+schema: 2
+id: computronics
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Computronics-1.7.10-1.5.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a2f1ab963f1008637e6c7830d04fff8722c20cb13426b94f4fd15e0092a79bd2
+    notes: 'Version in the code: 1.5.7. Mod ID: computronics. Declares: required-after:asielib@[0.4.2,);required-after:Forge@[10.13.2.1291,);after:ComputerCraft;after:OpenComputers@[1.5.11.25,);after:nedocomputers;before:OpenPeripheralCore@[1.1,);before:OpenPeripheralApi@.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Computronics-1.7.10-1.5.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f44613025fa51940e44f6a6dea4ce96afbe72ed6a71a140f2010d5a87dcf87e5
+    path: research/private/bundled/a2f1ab963f100863/mcmod.info
+  B2:
+    title: Static inspection of Computronics-1.7.10-1.6.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3492b99e109304c44ba193b92cf104e8d76681b458e02cdaec1249ab96228bd0
+    notes: 'Version in the code: 1.6.0. Mod ID: computronics. Declares: required-after:asielib@[0.4.5,);required-after:Forge@[10.13.2.1291,);after:ComputerCraft;after:OpenComputers@[1.5.18,);before:OpenPeripheralCore@[1.1,);before:OpenPeripheralApi@[3.2,);after:MineFactor.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from Computronics-1.7.10-1.6.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d548515e01c055732c0ab3000a1144a9e9168568c71bd13f6bb810d6bee42a4d
+    path: research/private/bundled/3492b99e109304c4/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

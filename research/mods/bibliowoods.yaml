@@ -1,0 +1,201 @@
+schema: 2
+id: bibliowoods
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of BiblioWoods[BiomesOPlenty][v1.3].zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 171ec86dc5fba5728a2c528f1ebf5d3e275fe60000256a8d587ebc0301e71c0f
+    notes: 'Version in the code: 1.3. Mod ID: BiblioWoodsBoP. Declares: after:BiblioCraft;after:BiomesOPlenty. Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from BiblioWoods[BiomesOPlenty][v1.3].zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 12e167359003eae3eaca16d577e5d753e9ca3f5f3f6f391dea3cc133f6ed5855
+    path: research/private/bundled/171ec86dc5fba572/mcmod.info
+  B2:
+    title: Static inspection of BiblioWoods[ExtraBiomesXL][v1.1].zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 54fbb8af47a3d33eaee3f3717599b38e6d4e9a3d90eadc1d95ea6e24d62efbd3
+    notes: 'Version in the code: 1.1. Mod ID: BiblioWoodsEBXL. Declares: after:BiblioCraft;after:ExtrabiomesXL.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from BiblioWoods[ExtraBiomesXL][v1.1].zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 50767b8de4d61b79559e159a6bf8c66155486fb303b10c75d887ccfed74db4da
+    path: research/private/bundled/54fbb8af47a3d33e/mcmod.info
+  B3:
+    title: Static inspection of BiblioWoods[Forestry][v1.3].zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 94e7cc1f62886f2fd786fe4e632444c13515c149e3d320f6b87158136dfc45f2
+    notes: 'Version in the code: 1.3. Mod ID: BiblioWoodsForestry. Declares: after:BiblioCraft;after:Forestry. Uses
+      Forge.'
+  D3:
+    title: mcmod.info, from BiblioWoods[Forestry][v1.3].zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 34dfbf576580e045edf9483a2dfd318b9fb0ae56b43082f9db8dab3e0e016f12
+    path: research/private/bundled/94e7cc1f62886f2f/mcmod.info
+  B4:
+    title: Static inspection of BiblioWoods[Highlands][v1.1].zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 75f15ca45f68fd64d555f28453aefa85413924fdbffbc2807dc8f15052c3a5b9
+    notes: 'Version in the code: 1.1. Mod ID: BiblioWoodsHighlands. Declares: after:BiblioCraft;after:Highlands.
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from BiblioWoods[Highlands][v1.1].zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b190a1d72175b0f590921b59bf486c88b595a6bfe75c52f775befa2f07b0c451
+    path: research/private/bundled/75f15ca45f68fd64/mcmod.info
+  B5:
+    title: Static inspection of BiblioWoods[Natura][v1.1].zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e13b215277e4e5043a4e012ebf59c6629da95bc7e32a846f7bdd47fa76bc4088
+    notes: 'Version in the code: 1.1. Mod ID: BiblioWoodsNatura. Declares: after:BiblioCraft;after:Natura. Uses
+      Forge.'
+  D5:
+    title: mcmod.info, from BiblioWoods[Natura][v1.1].zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a07ca3f01af66bd4ad3c8d4b586344f41a1a736db2b88ba7e93eb19b2470be4b
+    path: research/private/bundled/e13b215277e4e504/mcmod.info
+  B6:
+    title: Static inspection of BiblioWoods[BiomesOPlenty][v1.9].jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a354e4f6d8864347901fde09880a2b8ec6d914225955f025ad08560275a74f18
+    notes: 'Version in the code: 1.9. Mod ID: BiblioWoodsBoP. Declares: after:BiblioCraft;after:BiomesOPlenty. Uses
+      Forge.'
+  D6:
+    title: mcmod.info, from BiblioWoods[BiomesOPlenty][v1.9].jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0523aa8632b12f906e38adcd5957fd6737e3db3b208f2a5f98670dc391b4e684
+    path: research/private/bundled/a354e4f6d8864347/mcmod.info
+  B7:
+    title: Static inspection of BiblioWoods[Forestry][v1.7].jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5d2fc7dfe753698fcc0cf2e093c24c5ad08cfdd736ce06d69570eefc267e3ad1
+    notes: 'Version in the code: 1.7. Mod ID: BiblioWoodsForestry. Declares: after:BiblioCraft;after:Forestry. Uses
+      Forge.'
+  D7:
+    title: mcmod.info, from BiblioWoods[Forestry][v1.7].jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9010df7ef56c4cb6e691ea79140c72fa0fc608c674f189283fd4cf37aaf98bd4
+    path: research/private/bundled/5d2fc7dfe753698f/mcmod.info
+  B8:
+    title: Static inspection of BiblioWoods[Highlands][v1.4].jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: df2988f7631fb7943573c188000ec6454c6fa23e69bd540322c3088a61825894
+    notes: 'Version in the code: 1.4. Mod ID: BiblioWoodsHighlands. Declares: after:BiblioCraft;after:Highlands.
+      Uses Forge.'
+  D8:
+    title: mcmod.info, from BiblioWoods[Highlands][v1.4].jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f23636949ff54d0432072edb1d08681305445401cbc4077a619aa5c506c9c9a2
+    path: research/private/bundled/df2988f7631fb794/mcmod.info
+  B9:
+    title: Static inspection of BiblioWoods[Natura][v1.5].jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 81a825867251574690780b6d50807dbfe701c58f06bed67f05d2cdeb85cc99c9
+    notes: 'Version in the code: 1.5. Mod ID: BiblioWoodsNatura. Declares: after:BiblioCraft;after:Natura. Uses
+      Forge.'
+  D9:
+    title: mcmod.info, from BiblioWoods[Natura][v1.5].jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e4140cb4e700fedd02697097755b78350042c28310b3dc8e67885b35fd000f85
+    path: research/private/bundled/81a8258672515746/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

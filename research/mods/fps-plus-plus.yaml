@@ -1,0 +1,59 @@
+schema: 2
+id: fps-plus-plus
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.6.4.'
+  B1:
+    title: Static inspection of FPS++.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fb108a366d03e5dc5bce8b5cba3ad9b5367f0511e4d00e1042d270011e6484a9
+    notes: 'Not fully readable: __MACOSX/FPS++/._gk.class: bad magic.'
+  B2:
+    title: Static inspection of fpsplus.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a97e20dc5b39266e896335a27aaa82898bfa13ab8723cd9259a971c6bbb9a529
+    notes: 'Packed inside: .fpsplus/FpsPlus+1.5.2.zip, .fpsplus/FpsPlus+1.6.2.zip, .fpsplus/FpsPlus+1.6.4.zip, .fpsplus/FpsPlus1.5.2.ver.B.zip,
+      .fpsplus/FpsPlus1.5.2.ver.C.zip and more. Not fully readable: qh.class: bad magic.'
+  D1:
+    title: ReadMe.txt, from fpsplus.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 39b3c743b0a9c877b43e09c3b2ffc92fe288a4774cfd37163ef837a648a24c0c
+    path: research/private/bundled/a97e20dc5b39266e/.fpsplus/ReadMe.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

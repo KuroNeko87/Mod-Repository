@@ -1,0 +1,45 @@
+schema: 2
+id: herobrine
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of herobrine2.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: daaeeb2ac8da652323b621a06cacc8822a6738b5e5e6f9af5665790043f709ac
+    notes: 'Version text: 2.3. Uses ModLoader. Packed inside: herobrine2.3/herobrine2.0/herobrine2/EasyModInstaller.jar,
+      herobrine2.3/herobrine2.0/herobrine2/lib/appframework-1.0.3.jar, herobrine2.3/herobrine2.0/herobrine2/lib/swing-worker-1.1.jar.'
+  D1:
+    title: README!.txt, from herobrine2.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 356634aa942e6af3e55a79b2de6bf95048cf69e49a4fdc2be1f58ec0593c45f5
+    path: research/private/bundled/daaeeb2ac8da6523/herobrine2.3/herobrine2.0/herobrine2/README!.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

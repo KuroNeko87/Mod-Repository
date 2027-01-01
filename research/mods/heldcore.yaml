@@ -1,0 +1,61 @@
+schema: 2
+id: heldcore
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of HeldCore-1.6.4-01.03.03.00.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0735efd4d329539d9488b3e4d9c58d0e05181d2b0bd6b6eccb0ab494587ce661
+    notes: 'Version in the code: 01.03.03.00. Mod ID: HeldCore. Uses Forge.'
+  D1:
+    title: mcmod.info, from HeldCore-1.6.4-01.03.03.00.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: aaed5e11450eabeb911c579f5a0c58459db2ca4d04cd476792140447890553e5
+    path: research/private/bundled/0735efd4d329539d/mcmod.info
+  B2:
+    title: Static inspection of HeldCore-1.6.4-01.03.06.00.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a515d7d70272c671118661814a38c799b2be632b5159d50aef22850aab59efcc
+    notes: 'Mod ID: HeldCore. Uses Forge.'
+  D2:
+    title: mcmod.info, from HeldCore-1.6.4-01.03.06.00.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a3244f175932b09c280bea2db7268c600980e926947d7e9bcac31bb3e6d05bda
+    path: research/private/bundled/a515d7d70272c671/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

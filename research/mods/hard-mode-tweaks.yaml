@@ -1,0 +1,44 @@
+schema: 2
+id: hard-mode-tweaks
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of hardmodetweaks-1.1.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d59dab852053417127f1993fdbc23b6e45bd19be046d273963d438c3960a0296
+    notes: 'Version in the code: 1.1.4. Mod ID: hardmodetweaks|main. Declares: required-after:Forge@[10.13.1.1219,).
+      Uses Forge. Packed inside: libs/h3nt-asmtweaks-1.0.2.jar, libs/h3nt-mappings-1.0.1.jar.'
+  D1:
+    title: mcmod.info, from hardmodetweaks-1.1.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2908f7a745dfc8eb12996bc0dcd6325b5ff97f99de5611ffa1f370211b4acc90
+    path: research/private/bundled/d59dab8520534171/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

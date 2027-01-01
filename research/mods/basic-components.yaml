@@ -1,0 +1,43 @@
+schema: 2
+id: basic-components
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of BasicComponents_v1.2.6.339.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3ab4bd1c93ee3b5015199b9c86c46cd53c8a7d5b8b672560bf214ae44fa218f8
+    notes: 'Version in the code: 1.2.6. Mod ID: BasicComponents. Uses Forge.'
+  D1:
+    title: mcmod.info, from BasicComponents_v1.2.6.339.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3e97eed2b082d465bf76e0386ca0e1dba4425ffbcfd89c6a8f0efac001439b3e
+    path: research/private/bundled/3ab4bd1c93ee3b50/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

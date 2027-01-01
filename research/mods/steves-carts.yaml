@@ -55,10 +55,120 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of Steves Carts 1.5.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 273bcb544ca2553fe28a40d81c8104b9c2c71ee5059a8d7fae78b7bf79e56040
+    notes: 'Version text: 1.5.0. Mod ID: mod_stevescarts. Uses ModLoader and Forge.'
+  D3:
+    title: mcmod.info, from Steves Carts 1.5.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9afef90fcfdb8d475e95f194223a5f0222cb75cf8cc1111a788f15d2000cf2f8
+    path: research/private/bundled/273bcb544ca2553f/mcmod.info
+  B4:
+    title: Static inspection of StevesCarts.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 51ceba8ad7c3f043bf87f8dd4c2678b96e5d047af6271b11e75011f29afb03e9
+    notes: 'Version in the code: 2.0.0.dev. Mod ID: StevesCarts. Uses Forge.'
+  B5:
+    title: Static inspection of StevesCarts2.0.0.a120.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8dbbd869d1c1aef277642afd45c38e6ffe4cfabbe2d06595b8e7ad315e1acce6
+    notes: 'Version in the code: 2.0.0.a120. Mod ID: StevesCarts. Uses Forge.'
+  B6:
+    title: Static inspection of StevesCarts2.0.0.b10.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d482e6003c392677d44f8603d733352eb9dff4ed1082ad80b4b34a7c64c41d91
+    notes: 'Version in the code: 2.0.0.b10. Mod ID: StevesCarts. Uses Forge.'
+  B7:
+    title: Static inspection of StevesCarts2.0.0.b11.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d099bcaa633b7261185c99d11078bcf67373f4321f0c0f507ea8a5e7d2a54743
+    notes: 'Version in the code: 2.0.0.b11. Mod ID: StevesCarts. Uses Forge.'
+  B8:
+    title: Static inspection of StevesCarts2.0.0.b18.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a59a4003f162c10058206f0fd5ec05e4d1030e8fbda230f6f0b42db703c16371
+    notes: 'Version in the code: 2.0.0.b18. Mod ID: StevesCarts. Uses Forge.'
+  D4:
+    title: mcmod.info, from StevesCarts2.0.0.b18.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4417d3c7db78eea2b46f5e20d56191bd93594bb5e94514055817b120b2bce131
+    path: research/private/bundled/a59a4003f162c100/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

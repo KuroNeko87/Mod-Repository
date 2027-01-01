@@ -1,0 +1,44 @@
+schema: 2
+id: tubes
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of Tubes-1.6.4-2.0.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7f569981a2ed22e9e69cae132f9b3bb9f2d0ab88c3cad86d6addac8fc7050ff7
+    notes: 'Version in the code: 2.0.3. Mod ID: Tubes. Declares: required-after:Forge; required-after:ForgeMultipart@(,1.0.0.238),(1.0.0.245,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Tubes-1.6.4-2.0.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 51e70d6b61fb4a885cbe81d60f7feb4be0ee89cdadcbac5c2ae716a030cb08d8
+    path: research/private/bundled/7f569981a2ed22e9/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

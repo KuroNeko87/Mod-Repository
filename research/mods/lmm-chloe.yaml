@@ -1,0 +1,90 @@
+schema: 2
+id: lmm-chloe
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.7.10.'
+  B1:
+    title: Static inspection of littleMaidMob-Chloe-147v0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a79b8ac7e77d5ea202cf163a6e36fcc80c73002da68da8926f7eed052986e70e
+    notes: No descriptive text found.
+  B2:
+    title: Static inspection of littleMaidMob-Chloe-152v0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f16518c4ffbee41ff12e1c1af9b4d9a73553d4ccd6f272ef04c5bb7dbf6f628b
+    notes: No descriptive text found.
+  B3:
+    title: Static inspection of littleMaidMob-Chloe2-edit.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d2527d60a9f76d60f87c0fa9e56dff389a6805596a0b08ce43781ac4355a9c0a
+    notes: No code; images, sounds or data only.
+  B4:
+    title: Static inspection of littleMaidMob-im@stex-Chloe2-162.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 69054c0b09b70a23f1742b1c769a892790b45528bdf2647da4462955d514bf01
+    notes: No code; images, sounds or data only.
+  D1:
+    title: readme.txt, from littleMaidMob-im@stex-Chloe2-162.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b527e946bea890c0e733aa67bf0f1057aca3939a196081dd7e834f0afa2e0dd5
+    path: research/private/bundled/69054c0b09b70a23/omake/readme.txt
+  D2:
+    title: readme.txt, from littleMaidMob-im@stex-Chloe2-162.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 56e35f251476316753f9b15ab2086ef6d9a79d0045015626c3a9c4a2874ddc70
+    path: research/private/bundled/69054c0b09b70a23/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

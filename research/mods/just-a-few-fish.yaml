@@ -1,0 +1,61 @@
+schema: 2
+id: just-a-few-fish
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of JustAFewFish-1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 460c7662e2ca1af9a9353990b1409bbefeb1b246b1290884342ebee4d0f77cc3
+    notes: 'Version in the code: 1.1. Mod ID: jaff. Uses Forge.'
+  D1:
+    title: mcmod.info, from JustAFewFish-1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 23c768097b075c0bfe2dd0caed8e4f9092a36602da2db59fbb0b96592fc22f9f
+    path: research/private/bundled/460c7662e2ca1af9/mcmod.info
+  B2:
+    title: Static inspection of JustAFewFish-1.4.2_for_1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8163d28c7ec49ac2492a4c29aa469fc36fedf4dced5d42d46b19c7464c60c8a0
+    notes: 'Version in the code: 1.4.2_for_1.7.10. Mod ID: jaff. Uses Forge.'
+  D2:
+    title: mcmod.info, from JustAFewFish-1.4.2_for_1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 48dab7b5378a387529ed3542dcd465b5a818f450affddef12a5ef2ccd21c9a07
+    path: research/private/bundled/8163d28c7ec49ac2/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

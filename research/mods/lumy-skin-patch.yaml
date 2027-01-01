@@ -1,0 +1,125 @@
+schema: 2
+id: lumy-skin-patch
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.6.4.'
+  B1:
+    title: Static inspection of LumySkinPatch-for-MC-1.2.5-1.0.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d6425e30a12e0680c4c387ffa32ca13387d0be1123139647b0c4b763a36e1419
+    notes: 'Version text: 1.0.10. Mod ID: mod_LumySkinPatch. Uses ModLoader.'
+  D1:
+    title: mcmod.info, from LumySkinPatch-for-MC-1.2.5-1.0.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 786202a8de40e89f1d726d0344f6e6dd2b29bff35dd1a5b152ff477cc197fc90
+    path: research/private/bundled/d6425e30a12e0680/mcmod.info
+  B2:
+    title: Static inspection of LumySkinPatch-for-MC-1.2.5-1.0.11.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ecee73da00568604da86a782b22d81242caca82acb2477379fd58b61fc78b9d4
+    notes: 'Version text: 1.0.11. Mod ID: mod_LumySkinPatch. Uses ModLoader.'
+  D2:
+    title: mcmod.info, from LumySkinPatch-for-MC-1.2.5-1.0.11.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a6a2e49c4c09e1456d2663ec089239d7d608019c653806dabb270ddb8243fb46
+    path: research/private/bundled/ecee73da00568604/mcmod.info
+  B3:
+    title: Static inspection of LumySkinPatch-for-MC-1.2.5-1.0.12.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 56837d5a0fc62acdf7a3e1e91f018438dca88104e7a53a6770f184a82b758180
+    notes: 'Version text: 1.0.12. Mod ID: mod_LumySkinPatch. Uses ModLoader.'
+  D3:
+    title: mcmod.info, from LumySkinPatch-for-MC-1.2.5-1.0.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1f149e35141697498524831d5950a7a65f49ec4f292e15a7efb0b351c7c7f078
+    path: research/private/bundled/56837d5a0fc62acd/mcmod.info
+  B4:
+    title: Static inspection of LumySkinPatch-1.0.13.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9887daa04b3ce1b091fb6031db78e6f861bef2503b20c43e008220e2036720f0
+    notes: 'Mod ID: LumySkinPatch.'
+  D4:
+    title: mcmod.info, from LumySkinPatch-1.0.13.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5bba456080a2ad40144bff90d3c0afe3009e89e8ab464f8e7e50f3b1b2f7b898
+    path: research/private/bundled/9887daa04b3ce1b0/mcmod.info
+  B5:
+    title: Static inspection of LumySkinPatch-1.0.12.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3df0a369a2c020827433e5fb6c642e3e32ff4f70a3ae5caeb1a147f6cd173f3f
+    notes: 'Mod ID: LumySkinPatch.'
+  D5:
+    title: mcmod.info, from LumySkinPatch-1.0.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8791bf9687a1e77d563ab00f0f89495668849d30c00903d10e1c5c20a5da276f
+    path: research/private/bundled/3df0a369a2c02082/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

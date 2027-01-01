@@ -1,0 +1,63 @@
+schema: 2
+id: blood-arsenal
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of BloodArsenal-1.7.10-1.2-4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2bc0573e1bfb78f1ab4a25bd68fc1313c6b708b9c313983cbd6bbe808057037c
+    notes: 'Version in the code: 1.2-4. Mod ID: BloodArsenal. Declares: required-after:AWWayofTime;after:NotEnoughItems;after:Baubles;after:guideapi;after:TConstruct;after:Waila;after:ForbiddenMagic.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from BloodArsenal-1.7.10-1.2-4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: cc19935edcdf353ec8c18927a807f284943a4fbbba767851befc69d28c5a9818
+    path: research/private/bundled/2bc0573e1bfb78f1/mcmod.info
+  B2:
+    title: Static inspection of BloodArsenal-1.7.10-1.2-5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fe65c9a59ee1a4395f9372df3d373996f73b0dce70643b1eff5f7c3854d20444
+    notes: 'Version in the code: 1.2-5. Mod ID: BloodArsenal. Declares: required-after:AWWayofTime;after:NotEnoughItems;after:Baubles;after:guideapi;after:TConstruct;after:Waila;after:ForbiddenMagic.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from BloodArsenal-1.7.10-1.2-5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a24933be5f75e89fc065815386c9c74c3bc5f9f2f16f62329f816a0ee34846f8
+    path: research/private/bundled/fe65c9a59ee1a439/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

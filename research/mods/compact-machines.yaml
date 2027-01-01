@@ -1,0 +1,63 @@
+schema: 2
+id: compact-machines
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of compactmachines-1.7.10-1.20.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 73330145c441ff79ca212ee6052601702c154b6a73c89da4df4d530dae1a443c
+    notes: 'Version in the code: 1.7.10-1.20. Mod ID: CompactMachines. Declares: after:appliedenergistics2;after:ProjRed|Transmission;after:OpenComputers;after:Waila;after:Botania;after:LookingGlass;.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from compactmachines-1.7.10-1.20.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9379d4bdb1a231e39435829883f29c845e52b08bd0ad00234c8c9bae4fc91501
+    path: research/private/bundled/73330145c441ff79/mcmod.info
+  B2:
+    title: Static inspection of compactmachines-1.7.10-1.21.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b1dca751d54932c5ff4dea203a13114107a21c137eb9ea7c18a15b61c3b8b056
+    notes: 'Version in the code: 1.7.10-1.21. Mod ID: CompactMachines. Declares: after:appliedenergistics2;after:ProjRed|Transmission;after:OpenComputers;after:Waila;after:Botania;after:LookingGlass;after:Thaumcraft;after:PneumaticCraft;.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from compactmachines-1.7.10-1.21.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 07774db959ca6110b91885aee4a8ad7f487eeea22d76b4db2e698dd415aadfb4
+    path: research/private/bundled/b1dca751d54932c5/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

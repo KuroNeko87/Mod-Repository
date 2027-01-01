@@ -1,0 +1,44 @@
+schema: 2
+id: flatlands-extension
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of 1.2.5-flatlands-extension-v1.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d4979bb871344ab4d9c31df2442f70de671bf03b6287575a7ce76bbbe7c51b4e
+    notes: 'Version text: 1.2.5. Uses ModLoader. Contains Minecraft classes agb, aly, an, rs, yg.'
+  D1:
+    title: readme.txt, from 1.2.5-flatlands-extension-v1.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7ec36225aeddb4fe84df920cd0efc8dfa997f5d3fe9d0fc371459be2f36499d2
+    path: research/private/bundled/d4979bb871344ab4/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

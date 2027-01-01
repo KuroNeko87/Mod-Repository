@@ -1,0 +1,81 @@
+schema: 2
+id: modloadermp
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of ModLoaderMP 1.2.5 v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 493be83295687720978dda7ae449913e618605c711f3d1b508d3df4df2ec4962
+    notes: 'Version text: 1.2.5v1. Uses ModLoader. Contains Minecraft classes adl, amg, dw.'
+  B2:
+    title: Static inspection of ModLoaderMP Server 1.2.5 v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7cd89ee3d4839c03d621e2308a21bae0c824d1f408a055f16d1ce0cd7d6f198e
+    notes: Uses ModLoader. Contains Minecraft classes abb, abj, hu, jj, mm, mp, net/minecraft/server/MinecraftServer,
+      tr, uq, xa, xk, zz.
+  B3:
+    title: Static inspection of modloadermp-1.2.5Client.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 14ad97cb621d72ce1fb060bebb0b47e3aea217d934890fbb831765c6c3261a77
+    notes: 'Version text: 1.2.5v1. Uses ModLoader.'
+  B4:
+    title: Static inspection of modloadermp-1.2.5Server.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d54e86c401450784285888c6b3c7b2c383345d12ddd75b39e627194d9b1976ac
+    notes: Uses ModLoader.
+  mc:
+    title: 'MCArchive: modloadermp'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/modloadermp
+    group: mcarchive
+  mr:
+    title: 'Modrinth: ModLoaderMP'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/modloadermp
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

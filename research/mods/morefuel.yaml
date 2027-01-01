@@ -1,0 +1,44 @@
+schema: 2
+id: morefuel
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of mod_moreFuel.1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f728876e1508e3dba57be7621cb7d89f2939e66eff8097b9df6a3e88a2b3b90e
+    notes: 'Version text: 1.2.5. Uses ModLoader.'
+  B2:
+    title: Static inspection of mod_moreFuel.1.2.5_server.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bb0ba83257c0e284c93f43cf73808252661f378c819d1418d484bad7781287fe
+    notes: Contains Minecraft classes tr.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

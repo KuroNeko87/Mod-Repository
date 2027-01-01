@@ -1,0 +1,90 @@
+schema: 2
+id: nei-mystcraft-plugin
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4.'
+  B1:
+    title: Static inspection of MystNEI-Plugin-1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3d5d2304e44fb4f8b36f223e979eece63c4be61ed1feac32fa07a2ee054406b0
+    notes: 'Version in the code: 1.1. Mod ID: NEI-Mystcraft-Plugin. Declares: after:*. Uses Forge.'
+  D1:
+    title: mcmod.info, from MystNEI-Plugin-1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e8d79eb1a7cb3cb9d5f3ca3bc86afc4d9263fa3110e9078d724af20cec72dff3
+    path: research/private/bundled/3d5d2304e44fb4f8/mcmod.info
+  B2:
+    title: Static inspection of MystNEI-Plugin-1.04.02.03.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5dbd8ea922ae37906f6d202b9bc88650aa3865cf1a40ebf57f6d5f2fb5411c87
+    notes: 'Version in the code: 1.04.02.03. Mod ID: NEI-Mystcraft-Plugin. Declares: after:*. Uses Forge. Contains
+      Minecraft classes net/minecraft/client/renderer/RenderBlocks.'
+  D2:
+    title: mcmod.info, from MystNEI-Plugin-1.04.02.03.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e9852ca2d56f7d71ea3d4bccdca59eb2a3a12d9f47270feefeede44f40ef504a
+    path: research/private/bundled/5dbd8ea922ae3790/mcmod.info
+  B3:
+    title: Static inspection of MystNEI-Plugin-1.6.4-01.05.01.00.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 794ed38becd75086896d0bd12c02a2907c6a214a1b461b9b9c3bfc7cf0c071ea
+    notes: 'Version in the code: 01.05.01.00. Mod ID: NEI-Mystcraft-Plugin. Declares: after:*. Uses Forge.'
+  D3:
+    title: mcmod.info, from MystNEI-Plugin-1.6.4-01.05.01.00.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c525558a7f833e3b255078dc775456879d88431df1d3a9249f38065119ef2a88
+    path: research/private/bundled/794ed38becd75086/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

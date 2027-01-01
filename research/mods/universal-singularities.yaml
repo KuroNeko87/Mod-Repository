@@ -1,0 +1,63 @@
+schema: 2
+id: universal-singularities
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Universal Singularities [Version 2].jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 72a69fc61732b1fa53e83dfbafd64978f2ea04113283d3b53ba03b359ee135f4
+    notes: 'Version in the code: 1.7.10-2. Mod ID: universalsingularities. Declares: required-after:Avaritia. Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from Universal Singularities [Version 2].jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e4afe10c473b0074d483fdf9db92687be3d0a440366ee5c4733a81c79de9de08
+    path: research/private/bundled/72a69fc61732b1fa/mcmod.info
+  B2:
+    title: Static inspection of Universal Singularities [Version 8]-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8312c07fa693178e49a3fd9ba4cdfc726b69ac2acc3b20b7c34bf30216ebced6
+    notes: 'Version in the code: 1.7.10-8.0. Mod ID: universalsingularities. Declares: required-after:Avaritia.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from Universal Singularities [Version 8]-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0295ea5447aa46a9c127c1e2773ba741d1ca7c661e64bebb439b84e695d909ed
+    path: research/private/bundled/8312c07fa693178e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

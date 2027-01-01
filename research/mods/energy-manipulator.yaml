@@ -1,0 +1,52 @@
+schema: 2
+id: energy-manipulator
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of EM1.6.4 1.1.8.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ff718f1dc3c7f44e8086c9fc8dfb7ef425ccd9cabe1dc8228c0fdbe822e6efed
+    notes: 'Version in the code: 1.1.8. Mod ID: EnergyManipulator. Uses Forge.'
+  D1:
+    title: COPYING, from EM1.6.4 1.1.8.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b3d1eae7f524fc9ddd48562a4652efd2bcd848e38b03f05e388bcce943e73df2
+    path: research/private/bundled/ff718f1dc3c7f44e/COPYING
+  D2:
+    title: mcmod.info, from EM1.6.4 1.1.8.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 40a6456cdd2747ce06b34ae4a824d9503bc9b1a8e6f1d25b23e655a2c8139325
+    path: research/private/bundled/ff718f1dc3c7f44e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

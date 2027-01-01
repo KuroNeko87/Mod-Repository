@@ -1,0 +1,43 @@
+schema: 2
+id: grinder
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of AttachableGrinder2.0.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 91af6ff93a31951c244cf57a8d12b73b9a1852919fce75fae20566ea5e615cff
+    notes: 'Version in the code: 2.0.0. Mod ID: Grinder. Declares: required-after:iChunUtil@[2.0.0,). Uses Forge.'
+  D1:
+    title: mcmod.info, from AttachableGrinder2.0.0.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5c806821fc026e2fea07b5afb1e62adc994eb35009e07834ab4b3b48b0cd51e7
+    path: research/private/bundled/91af6ff93a31951c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

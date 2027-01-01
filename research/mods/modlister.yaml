@@ -1,0 +1,43 @@
+schema: 2
+id: modlister
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ModLister-1.7.10-1.0.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8533b62628824309502c30398683ba3f547c2219e496927d566fede5e6fd34d3
+    notes: 'Version in the code: 1.7.10-1.0.4. Mod ID: ModLister. Uses Forge.'
+  D1:
+    title: mcmod.info, from ModLister-1.7.10-1.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4cb77863de220c9c857fc20547c5eec16f277f9ac109dcb6bb91aedbc44b3aec
+    path: research/private/bundled/8533b62628824309/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

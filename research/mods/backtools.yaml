@@ -1,0 +1,85 @@
+schema: 2
+id: backtools
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of files^BackTools1.4.6v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dff35b2e7dff4677076593290862ca81c886d08cae4f4c6a06222f4237408eb5
+    notes: 'Version text: 1.4.6v1. Uses ModLoader.'
+  B2:
+    title: Static inspection of BackTools1.5.2v1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e68ed7206a31cca773a29348a95fda18596b136dbaec00e40cdf2de236b2f5ff
+    notes: 'Version text: 1.5.2v1. Uses ModLoader.'
+  B3:
+    title: Static inspection of BackTools2.0.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cca59e5c61dba230a64776a3d26d1cbb79834464d9babc6e18efa90e50245d11
+    notes: 'Version in the code: 2.0.1. Mod ID: BackTools. Declares: required-after:iChunUtil@[2.2.0,). Uses Forge.'
+  B4:
+    title: Static inspection of BackTools-4.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 85faa2ce2e0108883c8ea717f7c2c626fd5c84a63294b7695167e34cabb6f48c
+    notes: 'Version in the code: 4.0.0. Mod ID: BackTools. Declares: required-after:iChunUtil@[4.0.0,). Uses Forge.'
+  D1:
+    title: mcmod.info, from BackTools-4.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4a56ec01ae7ce4d4cf53c415171c774b080f43ec9433750e68c3be6b50c89f94
+    path: research/private/bundled/85faa2ce2e010888/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

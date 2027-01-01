@@ -1,0 +1,61 @@
+schema: 2
+id: in-game-wiki-mod
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of IGW-Mod-1.7.10-1.1.11-32-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c66d6729222b9c6b56cad93bf9be6f286e636c6792db0621bef5b7ca6b093045
+    notes: 'Mod ID: IGWMod. Uses Forge.'
+  D1:
+    title: mcmod.info, from IGW-Mod-1.7.10-1.1.11-32-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 940da646f88f7bacdb6d21ffb59a7d0d992c325b7b2b258647e24a98670371ee
+    path: research/private/bundled/c66d6729222b9c6b/mcmod.info
+  B2:
+    title: Static inspection of IGW-Mod-1.7.10-1.1.12-34-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5eecbb63c03f454a604da0d0d5f3090054a4d2c160746cb40bc6ba7e0cf3cb60
+    notes: 'Mod ID: IGWMod. Uses Forge.'
+  D2:
+    title: mcmod.info, from IGW-Mod-1.7.10-1.1.12-34-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ef4bd3321b0af512c2f73ebc522fb579911348211f5e18fc530da48157502efc
+    path: research/private/bundled/5eecbb63c03f454a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

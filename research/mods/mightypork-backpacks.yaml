@@ -1,0 +1,44 @@
+schema: 2
+id: mightypork-backpacks
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Backpack_CLIENT_1-2-5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2e9d5379080a84d03f4aee6f54bf25394877e59292a5db3c886ed5473801d421
+    notes: 'Version text: 1.2.3_v2-3. Uses ModLoader.'
+  B2:
+    title: Static inspection of Backpack_SERVER_1-2-5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7250755d759db0581bb0b295a15992eb36ce963b6441f41d3e2a6218429ded99
+    notes: 'Version text: 1.2.3_v2-3. Uses ModLoader.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

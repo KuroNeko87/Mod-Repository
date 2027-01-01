@@ -1,0 +1,52 @@
+schema: 2
+id: forge-essentials-client-addon
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of forgeessentials-1.7.10-7.5.1-client.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0a03505360fb6b6fe589733e3462e466b0f7f2bd1f9a052023d347dfe99ab600
+    notes: 'Mod ID: ForgeEssentialsClient. Declares: required-after:Forge@[10.13.4.1558,). Uses Forge.'
+  D1:
+    title: mcmod.info, from forgeessentials-1.7.10-7.5.1-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: db36c67ac9ec6fac1371593fbaf91fe442301d3ef2876f7e47cd0e944fb8b655
+    path: research/private/bundled/0a03505360fb6b6f/mcmod.info
+  D2:
+    title: LICENSE.txt, from forgeessentials-1.7.10-7.5.1-client.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1969da35a4ec9d24f82280fe693d656d890ad61a8b477144e8184d0969463b08
+    path: research/private/bundled/0a03505360fb6b6f/LICENSE.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,53 @@
+schema: 2
+id: seus
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of SEUS_v08_Lite_shaderpack.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 50871feb93531926e7705e34514e547003cb695f040be29f0c66b609a551773a
+    notes: No code; images, sounds or data only.
+  B2:
+    title: Static inspection of Sonic Ethers Unbelievable Shaders v08 1.2.4 and 1.2.5 (Windows).zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3ada1e3c31afc973f49450b43c36958fdff2b0ed40a1f90a1f41d9fd74310f0e
+    notes: 'Packed inside: Sonic Ether''s Unbelievable Shaders v08 (Windows)/nitrous.jar.'
+  D1:
+    title: Readme.txt, from Sonic Ethers Unbelievable Shaders v08 1.2.4 and 1.2.5 (Windows).zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1499317fca2f970f1760b83c0c4f841b9501bee2a2114ff2c04cbf299a26a97e
+    path: research/private/bundled/3ada1e3c31afc973/Sonic Ether's Unbelievable Shaders v08 (Windows)/Readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

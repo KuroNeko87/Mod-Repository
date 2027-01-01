@@ -1,0 +1,36 @@
+schema: 2
+id: armory-weaponry
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Armory-Weaponry-1.0.0-20.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 28c58b4a7b42e2703813dbcaa6f8bcc3a0531230eb37ee51bab52b7fdee0d11f
+    notes: 'Mod ID: Armory-Weaponry. Declares: required-after:Forge@[10.13,);required-after:Mantle;after:ForgeMultipart;required-after:TConstruct;required-after:Armory@[1.1,);after:Armory-World.
+      Uses Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

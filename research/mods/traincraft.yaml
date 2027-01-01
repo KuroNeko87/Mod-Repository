@@ -1,0 +1,130 @@
+schema: 2
+id: traincraft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Traincraft-3.1.13_030.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c568905a9514dbc69e10d94bc86522e8e525db1607e465dbdc19ea576e7ed85b
+    notes: 'Version in the code: 3.1.13_030. Mod ID: TC. Uses ModLoader and Forge.'
+  D1:
+    title: mcmod.info, from Traincraft-3.1.13_030.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e6be87c8976e679f032bb76934746d657ad0011aa6a40a597a581fafef75d934
+    path: research/private/bundled/c568905a9514dbc6/mcmod.info
+  B2:
+    title: Static inspection of traincraft-4.0.1_002.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a02c5887de7732ca8b73b6753d0dade71fe557a2713f1a71d32b470b9622c250
+    notes: 'Version in the code: 4.0.1_002. Mod ID: TC. Uses Forge.'
+  D2:
+    title: mcmod.info, from traincraft-4.0.1_002.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0226dc5e1af50f0f1f7f5ab34640b196207679f3094430bbb74eb41759dde56e
+    path: research/private/bundled/a02c5887de7732ca/mcmod.info
+  B3:
+    title: Static inspection of traincraft-4.2.1_011.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fc56cabec254ac3042664294f295cf4a86e25210cd98599c0ccd43a6fa49de5b
+    notes: 'Version in the code: 4.2.1_012. Mod ID: TC. Uses Forge.'
+  D3:
+    title: mcmod.info, from traincraft-4.2.1_011.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8d000a34f9a718d1521c1db71ce09b54c16cf3e65438f1ddbf8171ad1757f569
+    path: research/private/bundled/fc56cabec254ac30/mcmod.info
+  B4:
+    title: Static inspection of TrainCraft-4.3.0_002.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a42de653c08144161abadc729d816970221cd0c970f35c3e91d4a96aa548c4de
+    notes: 'Version in the code: 4.3.0_002. Mod ID: tc. Uses Forge.'
+  D4:
+    title: mcmod.info, from TrainCraft-4.3.0_002.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b35982e1b5201fd5bbe8505f489c627b9c85ef803db7da559f85aee9a251e918
+    path: research/private/bundled/a42de653c0814416/mcmod.info
+  B5:
+    title: Static inspection of Traincraft-4.3.0_003.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a4525e0a7255f3619481edc66fb13f8cb073ecc331b5f657e2da12aaf1b6808e
+    notes: 'Version in the code: 4.3.0_003. Mod ID: tc. Uses Forge.'
+  D5:
+    title: mcmod.info, from Traincraft-4.3.0_003.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 02c042aae94a17bd8952f40bc7ba86e3c40964fa474eb7616b51641e05f84b24
+    path: research/private/bundled/a4525e0a7255f361/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

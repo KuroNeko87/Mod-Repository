@@ -1,0 +1,60 @@
+schema: 2
+id: miscperipherals
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7, 1.5.2.'
+  B1:
+    title: Static inspection of miscperipherals-3.1c.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 76d6c7cc09a285f7b4855b9a187bda70cef4f16f937f1931afecf05a3ac812ce
+    notes: 'Version in the code: 3.1. Mod ID: MiscPeripherals. Declares: required-after:ComputerCraft;required-after:CCTurtle;after:GregTech_Addon.
+      Uses Forge.'
+  B2:
+    title: Static inspection of miscperipherals-3.3e.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e00bcc5921adcdf1661673aa0c794d905ae567f42c228b8a060d4e1d2f37bcf1
+    notes: 'Version in the code: 3.3. Mod ID: MiscPeripherals. Declares: required-after:ComputerCraft;required-after:CCTurtle;after:GregTech_Addon.
+      Uses Forge.'
+  mr:
+    title: 'Modrinth: MiscPeripherals'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/miscperipherals
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

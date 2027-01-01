@@ -1,0 +1,62 @@
+schema: 2
+id: wedge
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of wedge_v0.3.0_mc125.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e79104665223ec7ba0adb032e96982823724ec924237e14a182e9db54aadde0a
+    notes: 'Version text: 0.1. Uses ModLoader. Contains Minecraft classes ms.'
+  D1:
+    title: readme.txt, from wedge_v0.3.0_mc125.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b0ee8657d96a28aea12a64c46f76368e9b6e460f7812a51c52fb568564a8b08b
+    path: research/private/bundled/e79104665223ec7b/readme.txt
+  B2:
+    title: Static inspection of wedgemp_v0.3.0_mc125.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f85434af168c4d7626669ea2bf09ee36e9dc985caa7f24886f3d8c8b040964c3
+    notes: 'Version text: 0.1. Uses ModLoader. Contains Minecraft classes sl. Packed inside: wedgemp0.3.0_mc125_jardata.zip.'
+  D2:
+    title: readme.txt, from wedgemp_v0.3.0_mc125.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6e72a3150bab11623e6942bb551eb3176abf2c6e7f03a5a941a1db70c56c2ced
+    path: research/private/bundled/f85434af168c4d76/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

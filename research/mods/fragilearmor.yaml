@@ -1,0 +1,44 @@
+schema: 2
+id: fragilearmor
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of fragileArmor-1_4_7-1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e3114c5abf360af218a1ac51dd1e14a9f425c34c4b2285d6db9173278e1ee94d
+    notes: 'Version text: 1.4.7-1. Uses ModLoader.'
+  D1:
+    title: readme.txt, from fragileArmor-1_4_7-1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: baaeda2524903736ada681e203edc67a8a1d7390443bfc0120c72301e3622441
+    path: research/private/bundled/e3114c5abf360af2/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

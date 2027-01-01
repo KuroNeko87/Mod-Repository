@@ -29,10 +29,190 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/minefactory-reloaded?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of MineFactoryReloaded_Client_1.5.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8feaf3d68db1fb0fc88654bd956a07b456b8670ec5b3a2ae7919003ac54ea09c
+    notes: Uses ModLoader and Forge.
+  B3:
+    title: Static inspection of MineFactoryReloaded_Server_1.5.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 79d2182dd09262697e4236ff5ef3e6924871b8921994ad808b6cae15be905d8a
+    notes: Uses ModLoader and Forge.
+  B4:
+    title: Static inspection of MineFactoryReloaded.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1ebe360d30ea10592d6a7eb4871a2d6e47ea6dcdadb77c15fbf888d05d26d5bc
+    notes: 'Version in the code: 1.4.6R2.3.2. Mod ID: MFReloaded. Declares: after:BuildCraft|Core;after:BuildCraft|Factory;after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Transport;after:IC2;required-after:PowerCrystalsCore.
+      Uses Forge.'
+  B5:
+    title: Static inspection of MineFactoryReloaded-2.6.4-975.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 66da03564dce5fda1747e360974d965501ff2f15146e2b84f44a5a67a4b39aa7
+    notes: 'Version in the code: 1.5.1R2.6.4. Mod ID: MineFactoryReloaded. Declares: after:BuildCraft|Core;after:BuildCraft|Factory;after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Transport;after:IC2;required-after:PowerCrystalsCore.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from MineFactoryReloaded-2.6.4-975.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 73f2ca12136fec59f972ef465627dcdee5b05e2d127cfd33b62ea599c41664a2
+    path: research/private/bundled/66da03564dce5fda/mcmod.info
+  B6:
+    title: Static inspection of MineFactoryReloaded-2.7.9-final.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4802060cecf4354c11b8b459502bbb61230f82c99fa6265503b3c177d67fae93
+    notes: 'Version in the code: 1.6.4R2.7.9. Mod ID: MineFactoryReloaded. Declares: required-after:Forge@[9.11.1.953,);required-after:PowerCrystalsCore@[1.1.8,);after:BuildCraft|Core;after:BuildCraft|Factory;after:BuildCraft|Energy;after:BuildCraft|Builders;after:BuildCraft|Transport.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from MineFactoryReloaded-2.7.9-final.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d079b553c61dac68b0244871c01f4c8825b11b5f5b85a27af64af12c59ab1c3
+    path: research/private/bundled/4802060cecf4354c/mcmod.info
+  B7:
+    title: Static inspection of MineFactoryReloaded-[1.7.10]2.8.0-104.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 50b9df8c41ce1298446cadf0fc2492b58f4ffde251285a167d788ca6826fba0c
+    notes: 'Version in the code: 1.7.10R2.8.0. Mod ID: MineFactoryReloaded. Declares: required-after:FML@[7.10.0.1217,7.11);required-after:Forge@[10.13.1.1217,10.14);;required-after:CoFHCore@[1.7.10R3.0.1,).
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from MineFactoryReloaded-[1.7.10]2.8.0-104.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: af494b30750557e147dd648eaf0c5cf1192d1238eab3741ce15701f330bc2030
+    path: research/private/bundled/50b9df8c41ce1298/mcmod.info
+  B8:
+    title: Static inspection of MineFactoryReloaded-[1.7.10]2.8.0RC8-86.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b16aaea05c6b46e9a005d327d2bb3831042f639205cb4ca8ee33c9f3add15615
+    notes: 'Version in the code: 1.7.10R2.8.0RC8. Mod ID: MineFactoryReloaded. Declares: required-after:FML@[7.10.0.1217,7.11);required-after:Forge@[10.13.1.1217,10.14);;required-after:CoFHCore@[1.7.10R3.0.0RC5,).
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from MineFactoryReloaded-[1.7.10]2.8.0RC8-86.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8a21065ec630a377ee6c57cf423211007824aa6019b555e20645a616228a59e1
+    path: research/private/bundled/b16aaea05c6b46e9/mcmod.info
+  B9:
+    title: Static inspection of MineFactoryReloaded-[1.7.10]2.8.1-174.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d59fb424c6fcdb312b7910691df81e0e6d781779358ac368ddb6da706d25adc0
+    notes: 'Version in the code: 1.7.10R2.8.1. Mod ID: MineFactoryReloaded. Declares: required-after:CoFHCore@[1.7.10R3.1.0,1.7.10R3.2.0);.
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from MineFactoryReloaded-[1.7.10]2.8.1-174.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9d0b285a83499b22d19ecb58ca741c09ed7a5adfff143096e6bf56a1a38214eb
+    path: research/private/bundled/d59fb424c6fcdb31/mcmod.info
+  B10:
+    title: Static inspection of MineFactoryReloaded-[1.7.10]2.8.2B1-201.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 603a9e780af7ad20f5349b74722f8a4498c3cf7bc722a475cbb19f19c25ba653
+    notes: 'Version in the code: 1.7.10R2.8.2B1. Mod ID: MineFactoryReloaded. Declares: required-after:CoFHCore@[1.7.10R3.1.3,1.7.10R3.2.0);.
+      Uses Forge.'
+  D6:
+    title: mcmod.info, from MineFactoryReloaded-[1.7.10]2.8.2B1-201.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3f3c5671f0db5166c27b0a322d50e02b2cdb8975b93793528fc1318d99e82e15
+    path: research/private/bundled/603a9e780af7ad20/mcmod.info
 searches:
 - where: MCArchive
   query: minefactory-reloaded, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

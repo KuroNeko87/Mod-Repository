@@ -1,0 +1,52 @@
+schema: 2
+id: betterchests
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of BetterChests MC.1.6.4 v.1.1.0.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1a05e893101e61b4bad784586207b52ef50de5c4d1cff695b7f3dda0df8e8c7e
+    notes: 'Version in the code: 1.1.0.3. Mod ID: BetterChests. Declares: required-after:Aroma1997Core. Uses Forge.'
+  D1:
+    title: mcmod.info, from BetterChests MC.1.6.4 v.1.1.0.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9cb0b28b6dc4dd46bafeea579803321f44027857bb77d6fea9e7982a87755ef5
+    path: research/private/bundled/1a05e893101e61b4/mcmod.info
+  D2:
+    title: README.md, from BetterChests MC.1.6.4 v.1.1.0.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4c2c0cc772d2aa49478a224c4da1afe01bfc20e2a79778e1434f4a4c5c26b3c3
+    path: research/private/bundled/1a05e893101e61b4/assets/betterchests/lang/README.md
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

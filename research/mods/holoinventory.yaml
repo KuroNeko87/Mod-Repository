@@ -1,0 +1,43 @@
+schema: 2
+id: holoinventory
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of HoloInventory-1.7.0.64.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5076463a22066141eae6acfa65149b57e0b2c3c871fb0a7361fdffc3def4539d
+    notes: 'Mod ID: HoloInventory. Uses Forge.'
+  D1:
+    title: mcmod.info, from HoloInventory-1.7.0.64.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eee16c90339a556e9b7ceaf1f2ba8522fa634effcf34cfaf21a0b2be5fdb597c
+    path: research/private/bundled/5076463a22066141/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

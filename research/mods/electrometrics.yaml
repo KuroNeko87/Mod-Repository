@@ -1,0 +1,43 @@
+schema: 2
+id: electrometrics
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Electrometrics-1.7.10-0.1.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e32dd270fc067796de1041863a0004161fd5c217ba07f6bb553c9f430eff38ef
+    notes: 'Version in the code: 0.1.3. Mod ID: electrometrics. Declares: after:CoFHCore;after:Mekanism. Uses Forge.'
+  D1:
+    title: mcmod.info, from Electrometrics-1.7.10-0.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c10bd9e995007b1f1689adb2b1e8ce4e0cf82939bbc99f9c6700065b914c339f
+    path: research/private/bundled/e32dd270fc067796/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

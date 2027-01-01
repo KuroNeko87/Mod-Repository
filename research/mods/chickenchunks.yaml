@@ -37,10 +37,128 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of chickenchunks-mcpc1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 805f099190429c3ef89838ab8dc7899f75a27f713bd6437239f497ed83c76441
+    notes: Uses Forge. Contains Minecraft classes net/minecraft/server/ChunkLoaderManager, net/minecraft/server/ChunkLoaderManager$DimensionChunkTracker,
+      net/minecraft/server/ChunkLoaderManager$HoldingInfo, net/minecraft/server/ChunkLoaderManager$PlayerChunkViewerTracker,
+      net/minecraft/server/ProtectedProxy.
+  D1:
+    title: Mae-Changelog.txt, from chickenchunks-mcpc1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d5e77e12bbbd2e3e313ecbf366c45a0fc8f22cf3b69ac831929d67dac9d2e996
+    path: research/private/bundled/805f099190429c3e/Mae-Changelog.txt
+  B3:
+    title: Static inspection of ChickenChunks 1.3.1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2764e24528291b25b00c4e56cb171703f93c36f150673facd1e4feb46a25b973
+    notes: 'Version in the code: 1.3.1.2. Mod ID: ChickenChunks. Declares: required-after:Forge@[6.4.1.413,). Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from ChickenChunks 1.3.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bca55673e43abdbf90f421fe6d01b83c329ceb791e2b3078911760353fd62dbb
+    path: research/private/bundled/2764e24528291b25/mcmod.info
+  B4:
+    title: Static inspection of ChickenChunks-1.6.4-1.3.3.4-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8da5756f7027550791ac940fd79b6928070353a0802b12eb3864325954f16714
+    notes: 'Version in the code: 1.3.3.4. Mod ID: ChickenChunks. Declares: required-after:CodeChickenCore@[0.9.0.8,).
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from ChickenChunks-1.6.4-1.3.3.4-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8c9aef767b2578a85fb353ece936f15d2f87e67522d2b6ae1d72d061acff2026
+    path: research/private/bundled/8da5756f70275507/mcmod.info
+  B5:
+    title: Static inspection of ChickenChunks-1.7.10-1.3.4.19-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4bf193e3b9a91bceef65e82f6a27ee5c050d29552ef7e1606f222a79571fc44e
+    notes: 'Mod ID: ChickenChunks. Declares: required-after:CodeChickenCore@[1.0.3,). Uses Forge.'
+  D4:
+    title: mcmod.info, from ChickenChunks-1.7.10-1.3.4.19-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 914fcda6777049f5a4f8303ecdc39173573d3cc62533551807241b0e9ebd022f
+    path: research/private/bundled/4bf193e3b9a91bce/mcmod.info
+  mr:
+    title: 'Modrinth: Chicken Chunks'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/chicken-chunks
+    group: modrinth
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

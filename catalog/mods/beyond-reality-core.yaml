@@ -1,0 +1,128 @@
+schema: 2
+id: beyond-reality-core
+record_level: full
+name:
+  value: Beyond Reality Core
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: library
+summary: 'In the author''s words: "Capes and things for Beyond Reality modpack."'
+people:
+- person: dyonovan
+  role: author
+  claim:
+    value: Dyonovan
+    confidence: confirmed
+    direct:
+    - D1
+- person: pauljoda
+  role: author
+  claim:
+    value: pauljoda
+    confidence: confirmed
+    direct:
+    - D1
+- person: dominance
+  role: author
+  claim:
+    value: Dominance
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: unknown
+  claim:
+    value: null
+    confidence: unknown
+    note: No terms were found in the file or in the sources read so far.
+relations: []
+external_ids: {}
+releases:
+- id: 1.5.7-beta-13
+  version:
+    value: 1.5.7-BETA-13
+    confidence: conflicting
+    direct:
+    - B1
+    indirect:
+    - F1
+    alternatives:
+    - value: 1.5.7-BETA-13
+      from: file name
+    - value: BETA-13
+      from: mod information inside the file
+    note: The file name is used here. Version text inside mods was often left unchanged between releases.
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: unknown
+    claim:
+      value: null
+      confidence: unknown
+      note: No terms were found in the file or in the sources read so far.
+  files:
+  - sha256: 02f44eaeab8ba6d28d31b2c7dcbbd480bdbd0106d1b30f63eb8455de899b3a79
+    original_names:
+    - beyondrealitycore-1.7.10-1.5.7-BETA-13 .jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+    - Original terms
+categories:
+- Library
+links:
+- type: link-in-the-file
+  url: http://www.beyondrealitypack.com
+  state: not-opened

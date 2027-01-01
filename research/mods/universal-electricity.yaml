@@ -1,0 +1,85 @@
+schema: 2
+id: universal-electricity
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Universal-Electricity-3.0.0.1-dev.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 65b4f4519ab0706283391ea6b91bc2620a91269be0900df39262c1b23cc69d3a
+    notes: 'Version in the code: 3.0.0. Mod ID: UniversalElectricity. Declares: before:ForgeMultipart. Uses Forge.'
+  B2:
+    title: Static inspection of Universal-Electricity-3.0.1.27-core.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ff571f1bc3f2ce9f720756c221df8c29a673aa5a24a3ddbb4131a68afc14bf43
+    notes: 'Version in the code: 3.0.1. Mod ID: UniversalElectricity. Declares: before:ForgeMultipart. Uses Forge.'
+  B3:
+    title: Static inspection of Universal-Electricity-3.1.0.114-core.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2757da608a5a750d0c02d10cbe3c8eaafda9ef728293af537638528907491bfd
+    notes: 'Version in the code: 3.1.0. Mod ID: UniversalElectricity. Declares: before:ForgeMultipart. Uses Forge.'
+  B4:
+    title: Static inspection of Universal-Electricity-3.1.0.115-core.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 64c48de2bbae50eb706204a7cc24253d595bb1cc873f18213012107428065352
+    notes: 'Version in the code: 3.1.0. Mod ID: UniversalElectricity. Declares: before:ForgeMultipart. Uses Forge.'
+  B5:
+    title: Static inspection of Universal-Electricity-3.1.0.74-core.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 709d41f4d4345681170b01f5e15142b5843c5750765e2dff42bb9233b825b7b6
+    notes: 'Version in the code: 3.1.0. Mod ID: UniversalElectricity. Declares: before:ForgeMultipart. Uses Forge.'
+  B6:
+    title: Static inspection of universal-electricity-4.0.0.1-dev.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 073e46348d4d8b0c0e7dfe9d6ddf6d8553de574a3e3cc39ac9e2336863a742ca
+    notes: 'Mod ID: UniversalElectricity. Declares: before:ForgeMultipart. Uses Forge.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

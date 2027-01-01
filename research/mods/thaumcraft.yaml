@@ -37,10 +37,324 @@ sources:
     rights: private-research
     url: https://www.curseforge.com/minecraft/modpacks/full-retro
     notes: Compiled years later by the pack maker, Rsge.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B2:
+    title: Static inspection of Thaumcraft2.1.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a1727f0832fd9020484d3e33720069b90a3bfd0f2e69ff09ab84c2fd74c27115
+    notes: 'Version text: 2.1.1a. Uses ModLoader and Forge.'
+  B3:
+    title: Static inspection of Thaumcraft.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ce010acb0a8016ff2606bc386735f2ae4d70ca6f9ef034e667b4d65dcfc3e727
+    notes: 'Version in the code: 3.0.3. Mod ID: Thaumcraft. Declares: required-after:Forge@[6.6.0.491,);after:BuildCraft|Core;after:BuildCraft|Energy;after:Forestry;after:IC2.
+      Uses ModLoader and Forge.'
+  D1:
+    title: changelog.txt, from Thaumcraft.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d2ac62db8b20d5e18700b46e52df682f6222833f88f6460bff622e6ef1a0a4f0
+    path: research/private/bundled/ce010acb0a8016ff/changelog.txt
+  D2:
+    title: mcmod.info, from Thaumcraft.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f9f07905e1bffd6235c985b336cdf3bdebb703e8b264e280ea9cff75d8e04811
+    path: research/private/bundled/ce010acb0a8016ff/mcmod.info
+  B4:
+    title: Static inspection of Thaumcraft3.0.5e.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 38c2f9ceb76124150289aaf8f8d051176383876da8c92d65e24447f709d09a65
+    notes: 'Version in the code: 3.0.5e. Mod ID: Thaumcraft. Declares: required-after:Forge@[7.8.0.688,);after:BuildCraft|Core;after:BuildCraft|Energy;after:Forestry;after:IC2.
+      Uses Forge.'
+  D3:
+    title: changelog.txt, from Thaumcraft3.0.5e.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 97f178d0a49f521d1328cb575437160cc5f442f14945042740a0b87e3b6724c9
+    path: research/private/bundled/38c2f9ceb7612415/changelog.txt
+  D4:
+    title: mcmod.info, from Thaumcraft3.0.5e.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 126336abd027402d5b5cfa89394a5d53112d9067000b6b5e68b4b9a90f209a1e
+    path: research/private/bundled/38c2f9ceb7612415/mcmod.info
+  B5:
+    title: Static inspection of Thaumcraft4.1.0g.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e9dc2ee437230982f3175981502b602712fd713615f371aa049e1947e2726d3e
+    notes: 'Version in the code: 4.1.0g. Mod ID: Thaumcraft. Declares: required-after:Forge@[9.11.1.953,);after:BuildCraft|Core;after:BuildCraft|Energy;after:Forestry;after:IC2.
+      Uses Forge.'
+  D5:
+    title: README.md, from Thaumcraft4.1.0g.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a6b8dc1268f9695d8e8e3c3732dc1212b9547a8db170704d01bccae3e57bd2fb
+    path: research/private/bundled/e9dc2ee437230982/assets/thaumcraft/lang/README.md
+  D6:
+    title: changelog.txt, from Thaumcraft4.1.0g.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 556986285627bee34dc698f8bbce4de66c970f3d419685c13417c56e0005380b
+    path: research/private/bundled/e9dc2ee437230982/changelog.txt
+  D7:
+    title: mcmod.info, from Thaumcraft4.1.0g.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f46b0586ee61cc8b3e3317719b35dbb66e494c38283280b80e8e71cd144dd585
+    path: research/private/bundled/e9dc2ee437230982/mcmod.info
+  B6:
+    title: Static inspection of ThaumcraftExtras-1.6.4-1.1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9ec4d5b82ca27806031f6d1bfe148e513086cde2613e33e3e51ad0b17752e142
+    notes: 'Version in the code: 1.1.2. Mod ID: ThaumcraftExtras. Declares: required-after:Thaumcraft. Uses Forge.'
+  D8:
+    title: mcmod.info, from ThaumcraftExtras-1.6.4-1.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7ae4faf6c196142ea57f85f35b39690f8954ee015108996a8c594414ff8d5a5c
+    path: research/private/bundled/9ec4d5b82ca27806/mcmod.info
+  B7:
+    title: Static inspection of thaumcraftmobaspects-1.6.X-1e-build2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f9faf0115e6890771a2dc3f844dec6b26bf3046ebc2ffd9bbdbfba130ebbf816
+    notes: 'Version in the code: 1.6.X-1d. Mod ID: ThaumcraftMobAspects. Declares: required-after:Thaumcraft;after:*.
+      Uses Forge.'
+  D9:
+    title: mcmod.info, from thaumcraftmobaspects-1.6.X-1e-build2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b8606dfeb68374c9b29bbe04f60ad9fd2cde0e470ee946095d524b830b8e343d
+    path: research/private/bundled/f9faf0115e689077/mcmod.info
+  B8:
+    title: Static inspection of Thaumcraft-1.7.10-4.2.3.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3dba9786966974701578a658d1bb369bf35bdf5f363079f5ac9c4910a39113be
+    notes: 'Version in the code: 4.2.3.5. Mod ID: Thaumcraft. Declares: required-after:Forge@[10.13.2,);required-after:Baubles@[1.0.1.10,).
+      Uses Forge.'
+  D10:
+    title: changelog.txt, from Thaumcraft-1.7.10-4.2.3.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a4acb981841721cb42e3095c2d2a0dae1b3f777aeb692f95449a5f94851b46dc
+    path: research/private/bundled/3dba978696697470/changelog.txt
+  D11:
+    title: mcmod.info, from Thaumcraft-1.7.10-4.2.3.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b85d79fb073f7701d54711879c6ce818b90d31912be812beaa47e5fdcc659983
+    path: research/private/bundled/3dba978696697470/mcmod.info
+  D12:
+    title: README.md, from Thaumcraft-1.7.10-4.2.3.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a6b8dc1268f9695d8e8e3c3732dc1212b9547a8db170704d01bccae3e57bd2fb
+    path: research/private/bundled/3dba978696697470/assets/thaumcraft/lang/README.md
+  B9:
+    title: Static inspection of Thaumcraft4Tweaks-1.5.39.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1b411a54c3fccdb3f7259dfa6bdd11bea8701e3f94515ef78245abd85c97c1f4
+    notes: 'Version in the code: 1.5.39. Mod ID: tc4tweak. Declares: required-after:Thaumcraft. Uses Forge.'
+  D13:
+    title: COPYING, from Thaumcraft4Tweaks-1.5.39.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 60b0bacb660101fd5e2938c91f72dee2a6ae43f18588c8a3f0332dffc946a40f
+    path: research/private/bundled/1b411a54c3fccdb3/COPYING
+  D14:
+    title: LICENSE, from Thaumcraft4Tweaks-1.5.39.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef
+    path: research/private/bundled/1b411a54c3fccdb3/LICENSE
+  D15:
+    title: LICENSE.forge-exception, from Thaumcraft4Tweaks-1.5.39.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3d8192944c9944427c57580b38e5ea9976fcf8395c3c348c04265c03447b9851
+    path: research/private/bundled/1b411a54c3fccdb3/LICENSE.forge-exception
+  D16:
+    title: mcmod.info, from Thaumcraft4Tweaks-1.5.39.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c0bd87ad209039a2b662236df99ba9b1ed903a48bb4f7eab4101fa27d8670fd3
+    path: research/private/bundled/1b411a54c3fccdb3/mcmod.info
+  B10:
+    title: Static inspection of ThaumcraftGates-1.4.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 22808bd1c0dd77572f33bc687eae8b9d66c549dc38dd4959ae322ce18a4c152b
+    notes: 'Version in the code: 1.4.2. Mod ID: thaumcraftgates. Declares: required-after:Forge@[10.13.2.1230,);required-after:Thaumcraft;required-after:BuildCraft|Transport.
+      Uses Forge.'
+  D17:
+    title: mcmod.info, from ThaumcraftGates-1.4.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 379b2568f66f4d42c2c42d7222140a75e62e07400a13a3af110bfec8ea52ca49
+    path: research/private/bundled/22808bd1c0dd7757/mcmod.info
+  B11:
+    title: Static inspection of ThaumcraftMobAspects-1.7.2-2A.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a9e5f3b49fcac4f899fb508435edb112881668860023006cd84020410557a1fe
+    notes: 'Version in the code: 1.7.2-2A. Mod ID: ThaumcraftMobAspects. Declares: required-after:Forge@[10.12.2.1121,);required-after:Thaumcraft@[4.1.1,);.'
+  D18:
+    title: mcmod.info, from ThaumcraftMobAspects-1.7.2-2A.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2c5a49abe493134ce0e60d1c6ee8e99c185fe7c61832759c28e5e808c17d0fd4
+    path: research/private/bundled/a9e5f3b49fcac4f8/mcmod.info
+  B12:
+    title: Static inspection of thaumcraftneiplugin-1.7.10-1.7a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d39e6c8fc27709b04d58ec4c1b625648776dbf01cdf7af2d51388ee215d5d4e8
+    notes: 'Mod ID: thaumcraftneiplugin. Declares: required-after:Thaumcraft. Uses Forge.'
+  D19:
+    title: mcmod.info, from thaumcraftneiplugin-1.7.10-1.7a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3b1ae20ec3c03a5920518bdb4d1e19ef743331453f5b0e7049ecf0dfd03d2c4a
+    path: research/private/bundled/d39e6c8fc27709b0/mcmod.info
 searches:
 - where: MCArchive
   query: thaumcraft, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

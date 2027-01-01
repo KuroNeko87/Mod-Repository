@@ -1,0 +1,79 @@
+schema: 2
+id: more-dyes
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of moredyes-1.7.10-1.0.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3ae160589deb510e0af2ebebbc5432a4d5c1c6cd79f2ea8f1a4450e6495db7ef
+    notes: 'Version in the code: 1.7.10-1.0.1. Mod ID: moredyes. Declares: after:ThermalExpansion. Uses Forge.'
+  D1:
+    title: mcmod.info, from moredyes-1.7.10-1.0.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 01a472d9301b6643cb4c62494fbcfcf2019bac0d0909f8eb7a3465bc11d02d34
+    path: research/private/bundled/3ae160589deb510e/mcmod.info
+  B2:
+    title: Static inspection of moredyes-1.7.10-1.0.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d9e5cd3174462ae20ea3822166909835fe1a5c30f5a81aa89690cab6aab112d9
+    notes: 'Version in the code: 1.7.10-1.0.7. Mod ID: moredyes. Declares: after:ThermalExpansion. Uses Forge.'
+  D2:
+    title: mcmod.info, from moredyes-1.7.10-1.0.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 034e7298182ca1788d3a5186c5cb70abc3b2d77eaee55ca66d1bf4426d94885a
+    path: research/private/bundled/d9e5cd3174462ae2/mcmod.info
+  B3:
+    title: Static inspection of moredyes-1.7.10-1.0.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8cda2098901e003642729d35fd2ca63af4ddbc63cbce15222778de4424ea2bb7
+    notes: 'Version in the code: 1.7.10-1.0.8. Mod ID: moredyes. Declares: after:ThermalExpansion. Uses Forge.'
+  D3:
+    title: mcmod.info, from moredyes-1.7.10-1.0.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: daf2e726c0b0a5777f26de81e962a44116c8eef0155e83be014d192a2440deec
+    path: research/private/bundled/8cda2098901e0036/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

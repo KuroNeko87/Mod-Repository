@@ -30,7 +30,7 @@ Size today: 233 files in 187 releases, 103 MB. The largest file is under 16 MB, 
 3. Make the master copy: menu 7.
 4. Commit this folder to `Mod-Repository` on a new branch and review the change.
 5. Create the files repository. Copy the contents of `hosting/files-repository/` into it.
-6. Copy the files under their upload names: `.\modarchive.ps1 stage "F:\PrismLauncher\mods\1.2.5" "D:\upload"`.
+6. Copy the files under their upload names: `.\modarchive.ps1 stage "F:\PrismLauncher\mods" "D:\upload"`.
 7. Create one draft release per folder in `D:\upload`, using the matching text from `releases/`. Start with two or three mods.
 8. Download those drafts again and run `mirror-check` on them. It reports the other files as missing at this stage; no file should be damaged.
 9. Publish the drafts. Set `"live": true` in `hosting/config.json`, run `build` and commit the result. Going live shows a download link for every file that is not under review, so do this once all releases are up.

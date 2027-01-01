@@ -1,0 +1,64 @@
+schema: 2
+id: infitools
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of InfiTools-3.0-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9f98979c8fa30d38260c6912032c9c0693304ab4e9b3b1dc51ced3533691b2ec
+    notes: 'Version text: 1.0.6; 1.0.9 for 1.2.5; 2.0.10; 3.0.7. Uses ModLoader and Forge. Packed inside: InfiTools-Hybrids-2.0.10.zip,
+      InfiBase-1.0.9.zip, InfiTools-2x2Extended-1.0.7.zip, InfiTools-Core-3.0.7.zip.'
+  D1:
+    title: Readme.txt, from InfiTools-3.0-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a38b1128e5fe23598376c24b2aa16372e0dbce8bc57300270dd18a84637618e0
+    path: research/private/bundled/9f98979c8fa30d38/Readme.txt
+  B2:
+    title: Static inspection of InfiTools-3.0-Server-1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9cea29fb868978a4fe09531ed5e06a513e8b7f77e4fda227c2576f91f16faed6
+    notes: 'Version text: 1.0.9 for 1.2.5. Uses ModLoader and Forge. Packed inside: InfiTools-Hybrids-2.0.10-Server.zip,
+      InfiBase-1.0.9.zip, InfiTools-2x2Extended-1.0.6-Server.zip, InfiTools-Core-3.0.6-Server.zip.'
+  D2:
+    title: Readme.txt, from InfiTools-3.0-Server-1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 87993330e6aeda8dc8964565ad990a047c159e2a8d468c60968b376ff22485a1
+    path: research/private/bundled/9cea29fb868978a4/Readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

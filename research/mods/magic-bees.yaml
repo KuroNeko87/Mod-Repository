@@ -1,0 +1,148 @@
+schema: 2
+id: magic-bees
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of magicbees-2.1.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8a81906d5c653d09681a702c17997fe015233d4dea5dadb91fe77e651aa051f0
+    notes: 'Version in the code: 2.1.0. Mod ID: MagicBees. Declares: required-after:Forestry;after:Thaumcraft;after:ExtraBees;after:EE3;after:ArsMagica.
+      Uses Forge.'
+  D1:
+    title: changelog.txt, from magicbees-2.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f3e32a4c801d552aa53f15845d44981e18db1fbed3d6fbfa4571e52fb4990851
+    path: research/private/bundled/8a81906d5c653d09/changelog.txt
+  D2:
+    title: mcmod.info, from magicbees-2.1.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d3fc6b265d36ac637a4759c85bbb019a178c463cbfb43256bc1c241b69af24c6
+    path: research/private/bundled/8a81906d5c653d09/mcmod.info
+  B2:
+    title: Static inspection of magicbees-2.1.12.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 31ef84cf52bf4040c681f9634f71a25e761a4147026c929fcad5b59caae66ea0
+    notes: 'Version in the code: 2.1.12. Mod ID: MagicBees. Declares: required-after:Forestry;after:Thaumcraft;after:ExtraBees;after:EE3;after:ArsMagica;after:TConstruct;after:Railcraft;after:ThermalExpansion.
+      Uses Forge.'
+  D3:
+    title: changelog.txt, from magicbees-2.1.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: bc6236f38da4291639a6062236cbbe5f6d337e997013305c391fc0c99b7b1150
+    path: research/private/bundled/31ef84cf52bf4040/changelog.txt
+  D4:
+    title: mcmod.info, from magicbees-2.1.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d48d74c67358d8630fad7b0ef62ac356a27ae3fef9ade0b20128d4b05434e152
+    path: research/private/bundled/31ef84cf52bf4040/mcmod.info
+  B3:
+    title: Static inspection of magicbees-1.7.10-2.3.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6125d5c5cfbf3e0a7617ed2a4aefce5ba7833f97c9ff671fd5a9e688c7e817c5
+    notes: 'Mod ID: MagicBees. Declares: required-after:Forestry@[3.6,);after:Thaumcraft;after:ExtraBees;after:EE3;after:ArsMagica;after:TConstruct;after:Railcraft;after:ThermalFoundation;after:ThermalExpansion;after:RedstoneArsenal;after:AW.
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from magicbees-1.7.10-2.3.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 524c8207ed3b859cee6da26cb5fa65640cb78d7ff43b46af4d46d028d71c73da
+    path: research/private/bundled/6125d5c5cfbf3e0a/mcmod.info
+  B4:
+    title: Static inspection of magicbees-1.7.10-2.4.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: de2464b67967b2315cc41b323942d4dd36f4ee65a4808fc8373f1e67a351fcd7
+    notes: 'Version in the code: 2.4.3. Mod ID: MagicBees. Declares: required-after:Forestry@[4.2.5,);after:Thaumcraft;after:ExtraBees;after:EE3;after:ArsMagica;after:TConstruct;after:Railcraft;after:ThermalFoundation;after:ThermalExpansion;after:RedstoneArsenal;after:.
+      Uses Forge.'
+  D6:
+    title: mcmod.info, from magicbees-1.7.10-2.4.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0a95f326eae02ee92b8364596f5806e81caa17b253c4681393186e65be2cdfe5
+    path: research/private/bundled/de2464b67967b231/mcmod.info
+  B5:
+    title: Static inspection of magicbees-1.7.10-2.4.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 007ca5a3f1b6af62385b764ea2a5b61ccca3358f12907a698c7b29c2f9482b11
+    notes: 'Version in the code: 2.4.4. Mod ID: MagicBees. Declares: required-after:Forestry@[4.2.5,);after:Thaumcraft;after:ExtraBees;after:EE3;after:ArsMagica;after:TConstruct;after:Railcraft;after:ThermalFoundation;after:ThermalExpansion;after:RedstoneArsenal;after:.
+      Uses Forge.'
+  D7:
+    title: mcmod.info, from magicbees-1.7.10-2.4.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c89b68c4ba9b158c109c54a119682c908f3056c585392a5e459482c80ba664b2
+    path: research/private/bundled/007ca5a3f1b6af62/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

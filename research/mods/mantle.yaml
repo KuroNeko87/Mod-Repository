@@ -1,0 +1,72 @@
+schema: 2
+id: mantle
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Mantle-1.7.10-0.3.2a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e3d58b6e9eb96c401968baf7058b6a0e3ffbffa1191fe91ee085490f557c7f46
+    notes: 'Version in the code: 1.7.10-0.3.2.jenkins188. Mod ID: Mantle. Declares: required-after:Forge@[10.13,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Mantle-1.7.10-0.3.2a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 89e6f7b959de4c55d442bd4ea27a347a6d9d860371e06db4e52f3a74235139a2
+    path: research/private/bundled/e3d58b6e9eb96c40/mcmod.info
+  B2:
+    title: Static inspection of Mantle-1.7.10-0.3.2b.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: eda03c0c76118094ae54dfcec024e34b53e523acb5c6889f091a4509471afc04
+    notes: 'Version in the code: 1.7.10-0.3.2.jenkins191. Mod ID: Mantle. Declares: required-after:Forge@[10.13,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from Mantle-1.7.10-0.3.2b.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 276d18811285dd648a7a093ed5640f5d4f6330fc41c249394d45efcf9b4444f9
+    path: research/private/bundled/eda03c0c76118094/mcmod.info
+  mr:
+    title: 'Modrinth: Mantle'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/mantle
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

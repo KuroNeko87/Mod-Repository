@@ -44,10 +44,46 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B2:
+    title: Static inspection of [1.6.4]BetterFurnacesV4.0.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cc9167340a72b29fc1ecb79ace64c9427020a654859a14a48d263388dea2fc7a
+    notes: 'Version in the code: 4.0. Mod ID: FLabsBF. Uses Forge.'
+  D1:
+    title: mcmod.info, from [1.6.4]BetterFurnacesV4.0.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9bd94358ef5868e422f04e815a45a03a6a5b92889618f7ee790ce175ea0bb975
+    path: research/private/bundled/cc9167340a72b29f/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

@@ -1,0 +1,53 @@
+schema: 2
+id: coffee
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Coffee 1.2.3.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5d551938bab9968c4444e4cca38b9e616a9decb3a1e29fabb64eb73f1e751653
+    notes: 'Version text: 1.2.3. Uses ModLoader and Forge.'
+  D1:
+    title: Readme.txt, from Coffee 1.2.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2d0b182d46ea8d8ce4d6d0c624cf4438a5d6da38f5d243a8432b933b11156ad
+    path: research/private/bundled/5d551938bab9968c/Coffee 1.2.3/SMP or Multiplayer/Readme.txt
+  D2:
+    title: Readme.txt, from Coffee 1.2.3.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 456833da9ad02b86e46c021e99a3dd6b3c3d1715d61f2f2ec85deff3a5b7cca8
+    path: research/private/bundled/5d551938bab9968c/Coffee 1.2.3/SSP or Singleplayer/Readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

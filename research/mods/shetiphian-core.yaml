@@ -1,0 +1,44 @@
+schema: 2
+id: shetiphian-core
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ShetiPhianCore-1.7.10-3.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a770436e33988c2ef291f010a5bc465832396e6d986ea3141c72b65999cd56ab
+    notes: 'Version in the code: 3.0.0. Mod ID: ShetiPhianCore. Declares: required-after:Forge@[10.13.4.1614,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ShetiPhianCore-1.7.10-3.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 49d6ceeb747a090ae02a498eccf4dea4e73b41d8cf975212366ad922b991ca2a
+    path: research/private/bundled/a770436e33988c2e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

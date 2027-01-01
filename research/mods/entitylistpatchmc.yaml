@@ -1,0 +1,44 @@
+schema: 2
+id: entitylistpatchmc
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of EntityListPatchMC146Forge489.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d56748b8d2dbbdf40a5ea1180eb9cdc2b9efcca53aede648e166c2b7c96182e2
+    notes: Contains Minecraft classes lv.
+  D1:
+    title: readme.txt, from EntityListPatchMC146Forge489.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 48fa9366122d9e240fd4c1069d769124c5aae0b6f8b4d49a0d643f8765fa672a
+    path: research/private/bundled/d56748b8d2dbbdf4/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

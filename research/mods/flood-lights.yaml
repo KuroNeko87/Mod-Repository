@@ -1,0 +1,61 @@
+schema: 2
+id: flood-lights
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of FloodLights-1.7.10-1.0.3-116.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fa4a17f374c6c5539d679dfdaa01b6fc7aa55f4ac7f1b02e40ee9e7cdeb2d5bc
+    notes: 'Version in the code: 1.0.3-116. Mod ID: FloodLights. Declares: after:IC2. Uses Forge.'
+  D1:
+    title: mcmod.info, from FloodLights-1.7.10-1.0.3-116.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 309b95e2a1564727bb29564eb0fb1ae1a7e17b305f88421546ae53ae07620ba9
+    path: research/private/bundled/fa4a17f374c6c553/mcmod.info
+  B2:
+    title: Static inspection of FloodLights-1.7.10-1.2.8-137.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 55e8947ca1124063878c3af35305f8128b07ba071966f2f86708504d7a885c59
+    notes: 'Version in the code: 1.2.8-137. Mod ID: FloodLights. Declares: after:IC2. Uses Forge.'
+  D2:
+    title: mcmod.info, from FloodLights-1.7.10-1.2.8-137.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 024a2fd5f37b8000947c1a5e89472f9cc28aee2064e69db135c21e3a75a29552
+    path: research/private/bundled/55e8947ca1124063/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

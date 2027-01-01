@@ -1,0 +1,43 @@
+schema: 2
+id: modular-powersuits-addons
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of powersuitaddons-1.6.4-884.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bf73fe41bf0356fc985b3157ba6f9a73f057d9ea904ef042748b18dd0e1dc476
+    notes: 'Mod ID: PowersuitAddons. Declares: required-after:powersuits. Uses Forge.'
+  D1:
+    title: mcmod.info, from powersuitaddons-1.6.4-884.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d03f43dfdfa5a96c18908d62bcfae746c397bff63762704da79b3f5f76f3f929
+    path: research/private/bundled/bf73fe41bf0356fc/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

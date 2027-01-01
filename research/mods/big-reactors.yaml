@@ -1,0 +1,85 @@
+schema: 2
+id: big-reactors
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of BigReactors-0.3.3A.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4d274099e963665aa3051a811a333fba5aaec14179af87568ea540afb61a640a
+    notes: 'Version in the code: 0.3.3A. Mod ID: BigReactors. Uses Forge.'
+  D1:
+    title: mcmod.info, from BigReactors-0.3.3A.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1377dae360f17fe15194ff4c92b8640fb157a23a0e3219417b6952bf2cbb549d
+    path: research/private/bundled/4d274099e963665a/mcmod.info
+  B2:
+    title: Static inspection of BigReactors-0.3.4A2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b43d4c6b7d022517a0c369a855cb07701a2c86c1b9ecde07ae79cc662ddf84df
+    notes: 'Version in the code: 0.3.4A2. Mod ID: BigReactors. Uses Forge.'
+  D2:
+    title: mcmod.info, from BigReactors-0.3.4A2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 382e93f68d7472da07237b9fbc62fad284aa4b8c0641763bc58fa16b6ce26d19
+    path: research/private/bundled/b43d4c6b7d022517/mcmod.info
+  B3:
+    title: Static inspection of BigReactors-0.4.3A.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 771df443516a2356c15c8131a15530298d56fe758a549b0d5ba043230b97c27b
+    notes: 'Version in the code: 0.4.3A. Mod ID: BigReactors. Declares: required-after:Forge@[10.13.2.1291,);required-after:CoFHCore;after:ThermalExpansion.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from BigReactors-0.4.3A.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 089f69df362989ae4c101c1ae045d4da7af0f762985b82bcd6117b3aa5707cf3
+    path: research/private/bundled/771df443516a2356/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,61 @@
+schema: 2
+id: ore-dowsing
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of OreDowsing-1.7.10-0.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 400d1f23a9a6917f159846758fd44e75d58b041b0969349d30eb6f7dced928e4
+    notes: 'Version in the code: 0.7. Mod ID: oredowsing. Uses Forge.'
+  D1:
+    title: mcmod.info, from OreDowsing-1.7.10-0.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 258d5866836660176cec5d1d1cede5983acfd5f3f604c565dc051de750775fe3
+    path: research/private/bundled/400d1f23a9a6917f/mcmod.info
+  B2:
+    title: Static inspection of OreDowsing-1.7.10-0.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: de1c51c56300d56950e5f7f38f9ef06c7305d4532cee45475511a2628b28aa61
+    notes: 'Version in the code: 0.8. Mod ID: oredowsing. Uses Forge.'
+  D2:
+    title: mcmod.info, from OreDowsing-1.7.10-0.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b8447c770569a0c4a9417a2817f014a5b677c050166f5fc8bd573a0e0250ef8b
+    path: research/private/bundled/de1c51c56300d569/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

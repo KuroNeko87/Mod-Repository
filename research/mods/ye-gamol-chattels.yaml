@@ -1,0 +1,61 @@
+schema: 2
+id: ye-gamol-chattels
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of YeGamolChattels-1.1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b2a240063632cb998a277a29b2a5406387371b4f05f5879191189abaf3ba7460
+    notes: 'Version in the code: 1.1.2. Mod ID: yegamolchattels. Declares: required-after:ivtoolkit. Uses Forge.'
+  D1:
+    title: mcmod.info, from YeGamolChattels-1.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: dee6aeaf42ebd1a178f4190cada5aa8aa479c3f7bfa1db144611d6f1747a7cc4
+    path: research/private/bundled/b2a240063632cb99/mcmod.info
+  B2:
+    title: Static inspection of YeGamolChattels-1.1.2.n54.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5a3ffafdd5f6ce313c10ae685271bbc0e3e1d3904e7eca53fb77b6e7b445c639
+    notes: 'Version in the code: 1.1.2. Mod ID: yegamolchattels. Declares: required-after:ivtoolkit. Uses Forge.'
+  D2:
+    title: mcmod.info, from YeGamolChattels-1.1.2.n54.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ca172e447f4475168e6a03ed0a8f72a0e2c17d9375b8fc8748f27a1229f2bfcb
+    path: research/private/bundled/5a3ffafdd5f6ce31/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

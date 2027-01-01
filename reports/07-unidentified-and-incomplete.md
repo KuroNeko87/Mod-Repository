@@ -2,11 +2,21 @@
 
 ## Needs identification or review
 
+### CI 2.5.1
+
+An unidentified download named CI2.5.1.
+
+Files: `CI2.5.1.zip`
+
+- Who made it?
+
+Next: Search for the original forum thread.
+
 ### Huge Trees are Huge
 
 Grows very large trees with hollow trunks and roots, adds huge-tree forests, and lets players grow trees from other blocks.
 
-Files: `HTv2.1.zip`
+Files: `HTv2.1.zip`, `HTv2.1-Server.zip`
 
 - Is HTv2.1.zip the file name of the author's 1.2.5 client download?
 
@@ -43,21 +53,675 @@ Files: `Sound Enabler.zip`
 
 Next: Search for "SoundModEnabler.cfg" on the archived Minecraft Forum.
 
+### TheEarth
+
+Recreates the real Earth's terrain as a world. The file unpacks to almost 2 GB, so its contents were only listed, not read.
+
+Files: `TheEarth-1.0.0.jar`
+
+- Who made it?
+
+Next: Search for the original forum thread.
+
 ## No author found
 
+- (Jar)HungerTweaks
+- 2D Craft
+- 3M maid models
+- 4096 Fix
+- [Fewer Ravines Less Caves] frlc c
+- AbsorbingChestsEtc
+- AdminiumTools
+- Advanced Hud
+- AdvancedItemsMod
+- AdvancedMobs
+- Adventure Apples
 - Adventure Items
+- All my pets
+- Allwillfall
+- AllYouCanEat
+- Alpha Alpines Mod
+- Amethyst
+- Anatoxin
+- AnimalBikes
+- Animated Paintings
+- Applepietree
+- Armor Bar Mod
+- Armory
+- Armory-Weaponry
+- Armour HUD
+- Arrowblast
+- Arrows Mod
+- Ars Magica NEI Plugin
+- Assasins Creed
+- AstroCraft
+- AudioMod
+- AutoSwitchMod
+- Backpacks (MightyPork)
+- Bacon Mod
+- Barney Mod
+- BaroqueBone
+- BC-IC2 Crossover Mod
+- Beer
+- Better Animations
+- Better Foods Mod
+- Better Pistons
+- Better Running
+- Better Than Wolves
+- Better Than Wolves Add on Adventure Tools
+- BetterFonts
+- BetterMobs
+- BetterSMP
+- BetterVillage
+- Beverly models
+- Bfoot
+- BigTrees
+- Biosphere
+- Birds Mod Alpha
+- Black Diamond
+- BlazeOre
+- Block Distortion
+- Block Outlines
+- Block Physics Mod
+- BlocksPlus
+- Blue grass
+- BrainCore
+- BrainStone
 - burn
+- Cakeisalie
+- Calclavia
+- Campcraft
+- Candy Land Mod
+- Captain America Mod
+- CarpenterCraft
+- CartFixes
+- Castle Defenders
+- CastleDefense
+- ccSensors
+- Checkpoints
+- Chloe models
+- Chococraft
+- Christmas Mod
+- ChromatiCraft
+- CiderBoats
+- City Wall Ruin Generators
+- CleanWeather
+- Clienthax's ChocoCraft
+- ClientIronPP
+- ClientSportsMod
+- Climbing Glove
+- Clocktime
+- CMDfiles
+- CMIP
+- CodeChickenLib
+- Coffee
+- CoFHLib
+- Color Outlines
+- Colored Screens
+- Colored Wood Mod
+- Colors
+- Colouredligths
+- Confectioner
+- Conveyor
+- CookedFlesh
+- Cookies
+- Coral Reef
+- Covers
+- Craftable Horse Armour [CHA&S]
+- CraftableSpawners
+- CraftBots Mod
+- CraftBukkit
+- CraftBukkit with Forge (MCPC)
+- Crafting Table II
+- Crazy Ravines Mod
+- Creative Mode registeredBlocksList Removed
+- CreativeCore
+- Creeper Hugs
+- Custom Branding
+- Custom Codex
+- Custom Server
+- Custom Stuff 3
+- Customlanport
+- CustomRecipes
+- Damage mod
+- Dark Days
+- DarkShadows
+- DartCraft
+- Death Chest
+- Decoratives Mod
+- Defence
+- Delicious
+- denLib
+- DenPipes
+- Dexmark
+- Diamond Gun Mod
+- Diamond Meter
+- DiamondRush
+- Dimensional Orizon
+- DimensionAPI
+- Dino
+- DispenserCannon
+- DNS Capes
+- Donuts
+- Doors o Plenty
+- Dr O's Modpack
+- DragonAPI
+- Dragonmount
+- Drinks mod
+- Drop
+- DumbMobs
+- DummyCore
+- Dustmod
+- Dye Trees
+- EasyDiamonds
+- EasyGunsfinished new surprice
+- Eat the animals
+- Editable Signs
+- EEAddonRP
+- EEAddonTC
+- Eggs
+- ElecCore
+- ElectriCraft
+- Elemental Arrows
+- Elemental Crystals
+- ElementalCreepers
+- Elsa models
+- Emasher Resource
+- Empire
+- Endangered Mobs
+- Ender Gem
+- EnderBLock
+- Enderbro Updated
+- Enderman Dont Pickup Blocks Mod
+- EnderMobs
+- EnderNet
+- Enderpearls in creative
+- EnergyCraft
+- Engineer's Toolbox
+- EntityBee
+- EntityListPatchMC
+- Erebus
+- EveryBody'sNameTag
+- Evil Boy
+- EvilHuman
+- Evilminecraft
+- Ex Aliquo
+- Ex Nihilo
+- ExpandedRedstone
+- Experience Bottler
+- Exploding Snowball
+- Extendedworkbench
+- Extra Big Ass Villages
+- Extruder
+- Ezdiamonds
+- Fabric Discord Link
+- Faithful
+- FallingWool
+- farseek
+- Faster Obsidian
+- FastFood
+- Fieldviewer
+- Fire Block
+- Fire Extinguisher
+- Fireworks
+- Fireworks Mod
+- Flans Mod
+- Flatlands Extension
+- FloatingIslands
+- FloatyItems
+- Flora Clouds
+- Flowercraft
+- Fluid_Mechanics
+- Flying Squids
+- Flying Turtles
+- FM DebugMod
+- FoodCraftory
+- Foodmod
+- Forbidden Forest
+- ForgeIRC
+- Fossil
+- FPS++
+- fragileArmor
+- FreerunnerssMod
+- FriendMod
+- Fulfilment Armor
+- FunctionlessBeds
+- G B Lightningrod
+- Game of Life
+- Gamemodechanger
+- Gammabright
+- GasCraft
+- GateCopy
+- Gemscraft
+- Generator mods for
+- Generator Ports ,
+- GeneticsMod
+- GeoStrata
+- Ghost Mob
+- Glacier Ice
+- Glass Tools
+- GlassCraft
+- Glorite
+- GlowingOres
+- Goblins Mod
+- GoldGamerModPack
+- GoluiUtils
+- Gonzo Mod Pack
+- GraveStone
+- GRAVITY SCIENCE
+- GravityCraft
+- Grenades Plus
+- Grim3212's Mods
+- GrooveMonster
+- GrowableFerns
+- Growth Sceptre
+- Gulliver
+- Halo
+- Hardcore Ender Expansion
+- HardCoreMapReset
+- HarderDays
 - HarvestCraft fishing patch (pamfish)
+- Hawkeye Mod
+- HCR Mod
+- HeadTrophy
+- Herobrine
+- Herobrine Mob
+- Herobrine Mod
+- Huge mountains
+- Human Mod
+- Human Villagers
+- Humanoid Spiders
+- Hunger Tweaks
+- IC2 Fixes
+- IC2 Wrench Plugin
+- ICBM
+- IceAge Dimension Mod
 - ID Resolver patch for Forge 3.3.8.152
+- IlluminatingFlare
+- ImprovedFirstPersonMod
+- InaciosHipsterLite
+- InaciosHipsterPlus
+- IndustrialCraft 2 Classic
+- InfiBase
+- InfiBlocks
+- Infinite Map Visualizer
+- InfinitiesLoop.ControlPack
+- InfiTools
+- InfusementCraft
+- INpureCore
+- Insta House
+- InstantMassiveStructuresMod
+- Invasion Mod
+- Italian Food
+- ItemDumper
+- Itemswantyou
+- Java libraries used by mods
+- JavaCheckerShade MC
+- Jelly Cubes
+- JSTR
+- JumpPad
+- K32 pack for Tekkit
+- Kaevator SuperSlopes
+- Kaevator Timber Frames
+- Kaevator Wallpaper
+- KeepMyStats
+- Kemono models
+- Kenshiromod
+- KeySprint
+- KoolKat NPCs
+- KoRIN
+- Kurokami model (mdl YN kurokami SA)
+- LaglessExplosions
+- Large Structures
+- Lava Decay
+- LavaLamp Mod
+- Leather
+- Left 4 Dead Mod
+- Legacyjavafixer
+- LegendarySword
+- Lego Mod
+- LightHelmet
+- LightMod
+- Lightmonitor
+- Lightsaber
+- Lightsabers
+- Lightsensor
+- LiteLoader
+- LittleBlocksMod
+- LittleMaidDragon
+- LittleTiles
+- Lodos
+- Lore Expansion
+- Lost Miner
+- LOTR MOD
+- Macros
+- Magic Wands
+- Magic Yarn
+- Magistics
+- Magma New
+- Malisis Advert
+- ManyMoreTools
+- Masakari
+- MCore
+- McRx
+- Melon Equipment Mod
+- Metallurgy Mystcraft Addon
+- MeteorCraft
+- MiddleAgesMod
+- Middleruns Mod
+- Mimicry
+- MinecartLavaBoatsMod
+- MineColonies
+- Minecraft Comes Alive
+- Minecraft Console
+- Minecraft DayZ mod
+- Minecraft Gametype Changer
+- MinecraftExtra
+- Minecraftminions
+- Mini Tools
+- MiscPeripherals
+- Mo Books
+- Mo Gems
+- Mo Items
+- Mo' Zombies
+- MoAPI
+- Mob Figures
+- Mob Languages
+- Mob Spawn Controls
+- MobAmputation
+- MobConfinement
+- MobConfinement_EB
+- MoCobblestone
+- Modchu MultiModel sets
+- ModchuLib
+- ModernLeafDecay
+- ModLoaderMP
+- MoerStackable
+- MoMobsOres
+- MonsterEggsPlus
+- More Blocks
+- More Bows mod
+- More Craft
+- More Creepers
+- More Health Enhanced
+- More Ores Mod
+- More Spawn Eggs
+- More Stairs and Hidden Lights
+- More Sweets
+- More Swords
+- More Swords Mod
+- More Villages Mod
+- MoreBlocksMod
+- MoreBows
+- MoRecipes
+- MoreCompositeArmor
+- MoreCreative
+- moreFuel
+- MoreOres
+- MorePaintingsXtremeEdition
+- MorePeople
+- MoreSwordMod
+- MoreThenEnough
+- MoreToolsArmor
+- MoreWolvesMod
+- Mountain Madness
+- Moveplus
+- MumbleLink
+- Museraes Tweaks
+- MutantCreeper
+- My.cats Mods Hardcore Craft
 - MyPeople
+- Nap
+- Natural Absorption
+- NaturalDisasters
+- NeoMelaphyre
+- Nether Biome
+- Nether Portal Fix
+- Newbie Items
+- NewCraftings
+- newDun
+- NewOptions
+- Newton Gravity Enabler
+- NiceGUI Latest
+- Ninjas Mod
+- No Infinite Water (WaterNoJoin)
+- No More Minecraft Mod
+- No More Silverfish Griefing
+- NotEnoughCodecs
+- Null Blocks
+- Nyanupdate
+- Obsidian items
+- Obsidian++ v7
+- ObsidianHilt
+- ObsidianIngots
+- Okutils
+- Old Bow Mod
+- Ore Creepers
+- Ore food
+- Ore Processing Prototype
+- Original Chests Mod
+- Original Main Menu Background Mod
+- PackGuard
+- Pacman
+- PaintingPick
+- Pam's mods (collection folder)
+- Pam's Simple HarvestCraft
+- Pam's Weee! Flowers
+- PanoramaKit
+- Particleman
+- PeacefulHelper
+- Peacefulrecipes
+- Pig Grinder
+- Pigman Mod
+- Pistonable Pumpkins
+- Pitfall
+- Pixelmon
+- PK Boombox
+- planetguyLib
+- PlantOres Mod
+- Plugins for Forestry
+- PokeLoli
+- PokeMine
+- Pokemobs
+- Potion ID Helper
+- Project guns
+- PureBDCraft
+- QmunityLib
+- Quicksand Mod
+- Quidcraft
+- R3D CRAFT
+- Rainbow Items
+- RainbowMod
+- Ramsbeckite
+- RanaCraft
+- Rapidfirebowmod
+- ReactorCraft
+- Readable Spells
+- Real Life
+- Recipe Book
+- RecipesPlus
+- ReiMonkey
+- RepairMyItems
+- Resonant Induction
+- ResonantEngine
+- ReverseEgg
+- Revolver
+- RopePlus
+- RotaryCraft
+- RunningPad
+- Safety Valve
+- Sandbox
+- SDKs Mods
+- SecretDoor
+- Seeds
+- SensibleEnchanting
+- Server Creator
+- ServerSportsMod
+- Shape Shifter
+- Shelf
+- Showhealth
+- Sign Tags
+- Simple Achievements
+- SimpleGuns
+- Simpleores
+- Single Player Commands
+- SkinFixer
+- Skinthief
+- Sky Dimension Mod
+- Skyhouse
+- Skyrim Swords
+- Skyrimcraft II
+- Slenderman
+- Smelting Mod
+- SmokingChimney
+- Smp Exp Chest
+- Snail Mod
+- Sneak Hack
+- Snow Golem
+- Soartex Modded
+- Solar Apocalypse
+- Soleryx Default Edit [TEKKIT]
+- Solid Water
+- Sonic Ether's Unbelievable Shaders (SEUS)
+- SortFix
+- SoundPacksMod
+- SoundsSportsMod
+- Special Cakes
+- Special Mobs
+- Specialarmor
+- SpellCraft
+- Sphax Aether
+- Spooncraft Mod
+- SquigglyTentacledGhasts
+- Ssp Exp Chest
+- Staff of Lightning
+- Steel Mod
+- Stepup
+- Stop Gravity
+- Strafing
+- streams
+- Stuffed Animals Mod
+- Sword Pedestal
+- sytzas verhicle MOD
+- Taam
+- Tale of Kingdoms
+- Tall N Deep Mod
+- Team Fortress Weapons
+- TekkitRestrict
+- Teleport Signs
+- Telescope
+- Terraria Trees
+- TerritoryZone
+- TextureGeneratorLib
+- ThaumCraft3 Essence Addons
+- Thaumic Additions
+- Thaumic Bases
+- Thaumic Upholstry
+- The Art Of Painting
+- The Better Dungeon
+- The Car Mod
+- The Eternal Frost Mod
+- The Lord of the Rings Mod: updated language files
+- The Moving Blocks
+- The Pokemon Theme Song disc mod
+- The Spider Queen
+- TheFLabsGel
+- ThiccChests
+- Thirstmod
+- ThrowableSlimeballs
+- Throwing Bricks Mod
+- Timber!
+- Tinted Glass Mod
+- Tiny Mythology Mod
+- TNT Cake
+- Toms Mods BlockExpansion
+- Tools Plus
+- TooManyItems
+- Toomuchtnt
+- Torches Everywhere
+- Tornadoes
+- Trading Mod
+- Trains Mod
+- Trampoline Mod
+- TrapCraft
+- Tree Growing Simulator 2014
+- Tree Harvest Tweaks
+- TreeFeller
+- Triassicraft
+- Trinia
+- Trolololo Creepers
+- Turret
+- UgoCraft
+- Ultimate Fist
+- Undead
+- UndeadPlus
+- Universal Electricity
+- Upside Down Torches
+- URLFix
+- UseCount
+- Useful Storage
+- Useful TNT
+- UsefulChest
+- UsefulCrafts
+- UsefulPlus
+- Vacuum
+- Vanilla Tweaks
+- VariableDispenser
+- VariationSpray
+- VariationTorch
+- VehicleCraft
+- VerticalRedstone
+- VillageBiomes
+- VillageInfo
+- VoxelModPack parts (VoxelMenu, VoxelPlayer and libraries)
+- Wands Mod
+- WASTELAND MOD
+- Water Shader
+- WateringCraftory
+- Weaponizer
+- Weapons
+- Wedge
+- Weeping Angels
+- Well Dungeons
+- WetTNT
+- Wildcaves
+- Wilderness survival
+- Wildgrass
+- WizardCraft
+- WMLLStable
+- Woolcard
+- World Downloader
+- World Downloader Mod by Nairol
+- World Tweaks
+- WorldCore
+- Xie
+- Xtra Food
+- XXL Slimes
 - YFM Addons
+- YMTLib
+- You Did This To Yourself
+- YouAreHerobrine mod
+- YuutoLib
+- Zabuton
+- Zan's Minimap
+- Zeppelin
+- ZombDismemberment
+- Zombie Hunt
+- ZombieApocalypse Mod
+- ZombieApocalypse ServerMod
+- Zombieawareness
+- ZombieCraft
+- Zombies
+- Zombires
 
 ## Downloads that look incomplete
 
 | Mod | Release | Missing part |
 | --- | --- | --- |
+| KoRIN | 0089pre26 | A complete copy of the download package; this one is cut short |
 | MAtmos | r12 | The sound package this version downloads or needs |
 | Millénaire | 3.0.0r3 | The "millenaire" data folder with its cultures, buildings and quests |
 | MineColony | rc20 | Original outer download, probably with MineColony.properties and instructions |
 | Ruins | 7.4 | The templates folder, which this download does not contain |
 | Smart Moving | no version | Outer package with the readme and other editions |
+| TheEarth | 1.0.0 | A complete copy of the download package; this one is cut short |

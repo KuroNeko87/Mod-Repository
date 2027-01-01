@@ -1,0 +1,35 @@
+schema: 2
+id: fulfilment-armor
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Fulfilment-Armor-1.2.5.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 117cda89c0de5a3767d0a984c91b82b00251a7fc541c73c0bef4252f2d5bd594
+    notes: 'Version text: V1.0 for Minecraft 1.2.5. Uses ModLoader. Packed inside: Fulfilment Armor [1.2.5].zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

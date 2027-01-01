@@ -1,0 +1,178 @@
+schema: 2
+id: mariculture
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Mariculture-1.6.4-1.2.2c.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5f6ae7fa0edb76d4b1cf390cdcdd16a127227c00f25f262cd750cf23649e9bc1
+    notes: 'Mod ID: Mariculture. Declares: after:Enchiridion;after:TConstruct;after:Railcraft;after:ExtrabiomesXL;after:Forestry;after:IC2;after:Thaumcraft;after:BiomesOPlenty;after:AWWayofTime@(v1.0.1,].
+      Uses Forge.'
+  D1:
+    title: changelog.txt, from Mariculture-1.6.4-1.2.2c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5f0232a3dc902593035f7578ac467a7c108e2a93bee4b6604b922521a38b4aa6
+    path: research/private/bundled/5f6ae7fa0edb76d4/changelog.txt
+  D2:
+    title: credits.txt, from Mariculture-1.6.4-1.2.2c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9ac8ecaa8b76762a77fa55b049e682e0a0538084d474632615f8c9bd9d30e7fb
+    path: research/private/bundled/5f6ae7fa0edb76d4/credits.txt
+  D3:
+    title: mcmod.info, from Mariculture-1.6.4-1.2.2c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e67894725d428d8bcf265214b6e4437c76531bc38c9f12c3213cb6cd50d2713a
+    path: research/private/bundled/5f6ae7fa0edb76d4/mcmod.info
+  B2:
+    title: Static inspection of Mariculture-1.6.4-1.2.2f.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 97b68938b453fcc297e2303385a72e19f8806d3c8b7c2df422409a2b0a80f780
+    notes: 'Mod ID: Mariculture. Declares: required-after:Enchiridion@[1.1,);after:AWWayofTime@[v1.0.1,);after:BiomesOPlenty;after:TConstruct.
+      Uses Forge.'
+  D4:
+    title: changelog.txt, from Mariculture-1.6.4-1.2.2f.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 36cba8c2b0b9a7cbcf75463e9f4b88af010a4c4fc5ecd3c4df6e41496f7bb7a5
+    path: research/private/bundled/97b68938b453fcc2/changelog.txt
+  D5:
+    title: credits.txt, from Mariculture-1.6.4-1.2.2f.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9ac8ecaa8b76762a77fa55b049e682e0a0538084d474632615f8c9bd9d30e7fb
+    path: research/private/bundled/97b68938b453fcc2/credits.txt
+  D6:
+    title: mcmod.info, from Mariculture-1.6.4-1.2.2f.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b935b82f2b2ca235a618b2d1bf66d538d62014ddf8867a7b42c45f27840990ae
+    path: research/private/bundled/97b68938b453fcc2/mcmod.info
+  B3:
+    title: Static inspection of Mariculture-Deluxe-1.7.10-1.2.4.2a.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a46e14f4e6073fb7cf1f139826bf36c93a94a459ef10c103f0b0bf68ef0013b4
+    notes: 'Mod ID: Mariculture. Declares: required-after:Forge@[10.13.0.1197,);after:Forestry;after:AWWayofTime@[v1.0.1,);after:BiomesOPlenty@[2.0.0,);after:HardcoreEnderExpansion;after:TConstruct;after:ThermalFoundation.
+      Uses Forge.'
+  D7:
+    title: changelog.txt, from Mariculture-Deluxe-1.7.10-1.2.4.2a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0b0a3ac5f26b8a8b9b4fefbbda23db48e4f81f7a54ccb04e4863341b57789621
+    path: research/private/bundled/a46e14f4e6073fb7/changelog.txt
+  D8:
+    title: credits.txt, from Mariculture-Deluxe-1.7.10-1.2.4.2a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f23f5ef02bf00c5bad5c2dedbbb76afbff217eafc8bf3fc5efb71eb2c23a7106
+    path: research/private/bundled/a46e14f4e6073fb7/credits.txt
+  D9:
+    title: mcmod.info, from Mariculture-Deluxe-1.7.10-1.2.4.2a.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5ac8f232563f17f503ad7343d04762a824d91caf73b80fcd295193241ea27203
+    path: research/private/bundled/a46e14f4e6073fb7/mcmod.info
+  B4:
+    title: Static inspection of Mariculture-Deluxe-1.7.10-1.3.0-6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6d845b6cfd5dbb5c9f2ba40ba4a0a0451a00769b0041241e3cb4246289f0489e
+    notes: 'Mod ID: Mariculture. Declares: required-after:Forge@[10.13.0.1197,);;after:Enchiridion2;after:modtweaker2;after:Forestry;after:AWWayofTime@[v1.0.1,);after:BiomesOPlenty@[2.0.0,);after:HardcoreEnderExpansion;after:TConstruct;after:T.
+      Uses Forge.'
+  D10:
+    title: credits.txt, from Mariculture-Deluxe-1.7.10-1.3.0-6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f23f5ef02bf00c5bad5c2dedbbb76afbff217eafc8bf3fc5efb71eb2c23a7106
+    path: research/private/bundled/6d845b6cfd5dbb5c/credits.txt
+  D11:
+    title: changelog.txt, from Mariculture-Deluxe-1.7.10-1.3.0-6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 20a0b31d74a01e18a5b3d095ae0df7a0667ec0569f170ac18bc60d8d4f4f7380
+    path: research/private/bundled/6d845b6cfd5dbb5c/changelog.txt
+  D12:
+    title: mcmod.info, from Mariculture-Deluxe-1.7.10-1.3.0-6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a71b03e136c10d55694dd0d373d9a726ba7109ca3b1eae6edcb41d9133142605
+    path: research/private/bundled/6d845b6cfd5dbb5c/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

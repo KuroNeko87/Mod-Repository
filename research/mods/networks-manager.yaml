@@ -1,0 +1,97 @@
+schema: 2
+id: networks-manager
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Networks Manager-10.1R.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4b54b83f5d23b6c3afdb646f94da00c6aa7ac333afe01b57043ce8ab79b95c31
+    notes: 'Version in the code: 10.1R. Mod ID: networksmanager. Uses Forge.'
+  D1:
+    title: mcmod.info, from Networks Manager-10.1R.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2652204d8f9204890f3a635ad2153314ff363fb4d0ddbbc281e3ca33b191d25
+    path: research/private/bundled/4b54b83f5d23b6c3/mcmod.info
+  B2:
+    title: Static inspection of Networks Manager-11.0R.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cab4adf9cdbbdce1dad0d0cff9615eb2d937b9d4670a64f4fbf98b943c1a5861
+    notes: 'Version in the code: 11.0R. Mod ID: networksmanager. Uses Forge.'
+  D2:
+    title: mcmod.info, from Networks Manager-11.0R.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2652204d8f9204890f3a635ad2153314ff363fb4d0ddbbc281e3ca33b191d25
+    path: research/private/bundled/cab4adf9cdbbdce1/mcmod.info
+  B3:
+    title: Static inspection of Networks Manager-9.5R.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c243b66386c86a9e0dfcecdda4dd7cc514f6c8df6060c4ae7202d7fce143f242
+    notes: 'Version in the code: 9.5R. Mod ID: networksmanager. Uses Forge.'
+  D3:
+    title: mcmod.info, from Networks Manager-9.5R.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2652204d8f9204890f3a635ad2153314ff363fb4d0ddbbc281e3ca33b191d25
+    path: research/private/bundled/c243b66386c86a9e/mcmod.info
+  B4:
+    title: Static inspection of Networks Manager-9.6R.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f123a8721d406bc5ecd91930a8212d7d418b59e27f205580226d7c0bbaac5d69
+    notes: 'Version in the code: 9.6R. Mod ID: networksmanager. Uses Forge.'
+  D4:
+    title: mcmod.info, from Networks Manager-9.6R.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a2652204d8f9204890f3a635ad2153314ff363fb4d0ddbbc281e3ca33b191d25
+    path: research/private/bundled/f123a8721d406bc5/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

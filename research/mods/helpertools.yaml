@@ -1,0 +1,61 @@
+schema: 2
+id: helpertools
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of HelperTools-1.7.10-1.1.5M.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0afa257a056a8c48b50df9f0e827bdb7d581d793fa5a8f222e2f940ed785cf26
+    notes: 'Version in the code: 1.1.5M. Mod ID: HelperToolsID. Uses Forge.'
+  D1:
+    title: mcmod.info, from HelperTools-1.7.10-1.1.5M.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a46ef72573947110c6b91d4774f1f5dd91393953262d3dbb88864a21264faf2d
+    path: research/private/bundled/0afa257a056a8c48/mcmod.info
+  B2:
+    title: Static inspection of HelperTools-1.7.10-v1.6f.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: da2267f073db632919fef75aac4738dcdf1f2f65c4c74c4392c8fc6b5de9e168
+    notes: 'Version in the code: v1.6f. Mod ID: HelperToolsID. Uses Forge.'
+  D2:
+    title: mcmod.info, from HelperTools-1.7.10-v1.6f.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d877371d3bda578bb4774f1eeaa6d277d489305d0871ba69f3615f96b816908e
+    path: research/private/bundled/da2267f073db6329/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

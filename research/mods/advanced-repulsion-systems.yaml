@@ -1,0 +1,62 @@
+schema: 2
+id: advanced-repulsion-systems
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of adv-repulsion-systems-59.0.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cf8bd9b512fe514d8de96833db2741ecb3f8d3adbd96103ab1b8dd347bf660ee
+    notes: 'Version in the code: 59.0.4. Mod ID: AdvancedRepulsionSystems. Declares: required-after:ImmibisCore@[55.1.0,);required-after:IC2.
+      Uses Forge.'
+  D1:
+    title: changelog.txt, from adv-repulsion-systems-59.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e270f0fb3ef6060d23927310c0492d78c9f68a3437f7ce49bb35402950b6980e
+    path: research/private/bundled/cf8bd9b512fe514d/mods/immibis/ars/changelog.txt
+  D2:
+    title: mcmod.info, from adv-repulsion-systems-59.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a92dc5561608eaeb6a49bb95fe2169f5fabce7e513674c2bdcb9b1e9b8a0a823
+    path: research/private/bundled/cf8bd9b512fe514d/mcmod.info
+  D3:
+    title: LICENSE.TXT, from adv-repulsion-systems-59.0.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e15657faac6a80049e035b246c9e4040db0b9f1be0620ec4a84b794bce6f3dfe
+    path: research/private/bundled/cf8bd9b512fe514d/LICENSE.TXT
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,52 @@
+schema: 2
+id: hopper-ducts
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of HopperDuctsMod1.2.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 40cab6731c8d9c9d0c433fb11cd57067c62faa02ef20e13d92d98492ad624cf4
+    notes: 'Version in the code: 1.2.2. Mod ID: HopperDuctMod. Uses Forge.'
+  D1:
+    title: mcmod.info, from HopperDuctsMod1.2.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7fedf3a474d3f826ccae558043800aa95a5da642c3fee7d1fd154d1ab511e4b2
+    path: research/private/bundled/40cab6731c8d9c9d/mcmod.info
+  D2:
+    title: README.txt, from HopperDuctsMod1.2.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 51d0b5855cf697e58fd693992e5c1944b87d376b039be3073006d21d0cf21663
+    path: research/private/bundled/40cab6731c8d9c9d/README.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

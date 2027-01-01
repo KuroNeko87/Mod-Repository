@@ -1,0 +1,63 @@
+schema: 2
+id: ranchable-fluid-cows
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of RanchableFluidCows-1.7.10-1.1.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d5565c09e315213e30d89a42513a73005eff3579e2745323a38abf851ed87f86
+    notes: 'Version in the code: 1.7.10-1.1.5. Mod ID: RanchableFluidCows. Declares: required-after:MineFactoryReloaded;required-after:CoFHCore;after:*.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from RanchableFluidCows-1.7.10-1.1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a5fa7d99a10262f2079935c595f96e86a80fd623c2b8d640ea516d5f2d8cd9dd
+    path: research/private/bundled/d5565c09e315213e/mcmod.info
+  B2:
+    title: Static inspection of RanchableFluidCows-Beta-1.7.10-1.1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: f9b445927798091af290db3291e3c3affa078b57de81ea3283465fa8fa28762c
+    notes: 'Version in the code: 1.7.10-1.1.2-Beta. Mod ID: RanchableFluidCows. Declares: required-after:MineFactoryReloaded;required-after:CoFHCore;after:*.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from RanchableFluidCows-Beta-1.7.10-1.1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 73e9620ec3ddba939d14709a4502133d23cae265ff711f593003ca1d0ddbeb15
+    path: research/private/bundled/f9b445927798091a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

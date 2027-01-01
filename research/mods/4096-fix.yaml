@@ -1,0 +1,62 @@
+schema: 2
+id: 4096-fix
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of 4096-Fix-v4.0-mc1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7a4d83d684da93dc6c2c8363d1d84f6b86b7caa71c425e4043932fa2ac50e7d1
+    notes: 'Version text: v4 for 1.2.5. Uses Forge. Contains Minecraft classes gv, jg, mn, ol, pb, ra, tw.'
+  D1:
+    title: Readme.txt, from 4096-Fix-v4.0-mc1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5b7a84299504efe4c71054c634fa02803b0b550d116abc714cbb3da97df06fd1
+    path: research/private/bundled/7a4d83d684da93dc/Readme.txt
+  B2:
+    title: Static inspection of 4096-Fix-v4.0-Server-mc1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 575e4fea99c1d794640195f3314070d22e059fce54f20785b861d8ee06d4855b
+    notes: 'Version text: v4 for 1.2.5. Uses Forge. Contains Minecraft classes ky, oa, vf, vz, yy.'
+  D2:
+    title: Readme.txt, from 4096-Fix-v4.0-Server-mc1.2.5.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2ac300eba8b4cb88fe14c6b04514aac3d0f50acda1912e27af407b3b99de96b7
+    path: research/private/bundled/575e4fea99c1d794/Readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,63 @@
+schema: 2
+id: gizmos
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Gizmos-3.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6ac38203673f99eb1d4fe8942e81eada2da90dfa2516df0ed1d966f0103c004b
+    notes: 'Version in the code: 3.5. Mod ID: planetguy_Gizmos. Declares: required-after:planetguyLib@[1.7,). Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from Gizmos-3.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1435ea6d28c695585794203389dcd19b3d2e571b7fa182748ead26ff198d270f
+    path: research/private/bundled/6ac38203673f99eb/mcmod.info
+  B2:
+    title: Static inspection of Gizmos-3.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4c44e99e9942a1ed5e96e69f4768b17eae08c2b80a37995d56308bec0554c56c
+    notes: 'Version in the code: 3.8. Mod ID: planetguy_Gizmos. Declares: required-after:planetguyLib@[1.9,). Uses
+      Forge.'
+  D2:
+    title: mcmod.info, from Gizmos-3.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 69ef60c4eeeb0f26f031fa698dfebb43b3c58b65a95559d63e1cbd22d012d91f
+    path: research/private/bundled/4c44e99e9942a1ed/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

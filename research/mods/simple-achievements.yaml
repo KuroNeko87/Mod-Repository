@@ -1,0 +1,44 @@
+schema: 2
+id: simple-achievements
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of SimpleAchievements-MC1.7.10-1.1.0-21.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: bdc9cfc5e1bc965df4ded2d8d1ed059695f8edbee13d06028f44ba85eadf1e0a
+    notes: 'Version in the code: MC1.7.10-1.1.0-21. Mod ID: SimpleAchievements. Uses Forge.'
+  D1:
+    title: mcmod.info, from SimpleAchievements-MC1.7.10-1.1.0-21.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1136e2339264c8cfe59988f5c4bf40b0747ebb4b6a18e39b685f4ae4caa2311e
+    path: research/private/bundled/bdc9cfc5e1bc965d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

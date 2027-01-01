@@ -1,0 +1,35 @@
+schema: 2
+id: green-stone-wire-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of GreenStoneWire-v0.2.4_MC125.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 66f1de6f2882fdceca1b610954f85f24e0921b726973bc677b4e3f2dbf5adc39
+    notes: 'Version text: 0.2.4. Mod ID: mod_GSWire. Uses ModLoader and Forge. Contains Minecraft classes abc, acb,
+      ae, aes, aff, afp, agu, ahi, ajf, alj, alk, az and 9 more.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,44 @@
+schema: 2
+id: ex-astris
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Ex-Astris-MC1.7.10-1.16-36.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e2c09952d356d933227d373fea379ecdc51b65c0fad918c22a609938b29e122b
+    notes: 'Version in the code: MC1.7.10-1.16-36. Mod ID: exastris. Declares: required-after:Forge@[10.13.0.1180,);required-after:exnihilo;after:ThermalExpansion;after:Thaumcraft;after:TConstruct;after:TSteelworks;after:RedstoneArsenal;after:RotaryCraft;after:Metallurgy;after:T.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Ex-Astris-MC1.7.10-1.16-36.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 972512e498f4858dbc2f1b2082075c8c56cdb7ac4ce21aa75a8dbe5d16ac47c9
+    path: research/private/bundled/e2c09952d356d933/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

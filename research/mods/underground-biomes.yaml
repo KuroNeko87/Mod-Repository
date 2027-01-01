@@ -1,0 +1,107 @@
+schema: 2
+id: underground-biomes
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of UndergroundBiomes 1.5.x - 0.4.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 35708031cb2fcd2b8ca429a7ee6548fffb013bf20e54618f92199ab26040905d
+    notes: 'Version in the code: 0.4.2. Mod ID: UndergroundBiomes. Uses Forge.'
+  D1:
+    title: mcmod.info, from UndergroundBiomes 1.5.x - 0.4.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b3acc6724ebe35159320ef0f67daeddbc558a3ca06729ab50d04d09b11cd2b99
+    path: research/private/bundled/35708031cb2fcd2b/mcmod.info
+  B2:
+    title: Static inspection of UndergroundBiomesConstructs 1.6.x-0.4d.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 01b77f4e7ceff5dbc183c65ddfef27afe119c7f0a082c7f31cf405c843eec82b
+    notes: 'Version in the code: 0.4d. Mod ID: UndergroundBiomes. Uses Forge.'
+  D2:
+    title: mcmod.info, from UndergroundBiomesConstructs 1.6.x-0.4d.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4fc968701fed0df81e28eff0e828c28ba6c2a0558ef0f9c6b0a7a86a6d14afb6
+    path: research/private/bundled/01b77f4e7ceff5db/mcmod.info
+  B3:
+    title: Static inspection of UndergroundBiomesConstructs-1.7.10-0.8-beta49.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 706add38e88266f69920fe160d003d329972e295bdb9c3116c031f5cf6882537
+    notes: 'Version in the code: 0.8.beta49. Mod ID: UndergroundBiomes. Uses Forge.'
+  D3:
+    title: mcmod.info, from UndergroundBiomesConstructs-1.7.10-0.8-beta49.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 041d2d5525121d7f2ce6ba17ecb13a5f8c58b345f2742e376d6a58ff66240f69
+    path: research/private/bundled/706add38e88266f6/mcmod.info
+  B4:
+    title: Static inspection of UndergroundBiomesConstructs-1.7.2-0.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a594e9cf833ec9b687971306f85df90f97b968d65fc2a115b8d42130c747715c
+    notes: 'Version in the code: 0.7. Mod ID: UndergroundBiomes. Uses Forge.'
+  D4:
+    title: mcmod.info, from UndergroundBiomesConstructs-1.7.2-0.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c7db2f3b4125e890e5d029eff812d3d6d73df44e3f8db3c3bb87dc8d32cdee6d
+    path: research/private/bundled/a594e9cf833ec9b6/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

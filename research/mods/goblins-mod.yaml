@@ -1,0 +1,71 @@
+schema: 2
+id: goblins-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Goblins Mod V 3.8.7(Minecraft 1.2.5).rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 3ee1de8e06b5263df0b6c370dd8f44781a777d020e65755edcdbe97737dfafee
+    notes: 'Version text: Goblins Mod 1.2.3. Uses ModLoader.'
+  D1:
+    title: Read-Me.txt, from Goblins Mod V 3.8.7(Minecraft 1.2.5).rar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f8edb092705d54a947ec53c9993da0abef08d228166a425e25e8556c4da3c3c5
+    path: research/private/bundled/3ee1de8e06b5263d/Read-Me.txt
+  B2:
+    title: Static inspection of Goblins-Mod-V.3.9.1-Minecraft-1.2.5-FORGE.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2fe7ebe600aeb49693453417065e2052625b3e947322a4d5709ed5be72d34d5b
+    notes: 'Version text: Goblins Mod 1.2.5. Uses ModLoader and Forge.'
+  D2:
+    title: Read-Me.txt, from Goblins-Mod-V.3.9.1-Minecraft-1.2.5-FORGE.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f8edb092705d54a947ec53c9993da0abef08d228166a425e25e8556c4da3c3c5
+    path: research/private/bundled/2fe7ebe600aeb496/Read-Me.txt
+  mc:
+    title: 'MCArchive: goblins-mod'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://mcarchive.net/mods/goblins-mod
+    group: mcarchive
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: found
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

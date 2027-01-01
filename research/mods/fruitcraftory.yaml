@@ -37,10 +37,37 @@ sources:
     rights: private-research
     url: https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/1277176-1-6-2-1-5-2-forge-smp-comicretrolutions-craftory
     notes: Later state of the thread, covering 2.x versions.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2.'
+  B2:
+    title: Static inspection of FruitCraftory_MC1.5.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 54721cea4eaab078065ea453e15e1161fdcdd31052eae0705de01d9f56526a24
+    notes: 'Version in the code: 1.5.2. Mod ID: FruitCraftory. Uses Forge.'
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

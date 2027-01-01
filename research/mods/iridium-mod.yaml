@@ -1,0 +1,43 @@
+schema: 2
+id: iridium-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of iridiummod-1.7-0.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 41bc31d7d2e66e284af44bda2974fdf6f5cf8ae1dff7bb7ffcef58dfd7b5a1a6
+    notes: 'Version in the code: 0.8. Mod ID: iridiummod. Declares: required-after:IC2. Uses Forge.'
+  D1:
+    title: mcmod.info, from iridiummod-1.7-0.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6d503232501f18540b64bacb172e95e8e03513dae3b3ad2bf1e1009ff0a8e684
+    path: research/private/bundled/41bc31d7d2e66e28/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,52 @@
+schema: 2
+id: infernal-mobs
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of InfernalMobs-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 990e8dc5cb679dfd4d77e850941db3b0b62a783bf0c07b397c59452bb1814255
+    notes: 'Version in the code: 1.6.0. Mod ID: InfernalMobs. Uses Forge.'
+  D1:
+    title: changelog.txt, from InfernalMobs-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f840deec058f32f755f5e3893eeabb0315ad3e321070b3950676cda31ab3f4eb
+    path: research/private/bundled/990e8dc5cb679dfd/changelog.txt
+  D2:
+    title: mcmod.info, from InfernalMobs-1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 2b62576bf6d7e797732169bf4027b25f98b3b8d319ff61355724133e8cb56521
+    path: research/private/bundled/990e8dc5cb679dfd/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

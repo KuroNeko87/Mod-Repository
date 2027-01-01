@@ -1,0 +1,43 @@
+schema: 2
+id: keithy-utils
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of KeithyUtils-1.6.4-1.3.30.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 262d41f6e01f6ce2fe1f643248a657c7775014056cd84a02bb46681cb028d7f6
+    notes: 'Version in the code: 1.3. Mod ID: KeithyUtils. Uses Forge.'
+  D1:
+    title: mcmod.info, from KeithyUtils-1.6.4-1.3.30.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 42ea6079cf933a653d6b390cccd2583bfa0a528f04a07ba29052b80987e2865f
+    path: research/private/bundled/262d41f6e01f6ce2/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

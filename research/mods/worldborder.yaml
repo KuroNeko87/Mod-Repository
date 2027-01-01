@@ -1,0 +1,43 @@
+schema: 2
+id: worldborder
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of WorldBorder-Forge-1.0.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1bd5a2de22b02245120bf0cccb73664b0abd7242bde653132c57a8693623d40b
+    notes: 'Version in the code: 1.0.0. Mod ID: WorldBorder. Uses Forge.'
+  D1:
+    title: mcmod.info, from WorldBorder-Forge-1.0.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a0a4b733f0cdd2a442c2b9faf443d9ac793749ecd337b0f1ce7ef71e47c9f17e
+    path: research/private/bundled/1bd5a2de22b02245/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

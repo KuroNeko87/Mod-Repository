@@ -1,0 +1,289 @@
+schema: 2
+id: ender-io-addons
+record_level: full
+name:
+  value: Ender IO Addons
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "Additional machines for Ender IO."'
+people:
+- person: henryloenwind
+  role: author
+  claim:
+    value: HenryLoenwind
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: open-source
+  claim:
+    value: Apache License 2.0
+    confidence: confirmed
+    direct:
+    - D2
+relations: []
+external_ids: {}
+releases:
+- id: 0.9.13
+  version:
+    value: 0.9.13
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: endercore
+    claim:
+      value: Required ([1.7.10-0.2.0.31_beta,))
+      confidence: confirmed
+      direct:
+      - B1
+  - mod: ender-io
+    claim:
+      value: Required ([1.7.10-2.3.0.422_beta,))
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D2
+  files:
+  - sha256: 16fa478110db983b173a8ea21ae37e34a6ac8eb18901bbfa4b1d0700f266df7a
+    original_names:
+    - EnderIOAddons-1.7.10-2.3.0.422_beta-0.9.13.041_beta.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 0.10.11
+  version:
+    value: 0.10.11
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D4
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B2
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B2
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: endercore
+    claim:
+      value: Required ([1.7.10-0.2.0.35_beta,))
+      confidence: confirmed
+      direct:
+      - B2
+  - mod: ender-io
+    claim:
+      value: Required ([1.7.10-2.3.0.427_beta,))
+      confidence: confirmed
+      direct:
+      - B2
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D2
+  files:
+  - sha256: 4e730c46f10fa35a681f77a2db56bcf107193fef561546b61cadca06f83cd1f2
+    original_names:
+    - EnderIOAddons-1.7.10-2.3.0.427_beta-0.10.11.54_beta.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+- id: 0.10.13
+  version:
+    value: 0.10.13
+    confidence: confirmed
+    direct:
+    - D7
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D7
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B3
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B3
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B3
+  - mod: endercore
+    claim:
+      value: Required ([1.7.10-0.2.0.35_beta,))
+      confidence: confirmed
+      direct:
+      - B3
+  - mod: ender-io
+    claim:
+      value: Required ([1.7.10-2.3.0.427_beta,))
+      confidence: confirmed
+      direct:
+      - B3
+  licensing:
+    class: open-source
+    claim:
+      value: Apache License 2.0
+      confidence: confirmed
+      direct:
+      - D2
+  files:
+  - sha256: 397150a9e065970d09c6d8d2a3b10e5a1c5bd756b8e6487278342923014f4d5c
+    original_names:
+    - EnderIOAddons-1.7.10-2.3.0.427_beta-0.10.13.56_beta.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: not-found
+      checked: '2027-01-01'
+      note: No file with this fingerprint.
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+links:
+- type: link-in-the-file
+  url: http://enderioaddons.loenwind.info
+  state: not-opened

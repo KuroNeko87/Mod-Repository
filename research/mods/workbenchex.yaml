@@ -1,0 +1,43 @@
+schema: 2
+id: workbenchex
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of [1.4.7]WorkbenchEX+_v1.0.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9f626129547235c471f19ba517c3b4628aa6c3e82be329ced285e67c9f9fe6eb
+    notes: 'Version in the code: 1.0.1. Mod ID: WorkbenchEX+. Uses Forge.'
+  D1:
+    title: mcmod.info, from [1.4.7]WorkbenchEX+_v1.0.1.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0f9afc69a8597451f0e16971debede3b605ccd78ef4d53714ae0c3b023843230
+    path: research/private/bundled/9f626129547235c4/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

@@ -1,0 +1,63 @@
+schema: 2
+id: stacks-on-stacks
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of StacksOnStacks-1.7.10-2.2.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cb2350c070fe4ba837f0d19294b70a3cde177e9f6dde1a1d7fae291b11a0f9cc
+    notes: 'Version in the code: {$version}. Mod ID: StacksOnStacks. Declares: after:gregtech_addon;after:gregapi;.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from StacksOnStacks-1.7.10-2.2.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6bae7b3b3e77dc9ca1757e25525723e9c673143795423b97f34f90aeb4bdb240
+    path: research/private/bundled/cb2350c070fe4ba8/mcmod.info
+  B2:
+    title: Static inspection of StacksOnStacks-1.7.10-2.4.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: babec06a4ee614ce14585631be557f55466df16b78f63536cb2f2f00fe4b93ee
+    notes: 'Version in the code: {$version}. Mod ID: StacksOnStacks. Declares: after:gregtech_addon;after:gregapi;.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from StacksOnStacks-1.7.10-2.4.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: e6f8433744811ec4e9e61d0354bbc22c1b7d2f678337f18cc3f2fec878fcdcb6
+    path: research/private/bundled/babec06a4ee614ce/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

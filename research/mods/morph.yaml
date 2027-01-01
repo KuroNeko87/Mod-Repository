@@ -1,0 +1,84 @@
+schema: 2
+id: morph
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Morph-Beta-0.7.2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e417478fab389cef834ea22ca4ee77c7b6b6e9d01f1b62a062ea11c8f579d7e2
+    notes: 'Version in the code: 0.7.2. Mod ID: Morph. Declares: required-after:Forge@[9.11.1.945,). Uses Forge.'
+  D1:
+    title: mcmod.info, from Morph-Beta-0.7.2.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5e9cfa0748034ac147d5cebdc8419b942ca7aa04598937bfd323c1a02f51e9f0
+    path: research/private/bundled/e417478fab389cef/mcmod.info
+  B2:
+    title: Static inspection of Morph-Beta-0.9.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5ee996dfd5c746f50248bad503a22b0c28de3658350f91b5d1369cb7f9fd3277
+    notes: 'Version in the code: 0.9.2. Mod ID: Morph. Declares: required-after:iChunUtil@[4.0.0,). Uses Forge.'
+  D2:
+    title: mcmod.info, from Morph-Beta-0.9.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ac7063bab992f8c02eb52c0459a407793dba432c2b4a2b4a9cd186cdc9e401b6
+    path: research/private/bundled/5ee996dfd5c746f5/mcmod.info
+  B3:
+    title: Static inspection of Morph-Beta-0.9.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: aabca604ba1b748320363b7b0c5f39478216fb18748a6f65a0aecc5e523d4d87
+    notes: 'Version in the code: 0.9.3. Mod ID: Morph. Declares: required-after:iChunUtil@[4.0.0,). Uses Forge.'
+  D3:
+    title: mcmod.info, from Morph-Beta-0.9.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 53d6895ef819eae138a6abc984365d5bb5c20fdc9db5f51c86dd77bf86139580
+    path: research/private/bundled/aabca604ba1b7483/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

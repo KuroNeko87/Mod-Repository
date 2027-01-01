@@ -35,10 +35,38 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods/modloader?gvsn=1.2.5
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of ModLoader 1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 219370a86a15bfef8ff91f51fdd151e99391b771759183b19f72197452a28b79
+    notes: Uses ModLoader. Contains Minecraft classes adl, ahg, ahu, ahy, ajv, alb, alj, amn, fq, ko, uu, vl and
+      1 more.
 searches:
 - where: MCArchive
   query: modloader, 1.2.5
   date: '2026-12-27'
+  result: found
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
   result: found
   language: en
 questions: []

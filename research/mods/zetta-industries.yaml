@@ -1,0 +1,44 @@
+schema: 2
+id: zetta-industries
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of zettaindustries-1.1-105.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c6add779fa68c651b158b2ae781b96f32e6b9111e1f292e36bb8e596e6a1f570
+    notes: 'Version in the code: 1.1. Mod ID: zettaindustries. Declares: after:ImmersiveEngineering;after:Forestry;.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from zettaindustries-1.1-105.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c60715fb8602537754db8589bc7f838ad11d1fc2fb4ac295395f397c44022326
+    path: research/private/bundled/c6add779fa68c651/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

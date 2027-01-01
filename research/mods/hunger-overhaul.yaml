@@ -1,0 +1,78 @@
+schema: 2
+id: hunger-overhaul
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.7.10.'
+  B1:
+    title: Static inspection of hunger-overhaul-1v.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 121529583e931808a1a1fc7afcd27336bd7fe0b5b2b852dea602604bcfbd55dc
+    notes: 'Version in the code: 1v. Mod ID: HungerOverhaul. Declares: after:PamHarvestCraft@;after:PamHCApple@;after:PamWeeeFlowers@;after:PamHCBlackberry@;after:PamHCBlueberry@;after:PamHCCactusfruit@;after:PamHCCranberry@;after:PamHCGrape@;after:PamHCKiwi@;after:PamHC.
+      Uses ModLoader and Forge.'
+  B2:
+    title: Static inspection of HungerOverhaul-1.7.10-1.0.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 907e3a46c9dbe4e45fe090355b0a42f6c0a4f8078e85b0a57ef4a906e7f9b934
+    notes: 'Version in the code: 1.7.10-1.0.0.jenkins75. Mod ID: HungerOverhaul. Declares: required-after:Forge@[10.13,);required-after:AppleCore;after:TConstruct;after:harvestcraft;after:temperateplants;after:randomplants;after:weeeflowers;after:Natura;after:IC2;after:*.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from HungerOverhaul-1.7.10-1.0.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b3e6fb978938100b597e195ebbfd8f6fef99b702e7eb0b4d5d689d0cc4b3163c
+    path: research/private/bundled/907e3a46c9dbe4e4/mcmod.info
+  B3:
+    title: Static inspection of HungerOverhaul-1.7.10-1.0.0.jenkins104.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 800e55c375575941e7eb6ce1f5c13be518453016171af1ba77a7b607c92641f9
+    notes: 'Version in the code: 1.7.10-1.0.0.jenkins104. Mod ID: HungerOverhaul. Declares: required-after:Forge@[10.13,);required-after:AppleCore;after:TConstruct;after:harvestcraft;after:temperateplants;after:randomplants;after:weeeflowers;after:Natura;after:IC2;after:*.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from HungerOverhaul-1.7.10-1.0.0.jenkins104.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8fe3fd32f76a8839a1151fa5528957dafff852f70815b472a15530b267ecbc27
+    path: research/private/bundled/800e55c375575941/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

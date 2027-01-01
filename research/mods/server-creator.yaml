@@ -1,0 +1,44 @@
+schema: 2
+id: server-creator
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Server Creator-v1.9.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ed675f805752ad85b00bc2cce1654c648467e508e2d678dc90904d6b90abc525
+    notes: No code; images, sounds or data only.
+  B2:
+    title: Static inspection of ServerCreator-v1.2(LINUX).tar.gz
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: af9fb9fe092d0c8a043b1981444a4ac2b6df4ccda6a7409c33a3cf2e0268f6cb
+    notes: No descriptive text found.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -37,10 +37,101 @@ sources:
     rights: private-research
     url: https://www.curseforge.com/minecraft/modpacks/full-retro
     notes: Compiled years later by the pack maker, Rsge.
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.5.2, 1.6.4.'
+  B2:
+    title: Static inspection of [1.2.5]StatusEffectHUDv1.52.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e389ba4f474aedde756cfa5bc851a4b7452af843e24acb55679a72405a77bf05
+    notes: 'Version text: v1.52(1.2.5). Uses ModLoader.'
+  B3:
+    title: Static inspection of [1.5.2]StatusEffectHUDv1.10.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8d79e7aeb5e8220276d65d5cde1418f793368c488beea7c4b889e7a112eafb70
+    notes: 'Version text: v1.10(1.5.2). Mod ID: mod_StatusEffectHUD. Uses ModLoader.'
+  D1:
+    title: LICENSE, from [1.5.2]StatusEffectHUDv1.10.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de93cbda4d52dfe4b443634dcbaa41bb0782f8d8d17c2fb5e6565069df8dd8a0
+    path: research/private/bundled/8d79e7aeb5e82202/LICENSE
+  D2:
+    title: mcmod.info, from [1.5.2]StatusEffectHUDv1.10.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ef669c91cadb02e67f2d1db595a7d6e0ebe470c06cf016f1d2f92e560c460f42
+    path: research/private/bundled/8d79e7aeb5e82202/mcmod.info
+  B4:
+    title: Static inspection of [1.6.4]StatusEffectHUDv1.19.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0beea4edc7bdac4b4a309cdd115beee11e7e60f91cd725ee33d3062f1e19894d
+    notes: 'Version in the code: v1.19(1.6.4). Mod ID: mod_StatusEffectHUD. Declares: required-after:bspkrsCore.'
+  D3:
+    title: LICENSE, from [1.6.4]StatusEffectHUDv1.19.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: de93cbda4d52dfe4b443634dcbaa41bb0782f8d8d17c2fb5e6565069df8dd8a0
+    path: research/private/bundled/0beea4edc7bdac4b/LICENSE
+  D4:
+    title: mcmod.info, from [1.6.4]StatusEffectHUDv1.19.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 28e3725db330ff9c0d93e1769d92f9df243af235351f51356c2f89b0c5b8638d
+    path: research/private/bundled/0beea4edc7bdac4b/mcmod.info
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

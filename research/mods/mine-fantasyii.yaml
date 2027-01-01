@@ -1,0 +1,82 @@
+schema: 2
+id: mine-fantasyii
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MineFantasyII-2.5.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 0f66c39f326cb9a22e0080af6f928a646250061eb07af2cdc181d25f04442731
+    notes: 'Version in the code: Alpha_2.5.4. Mod ID: MineFantasy2. Declares: required-after:Forge@[7.0,);required-after:FML@[5.0.5,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from MineFantasyII-2.5.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 85e8d4c753e3afd53a9a36aa6cfc6b39f8774d6543a4e3fc88187d4c13217398
+    path: research/private/bundled/0f66c39f326cb9a2/mcmod.info
+  B2:
+    title: Static inspection of MineFantasyII-2.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 003e540dfca5b7138457053daa2ed4e4d3c072799051fafd40734b723a815e5a
+    notes: 'Version in the code: Alpha_2.8. Mod ID: MineFantasy2. Declares: required-after:Forge@[7.0,);required-after:FML@[5.0.5,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from MineFantasyII-2.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: df3a4c94e12d4bb043ed5ef3e22efcdd5eab9bb3e9fcdf2d180422ed5023ae19
+    path: research/private/bundled/003e540dfca5b713/mcmod.info
+  B3:
+    title: Static inspection of MineFantasyII-2.8.14.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 491b08f1b936cf894c71578c4e8c6cf0c28dd1e6706af6e61d9c639554196dfd
+    notes: 'Version in the code: 2.8.14.6. Mod ID: MineFantasy2. Declares: required-after:Forge@[7.0,);required-after:FML@[5.0.5,);after:NotEnoughItems;after:MineTweaker3;after:BuildCraft|Core;after:CoFHCore;after:battlegear2.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from MineFantasyII-2.8.14.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5f588a1933741273c810a83409a73d409ab3d79d4e174caea38145780cb8e0be
+    path: research/private/bundled/491b08f1b936cf89/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

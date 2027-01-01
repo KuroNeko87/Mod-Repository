@@ -1,0 +1,190 @@
+schema: 2
+id: realistic-terrain-generation
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of RTG-1.7.10-0.3.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7e3cf2165bc6dded85cab943d09a2c68d6f3a3947530613f441eb3bae8b869d7
+    notes: 'Version in the code: 0.3.0. Mod ID: RTG. Uses Forge.'
+  D1:
+    title: mcmod.info, from RTG-1.7.10-0.3.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5d14d09ed5ec2d55d3e9f42f2ad9ac7b77a933d9c8ce287b99e66cc4a635a587
+    path: research/private/bundled/7e3cf2165bc6dded/mcmod.info
+  B2:
+    title: Static inspection of RTG-1.7.10-0.4.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c2e4bfb55b4de7f7f4ba086ea067cbd535fbfe04c1ba3d052d1746ab1d94d421
+    notes: 'Version in the code: 0.4.0. Mod ID: RTG. Uses Forge.'
+  D2:
+    title: mcmod.info, from RTG-1.7.10-0.4.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3e71b56f7cc35c18a1d8eeed5dd78d8925a601579e952deadaca8c0acd716a8f
+    path: research/private/bundled/c2e4bfb55b4de7f7/mcmod.info
+  B3:
+    title: Static inspection of RTG-1.7.10-0.5.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: e2a82da282f062d130f43c5440d3795c65fae50cd7f850bb719295f28df06ed2
+    notes: 'Version in the code: 0.5.0. Mod ID: RTG. Uses Forge.'
+  D3:
+    title: mcmod.info, from RTG-1.7.10-0.5.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a22371ef51ff8517fcf1eb74309bb37488826ed7446741cf9dfb81d150a06835
+    path: research/private/bundled/e2a82da282f062d1/mcmod.info
+  B4:
+    title: Static inspection of RTG-1.7.10-0.5.0-snapshot-5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: d15c8e644893a95a2c21049e85a5a09e066b907e31b0220c6f16a3b90ccfc1a2
+    notes: 'Version in the code: 0.5.0-snapshot-5. Mod ID: RTG. Uses Forge.'
+  D4:
+    title: mcmod.info, from RTG-1.7.10-0.5.0-snapshot-5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 300608332c0a8cc4a79d6b9f914a6293c549630eb5604ab1d34ddf2dc1ba2fe7
+    path: research/private/bundled/d15c8e644893a95a/mcmod.info
+  B5:
+    title: Static inspection of RTG-1.7.10-0.6.0.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 918d802cf6e0b140d8563db55a8b628da66f8d61ec5438c359710c822421490e
+    notes: 'Version in the code: 0.6.0. Mod ID: RTG. Uses Forge.'
+  D5:
+    title: mcmod.info, from RTG-1.7.10-0.6.0.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c581929017fabed23a697446dbf6698e6de608d290093ae5f9b238cf22cad77b
+    path: research/private/bundled/918d802cf6e0b140/mcmod.info
+  B6:
+    title: Static inspection of RTG-1.7.10-0.6.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5649ffbbf157f315f6bec8d21917e8dfdfbdf81f9440d7e7259dc817057c2e28
+    notes: 'Version in the code: 0.6.2. Mod ID: RTG. Uses Forge.'
+  D6:
+    title: mcmod.info, from RTG-1.7.10-0.6.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c84d0f2d2afe373abe5d7a4a4f5e5283f753c8cbedcc8fc51d5e502c679d1706
+    path: research/private/bundled/5649ffbbf157f315/mcmod.info
+  B7:
+    title: Static inspection of RTG-1.7.10-1.1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 644a4e621c66a6cf0b6e0f058979e6d6b189abc4c6600481ce8515890c270c45
+    notes: 'Version in the code: 1.7.10-1.1.1. Mod ID: RTG. Declares: required-after:Forge@[10.13.4.1558,);after:abyssalcraft@[1.9.1.2,);after:arsmagica2@[1.4.0.008,);after:ATG@[0.10.0,);after:BiomesOPlenty@[2.1.0,);after:BuildCraft|Core@[7.1.7,);after:enhancedbiomes@2..
+      Uses Forge.'
+  D7:
+    title: mcmod.info, from RTG-1.7.10-1.1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 9ae55906e9c6e5ee02ddef273d17f7255221c0f799da88e0aac44275628f35be
+    path: research/private/bundled/644a4e621c66a6cf/mcmod.info
+  B8:
+    title: Static inspection of RTG-1.7.10-1.1.1.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 50f49c99b2de543be8daa6604449465e291726fb9b52b5d66299bd888c3a624b
+    notes: 'Version in the code: 1.7.10-1.1.1.3. Mod ID: RTG. Declares: required-after:Forge@[10.13.4.1558,);after:abyssalcraft@[1.9.1.2,);after:arsmagica2@[1.4.0.008,);after:ATG@[0.10.0,);after:BiomesOPlenty@[2.1.0,);after:BuildCraft|Core@[7.1.7,);after:enhancedbiomes@2..
+      Uses Forge.'
+  D8:
+    title: mcmod.info, from RTG-1.7.10-1.1.1.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: d5d50ab1b5118b92c406973e095a48684e80b6823ad23a64eea9c526fe02fbea
+    path: research/private/bundled/50f49c99b2de543b/mcmod.info
+  B9:
+    title: Static inspection of RTG-1.7.10-1.1.1.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a980aa7e3d2d840a8d95213d22a95a4c7e6b76b8c8e0500ba943133d81cb2112
+    notes: 'Version in the code: 1.7.10-1.1.1.7. Mod ID: RTG. Declares: required-after:Forge@[10.13.4.1614,);after:abyssalcraft@[1.9.1.2,);after:arsmagica2@[1.4.0.008,);after:ATG@[0.10.0,);after:BiomesOPlenty@[2.1.0,);after:BuildCraft|Core@[7.1.7,);after:enhancedbiomes@2..
+      Uses Forge.'
+  D9:
+    title: mcmod.info, from RTG-1.7.10-1.1.1.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b8385dc6be1678aadd585fe0ce5b9b9a5485e58dff24f0ba6768480691da4a20
+    path: research/private/bundled/a980aa7e3d2d840a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

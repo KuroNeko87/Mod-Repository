@@ -46,10 +46,187 @@ sources:
     rights: private-research
     url: https://mcarchive.net/mods?gvsn=
     group: mcarchive
+  F2:
+    title: File names, folders and stored dates, added 2027-01-01
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.4.7, 1.5.2, 1.6.4, 1.7.10.'
+  B3:
+    title: Static inspection of EnderStorage-Client 1.1.0.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9770aee70044d05d4cf4eae8bb43880085e09c3653de2f37b7db4874588c5a41
+    notes: Uses ModLoader and Forge.
+  B4:
+    title: Static inspection of EnderStorage-Client 1.1.1.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5f85eb0e4e5e70c53eebcbe4f863301c5f185f0e2ee5d565fed9c9eddf619210
+    notes: Uses ModLoader and Forge.
+  B5:
+    title: Static inspection of EnderStorage-Server+1.1.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 09a20ab7c1a3567be0e26649bd8fd160634694d1852edef23b631f3495efb4f4
+    notes: Uses ModLoader and Forge.
+  B6:
+    title: Static inspection of enderstorage-server-1.1.3-bukkit-mcpc-1.2.5-r2.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9c91a307de5026b90e7c56f6faf2ddb4934bc55a098bc4b9bdf55b902ae8de13
+    notes: Uses Forge. Contains Minecraft classes net/minecraft/server/Packager, net/minecraft/server/mod_EnderStorage,
+      net/minecraft/server/mod_EnderStorage$1.
+  B7:
+    title: Static inspection of EnderStorage.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a7687567bda81f62d1394a532f051eabf5959b4d9217a4f2c424367f973a36ed
+    notes: 'Version in the code: 1.4.1.5. Mod ID: EnderStorage. Uses Forge.'
+  D1:
+    title: mcmod.info, from EnderStorage.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 39955e90e4c175968b70dc17fe36035f70553733f3c91faa982c08807409b1b2
+    path: research/private/bundled/a7687567bda81f62/mcmod.info
+  B8:
+    title: Static inspection of EnderStorage 1.4.2.12.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2a2bdba84480fa751d29d83b534d7db9a4d9011f69eea38f0e2c3961878077bd
+    notes: 'Version in the code: 1.4.2.12. Mod ID: EnderStorage. Declares: required-after:CodeChickenCore@[0.8.7,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from EnderStorage 1.4.2.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: eb46d382c7b642a26f512d82498b4e695da46c3d5b13e5299ac7f291c015c889
+    path: research/private/bundled/2a2bdba84480fa75/mcmod.info
+  B9:
+    title: Static inspection of EnderStorage 1.4.3.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5a8b5200aed0db423c265827b78a7745321f6ee6739b09a795dad0e1c540f97a
+    notes: 'Version in the code: 1.4.3.6. Mod ID: EnderStorage. Declares: required-after:CodeChickenCore@[0.9.0.8,).
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from EnderStorage 1.4.3.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: abd258a2a35cd20eac578a2e28e1dc6094c514a16a82b3438fa4207160e3df5c
+    path: research/private/bundled/5a8b5200aed0db42/mcmod.info
+  B10:
+    title: Static inspection of EnderStorage-1.6.4-1.4.3.6-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2c1f4ca4986ea3ff4a9c11c3ba5bf33af21cc3fc2f602ddcbc66159c86352790
+    notes: 'Version in the code: 1.4.3.6. Mod ID: EnderStorage. Declares: required-after:CodeChickenCore@[0.9.0.8,).
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from EnderStorage-1.6.4-1.4.3.6-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: abd258a2a35cd20eac578a2e28e1dc6094c514a16a82b3438fa4207160e3df5c
+    path: research/private/bundled/2c1f4ca4986ea3ff/mcmod.info
+  B11:
+    title: Static inspection of EnderStorage-1.7.10-1.4.7.37-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a8b1209284c584a539f657bafc00c2bbb6cffb3bf06630f6f01fff977ea0b846
+    notes: 'Mod ID: EnderStorage. Declares: required-after:CodeChickenCore@[1.0.5,). Uses Forge.'
+  D5:
+    title: mcmod.info, from EnderStorage-1.7.10-1.4.7.37-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 6a4575411ad7cafff9a0f9b71a6d40f2d0d48d643b1646d9b3d51559de71c6cc
+    path: research/private/bundled/a8b1209284c584a5/mcmod.info
+  mr:
+    title: 'Modrinth: Ender Storage'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/ender-storage
+    group: modrinth
 searches:
 - where: MCArchive
   query: full mod list
   date: '2026-12-27'
+  result: nothing
+  language: en
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
   result: nothing
   language: en
 questions: []

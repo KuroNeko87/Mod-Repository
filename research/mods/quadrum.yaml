@@ -1,0 +1,43 @@
+schema: 2
+id: quadrum
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Quadrum-1.7.10-1.2.0.B13-universal.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 40d15125863944059941271fc57dcb5cddd84e31263dcc83a32910aa94b60ebd
+    notes: 'Version in the code: 1.2.0. Mod ID: Quadrum. Declares: required-after:Forge@[10.13.0.1180,). Uses Forge.'
+  D1:
+    title: mcmod.info, from Quadrum-1.7.10-1.2.0.B13-universal.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7033d4c32a254415df7a353ab752f41d591d460ee73a91409e145bd592b99637
+    path: research/private/bundled/40d1512586394405/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

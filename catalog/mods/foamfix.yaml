@@ -1,0 +1,123 @@
+schema: 2
+id: foamfix
+record_level: full
+name:
+  value: FoamFix
+  confidence: confirmed
+  direct:
+  - D1
+  indirect:
+  - F1
+kind: mod
+summary: 'In the author''s words: "BugfixMod: updated, enhanced, rebranded."'
+people:
+- person: williewillus
+  role: author
+  claim:
+    value: williewillus
+    confidence: confirmed
+    direct:
+    - D1
+- person: asie
+  role: author
+  claim:
+    value: asie
+    confidence: confirmed
+    direct:
+    - D1
+licensing:
+  class: open-source
+  claim:
+    value: MIT License
+    confidence: confirmed
+    direct:
+    - D2
+relations: []
+external_ids:
+  modrinth:
+    slug: foamfix
+    url: https://modrinth.com/mod/foamfix
+releases:
+- id: 1.0.4
+  version:
+    value: 1.0.4
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  minecraft:
+    value:
+    - 1.7.10
+    confidence: confirmed
+    direct:
+    - D1
+    indirect:
+    - F1
+  released:
+    value: null
+    confidence: unknown
+  loader:
+    value: Minecraft Forge
+    confidence: confirmed
+    direct:
+    - B1
+  side:
+    value: client and server, one file
+    confidence: probable
+    direct:
+    - B1
+    indirect:
+    - F1
+    note: Usual for Forge mods from Minecraft 1.3 on. Some are only needed on one side.
+  install:
+    value: mods folder
+    confidence: probable
+    indirect:
+    - F1
+    note: Kept with the mods-folder files in this collection.
+  requires:
+  - mod: minecraft-forge
+    claim:
+      value: Required
+      confidence: confirmed
+      direct:
+      - B1
+  licensing:
+    class: open-source
+    claim:
+      value: MIT License
+      confidence: confirmed
+      direct:
+      - D2
+  files:
+  - sha256: 3c82a60149f024d9a02cd582ffd49aee36dba2394af3065e054d8e6b5364d3c6
+    original_names:
+    - FoamFix-1.7.10-universal-1.0.4.jar
+    role: universal
+    comparison:
+    - archive: Modrinth
+      result: exact-match
+      record: https://modrinth.com/mod/foamfix/version/H4Y7YwTd
+      hash: sha1:a32624a456d2fab26241df30c1612558710202f3
+      checked: '2027-01-01'
+    - archive: MCArchive
+      result: not-found
+      checked: '2027-01-01'
+      note: Not in its mod list for 1.7.10 on this date.
+    distribution:
+      archive: included
+      state: awaiting-approval
+  research:
+    status: complete
+    gaps:
+    - Exact release date
+categories:
+- Performance
+links:
+- type: link-in-the-file
+  url: https://github.com/asiekierka/FoamFix17
+  state: not-opened
+- type: source-code
+  url: https://github.com/asiekierka/FoamFix
+  state: not-opened

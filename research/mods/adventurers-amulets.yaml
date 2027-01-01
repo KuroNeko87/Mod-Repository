@@ -1,0 +1,63 @@
+schema: 2
+id: adventurers-amulets
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of AdventurersAmulets-1.7.10-1.5.0c.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 138918154642703e40a6b7ab93431c2750ff1f10a61fe8d39aa8b281d8dfb3e6
+    notes: 'Version in the code: 1.7.10-1.5.0c. Mod ID: adventurersamulets. Declares: required-after:Baubles; required-after:Enchiridion.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from AdventurersAmulets-1.7.10-1.5.0c.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7bd1876dcd386ce3e076a9fd4ed7da7f0f27b96b35d8fb565c2a185fbffc79aa
+    path: research/private/bundled/138918154642703e/mcmod.info
+  B2:
+    title: Static inspection of AdventurersAmulets-1.7.10-1.6.0-pre1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1618d01dab212b5ea29e721db17fd991f571dec1e1b68c55a193e8b31fdb0cf4
+    notes: 'Version in the code: 1.7.10-1.6.0-pre1. Mod ID: adventurersamulets. Declares: required-after:Baubles;
+      required-after:guideapi. Uses Forge.'
+  D2:
+    title: mcmod.info, from AdventurersAmulets-1.7.10-1.6.0-pre1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a0b253e67ec212ee683888fb851fa62e818564892030ae67af74426779114e85
+    path: research/private/bundled/1618d01dab212b5e/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,54 @@
+schema: 2
+id: quarryplus
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of QuarryPlus-1.6.4-1.0.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 748ec1036f1310e40446449d4044b2a68eeb4c085baa700d5e7324d8800fb526
+    notes: 'Version in the code: 1.0.0. Mod ID: QuarryPlus. Declares: required-after:BuildCraft|Builders;required-after:BuildCraft|Core;required-after:BuildCraft|Energy;required-after:BuildCraft|Factory;required-after:BuildCraft|Silicon;required-after:BuildCraft|Transpo.
+      Uses Forge.'
+  B2:
+    title: Static inspection of QuarryPlus-1.6.4-1.5.7.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 2939d2d64676164a83dd77feff4709e88651f0cf6e193c617d3310de7eaf07a5
+    notes: 'Version in the code: 1.6.4-1.5.7.6. Mod ID: QuarryPlus. Declares: required-after:BuildCraft|Builders;required-after:BuildCraft|Core;required-after:BuildCraft|Energy;required-after:BuildCraft|Factory;required-after:BuildCraft|Silicon;required-after:BuildCraft|Transpo.
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from QuarryPlus-1.6.4-1.5.7.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 27513c0d731d12dda41e5921ff95af1af206c7fff7b6366fc0ea76c94ef67d39
+    path: research/private/bundled/2939d2d64676164a/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,44 @@
+schema: 2
+id: modchulib
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.4.7.'
+  B1:
+    title: Static inspection of ModchuLib_1_4_6~7-v1i.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 065e2758eafcaa7b9dc7355c463e4ba17936362590e4534d0f5c5608644a9d46
+    notes: 'Version text: 1.4.6~7-1i. Uses ModLoader.'
+  D1:
+    title: readme.txt, from ModchuLib_1_4_6~7-v1i.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 3641988103109a9f743fba713c7a363a510dcfeb67db769b47efa7da76b8d1a5
+    path: research/private/bundled/065e2758eafcaa7b/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.4.7
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,61 @@
+schema: 2
+id: currency
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of currency-1.7.10 - 1.1.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: b2b408b281c514c0a6612e511725a071f0be443bf4174b21fb1f4c18da6a1d00
+    notes: 'Version in the code: 1.7.10 - 1.1. Mod ID: Currency. Uses Forge.'
+  D1:
+    title: mcmod.info, from currency-1.7.10 - 1.1.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: af4b52492f21c2f58a932e2a18df12f20de50c4fa25b4ef45f9dbc29617aea30
+    path: research/private/bundled/b2b408b281c514c0/mcmod.info
+  B2:
+    title: Static inspection of currency-1.7.10 - 1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7b7205f676d54650f66e6dca03770b459954313cef3cd425888b77ee8362d666
+    notes: 'Version in the code: 1.7.10 - 1.2. Mod ID: Currency. Uses Forge.'
+  D2:
+    title: mcmod.info, from currency-1.7.10 - 1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 75ee263a7f68c4916309e0a42ca34dce91b0eea9fd25ece4135efc1bf7f35a8b
+    path: research/private/bundled/7b7205f676d54650/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

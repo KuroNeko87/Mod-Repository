@@ -1,0 +1,44 @@
+schema: 2
+id: forestry-fermenter-addon
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ForestryFermenterAddon-1.7.10-1.0.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6e7b5f156af10c8bc4e684955ace5d9a881e8e4540164ce742bc35bc4fa27572
+    notes: 'Version in the code: 1.0.5. Mod ID: ForestryFermenterAddon-1.7.10. Declares: required-after:Forge@[10.13.4.1448,);after:Forestry[3.4.0.7,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from ForestryFermenterAddon-1.7.10-1.0.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a4ff4f27a762cbfa949813f4ad2270e1ced0f545243028bbea34a571d6f1033e
+    path: research/private/bundled/6e7b5f156af10c8b/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

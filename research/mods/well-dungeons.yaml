@@ -1,0 +1,44 @@
+schema: 2
+id: well-dungeons
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Well-Dungeons-1.2.5Client.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5c2e71784a777e3d78530cf27314f2a6d8ceb718d0cdb0b4b19b7ce8ac9a8434
+    notes: Uses Forge. Contains Minecraft classes afi.
+  B2:
+    title: Static inspection of Well-Dungeons-1.2.5SMP.rar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 922992359011517954e00a0b9a738b6bdd53872b5efc8fefcfb0cb1ffe26fcef
+    notes: Uses Forge. Contains Minecraft classes qx.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

@@ -1,0 +1,231 @@
+schema: 2
+id: tinkers-construct
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.5.2, 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of TConstruct_1.3.4.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: dd0be69186dcd8f412e8b2cbf0a2b293183153a2ab674522f974d3e2f0656f71
+    notes: 'Version in the code: 1.5.1_1.3.4.5. Mod ID: TConstruct. Declares: required-after:Forge@[7.7.1.675,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from TConstruct_1.3.4.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 23d9603853a7b9386bb595e60662ffe79874705f62149ff7051378665726d569
+    path: research/private/bundled/dd0be69186dcd8f4/mcmod.info
+  B2:
+    title: Static inspection of TConstruct_mc1.6.4_1.5.5.7.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 7abdf0d936282655da36cd420f4420de2a05e3cfb2f0b0e46083b9fb66f88b93
+    notes: 'Version in the code: 1.6.X_1.5.5.7. Mod ID: TConstruct. Declares: required-after:Forge@[8.9,);after:ForgeMultipart;after:MineFactoryReloaded;after:NotEnoughItems;after:Waila;after:ThermalExpansion.
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from TConstruct_mc1.6.4_1.5.5.7.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a83b2609d98250219c49ffd595543932f6f069d1d60617df2ef4be32440c602c
+    path: research/private/bundled/7abdf0d936282655/mcmod.info
+  B3:
+    title: Static inspection of TConstruct_mc1.6.4_EX.30.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 841f8ac531365b2b42887b539e60cdb5c7749a48ff3e3f5586c7d34887147a83
+    notes: 'Version in the code: 1.5.13EX. Mod ID: TConstruct. Declares: required-after:Forge@[8.9,);after:ForgeMultipart;after:MineFactoryReloaded;after:NotEnoughItems;after:Waila;after:ThermalExpansion.
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from TConstruct_mc1.6.4_EX.30.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: a83b2609d98250219c49ffd595543932f6f069d1d60617df2ef4be32440c602c
+    path: research/private/bundled/841f8ac531365b2b/mcmod.info
+  B4:
+    title: Static inspection of ExtraGolemsTinkersAddon[1.7.10]-1.04.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1ac99220a1e2fded05bae643d12937053f69987046c65a85fc0d07b28b7afefb
+    notes: 'Version in the code: 1.04. Mod ID: golems_addon_tconstruct. Declares: required-after:golems. Uses Forge.'
+  D4:
+    title: mcmod.info, from ExtraGolemsTinkersAddon[1.7.10]-1.04.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ebfb262dce821a7175ac92e44c4b90076d6de134f3cc7c0c72511e4a7b0cbc64
+    path: research/private/bundled/1ac99220a1e2fded/mcmod.info
+  B5:
+    title: Static inspection of ExtraGolemsTinkersAddon[1.7.10]-1.08.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 46a0a05bbe71a981fd205257a3f3f6b771b2b142fe87cbf45547fa4eea9957c7
+    notes: 'Version in the code: 1.08. Mod ID: golems_addon_tconstruct. Declares: required-after:golems. Uses Forge.'
+  D5:
+    title: mcmod.info, from ExtraGolemsTinkersAddon[1.7.10]-1.08.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b3e184a4b6ae7c829c15bef03d5db9d3e567883ede1c25936553ceac19de0295
+    path: research/private/bundled/46a0a05bbe71a981/mcmod.info
+  B6:
+    title: Static inspection of IguanaTinkerTweaks-1.7.10-2.1.5.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9e962da477f3342370077333d4375cb934ece9ace8847a222b5a44b77d93e81f
+    notes: 'Version in the code: 1.7.10-2.1.5.140. Mod ID: IguanaTweaksTConstruct. Declares: required-after:TConstruct@[1.7.10-1.8.3,);after:ForgeMultipart@[1.1.1.321,);after:*.
+      Uses Forge.'
+  D6:
+    title: mcmod.info, from IguanaTinkerTweaks-1.7.10-2.1.5.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 8f986f95dbc42ffbd2b90c824dbbb5752a95bf2c14753b9726c6a2452d3cd5bf
+    path: research/private/bundled/9e962da477f33423/mcmod.info
+  B7:
+    title: Static inspection of IguanaTinkerTweaks-1.7.10-2.1.6.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: c6dedaaae56dc63d224e1f3ac58e540fb61d2b98da4ad7e53fd98c24d728c7fb
+    notes: 'Version in the code: 1.7.10-2.1.6.163. Mod ID: IguanaTweaksTConstruct. Declares: required-after:TConstruct@[1.7.10-1.8.3,);after:ForgeMultipart@[1.1.1.321,);after:*.
+      Uses Forge.'
+  D7:
+    title: mcmod.info, from IguanaTinkerTweaks-1.7.10-2.1.6.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0b73dae2205c494a19b25e5b18833eeb11c27107476d9e16de1749b896026132
+    path: research/private/bundled/c6dedaaae56dc63d/mcmod.info
+  B8:
+    title: Static inspection of TConstruct-1.7.10-1.8.8.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a718bc2c11e58cc92a8ad96d5c56b34c60b6176322b3dee8eff0f6e581877ec5
+    notes: 'Version in the code: 1.7.10-1.8.8.build988. Mod ID: TConstruct. Declares: required-after:Forge@[10.13.3.1384,11.14);required-after:Mantle@[1.7.10-0.3.2,);after:MineFactoryReloaded@[1.7.10R2.8.0RC7,);after:ThermalExpansion@[1.7.10R4.0.0RC2,);after:ThermalFoundation@[1.7.10R1.
+      Uses Forge.'
+  D8:
+    title: Credits.txt, from TConstruct-1.7.10-1.8.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 615e7bc6fa6bae2d082c9c0cc6ed09d75be474653969608b65679911f8b21434
+    path: research/private/bundled/a718bc2c11e58cc9/assets/tinker/sounds/Credits.txt
+  D9:
+    title: mcmod.info, from TConstruct-1.7.10-1.8.8.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: c0f37ee2e0e012c1f5899edb8238e860a0f87482b032a64423628491511e4871
+    path: research/private/bundled/a718bc2c11e58cc9/mcmod.info
+  B9:
+    title: Static inspection of TConstruct-1.7.10-1.8.8.build991.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 35d76d3d355b432bbd8e8f66d9c5cc780b98910a402e6c1645088470e9fa3774
+    notes: 'Version in the code: 1.7.10-1.8.8.build991. Mod ID: TConstruct. Declares: required-after:Forge@[10.13.3.1384,11.14);required-after:Mantle@[1.7.10-0.3.2,);after:MineFactoryReloaded@[1.7.10R2.8.0RC7,);after:ThermalExpansion@[1.7.10R4.0.0RC2,);after:ThermalFoundation@[1.7.10R1.
+      Uses Forge.'
+  D10:
+    title: mcmod.info, from TConstruct-1.7.10-1.8.8.build991.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7ae8bd27f7869c9de5afd584a5f8f76845fa9cb46b5c81859872209557cdb2d1
+    path: research/private/bundled/35d76d3d355b432b/mcmod.info
+  D11:
+    title: Credits.txt, from TConstruct-1.7.10-1.8.8.build991.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 615e7bc6fa6bae2d082c9c0cc6ed09d75be474653969608b65679911f8b21434
+    path: research/private/bundled/35d76d3d355b432b/assets/tinker/sounds/Credits.txt
+  mr:
+    title: 'Modrinth: Tinkers'' Construct'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/tinkers-construct
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.5.2
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

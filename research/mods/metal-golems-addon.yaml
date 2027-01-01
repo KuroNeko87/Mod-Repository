@@ -1,0 +1,61 @@
+schema: 2
+id: metal-golems-addon
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of ExtraGolemsMetalAddon[1.7.10]-1.09.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 1dc6efc63a1baabeefb70b9363e6d6a8907df32038137a9ebe858632f1f58e37
+    notes: 'Version in the code: 1.09. Mod ID: golems_addon_metals. Declares: required-after:golems. Uses Forge.'
+  D1:
+    title: mcmod.info, from ExtraGolemsMetalAddon[1.7.10]-1.09.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 0e0ff83407032aa54d4369d9360fd69413cd2b281c6bcd163fe6eb8da35151cb
+    path: research/private/bundled/1dc6efc63a1baabe/mcmod.info
+  B2:
+    title: Static inspection of ExtraGolemsMetalAddon[1.7.10]-1.12.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 77be3d28a1dafe707ee37a7f6a7765ba98a76685a37f5d0011f9bbe956848ebb
+    notes: 'Version in the code: 1.12. Mod ID: golems_addon_metals. Declares: required-after:golems. Uses Forge.'
+  D2:
+    title: mcmod.info, from ExtraGolemsMetalAddon[1.7.10]-1.12.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: f753db3733c9445e97a46c8e3c1d726f6bb3c7e9781b453bd49a2fea3f796a97
+    path: research/private/bundled/77be3d28a1dafe70/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Search for the original forum thread.

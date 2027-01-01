@@ -1,0 +1,53 @@
+schema: 2
+id: r3d-craft
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of 1.2.5-R3D-CRAFT-128x128.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: aae9eaf3e44ccdc4651cbdd084279fb821fd3d5ec881aef4719c1e01d408b559
+    notes: No code; images, sounds or data only.
+  D1:
+    title: Credits for font.txt, from 1.2.5-R3D-CRAFT-128x128.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: ee5db5456cb0f842107b21303d17e40456b399e6f8245f42db4b82eabca74cbd
+    path: research/private/bundled/aae9eaf3e44ccdc4/font/Credits for font.txt
+  D2:
+    title: credits.txt, from 1.2.5-R3D-CRAFT-128x128.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 235570511c7a8781332a1f44ae4843f4e08842a5b67dd6e8d4894cb6a765272d
+    path: research/private/bundled/aae9eaf3e44ccdc4/title/credits.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

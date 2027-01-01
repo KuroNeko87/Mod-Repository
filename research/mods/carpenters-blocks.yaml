@@ -1,0 +1,143 @@
+schema: 2
+id: carpenters-blocks
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4, 1.7.10.'
+  B1:
+    title: Static inspection of Carpenter's Blocks v3.2.8.6 - MC 1.6.4.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 40b1118719907a241b0661b152d05a5af52ae36ec5b6bebe142db506ad499b78
+    notes: 'Version in the code: 3.2.8.6. Mod ID: CarpentersBlocks. Declares: required-after:Forge@[9.11.1.964,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from Carpenter's Blocks v3.2.8.6 - MC 1.6.4.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4c63bafe9cf69957798045abb5781fba55d3e317810ca52b509b98669ef142a3
+    path: research/private/bundled/40b1118719907a24/mcmod.info
+  B2:
+    title: Static inspection of Carpenters Blocks v2.1.0 - MC 1.6.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 47493cdecc989f89ce2620673fa284e0f96ba32cb62d700654d657160f1f9120
+    notes: 'Version in the code: 2.1.0. Mod ID: CarpentersBlocks. Uses Forge.'
+  D2:
+    title: mcmod.info, from Carpenters Blocks v2.1.0 - MC 1.6.zip
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 85259ae5d98f72c39b14da5aa7f76c396b8639e30a040f19dc9f1acd47ae4901
+    path: research/private/bundled/47493cdecc989f89/mcmod.info
+  B3:
+    title: Static inspection of Carpenter's Blocks v3.3.7 - MC 1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 9306d0e9999392c3a18ee98dc4101c17f0cf47fdce8d77cfe274379d15f6854c
+    notes: 'Version in the code: 3.3.7. Mod ID: CarpentersBlocks. Declares: required-after:Forge@[10.13.0.1180,).
+      Uses Forge.'
+  D3:
+    title: mcmod.info, from Carpenter's Blocks v3.3.7 - MC 1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5930a9da6924c884886a6ca6bb0b995bcc77710559b4e3f34bb2e709a5bce367
+    path: research/private/bundled/9306d0e9999392c3/mcmod.info
+  B4:
+    title: Static inspection of Carpenter's Blocks v3.3.8 - MC 1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 5227fa795b9b3c17795d40a225f050e976db537ab320495e58e93c6a1a75e1d9
+    notes: 'Version in the code: 3.3.8. Mod ID: CarpentersBlocks. Declares: required-after:Forge@[10.13.0.1180,).
+      Uses Forge.'
+  D4:
+    title: mcmod.info, from Carpenter's Blocks v3.3.8 - MC 1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: b757daacd0d1854687661f2b5906dea336ad3602ff985d70972a684152ebaf9b
+    path: research/private/bundled/5227fa795b9b3c17/mcmod.info
+  B5:
+    title: Static inspection of Carpenter's Blocks v3.3.8.1 - MC 1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: ac3d42a5fa4af8abab3482678e93c6f4a36a371e12baa9c4aad4e983b0257698
+    notes: 'Version in the code: 3.3.8.1. Mod ID: CarpentersBlocks. Declares: required-after:Forge@[10.13.0.1180,).
+      Uses Forge.'
+  D5:
+    title: mcmod.info, from Carpenter's Blocks v3.3.8.1 - MC 1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 5359df0310819795a8a41e469172cccb3181c869b79be282ff148dc3f3031bbc
+    path: research/private/bundled/ac3d42a5fa4af8ab/mcmod.info
+  B6:
+    title: Static inspection of Carpenter's Blocks v3.3.8.2 - MC 1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 79b419918ad6771df72f28bc8fb8aeefad3d09247238f4ce3b5b993d7cdc79da
+    notes: 'Version in the code: 3.3.8.2. Mod ID: CarpentersBlocks. Declares: required-after:Forge@[10.13.0.1180,).
+      Uses Forge.'
+  D6:
+    title: mcmod.info, from Carpenter's Blocks v3.3.8.2 - MC 1.7.10.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 899ff35b1568e3e2d6f0fadc64ec45cfcfa23d7bcd1e9d7422b8154ec15a7266
+    path: research/private/bundled/79b419918ad6771d/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

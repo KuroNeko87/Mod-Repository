@@ -1,0 +1,44 @@
+schema: 2
+id: captain-america-mod
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of Captain-America-Mod-v10.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 4fc395b02258af7708ccf238166d8c8edf752768f6afbbdcede6f0c54a7b018d
+    notes: 'Version text: CaptainAmerica v1.0. Uses ModLoader.'
+  B2:
+    title: Static inspection of Captain-America1.2.5.zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fb000e226fc29b5a5b889c4032d0f755b4dbe1a3f134e7091e70fe2c4fe931a2
+    notes: 'Version text: CaptainAmerica v1.0. Uses ModLoader. Packed inside: Captain-America.zip.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

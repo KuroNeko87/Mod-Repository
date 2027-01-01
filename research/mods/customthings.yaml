@@ -1,0 +1,63 @@
+schema: 2
+id: customthings
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of CustomThings-MC1.7.10-0.0.3-39.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: da2b904f220aa3da596d9093da5572ecae48bc8a40b139f6712734742a400479
+    notes: 'Version in the code: MC1.7.10-0.0.3-39. Mod ID: customthings. Declares: required-after:endercore@[1.7.10-0.0.1.12_alpha,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from CustomThings-MC1.7.10-0.0.3-39.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 4f85ca3e14ea77a69ac55253d7d9ec47556d9ac93c4194ed7ce40966ab877737
+    path: research/private/bundled/da2b904f220aa3da/mcmod.info
+  B2:
+    title: Static inspection of CustomThings-MC1.7.10-0.0.3-55.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a0b7f151329dfee032eb937ca5382778bef41068734d27f6e01eac65c79ef5a3
+    notes: 'Version in the code: MC1.7.10-0.0.3-55. Mod ID: customthings. Declares: required-after:endercore@[1.7.10-0.2.0.32_beta,).
+      Uses Forge.'
+  D2:
+    title: mcmod.info, from CustomThings-MC1.7.10-0.0.3-55.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 67444a88661e6229e3f499c8511aea0b785f228604f9149e132d927816277978
+    path: research/private/bundled/a0b7f151329dfee0/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

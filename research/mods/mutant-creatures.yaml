@@ -1,0 +1,52 @@
+schema: 2
+id: mutant-creatures
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of MutantCreatures-1.7.10-1.4.9.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 8ec0fc2b41a02ca05e65b3200dfe08379299d4460fbc6cd34f3de95b6afd0b6d
+    notes: 'Version in the code: 1.4.9. Mod ID: MutantCreatures. Uses Forge.'
+  D1:
+    title: mcmod.info, from MutantCreatures-1.7.10-1.4.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 1dbbff7535ef4f1f89f30158422d334a51c9cac0447270c2c7bc658dcdac3c7a
+    path: research/private/bundled/8ec0fc2b41a02ca0/mcmod.info
+  D2:
+    title: readme.txt, from MutantCreatures-1.7.10-1.4.9.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 39d94432b41bb73c60bca1212ca98f337e1aaa7aac9d69c846332677ddb59ce5
+    path: research/private/bundled/8ec0fc2b41a02ca0/readme.txt
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

@@ -1,0 +1,35 @@
+schema: 2
+id: world-downloader-mod-by-nairol
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5.'
+  B1:
+    title: Static inspection of World Downloader Mod by Nairol [1.2.5].zip
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6ce2e3f71d5039207cc83c7e7698ed862065057dd3e18e155c3c51f244b45ae7
+    notes: Contains Minecraft classes ack, ala, en, fb, ff, hg, je, kv, lb, pc, wq, zn.
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

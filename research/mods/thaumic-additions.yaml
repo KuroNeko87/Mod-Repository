@@ -1,0 +1,54 @@
+schema: 2
+id: thaumic-additions
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of [1.7.10] Thaumic Additions - 0.41.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 97ce0a7d7cb817127b193218e346c894cac8592f7cf39f937af16b234df3c900
+    notes: 'Version in the code: 0.41. Mod ID: thaumicadditions. Declares: required-after:Thaumcraft@[4.2.3.5,);required-after:Forge@[10.13.3.137,);required-after:Baubles@[1.0.1.10,);required-after:particlelib@[1,).
+      Uses Forge.'
+  D1:
+    title: mcmod.info, from [1.7.10] Thaumic Additions - 0.41.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 48dabab08c7e95f53bea9e508900b2b6b07889ee17cf669a059d05c249dda80b
+    path: research/private/bundled/97ce0a7d7cb81712/mcmod.info
+  mr:
+    title: 'Modrinth: Thaumic Additions'
+    reliability: curated
+    type: archive-record
+    retrieved: '2027-01-01'
+    capture: notes-only
+    rights: private-research
+    url: https://modrinth.com/mod/thaumic-additions
+    group: modrinth
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: found
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Open the address stored in the file, or search for the original forum thread.

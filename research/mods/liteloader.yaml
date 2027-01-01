@@ -1,0 +1,49 @@
+schema: 2
+id: liteloader
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.2.5, 1.7.10.'
+  B1:
+    title: Static inspection of liteloader.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 27a47a9c1913197c486059f11d81e64790a9ffff0b477fb38efd4ee6aae8a996
+    notes: Contains Minecraft classes bch.
+  B2:
+    title: Static inspection of liteloader-1.7.10.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: a30e91e7abfcf482fd740893a207e2e00eb6a24d3909bfa2939a13b3c1703b7b
+    notes: 'Packed inside: update/liteloader-update-agent.jar.'
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.2.5
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions:
+- Who made it?
+next: Search for the original forum thread.

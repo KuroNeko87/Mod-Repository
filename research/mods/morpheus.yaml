@@ -1,0 +1,61 @@
+schema: 2
+id: morpheus
+status: active
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of Morpheus-1.7.10-1.6.20.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 6a5737d98d5936fcfb4bed4f99667e37fa34fb37ce2bb07189a5b8f2fcaa3a58
+    notes: 'Version in the code: 1.7.10-1.6.20. Mod ID: Morpheus. Uses Forge.'
+  D1:
+    title: mcmod.info, from Morpheus-1.7.10-1.6.20.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 34cf0ba277936b910a75e46f888a1b0f35f00b3712dedc59e3096a998a547c90
+    path: research/private/bundled/6a5737d98d5936fc/mcmod.info
+  B2:
+    title: Static inspection of Morpheus-1.7.10-1.6.21.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: 37014340a0400277b1202233f75619d53e84c0cf37d2d3561a993241a45cb412
+    notes: 'Version in the code: 1.7.10-1.6.21. Mod ID: Morpheus. Uses Forge.'
+  D2:
+    title: mcmod.info, from Morpheus-1.7.10-1.6.21.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 78e7b4051eff4afb4b2ffd876ac68fa85c761c31c060780e6c784b2212949843
+    path: research/private/bundled/37014340a0400277/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.

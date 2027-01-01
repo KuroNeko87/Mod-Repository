@@ -1,0 +1,44 @@
+schema: 2
+id: dart-patch
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.6.4.'
+  B1:
+    title: Static inspection of dartpatch-2.3.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: fd2fa64bb7585e50ed30af4b56a304465cb8d56c41eee6368b92a3645d2de21e
+    notes: 'Version in the code: 2.3. Mod ID: DartPatch. Declares: after:DartCraft;after:MineFactoryReloaded. Uses
+      Forge.'
+  D1:
+    title: mcmod.info, from dartpatch-2.3.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 7da8668102dfeba74a90869b07e39ebc3ab6806973031b025d8a7f1f118b05a3
+    path: research/private/bundled/fd2fa64bb7585e50/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.6.4
+  date: '2027-01-01'
+  result: found
+  language: en
+questions: []
+next: Search for the original forum thread.

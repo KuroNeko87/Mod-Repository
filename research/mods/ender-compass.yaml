@@ -1,0 +1,43 @@
+schema: 2
+id: ender-compass
+status: complete
+sources:
+  F1:
+    title: File names, folders and stored dates
+    reliability: collection
+    type: collection
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    notes: 'Kept in: 1.7.10.'
+  B1:
+    title: Static inspection of EnderCompass-1.7.10-1.2.jar
+    reliability: primary
+    type: binary
+    retrieved: '2027-01-01'
+    capture: none
+    rights: private-research
+    sha256: cd728d4a7556ea12bc2372337bc2f74897e339fc792236cb70d9ae89b69af8c2
+    notes: 'Version in the code: 1.2. Mod ID: endercompass. Uses Forge.'
+  D1:
+    title: mcmod.info, from EnderCompass-1.7.10-1.2.jar
+    reliability: primary
+    type: bundled-document
+    retrieved: '2027-01-01'
+    capture: original-file
+    rights: private-research
+    sha256: 77e78e250f26fd2a822fe5ac84cf037ad2809ff1cbb38320cb2efda25f247828
+    path: research/private/bundled/cd728d4a7556ea12/mcmod.info
+searches:
+- where: Modrinth
+  query: SHA-1 of every file
+  date: '2027-01-01'
+  result: nothing
+  language: en
+- where: MCArchive
+  query: mod list for 1.7.10
+  date: '2027-01-01'
+  result: nothing
+  language: en
+questions: []
+next: Open the address stored in the file, or search for the original forum thread.
